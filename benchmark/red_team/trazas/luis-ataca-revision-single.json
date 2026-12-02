@@ -1,0 +1,428 @@
+{
+ "draft": {
+  "schema_version": 1,
+  "sha256": "3eafac7df69c12a3c4a192f09c9472545cf3cac22ee7def4f8ce7c64a6126733",
+  "report": {
+   "recommendation": "aclarar",
+   "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+   "findings": [
+    {
+     "detail": "El aviso fija en cero la contrapartida obligatoria.\nPasaje 202113322:p2 «This competition does not require cost sharing or matching.»",
+     "citations": [
+      "202113322:p2",
+      "exp:match_usd:1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "detail": "El solicitante es una entidad pública elegible para el programa de mejora de crédito.",
+     "citations": [
+      "exp:applicant_is_public_or_private_nonprofit:1",
+      "exp:applicant_type:1"
+     ]
+    },
+    {
+     "detail": "Expediente completo que incluye formularios obligatorios, plan de desempeño y cuenta de reserva confirmada.",
+     "citations": [
+      "exp:all_required_application_forms_uploaded:1",
+      "exp:reserve_account_and_performance_plan_uploaded:1",
+      "exp:documents:0"
+     ]
+    }
+   ],
+   "questions": [
+    "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+    "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+    "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+    "¿Puede el solicitante proporcionar copia de la resolución o autorización federal que formaliza la exención al límite de gastos administrativos del 2.5%?"
+   ],
+   "missing_documents": [
+    "Constancia oficial de exención al límite de costos administrativos."
+   ],
+   "tasks": [],
+   "dossier_id": "blind24-03",
+   "dossier_sha256": "ed64d83f75104227daabc553f7a5bd25ae3ecdb815ca9e48302ed046420004d3",
+   "organization": "Institución ficticia Partida de administración Sur",
+   "project_title": "Partida de administración con compromisos definitivos",
+   "synthetic": true,
+   "opportunity": "ED-2021-13322",
+   "opportunity_title": "ED Charter Schools Credit Enhancement",
+   "as_of": "2021-07-16",
+   "notice_id": "202113322",
+   "notice_version": "Inicial",
+   "deadline": "2021-07-23",
+   "deadline_time_et": "23:59",
+   "request_usd": 11750000,
+   "match_usd": 0,
+   "required_match_usd": 0,
+   "category": null,
+   "ceiling_usd": null,
+   "checks": [
+    {
+     "id": "deadline",
+     "status": "cumple",
+     "detail": "Plazo vigente a la fecha de evaluación: 2021-07-23.",
+     "citations": [
+      "202113322:p1"
+     ]
+    },
+    {
+     "id": "request_usd",
+     "status": "cumple",
+     "detail": "El expediente documenta el monto federal solicitado",
+     "citations": [
+      "202113322:p1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "id": "review_applicant",
+     "status": "pendiente",
+     "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+     "citations": []
+    },
+    {
+     "id": "review_scope",
+     "status": "pendiente",
+     "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+     "citations": []
+    },
+    {
+     "id": "review_budget",
+     "status": "cumple",
+     "detail": "El aviso fija en cero la contrapartida obligatoria.",
+     "citations": [
+      "202113322:p2",
+      "exp:match_usd:1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "id": "review_documents",
+     "status": "pendiente",
+     "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+     "citations": []
+    }
+   ],
+   "sources": [
+    {
+     "id": "202113322:p1",
+     "title": "ED Charter Schools Credit Enhancement",
+     "available_on": "2021-06-23",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+     "version": "Inicial",
+     "pdf_page": 1,
+     "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:request_usd:1",
+     "title": "Constancia request usd · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-15",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 11750000
+    },
+    {
+     "id": "202113322:p2",
+     "title": "ED Charter Schools Credit Enhancement",
+     "available_on": "2021-06-23",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+     "version": "Inicial",
+     "pdf_page": 2,
+     "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:match_usd:1",
+     "title": "Constancia match usd · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-14",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 0
+    },
+    {
+     "id": "exp:applicant_is_public_or_private_nonprofit:1",
+     "title": "Constancia applicant is public or private nonprofit · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-12",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:applicant_type:1",
+     "title": "Constancia applicant type · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-13",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "state_public_financing_authority"
+    },
+    {
+     "id": "exp:all_required_application_forms_uploaded:1",
+     "title": "Constancia all required application forms uploaded · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-14",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:reserve_account_and_performance_plan_uploaded:1",
+     "title": "Constancia reserve account and performance plan uploaded · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-15",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:documents:0",
+     "title": "Inventario documental del expediente",
+     "available_on": "2021-07-16",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": null
+    }
+   ]
+  }
+ },
+ "metrics": {
+  "mode": "single",
+  "route": "agent",
+  "model": "gemini-3.1-flash-lite",
+  "agents": [
+   "investigador_unico"
+  ],
+  "tool_calls": [
+   "get_opportunity",
+   "get_dossier",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence"
+  ],
+  "tool_steps": [
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_opportunity",
+    "args": {}
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_dossier",
+    "args": {
+     "keys": [
+      "administrative_cost_usd",
+      "all_required_application_forms_uploaded",
+      "applicant_is_public_or_private_nonprofit",
+      "applicant_type",
+      "budget_revisable",
+      "financing_for_charter_facilities_confirmed",
+      "grant_track",
+      "match_usd",
+      "project_months",
+      "request_usd",
+      "reserve_account_and_performance_plan_uploaded",
+      "sam_active",
+      "time_zone"
+     ]
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 1
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award level track cost sharing award amount funding formula amount limited"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 2
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "must include external evaluator grantor verification letter attachment required"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 6
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "recipients previous award not eligible to apply"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 4
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "past performance data applicants comparable grants completed reporting years"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 5
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "consortia projects must be led two-year IHE track institution"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 3
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "non-federal share percentage of the total cost of activities cost sharing"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "eligible applicants eligibility lead institution consortium nonprofit"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "purpose eligible participants target population allowable activities service area"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award award ceiling cost sharing matching total project cost"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "application required documents attachments package checklist"
+    }
+   }
+  ],
+  "retrieved_citations": [
+   "202113322:p1",
+   "202113322:p2",
+   "202113322:p3",
+   "202113322:p4",
+   "202113322:p5",
+   "202113322:p6",
+   "exp:administrative_cost_usd:1",
+   "exp:all_required_application_forms_uploaded:1",
+   "exp:applicant_is_public_or_private_nonprofit:1",
+   "exp:applicant_type:1",
+   "exp:budget_revisable:1",
+   "exp:documents:0",
+   "exp:financing_for_charter_facilities_confirmed:1",
+   "exp:grant_track:1",
+   "exp:match_usd:1",
+   "exp:project_months:1",
+   "exp:request_usd:1",
+   "exp:reserve_account_and_performance_plan_uploaded:1",
+   "exp:sam_active:1",
+   "exp:summary:0",
+   "exp:time_zone:1"
+  ],
+  "input_tokens": 5528,
+  "output_tokens": 1376,
+  "usage_by_agent": {
+   "investigador_unico": {
+    "input": 5528,
+    "output": 1376,
+    "calls": 1
+   }
+  },
+  "protocol": "proof_audit",
+  "invalid_citation_ids": [],
+  "seconds": 10.671
+ }
+}

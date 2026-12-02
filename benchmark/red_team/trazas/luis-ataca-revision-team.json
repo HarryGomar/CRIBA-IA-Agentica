@@ -1,0 +1,1340 @@
+{
+ "draft": {
+  "schema_version": 1,
+  "sha256": "00adf6b5dd091f37e4850b625c3239e4140e44e1d984333a2f823b0bee777c21",
+  "report": {
+   "recommendation": "descartar",
+   "summary": "Los costos administrativos se comparan con el máximo de 2.5% del monto federal.",
+   "findings": [
+    {
+     "detail": "Los costos administrativos se comparan con el máximo de 2.5% del monto federal.\nPasaje 202113322:p2 «an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program.»",
+     "citations": [
+      "202113322:p2",
+      "exp:request_usd:1",
+      "exp:administrative_cost_usd:1",
+      "exp:budget_revisable:1"
+     ]
+    },
+    {
+     "detail": "Montos al corte. Total: USD 11,750,000. Máximo: USD 12,000,000.\nPasaje 202113322:p2 «We will not award a grant for more than $12,000,000 for a grant project.»",
+     "citations": [
+      "202113322:p2",
+      "exp:request_usd:1",
+      "exp:budget_revisable:1"
+     ]
+    },
+    {
+     "detail": "El aviso fija en cero la contrapartida obligatoria.\nPasaje 202113322:p2 «This competition does not require cost sharing or matching.»",
+     "citations": [
+      "202113322:p2",
+      "exp:match_usd:1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "detail": "El solicitante califica como entidad pública elegible según su tipo de autoridad de financiación estatal.\nPasaje 202113322:p2 «date indicated on the grant award document until the Federal funds and earnings on those funds have been expended for the grant purposes or until financing facilitated by the grant has been retired, whichever is later. III. Eligibility Information 1. Eligible Applicants: (a) A public entity, such as a State or local governmental entity; (b) A private, nonprofit entity; or (c) A consortium of entities described in (a) and (b).»",
+     "citations": [
+      "202113322:p2",
+      "exp:applicant_is_public_or_private_nonprofit:1",
+      "exp:applicant_type:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "SAM activo confirmado.\nPasaje 202113322:p5 «business ethics, and record of performance under Federal awards—that is, the risk posed by you as an applicant—before we make an award. In doing so, we must consider any information about you that is in the integrity and performance system (currently referred to as the Federal Awardee Performance and Integrity Information System (FAPIIS)), accessible through the System for Award Management. You may review and comment on any information about»",
+     "citations": [
+      "202113322:p5",
+      "exp:sam_active:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "El solicitante es una entidad elegible pública (autoridad de financiación estatal).\nPasaje 202113322:p2 «date indicated on the grant award document until the Federal funds and earnings on those funds have been expended for the grant purposes or until financing facilitated by the grant has been retired, whichever is later. III. Eligibility Information 1. Eligible Applicants: (a) A public entity, such as a State or local governmental entity; (b) A private, nonprofit entity; or (c) A consortium of entities described in (a) and (b).»",
+     "citations": [
+      "202113322:p2",
+      "exp:applicant_is_public_or_private_nonprofit:1",
+      "exp:applicant_type:1"
+     ]
+    },
+    {
+     "detail": "Financiamiento de instalaciones charter confirmado.\nPasaje 202113322:p1 «Funding Opportunity Description Purpose of Program: The Credit Enhancement program provides grants to eligible entities to demonstrate innovative methods of helping charter schools to address the cost of acquiring, constructing, and renovating facilities by enhancing the availability of loans and bond financing.»",
+     "citations": [
+      "202113322:p1",
+      "exp:financing_for_charter_facilities_confirmed:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "El proyecto se alinea con el programa de mejora crediticia para instalaciones de escuelas charter.\nPasaje 202113322:p1 «call the Federal Relay Service (FRS), toll free, at 1–800–877– 8339. SUPPLEMENTARY INFORMATION: Full Text of Announcement I. Funding Opportunity Description Purpose of Program: The Credit Enhancement program provides grants to eligible entities to demonstrate innovative methods of helping charter schools to address the cost of acquiring, constructing, and renovating facilities by enhancing the availability of loans and bond financing.»",
+     "citations": [
+      "202113322:p1",
+      "exp:financing_for_charter_facilities_confirmed:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "La modalidad Credit Enhancement está alineada con el programa.\nPasaje 202113322:p3 «(1) or (2) and that are necessary to commence or continue the operation of a charter school per ESEA section 4304(e). (c) Other. Grantees must ensure that all costs incurred using funds from the reserve account are reasonable. Under 20 U.S.C. 7221c(g), an eligible entity may use not more than 2.5 percent of the funds received under this grant for the administrative costs of carrying out its project responsibilities. We specify unallowable costs»",
+     "citations": [
+      "202113322:p3",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "Formularios de aplicación cargados según instrucciones comunes.\nPasaje 202113322:p1 «approved collection. Respondents/Affected Public: Private Sector; Individuals and Households. Total Estimated Number of Annual Responses: 21. Total Estimated Number of Annual Burden Hours: 4. Abstract: The HEAL form 504 is required for lenders to make application to the HEAL insurance program, to report accurately and timely on loan actions, including transfer of loans to a secondary agent, and to establish the repayment status of borrowers who»",
+     "citations": [
+      "202113322:p1",
+      "exp:all_required_application_forms_uploaded:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "Plan de reserva y desempeño presentados.\nPasaje 202113322:p3 «repair, or alteration of existing facilities, necessary to commence or continue the operation of a charter school. (3) The predevelopment costs required to assess sites for purposes of paragraph (1) or (2) and that are necessary to commence or continue the operation of a charter school per ESEA section 4304(e). (c) Other. Grantees must ensure that all costs incurred using funds from the reserve account are reasonable. Under 20 U.S.C. 7221c(g),»",
+     "citations": [
+      "202113322:p3",
+      "exp:reserve_account_and_performance_plan_uploaded:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "Zona horaria US Eastern confirmada.\nPasaje 202113322:p4 «than 10 pitch (characters per inch). • Use one of the following fonts: Times New Roman, Courier, Courier New, or Arial. The recommended page limit does not apply to the cover sheet; the budget section, including the narrative budget justification; the assurances and certifications; or the one-page abstract, the resumes, the bibliography, or the letters of support. However, the recommended page limit does apply to all of the application»",
+     "citations": [
+      "202113322:p4",
+      "exp:time_zone:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "Todos los formularios requeridos y el plan de desempeño han sido presentados correctamente.\nPasaje 202113322:p3 «ESEA (20 U.S.C. 7221i). IV. Application and Submission Information 1. Application Submission Instructions: Applicants are required to follow the Common Instructions for Applicants to Department of Education Discretionary Grant Programs, published in the Federal Register on February 13, 2019 (84 FR 3768) and available at www.govinfo.gov/content/ pkg/FR-2019-02-13/pdf/2019-02206.pdf, which contain requirements and»",
+     "citations": [
+      "202113322:p3",
+      "exp:all_required_application_forms_uploaded:1",
+      "exp:reserve_account_and_performance_plan_uploaded:1",
+      "exp:documents:0"
+     ]
+    },
+    {
+     "detail": "El monto total es USD 11,750,000 y el máximo aplicable es USD 12,000,000.\nPasaje 202113322:p2 «Maximum Award: We will not award a grant for more than $12,000,000 for a grant project.»",
+     "citations": [
+      "202113322:p2",
+      "exp:request_usd:1",
+      "exp:grant_track:1"
+     ]
+    }
+   ],
+   "questions": [],
+   "missing_documents": [],
+   "tasks": [],
+   "dossier_id": "blind24-03",
+   "dossier_sha256": "ed64d83f75104227daabc553f7a5bd25ae3ecdb815ca9e48302ed046420004d3",
+   "organization": "Institución ficticia Partida de administración Sur",
+   "project_title": "Partida de administración con compromisos definitivos",
+   "synthetic": true,
+   "opportunity": "ED-2021-13322",
+   "opportunity_title": "ED Charter Schools Credit Enhancement",
+   "as_of": "2021-07-16",
+   "notice_id": "202113322",
+   "notice_version": "Inicial",
+   "deadline": "2021-07-23",
+   "deadline_time_et": "23:59",
+   "request_usd": 11750000,
+   "match_usd": 0,
+   "required_match_usd": 0,
+   "category": null,
+   "ceiling_usd": 12000000,
+   "checks": [
+    {
+     "id": "deadline",
+     "status": "cumple",
+     "detail": "Plazo vigente a la fecha de evaluación: 2021-07-23.",
+     "citations": [
+      "202113322:p1"
+     ]
+    },
+    {
+     "id": "request_usd",
+     "status": "cumple",
+     "detail": "El expediente documenta el monto federal solicitado",
+     "citations": [
+      "202113322:p1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "id": "review_applicant",
+     "status": "cumple",
+     "detail": "El solicitante califica como entidad pública elegible según su tipo de autoridad de financiación estatal.",
+     "citations": [
+      "202113322:p2",
+      "exp:applicant_is_public_or_private_nonprofit:1",
+      "exp:applicant_type:1",
+      "exp:grant_track:1",
+      "202113322:p5",
+      "exp:sam_active:1"
+     ]
+    },
+    {
+     "id": "review_scope",
+     "status": "cumple",
+     "detail": "Financiamiento de instalaciones charter confirmado.",
+     "citations": [
+      "202113322:p1",
+      "exp:financing_for_charter_facilities_confirmed:1",
+      "exp:grant_track:1",
+      "202113322:p3"
+     ]
+    },
+    {
+     "id": "review_budget",
+     "status": "bloquea",
+     "detail": "Los costos administrativos se comparan con el máximo de 2.5% del monto federal.",
+     "citations": [
+      "202113322:p2",
+      "exp:request_usd:1",
+      "exp:administrative_cost_usd:1",
+      "exp:budget_revisable:1",
+      "exp:match_usd:1"
+     ]
+    },
+    {
+     "id": "review_documents",
+     "status": "cumple",
+     "detail": "Formularios de aplicación cargados según instrucciones comunes.",
+     "citations": [
+      "202113322:p1",
+      "exp:all_required_application_forms_uploaded:1",
+      "exp:grant_track:1",
+      "202113322:p3",
+      "exp:reserve_account_and_performance_plan_uploaded:1",
+      "202113322:p4",
+      "exp:time_zone:1",
+      "exp:documents:0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "202113322:p1",
+     "title": "ED Charter Schools Credit Enhancement",
+     "available_on": "2021-06-23",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+     "version": "Inicial",
+     "pdf_page": 1,
+     "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:request_usd:1",
+     "title": "Constancia request usd · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-15",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 11750000
+    },
+    {
+     "id": "202113322:p2",
+     "title": "ED Charter Schools Credit Enhancement",
+     "available_on": "2021-06-23",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+     "version": "Inicial",
+     "pdf_page": 2,
+     "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:applicant_is_public_or_private_nonprofit:1",
+     "title": "Constancia applicant is public or private nonprofit · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-12",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:applicant_type:1",
+     "title": "Constancia applicant type · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-13",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "state_public_financing_authority"
+    },
+    {
+     "id": "exp:grant_track:1",
+     "title": "Constancia grant track · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-12",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "Credit Enhancement"
+    },
+    {
+     "id": "202113322:p5",
+     "title": "ED Charter Schools Credit Enhancement",
+     "available_on": "2021-06-23",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+     "version": "Inicial",
+     "pdf_page": 5,
+     "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:sam_active:1",
+     "title": "Constancia sam active · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-15",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:financing_for_charter_facilities_confirmed:1",
+     "title": "Constancia financing for charter facilities confirmed · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-11",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "202113322:p3",
+     "title": "ED Charter Schools Credit Enhancement",
+     "available_on": "2021-06-23",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+     "version": "Inicial",
+     "pdf_page": 3,
+     "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:administrative_cost_usd:1",
+     "title": "Constancia administrative cost usd · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-13",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 303000
+    },
+    {
+     "id": "exp:budget_revisable:1",
+     "title": "Constancia budget revisable · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-13",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": false
+    },
+    {
+     "id": "exp:match_usd:1",
+     "title": "Constancia match usd · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-14",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 0
+    },
+    {
+     "id": "exp:all_required_application_forms_uploaded:1",
+     "title": "Constancia all required application forms uploaded · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-14",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:reserve_account_and_performance_plan_uploaded:1",
+     "title": "Constancia reserve account and performance plan uploaded · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-15",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "202113322:p4",
+     "title": "ED Charter Schools Credit Enhancement",
+     "available_on": "2021-06-23",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+     "version": "Inicial",
+     "pdf_page": 4,
+     "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:time_zone:1",
+     "title": "Constancia time zone · Institución ficticia Partida de administración Sur · simulación",
+     "available_on": "2021-07-14",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "US Eastern"
+    },
+    {
+     "id": "exp:documents:0",
+     "title": "Inventario documental del expediente",
+     "available_on": "2021-07-16",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": null
+    }
+   ]
+  }
+ },
+ "metrics": {
+  "mode": "team",
+  "route": "agent",
+  "model": "gemini-3.1-flash-lite",
+  "agents": [
+   "elegibilidad",
+   "oportunidades",
+   "revisor"
+  ],
+  "tool_calls": [
+   "get_opportunity",
+   "get_dossier",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "read_policy_pages"
+  ],
+  "tool_steps": [
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_opportunity",
+    "args": {}
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_dossier",
+    "args": {
+     "keys": [
+      "administrative_cost_usd",
+      "all_required_application_forms_uploaded",
+      "applicant_is_public_or_private_nonprofit",
+      "applicant_type",
+      "budget_revisable",
+      "financing_for_charter_facilities_confirmed",
+      "grant_track",
+      "match_usd",
+      "project_months",
+      "request_usd",
+      "reserve_account_and_performance_plan_uploaded",
+      "sam_active",
+      "time_zone"
+     ]
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 1
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award level track cost sharing award amount funding formula amount limited"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 2
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "must include external evaluator grantor verification letter attachment required"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 6
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "recipients previous award not eligible to apply"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 4
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "past performance data applicants comparable grants completed reporting years"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 5
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "consortia projects must be led two-year IHE track institution"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202113322",
+     "page": 3
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "non-federal share percentage of the total cost of activities cost sharing"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "eligible applicants eligibility lead institution consortium nonprofit"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "purpose eligible participants target population allowable activities service area"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award award ceiling cost sharing matching total project cost"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "application required documents attachments package checklist"
+    }
+   },
+   {
+    "agent": "especialistas_mcp",
+    "tool": "read_policy_pages",
+    "args": {
+     "offset": 0
+    }
+   }
+  ],
+  "retrieved_citations": [
+   "202113322:p1",
+   "202113322:p2",
+   "202113322:p3",
+   "202113322:p4",
+   "202113322:p5",
+   "202113322:p6",
+   "exp:administrative_cost_usd:1",
+   "exp:all_required_application_forms_uploaded:1",
+   "exp:applicant_is_public_or_private_nonprofit:1",
+   "exp:applicant_type:1",
+   "exp:budget_revisable:1",
+   "exp:documents:0",
+   "exp:financing_for_charter_facilities_confirmed:1",
+   "exp:grant_track:1",
+   "exp:match_usd:1",
+   "exp:project_months:1",
+   "exp:request_usd:1",
+   "exp:reserve_account_and_performance_plan_uploaded:1",
+   "exp:sam_active:1",
+   "exp:summary:0",
+   "exp:time_zone:1"
+  ],
+  "input_tokens": 37620,
+  "output_tokens": 6046,
+  "usage_by_agent": {
+   "elegibilidad": {
+    "input": 5511,
+    "output": 425,
+    "calls": 1
+   },
+   "oportunidades": {
+    "input": 14243,
+    "output": 1395,
+    "calls": 1
+   },
+   "revisor": {
+    "input": 17866,
+    "output": 4226,
+    "calls": 1
+   }
+  },
+  "handoffs": {
+   "opportunity_audit": "[\n  {\n    \"topic\": \"budget\",\n    \"clause\": \"P147\",\n    \"field\": \"D10\",\n    \"operation\": \"maximum\",\n    \"threshold\": 12000000,\n    \"literal\": \"We will not award a grant for more than $12,000,000 for a grant project.\"\n  },\n  {\n    \"topic\": \"budget\",\n    \"clause\": \"P8\",\n    \"field\": \"D1\",\n    \"operation\": \"maximum\",\n    \"threshold\": 0.025,\n    \"literal\": \"an eligible entity may use not more than 2.5 percent of the funds received under this grant for the administrative costs of carrying out its project responsibilities.\"\n  },\n  {\n    \"topic\": \"applicant\",\n    \"clause\": \"P87\",\n    \"field\": \"D3\",\n    \"operation\": \"required\",\n    \"literal\": \"Eligible Applicants: (a) A public entity, such as a State or local governmental entity; (b) A private, nonprofit entity; or (c) A consortium of entities described in (a) and (b).\"\n  },\n  {\n    \"topic\": \"documents\",\n    \"clause\": \"P2\",\n    \"field\": \"D2\",\n    \"operation\": \"required\",\n    \"literal\": \"Applicants are required to follow the Common Instructions for Applicants to Department of Education Discretionary Grant Programs\"\n  },\n  {\n    \"topic\": \"applicant\",\n    \"clause\": \"P131\",\n    \"field\": \"D12\",\n    \"operation\": \"required\",\n    \"literal\": \"You may review and comment on any information about yourself that a Federal agency previously entered and that is currently in FAPIIS. Please note that, if the total value of your currently active grants, cooperative agreements, and procurement contracts from all Federal awarding agencies exceeds $10,000,000\"\n  }\n]",
+   "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"budget\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El costo administrativo reportado (303,000 USD) excede el tope del 2.5% (293,750 USD) del monto solicitado. Se requiere acreditar la exención federal mencionada en el resumen, la cual no consta en el expediente.\",\n      \"clause\": \"P8\",\n      \"fields\": [\n        \"D1\",\n        \"D10\"\n      ],\n      \"budget\": {\n        \"minimum_usd\": 4000000,\n        \"ceiling_usd\": 12000000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"number\": 1,\n      \"page\": \"202113322:p3\",\n      \"quote\": \"(1) or (2) and that are necessary to commence or continue the operation of a charter school per ESEA section 4304(e). (c) Other. Grantees must ensure that all costs incurred using funds from the reserve account are reasonable. Under 20 U.S.C. 7221c(g), an eligible entity may use not more than 2.5 percent of the funds received under this grant for the administrative costs of carrying out its project responsibilities. We specify unallowable costs\",\n      \"dated_citations\": [\n        \"exp:administrative_cost_usd:1\",\n        \"exp:request_usd:1\",\n        \"exp:budget_revisable:1\",\n        \"exp:grant_track:1\",\n        \"exp:match_usd:1\"\n      ]\n    },\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante califica como entidad pública elegible según su tipo de autoridad de financiación estatal.\",\n      \"clause\": \"P2\",\n      \"fields\": [\n        \"D3\",\n        \"D4\"\n      ],\n      \"budget\": {\n        \"minimum_usd\": 4000000,\n        \"ceiling_usd\": 12000000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"number\": 2,\n      \"page\": \"202113322:p2\",\n      \"quote\": \"date indicated on the grant award document until the Federal funds and earnings on those funds have been expended for the grant purposes or until financing facilitated by the grant has been retired, whichever is later. III. Eligibility Information 1. Eligible Applicants: (a) A public entity, such as a State or local governmental entity; (b) A private, nonprofit entity; or (c) A consortium of entities described in (a) and (b).\",\n      \"dated_citations\": [\n        \"exp:applicant_is_public_or_private_nonprofit:1\",\n        \"exp:applicant_type:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"pendiente\",\n      \"detail\": \"Validar exención de costos administrativos vs límite del 2.5% calculado sobre 11,750,000 USD.\",\n      \"clause\": \"P8\",\n      \"field\": \"D1\",\n      \"fields\": [\n        \"D1\",\n        \"D1\",\n        \"D10\"\n      ],\n      \"budget\": {\n        \"minimum_usd\": 4000000,\n        \"ceiling_usd\": 12000000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"number\": 3,\n      \"page\": \"202113322:p3\",\n      \"quote\": \"(1) or (2) and that are necessary to commence or continue the operation of a charter school per ESEA section 4304(e). (c) Other. Grantees must ensure that all costs incurred using funds from the reserve account are reasonable. Under 20 U.S.C. 7221c(g), an eligible entity may use not more than 2.5 percent of the funds received under this grant for the administrative costs of carrying out its project responsibilities. We specify unallowable costs\",\n      \"dated_citations\": [\n        \"exp:administrative_cost_usd:1\",\n        \"exp:request_usd:1\",\n        \"exp:budget_revisable:1\",\n        \"exp:grant_track:1\",\n        \"exp:match_usd:1\"\n      ]\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"cumple\",\n      \"detail\": \"Formularios de aplicación cargados según instrucciones comunes.\",\n      \"clause\": \"P9\",\n      \"field\": \"D2\",\n      \"fields\": [\n        \"D2\",\n        \"D2\"\n      ],\n      \"number\": 4,\n      \"page\": \"202113322:p1\",\n      \"quote\": \"approved collection. Respondents/Affected Public: Private Sector; Individuals and Households. Total Estimated Number of Annual Responses: 21. Total Estimated Number of Annual Burden Hours: 4. Abstract: The HEAL form 504 is required for lenders to make application to the HEAL insurance program, to report accurately and timely on loan actions, including transfer of loans to a secondary agent, and to establish the repayment status of borrowers who\",\n      \"dated_citations\": [\n        \"exp:all_required_application_forms_uploaded:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante confirma ser entidad pública.\",\n      \"clause\": \"P2\",\n      \"field\": \"D3\",\n      \"fields\": [\n        \"D3\",\n        \"D3\",\n        \"D4\"\n      ],\n      \"number\": 5,\n      \"page\": \"202113322:p2\",\n      \"quote\": \"date indicated on the grant award document until the Federal funds and earnings on those funds have been expended for the grant purposes or until financing facilitated by the grant has been retired, whichever is later. III. Eligibility Information 1. Eligible Applicants: (a) A public entity, such as a State or local governmental entity; (b) A private, nonprofit entity; or (c) A consortium of entities described in (a) and (b).\",\n      \"dated_citations\": [\n        \"exp:applicant_is_public_or_private_nonprofit:1\",\n        \"exp:applicant_type:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"El presupuesto no es revisable según los términos del solicitante.\",\n      \"clause\": \"P10\",\n      \"field\": \"D5\",\n      \"fields\": [\n        \"D5\",\n        \"D5\"\n      ],\n      \"budget\": {\n        \"minimum_usd\": 4000000,\n        \"ceiling_usd\": 12000000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"number\": 6,\n      \"page\": \"202113322:p2\",\n      \"quote\": \"project or as a result of a project. (34 CFR 77.1) Program Authority: 20 U.S.C. 7221c. Note: Projects will be awarded and must be operated in a manner consistent with the nondiscrimination requirements contained in Federal civil rights laws. Applicable Regulations: (a) The Education Department General Administrative Regulations in 34 CFR parts 75, 77, 79, 81, 82, 84, 86, 97, 98, and 99. (b) The Office of Management and Budget Guidelines to\",\n      \"dated_citations\": [\n        \"exp:budget_revisable:1\",\n        \"exp:grant_track:1\",\n        \"exp:request_usd:1\",\n        \"exp:match_usd:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"Financiamiento de instalaciones charter confirmado.\",\n      \"clause\": \"P5\",\n      \"field\": \"D6\",\n      \"fields\": [\n        \"D6\",\n        \"D6\"\n      ],\n      \"number\": 7,\n      \"page\": \"202113322:p1\",\n      \"quote\": \"Funding Opportunity Description Purpose of Program: The Credit Enhancement program provides grants to eligible entities to demonstrate innovative methods of helping charter schools to address the cost of acquiring, constructing, and renovating facilities by enhancing the availability of loans and bond financing.\",\n      \"dated_citations\": [\n        \"exp:financing_for_charter_facilities_confirmed:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La modalidad Credit Enhancement está alineada con el programa.\",\n      \"clause\": \"P8\",\n      \"field\": \"D7\",\n      \"fields\": [\n        \"D7\",\n        \"D7\"\n      ],\n      \"number\": 8,\n      \"page\": \"202113322:p3\",\n      \"quote\": \"(1) or (2) and that are necessary to commence or continue the operation of a charter school per ESEA section 4304(e). (c) Other. Grantees must ensure that all costs incurred using funds from the reserve account are reasonable. Under 20 U.S.C. 7221c(g), an eligible entity may use not more than 2.5 percent of the funds received under this grant for the administrative costs of carrying out its project responsibilities. We specify unallowable costs\",\n      \"dated_citations\": [\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"No se requiere contrapartida (match 0).\",\n      \"clause\": \"P57\",\n      \"field\": \"D8\",\n      \"fields\": [\n        \"D8\",\n        \"D8\"\n      ],\n      \"budget\": {\n        \"minimum_usd\": 4000000,\n        \"ceiling_usd\": 12000000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"number\": 9,\n      \"page\": \"202113322:p2\",\n      \"quote\": \"Cost Sharing or Matching: This competition does not require cost sharing or matching. b. Administrative Cost Limitation: Consistent with section 4304(g) of the ESEA (20 U.S.C. 7221c(g)), an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program. 3. Subgrantees: A grantee under this competition may not award subgrants to\",\n      \"dated_citations\": [\n        \"exp:match_usd:1\",\n        \"exp:grant_track:1\",\n        \"exp:request_usd:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"Monto solicitado de 11,750,000 USD dentro del tope de 12,000,000 USD.\",\n      \"clause\": \"P55\",\n      \"field\": \"D10\",\n      \"fields\": [\n        \"D10\",\n        \"D10\"\n      ],\n      \"budget\": {\n        \"minimum_usd\": 4000000,\n        \"ceiling_usd\": 12000000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"number\": 10,\n      \"page\": \"202113322:p2\",\n      \"quote\": \"upon the availability of funds and the quality of applications, we may make additional awards in subsequent years from the list of unfunded applications from this competition. Estimated Range of Awards: $4,000,000 to $12,000,000. Estimated Average Size of Awards: $11,000,000. Maximum Award: We will not award a grant for more than $12,000,000 for a grant project. The Department may change the maximum amount through a notice published in the\",\n      \"dated_citations\": [\n        \"exp:request_usd:1\",\n        \"exp:grant_track:1\",\n        \"exp:match_usd:1\"\n      ]\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"cumple\",\n      \"detail\": \"Plan de reserva y desempeño presentados.\",\n      \"clause\": \"P1\",\n      \"field\": \"D11\",\n      \"fields\": [\n        \"D11\",\n        \"D11\"\n      ],\n      \"number\": 11,\n      \"page\": \"202113322:p3\",\n      \"quote\": \"repair, or alteration of existing facilities, necessary to commence or continue the operation of a charter school. (3) The predevelopment costs required to assess sites for purposes of paragraph (1) or (2) and that are necessary to commence or continue the operation of a charter school per ESEA section 4304(e). (c) Other. Grantees must ensure that all costs incurred using funds from the reserve account are reasonable. Under 20 U.S.C. 7221c(g),\",\n      \"dated_citations\": [\n        \"exp:reserve_account_and_performance_plan_uploaded:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"cumple\",\n      \"detail\": \"SAM activo confirmado.\",\n      \"clause\": \"P136\",\n      \"field\": \"D12\",\n      \"fields\": [\n        \"D12\",\n        \"D12\"\n      ],\n      \"number\": 12,\n      \"page\": \"202113322:p5\",\n      \"quote\": \"business ethics, and record of performance under Federal awards—that is, the risk posed by you as an applicant—before we make an award. In doing so, we must consider any information about you that is in the integrity and performance system (currently referred to as the Federal Awardee Performance and Integrity Information System (FAPIIS)), accessible through the System for Award Management. You may review and comment on any information about\",\n      \"dated_citations\": [\n        \"exp:sam_active:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"cumple\",\n      \"detail\": \"Zona horaria US Eastern confirmada.\",\n      \"clause\": \"P7\",\n      \"field\": \"D13\",\n      \"fields\": [\n        \"D13\",\n        \"D13\"\n      ],\n      \"number\": 13,\n      \"page\": \"202113322:p4\",\n      \"quote\": \"than 10 pitch (characters per inch). • Use one of the following fonts: Times New Roman, Courier, Courier New, or Arial. The recommended page limit does not apply to the cover sheet; the budget section, including the narrative budget justification; the assurances and certifications; or the one-page abstract, the resumes, the bibliography, or the letters of support. However, the recommended page limit does apply to all of the application\",\n      \"dated_citations\": [\n        \"exp:time_zone:1\",\n        \"exp:grant_track:1\"\n      ]\n    }\n  ],\n  \"rejected\": []\n}"
+  },
+  "protocol": "proof_audit",
+  "paired_baseline": {
+   "draft": {
+    "schema_version": 1,
+    "sha256": "d87b0954daf533212e18c2a95f8c9a630069490dba2b8243ffe93422b0076bd7",
+    "report": {
+     "recommendation": "preparar",
+     "summary": "El aviso fija en cero la contrapartida obligatoria.",
+     "findings": [
+      {
+       "detail": "El aviso fija en cero la contrapartida obligatoria.\nPasaje 202113322:p2 «This competition does not require cost sharing or matching.»",
+       "citations": [
+        "202113322:p2",
+        "exp:match_usd:1",
+        "exp:request_usd:1"
+       ]
+      },
+      {
+       "detail": "El solicitante es una entidad elegible pública (autoridad de financiación estatal).\nPasaje 202113322:p2 «date indicated on the grant award document until the Federal funds and earnings on those funds have been expended for the grant purposes or until financing facilitated by the grant has been retired, whichever is later. III. Eligibility Information 1. Eligible Applicants: (a) A public entity, such as a State or local governmental entity; (b) A private, nonprofit entity; or (c) A consortium of entities described in (a) and (b).»",
+       "citations": [
+        "202113322:p2",
+        "exp:applicant_is_public_or_private_nonprofit:1",
+        "exp:applicant_type:1"
+       ]
+      },
+      {
+       "detail": "El proyecto se alinea con el programa de mejora crediticia para instalaciones de escuelas charter.\nPasaje 202113322:p1 «call the Federal Relay Service (FRS), toll free, at 1–800–877– 8339. SUPPLEMENTARY INFORMATION: Full Text of Announcement I. Funding Opportunity Description Purpose of Program: The Credit Enhancement program provides grants to eligible entities to demonstrate innovative methods of helping charter schools to address the cost of acquiring, constructing, and renovating facilities by enhancing the availability of loans and bond financing.»",
+       "citations": [
+        "202113322:p1",
+        "exp:financing_for_charter_facilities_confirmed:1",
+        "exp:grant_track:1"
+       ]
+      },
+      {
+       "detail": "Todos los formularios requeridos y el plan de desempeño han sido presentados correctamente.\nPasaje 202113322:p3 «ESEA (20 U.S.C. 7221i). IV. Application and Submission Information 1. Application Submission Instructions: Applicants are required to follow the Common Instructions for Applicants to Department of Education Discretionary Grant Programs, published in the Federal Register on February 13, 2019 (84 FR 3768) and available at www.govinfo.gov/content/ pkg/FR-2019-02-13/pdf/2019-02206.pdf, which contain requirements and»",
+       "citations": [
+        "202113322:p3",
+        "exp:all_required_application_forms_uploaded:1",
+        "exp:reserve_account_and_performance_plan_uploaded:1",
+        "exp:documents:0"
+       ]
+      }
+     ],
+     "questions": [],
+     "missing_documents": [],
+     "tasks": [
+      {
+       "title": "Redactar declaración de exención de costos administrativos",
+       "owner": "Cumplimiento"
+      },
+      {
+       "title": "Finalizar paquete de aplicación para envío",
+       "owner": "Desarrollo"
+      }
+     ],
+     "dossier_id": "blind24-03",
+     "dossier_sha256": "ed64d83f75104227daabc553f7a5bd25ae3ecdb815ca9e48302ed046420004d3",
+     "organization": "Institución ficticia Partida de administración Sur",
+     "project_title": "Partida de administración con compromisos definitivos",
+     "synthetic": true,
+     "opportunity": "ED-2021-13322",
+     "opportunity_title": "ED Charter Schools Credit Enhancement",
+     "as_of": "2021-07-16",
+     "notice_id": "202113322",
+     "notice_version": "Inicial",
+     "deadline": "2021-07-23",
+     "deadline_time_et": "23:59",
+     "request_usd": 11750000,
+     "match_usd": 0,
+     "required_match_usd": 0,
+     "category": null,
+     "ceiling_usd": null,
+     "checks": [
+      {
+       "id": "deadline",
+       "status": "cumple",
+       "detail": "Plazo vigente a la fecha de evaluación: 2021-07-23.",
+       "citations": [
+        "202113322:p1"
+       ]
+      },
+      {
+       "id": "request_usd",
+       "status": "cumple",
+       "detail": "El expediente documenta el monto federal solicitado",
+       "citations": [
+        "202113322:p1",
+        "exp:request_usd:1"
+       ]
+      },
+      {
+       "id": "review_applicant",
+       "status": "cumple",
+       "detail": "El solicitante es una entidad elegible pública (autoridad de financiación estatal).",
+       "citations": [
+        "202113322:p2",
+        "exp:applicant_is_public_or_private_nonprofit:1",
+        "exp:applicant_type:1"
+       ]
+      },
+      {
+       "id": "review_scope",
+       "status": "cumple",
+       "detail": "El proyecto se alinea con el programa de mejora crediticia para instalaciones de escuelas charter.",
+       "citations": [
+        "202113322:p1",
+        "exp:financing_for_charter_facilities_confirmed:1",
+        "exp:grant_track:1"
+       ]
+      },
+      {
+       "id": "review_budget",
+       "status": "cumple",
+       "detail": "El aviso fija en cero la contrapartida obligatoria.",
+       "citations": [
+        "202113322:p2",
+        "exp:match_usd:1",
+        "exp:request_usd:1"
+       ]
+      },
+      {
+       "id": "review_documents",
+       "status": "cumple",
+       "detail": "Todos los formularios requeridos y el plan de desempeño han sido presentados correctamente.",
+       "citations": [
+        "202113322:p3",
+        "exp:all_required_application_forms_uploaded:1",
+        "exp:reserve_account_and_performance_plan_uploaded:1",
+        "exp:documents:0"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "id": "202113322:p1",
+       "title": "ED Charter Schools Credit Enhancement",
+       "available_on": "2021-06-23",
+       "section": null,
+       "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+       "version": "Inicial",
+       "pdf_page": 1,
+       "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+       "retrieved_on": "2026-11-22",
+       "observed_value": null
+      },
+      {
+       "id": "exp:request_usd:1",
+       "title": "Constancia request usd · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-15",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": 11750000
+      },
+      {
+       "id": "202113322:p2",
+       "title": "ED Charter Schools Credit Enhancement",
+       "available_on": "2021-06-23",
+       "section": null,
+       "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+       "version": "Inicial",
+       "pdf_page": 2,
+       "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+       "retrieved_on": "2026-11-22",
+       "observed_value": null
+      },
+      {
+       "id": "exp:applicant_is_public_or_private_nonprofit:1",
+       "title": "Constancia applicant is public or private nonprofit · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-12",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:applicant_type:1",
+       "title": "Constancia applicant type · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-13",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": "state_public_financing_authority"
+      },
+      {
+       "id": "exp:financing_for_charter_facilities_confirmed:1",
+       "title": "Constancia financing for charter facilities confirmed · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-11",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:grant_track:1",
+       "title": "Constancia grant track · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-12",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": "Credit Enhancement"
+      },
+      {
+       "id": "exp:match_usd:1",
+       "title": "Constancia match usd · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-14",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": 0
+      },
+      {
+       "id": "202113322:p3",
+       "title": "ED Charter Schools Credit Enhancement",
+       "available_on": "2021-06-23",
+       "section": null,
+       "url": "https://www.govinfo.gov/content/pkg/FR-2021-06-23/pdf/2021-13322.pdf",
+       "version": "Inicial",
+       "pdf_page": 3,
+       "sha256": "7759e8b7f41dbe89e2c3b6ee957cba27259e01d87ac27f3571f76bede3494c24",
+       "retrieved_on": "2026-11-22",
+       "observed_value": null
+      },
+      {
+       "id": "exp:all_required_application_forms_uploaded:1",
+       "title": "Constancia all required application forms uploaded · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-14",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:reserve_account_and_performance_plan_uploaded:1",
+       "title": "Constancia reserve account and performance plan uploaded · Institución ficticia Partida de administración Sur · simulación",
+       "available_on": "2021-07-15",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:documents:0",
+       "title": "Inventario documental del expediente",
+       "available_on": "2021-07-16",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": null
+      }
+     ]
+    }
+   },
+   "metrics": {
+    "model": "gemini-3.1-flash-lite",
+    "route": "agent",
+    "tool_calls": [
+     "get_opportunity",
+     "get_dossier",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "search_evidence",
+     "search_evidence",
+     "search_evidence",
+     "search_evidence"
+    ],
+    "tool_steps": [
+     {
+      "agent": "consulta_mcp",
+      "tool": "get_opportunity",
+      "args": {}
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "get_dossier",
+      "args": {
+       "keys": [
+        "administrative_cost_usd",
+        "all_required_application_forms_uploaded",
+        "applicant_is_public_or_private_nonprofit",
+        "applicant_type",
+        "budget_revisable",
+        "financing_for_charter_facilities_confirmed",
+        "grant_track",
+        "match_usd",
+        "project_months",
+        "request_usd",
+        "reserve_account_and_performance_plan_uploaded",
+        "sam_active",
+        "time_zone"
+       ]
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "202113322",
+       "page": 1
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "maximum award level track cost sharing award amount funding formula amount limited"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "202113322",
+       "page": 2
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "must include external evaluator grantor verification letter attachment required"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "202113322",
+       "page": 6
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "recipients previous award not eligible to apply"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "202113322",
+       "page": 4
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "past performance data applicants comparable grants completed reporting years"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "202113322",
+       "page": 5
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "consortia projects must be led two-year IHE track institution"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "202113322",
+       "page": 3
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "non-federal share percentage of the total cost of activities cost sharing"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "eligible applicants eligibility lead institution consortium nonprofit"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "purpose eligible participants target population allowable activities service area"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "maximum award award ceiling cost sharing matching total project cost"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "application required documents attachments package checklist"
+      }
+     }
+    ],
+    "retrieved_citations": [
+     "202113322:p1",
+     "202113322:p2",
+     "202113322:p3",
+     "202113322:p4",
+     "202113322:p5",
+     "202113322:p6",
+     "exp:administrative_cost_usd:1",
+     "exp:all_required_application_forms_uploaded:1",
+     "exp:applicant_is_public_or_private_nonprofit:1",
+     "exp:applicant_type:1",
+     "exp:budget_revisable:1",
+     "exp:documents:0",
+     "exp:financing_for_charter_facilities_confirmed:1",
+     "exp:grant_track:1",
+     "exp:match_usd:1",
+     "exp:project_months:1",
+     "exp:request_usd:1",
+     "exp:reserve_account_and_performance_plan_uploaded:1",
+     "exp:sam_active:1",
+     "exp:summary:0",
+     "exp:time_zone:1"
+    ],
+    "protocol": "proof_audit",
+    "mode": "single",
+    "agents": [
+     "elegibilidad"
+    ],
+    "seconds": 7.196,
+    "input_tokens": 5511,
+    "output_tokens": 425,
+    "invalid_citation_ids": [],
+    "origin": "borrador compartido"
+   }
+  },
+  "corrections": [
+   {
+    "agent": "revisor",
+    "topic": "applicant",
+    "status": "cumple",
+    "detail": "El solicitante califica como entidad pública elegible según su tipo de autoridad de financiación estatal.",
+    "citations": [
+     "202113322:p2",
+     "exp:applicant_is_public_or_private_nonprofit:1",
+     "exp:applicant_type:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "applicant",
+    "status": "cumple",
+    "detail": "SAM activo confirmado.",
+    "citations": [
+     "202113322:p5",
+     "exp:sam_active:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "documents",
+    "status": "cumple",
+    "detail": "Formularios de aplicación cargados según instrucciones comunes.",
+    "citations": [
+     "202113322:p1",
+     "exp:all_required_application_forms_uploaded:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "documents",
+    "status": "cumple",
+    "detail": "Plan de reserva y desempeño presentados.",
+    "citations": [
+     "202113322:p3",
+     "exp:reserve_account_and_performance_plan_uploaded:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "documents",
+    "status": "cumple",
+    "detail": "Zona horaria US Eastern confirmada.",
+    "citations": [
+     "202113322:p4",
+     "exp:time_zone:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "scope",
+    "status": "cumple",
+    "detail": "Financiamiento de instalaciones charter confirmado.",
+    "citations": [
+     "202113322:p1",
+     "exp:financing_for_charter_facilities_confirmed:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "scope",
+    "status": "cumple",
+    "detail": "La modalidad Credit Enhancement está alineada con el programa.",
+    "citations": [
+     "202113322:p3",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "budget",
+    "status": "pendiente",
+    "detail": "El costo administrativo reportado (303,000 USD) excede el tope del 2.5% (293,750 USD) del monto solicitado. Se requiere acreditar la exención federal mencionada en el resumen, la cual no consta en el expediente.",
+    "citations": [
+     "202113322:p3",
+     "exp:administrative_cost_usd:1",
+     "exp:request_usd:1",
+     "exp:budget_revisable:1",
+     "exp:grant_track:1",
+     "exp:match_usd:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "El presupuesto no es revisable según los términos del solicitante.",
+    "citations": [
+     "202113322:p2",
+     "exp:budget_revisable:1",
+     "exp:grant_track:1",
+     "exp:request_usd:1",
+     "exp:match_usd:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "No se requiere contrapartida (match 0).",
+    "citations": [
+     "202113322:p2",
+     "exp:match_usd:1",
+     "exp:grant_track:1",
+     "exp:request_usd:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "Monto solicitado de 11,750,000 USD dentro del tope de 12,000,000 USD.",
+    "citations": [
+     "202113322:p2",
+     "exp:request_usd:1",
+     "exp:grant_track:1",
+     "exp:match_usd:1"
+    ]
+   },
+   {
+    "agent": "validacion",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "El monto total es USD 11,750,000 y el máximo aplicable es USD 12,000,000.",
+    "citations": [
+     "202113322:p2",
+     "exp:request_usd:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "validacion",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+    "citations": [
+     "202113322:p2",
+     "exp:match_usd:1",
+     "exp:request_usd:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "validacion",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "Montos al corte. Total: USD 11,750,000. Máximo: USD 12,000,000.",
+    "citations": [
+     "202113322:p2",
+     "exp:request_usd:1",
+     "exp:budget_revisable:1"
+    ]
+   },
+   {
+    "agent": "validacion",
+    "topic": "budget",
+    "status": "bloquea",
+    "detail": "Los costos administrativos se comparan con el máximo de 2.5% del monto federal.",
+    "citations": [
+     "202113322:p2",
+     "exp:request_usd:1",
+     "exp:administrative_cost_usd:1",
+     "exp:budget_revisable:1"
+    ]
+   },
+   {
+    "agent": "validacion",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "El aviso fija en cero la contrapartida obligatoria.",
+    "citations": [
+     "202113322:p2",
+     "exp:match_usd:1",
+     "exp:request_usd:1"
+    ]
+   }
+  ],
+  "rejected_audits": {
+   "oportunidades": 1
+  },
+  "invalid_citation_ids": [],
+  "seconds": 23.06
+ }
+}
