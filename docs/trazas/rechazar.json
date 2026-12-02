@@ -1,0 +1,175 @@
+{
+ "escenario": "rechazar",
+ "modelo": "gemini-3.1-flash-lite",
+ "pasos": [
+  {
+   "autor": "persona",
+   "texto": "Revisa el expediente blind24-27 y dime si conviene preparar la solicitud."
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "revisar_expediente",
+     "args": {
+      "expediente": "blind24-27"
+     }
+    }
+   ],
+   "tokens": {
+    "entrada": 1093,
+    "salida": 27
+   }
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "revisar_expediente",
+     "respuesta": "{\"borrador\": \"92af6d0a752a\", \"recomendacion\": \"preparar\", \"resumen\": \"Montos al corte. Total: USD 11,750,000. Máximo: USD 12,000,000.\", \"requisitos\": [{\"punto\": \"deadline\", \"estado\": \"cumple\", \"detalle\": \"Plazo vigente a la fecha de evaluación: 2021-07-23.\", \"citas\": [\"202113322:p1\"]}, {\"punto\": \"request_usd\", \"estado\": \"cumple\", \"detalle\": \"El expediente documenta el monto federal solicitado\", \"citas\": [\"202113322:p1\", \"exp:request_usd:1\"]}, {\"punto\": \"review_applicant\", \"estado\": \"cumple\", \"detalle\": \"La entidad solicitante es una autoridad de financiamiento pública estatal, cumpliendo con l"
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "texto": "La recomendación para el expediente **blind24-27** es **preparar**.\n\nEl requisito decisivo es el cumplimiento de la modalidad *Credit Enhancement* y la alineación del presupuesto (USD 11,750,000) con el máximo permitido (USD 12,000,000), según se detalla en las páginas 1, 2 y 3 del aviso (cita: 202113322). No falta documentación.\n\n**Trabajo de los agentes:**\n*   **Elegibilidad:** Determinó que la solicitud cumple con todos los criterios (plazos, montos, tipo de solicitante y documentos).\n*   **Oportunidades:** No realizó correcciones.\n*   **Revisión:** Confirmó que la entidad es elegible y que la documentación obligatoria (plan de desempeño y cuenta de reserva) está completa.\n*   **Verificador:** Validó que el monto solicitado y los costos administrativos están dentro de los límites permitidos.\n\n¿Deseas que cree el proyecto con el ID `92af6d0a752a`? De ser así, por favor indícame quién aprueba.",
+   "tokens": {
+    "entrada": 2472,
+    "salida": 260
+   }
+  },
+  {
+   "autor": "medicion",
+   "segundos": 51.5,
+   "proyectos_en_la_base": 0
+  },
+  {
+   "autor": "persona",
+   "texto": "Sí, crea el proyecto. Aprueba Alejandro Soler."
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "crear_proyecto",
+     "args": {
+      "aprobado_por": "Alejandro Soler",
+      "borrador": "92af6d0a752a"
+     }
+    }
+   ],
+   "tokens": {
+    "entrada": 2746,
+    "salida": 42
+   }
+  },
+  {
+   "autor": "sistema",
+   "texto": "La interfaz pide aprobación antes de crear_proyecto.",
+   "proyectos_en_la_base": 0
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "adk_request_confirmation",
+     "args": {
+      "originalFunctionCall": {
+       "id": "call_153475371343979549",
+       "args": {
+        "aprobado_por": "Alejandro Soler",
+        "borrador": "92af6d0a752a"
+       },
+       "name": "crear_proyecto"
+      },
+      "toolConfirmation": {
+       "hint": "Please approve or reject the tool call crear_proyecto() by responding with a FunctionResponse with an expected ToolConfirmation payload.",
+       "confirmed": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "crear_proyecto",
+     "respuesta": "{\"error\": \"This tool call requires confirmation, please approve or reject.\"}"
+    }
+   ]
+  },
+  {
+   "autor": "medicion",
+   "segundos": 42.3,
+   "proyectos_en_la_base": 0
+  },
+  {
+   "autor": "persona",
+   "aprobacion": false,
+   "proyectos_antes": 0
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "crear_proyecto",
+     "respuesta": "{\"error\": \"This tool call is rejected.\"}"
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "texto": "Lo siento, la creación del proyecto ha sido rechazada. No se ha generado ningún proyecto en la base de datos.",
+   "tokens": {
+    "entrada": 2808,
+    "salida": 24
+   }
+  },
+  {
+   "autor": "medicion",
+   "segundos": 21.5,
+   "proyectos_en_la_base": 0
+  },
+  {
+   "autor": "persona",
+   "texto": "¿Qué proyectos hay registrados?"
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "ver_proyectos",
+     "args": {}
+    }
+   ],
+   "tokens": {
+    "entrada": 2840,
+    "salida": 11
+   }
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "ver_proyectos",
+     "respuesta": "{\"proyectos\": []}"
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "texto": "Actualmente no hay proyectos registrados en la base de datos.",
+   "tokens": {
+    "entrada": 2864,
+    "salida": 12
+   }
+  },
+  {
+   "autor": "medicion",
+   "segundos": 85.8,
+   "proyectos_en_la_base": 0
+  }
+ ],
+ "proyectos_al_final": 0
+}
