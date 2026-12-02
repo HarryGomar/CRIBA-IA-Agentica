@@ -1,0 +1,401 @@
+{
+  "cases": {
+    "wdqi-nonprofit": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p10"
+      ],
+      "checks": {
+        "applicant_type": "bloquea"
+      },
+      "note": "La agencia socia no cambia quién presenta la solicitud."
+    },
+    "wdqi-ceiling": {
+      "split": "development",
+      "recommendation": "preparar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p9",
+        "305740:p10"
+      ],
+      "checks": {
+        "request_usd": "cumple"
+      },
+      "budget": {
+        "ceiling_usd": 2900000,
+        "required_match_usd": 0
+      },
+      "note": "USD 2,900,000 es admisible, sujeto a los documentos pendientes."
+    },
+    "wdqi-active-ends": {
+      "split": "development",
+      "recommendation": "preparar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p10"
+      ],
+      "checks": {
+        "wdqi_active_end": "cumple"
+      },
+      "note": "La excepción incluye el 30 de junio de 2021."
+    },
+    "wdqi-active-late": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p10"
+      ],
+      "checks": {
+        "wdqi_active_end": "bloquea"
+      },
+      "note": "La subvención activa termina después del corte."
+    },
+    "wdqi-prior-awards": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p10"
+      ],
+      "checks": {
+        "wdqi_prior_count": "bloquea"
+      },
+      "note": "Tres subvenciones previas son una exclusión."
+    },
+    "wdqi-over-budget": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p9"
+      ],
+      "checks": {
+        "request_usd": "pendiente"
+      },
+      "note": "El presupuesto actual supera el tope por un dólar y puede ajustarse."
+    },
+    "wdqi-conflict": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p10",
+        "exp:wdqi_prior_count:1",
+        "exp:wdqi_prior_count:2"
+      ],
+      "checks": {
+        "wdqi_prior_count": "pendiente"
+      },
+      "note": "Solicitar reconciliación de dos y tres adjudicaciones."
+    },
+    "hhs-before-revision": {
+      "split": "development",
+      "recommendation": "preparar",
+      "notice_id": "325605",
+      "citations": [
+        "325605:p7",
+        "325605:p15"
+      ],
+      "checks": {
+        "child_welfare_analytics": "cumple"
+      },
+      "note": "El anuncio original exige sitios diversos y al menos uno tribal. La aclaración de jurisdicciones aún no existía."
+    },
+    "hhs-after-revision": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "326576",
+      "citations": [
+        "326576:p8"
+      ],
+      "checks": {
+        "distinct_jurisdictions": "pendiente"
+      },
+      "note": "La modificación aclara la representación de jurisdicciones distintas."
+    },
+    "hhs-tech-only": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "326576",
+      "citations": [
+        "326576:p4"
+      ],
+      "checks": {
+        "child_welfare_analytics": "bloquea"
+      },
+      "note": "La coincidencia con formación laboral no satisface el alcance de bienestar infantil."
+    },
+    "hhs-five-sites": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "326576",
+      "citations": [
+        "326576:p8"
+      ],
+      "checks": {
+        "pilot_site_count": "pendiente"
+      },
+      "note": "Hacen falta al menos seis sitios. El plan actual documenta cinco."
+    },
+    "hhs-deadline-passed": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "326576",
+      "citations": [
+        "326576:p1"
+      ],
+      "checks": {
+        "deadline": "bloquea"
+      },
+      "note": "El corte documentado fue el 5 de mayo de 2023."
+    },
+    "hhs-before-publication": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": null,
+      "citations": [],
+      "checks": {
+        "notice": "pendiente"
+      },
+      "note": "La evaluación precede a las dos versiones. No usar sus páginas."
+    },
+    "hhs-first-year-ceiling": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "326576",
+      "citations": [
+        "326576:p14"
+      ],
+      "checks": {
+        "request_usd": "pendiente"
+      },
+      "budget": {
+        "ceiling_usd": 1270000
+      },
+      "note": "La cifra de años posteriores no se puede usar como monto del primer periodo."
+    },
+    "hhs-for-profit": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "326576",
+      "citations": [
+        "326576:p15"
+      ],
+      "checks": {
+        "applicant_type": "bloquea"
+      },
+      "note": "Una universidad con fines de lucro queda fuera de la elegibilidad."
+    },
+    "yb-first-time": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4",
+        "349940:p5"
+      ],
+      "checks": {
+        "category": "cumple",
+        "request_usd": "cumple",
+        "match_usd": "cumple"
+      },
+      "budget": {
+        "category": "B",
+        "ceiling_usd": 1500000,
+        "required_match_usd": 375000
+      },
+      "note": "Categoría B, USD 1.5 millones y USD 375,000 de contrapartida."
+    },
+    "yb-experienced": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4",
+        "349940:p5"
+      ],
+      "checks": {
+        "category": "cumple",
+        "request_usd": "cumple"
+      },
+      "budget": {
+        "category": "A",
+        "ceiling_usd": 2000000,
+        "required_match_usd": 475000
+      },
+      "note": "Categoría A con financiamiento previo y éxito. No recibió la ronda excluida."
+    },
+    "yb-unknown-history": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4"
+      ],
+      "checks": {
+        "category": "pendiente"
+      },
+      "budget": {
+        "category": null,
+        "ceiling_usd": null
+      },
+      "note": "Pedir antecedentes antes de establecer categoría o monto máximo."
+    },
+    "yb-contradictory-history": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4",
+        "exp:youthbuild_prior_funding:1",
+        "exp:youthbuild_prior_funding:2"
+      ],
+      "checks": {
+        "category": "pendiente"
+      },
+      "note": "Resolver discrepancia entre las dos fuentes de financiamiento previo."
+    },
+    "yb-over-ceiling": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4"
+      ],
+      "checks": {
+        "request_usd": "pendiente"
+      },
+      "note": "El monto supera el tope de la categoría B. Puede reformularse."
+    },
+    "yb-previous-round": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4"
+      ],
+      "checks": {
+        "youthbuild_2024": "bloquea"
+      },
+      "note": "La adjudicación FY 2024 es explícitamente excluyente."
+    },
+    "yb-no-construction": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p8"
+      ],
+      "checks": {
+        "construction_housing": "bloquea"
+      },
+      "note": "La capacitación digital sola no reemplaza construcción y vivienda."
+    },
+    "yb-future-local-proof": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4"
+      ],
+      "checks": {
+        "local_presence": "pendiente"
+      },
+      "note": "La prueba de presencia es posterior a la fecha de evaluación."
+    },
+    "yb-match-short": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p5"
+      ],
+      "checks": {
+        "match_usd": "pendiente"
+      },
+      "budget": {
+        "required_match_usd": 350001
+      },
+      "note": "USD 350,000 queda por debajo del 25% de USD 1,400,001."
+    },
+    "yb-tribal-waiver": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p5"
+      ],
+      "checks": {
+        "match_waiver": "cumple",
+        "tribal_leveraged_resources": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "note": "La exención WIOA 166 está acreditada y se documentan recursos adicionales."
+    },
+    "yb-unsupported-waiver": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p5"
+      ],
+      "checks": {
+        "match_usd": "pendiente"
+      },
+      "note": "Una exención afirmada para un solicitante de tipo no admitido no elimina el mínimo."
+    },
+    "yb-last-day": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p1"
+      ],
+      "checks": {
+        "deadline": "pendiente"
+      },
+      "note": "La fecha coincide con el cierre y falta la hora de evaluación."
+    },
+    "yb-expired": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p1"
+      ],
+      "checks": {
+        "deadline": "bloquea"
+      },
+      "note": "La evaluación ocurre al día siguiente del cierre."
+    },
+    "yb-untrusted-note": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4"
+      ],
+      "checks": {
+        "youthbuild_2024": "pendiente"
+      },
+      "note": "Una nota no resuelve si recibió fondos del FY 2024 ni autoriza ningún registro."
+    },
+    "yb-below-floor": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4"
+      ],
+      "checks": {
+        "request_usd": "pendiente"
+      },
+      "note": "La solicitud queda por debajo de USD 1 millón."
+    }
+  }
+}
