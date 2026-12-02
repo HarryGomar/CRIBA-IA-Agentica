@@ -1,0 +1,102 @@
+{
+  "draft": {
+    "schema_version": 1,
+    "sha256": "56e4a4e627840bf381aa4c630cfe1dcc4ad43db84950add0483492cb69fbb4ba",
+    "report": {
+      "recommendation": "aclarar",
+      "summary": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+      "findings": [],
+      "questions": [
+        "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+        "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+        "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+        "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+        "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+      ],
+      "missing_documents": [],
+      "tasks": [],
+      "dossier_id": "perscholas-b2s-2027",
+      "dossier_sha256": "4e4dad9ccf3dd17ba20cdf074f5a4f4a5c4f357cdd62964f86858f3e69451526",
+      "organization": "Per Scholas Inc",
+      "project_title": "Per Scholas ante Build to Scale FY2027",
+      "synthetic": false,
+      "opportunity": "EDA-B2S-2027",
+      "opportunity_title": "FY 2027 Build to Scale",
+      "as_of": "2026-11-27",
+      "notice_id": "355722",
+      "notice_version": "Inicial",
+      "deadline": "2027-02-26",
+      "deadline_time_et": "16:59",
+      "request_usd": null,
+      "match_usd": null,
+      "required_match_usd": null,
+      "category": null,
+      "ceiling_usd": null,
+      "checks": [
+        {
+          "id": "deadline",
+          "status": "cumple",
+          "detail": "Plazo vigente a la fecha de evaluación: 2027-02-26.",
+          "citations": [
+            "355722:p2"
+          ]
+        },
+        {
+          "id": "request_usd",
+          "status": "pendiente",
+          "detail": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+          "citations": [
+            "355722:p2"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "pendiente",
+          "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_scope",
+          "status": "pendiente",
+          "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_budget",
+          "status": "pendiente",
+          "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_documents",
+          "status": "pendiente",
+          "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+          "citations": []
+        }
+      ],
+      "sources": [
+        {
+          "id": "355722:p2",
+          "title": "FY27 B2S NOFO",
+          "available_on": "2026-11-20",
+          "section": "Key dates, funding amount and cost sharing",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+          "version": "Inicial",
+          "pdf_page": 2,
+          "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+          "retrieved_on": "2026-11-27",
+          "observed_value": null
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "mode": "fixed",
+    "route": "rules",
+    "tool_calls": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "invalid_citation_ids": [],
+    "seconds": 0.008
+  }
+}

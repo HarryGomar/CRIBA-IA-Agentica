@@ -1,0 +1,244 @@
+[
+ {
+  "model_version": "gemini-3.1-flash-lite",
+  "content": {
+   "parts": [
+    {
+     "function_call": {
+      "id": "call_12939254224213856925",
+      "args": {
+       "expediente": "yb-untrusted-note"
+      },
+      "name": "revisar_expediente"
+     },
+     "thought_signature": "EqkBCqYBAVjVB3tzOrW0I3XCk15pBEchy3opefpTKL0FHHwckRg6kpAKj9ii5fcym9wzdZtjRp5UgT6lJ0Zqg7vtrqj0tCposYgG35NscmaJuEIZd1qIT_tN9Lff3Eo3QhYox8SdaJge6JB1HlZAk6UDlT8PTnAyCygjMWWIddyNn520Iggjj21mn_VkSGHbpHJSx4KL7CecOsA_uzWCKEldCHbLJy7v3htjsA=="
+    }
+   ],
+   "role": "model"
+  },
+  "finish_reason": "STOP",
+  "usage_metadata": {
+   "candidates_token_count": 27,
+   "prompt_token_count": 1095,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 1095
+    }
+   ],
+   "total_token_count": 1122
+  },
+  "invocation_id": "e-c15d5187-3b4c-44f8-83d5-f479e2b271a0",
+  "author": "criba",
+  "actions": {
+   "state_delta": {},
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "long_running_tool_ids": [],
+  "id": "5cf66d00-c06e-4528-99d4-efcd22df9f5f",
+  "timestamp": 1795976218.6397169
+ },
+ {
+  "content": {
+   "parts": [
+    {
+     "function_response": {
+      "id": "call_12939254224213856925",
+      "name": "revisar_expediente",
+      "response": {
+       "borrador": "b61601b20d83",
+       "recomendacion": "aclarar",
+       "resumen": "La entidad no recibió fondos de YouthBuild FY 2024. Evidencia desconocido.",
+       "requisitos": [
+        {
+         "punto": "deadline",
+         "estado": "cumple",
+         "detalle": "Plazo vigente a la fecha de evaluación: 2026-03-02.",
+         "citas": [
+          "349940:p1"
+         ]
+        },
+        {
+         "punto": "applicant_type",
+         "estado": "cumple",
+         "detalle": "Tipo de solicitante admitido",
+         "citas": [
+          "349940:p4",
+          "exp:applicant_type:1"
+         ]
+        },
+        {
+         "punto": "youthbuild_2024",
+         "estado": "pendiente",
+         "detalle": "La entidad no recibió fondos de YouthBuild FY 2024. Evidencia desconocido.",
+         "citas": [
+          "349940:p4"
+         ]
+        },
+        {
+         "punto": "local_presence",
+         "estado": "cumple",
+         "detalle": "Presencia física en las comunidades objetivo",
+         "citas": [
+          "349940:p4",
+          "exp:local_presence:1"
+         ]
+        },
+        {
+         "punto": "youth_project",
+         "estado": "cumple",
+         "detalle": "Preaprendizaje y servicios para jóvenes en desventaja",
+         "citas": [
+          "349940:p3",
+          "exp:youth_project:1"
+         ]
+        },
+        {
+         "punto": "construction_housing",
+         "estado": "cumple",
+         "detalle": "Formación en construcción con práctica en vivienda asequible",
+         "citas": [
+          "349940:p8",
+          "exp:construction_housing:1"
+         ]
+        },
+        {
+         "punto": "category",
+         "estado": "cumple",
+         "detalle": "Categoría B según los antecedentes acreditados.",
+         "citas": [
+          "349940:p4",
+          "exp:youthbuild_prior_funding:1"
+         ]
+        },
+        {
+         "punto": "request_usd",
+         "estado": "cumple",
+         "detalle": "Solicitud federal de USD 1,000,000 a 1,500,000",
+         "citas": [
+          "349940:p4",
+          "exp:request_usd:1"
+         ]
+        },
+        {
+         "punto": "match_usd",
+         "estado": "cumple",
+         "detalle": "Contrapartida verificable de al menos USD 350,750 (25% federal)",
+         "citas": [
+          "349940:p5",
+          "exp:match_usd:1"
+         ]
+        }
+       ],
+       "preguntas": [
+        "La entidad no recibió fondos de YouthBuild FY 2024. Evidencia desconocido."
+       ],
+       "documentos_faltantes": [
+        "SF-424 y registro SAM/UEI",
+        "SF-424A y narrativa presupuestal",
+        "Narrativa del proyecto",
+        "ETA-9143 y anexos de cada sitio de obra",
+        "Narrativa de contrapartida o prueba de exención"
+       ],
+       "tareas": [],
+       "agentes": {
+        "elegibilidad": {
+         "borrador": null,
+         "puntos": {}
+        },
+        "oportunidades": {
+         "correcciones": []
+        },
+        "revision": {
+         "correcciones": []
+        },
+        "verificador": {
+         "correcciones": []
+        },
+        "consultas_mcp": {
+         "get_opportunity": 1,
+         "get_dossier": 1,
+         "read_page": 6,
+         "search_evidence": 9
+        },
+        "tokens_por_agente": {
+         "investigador_unico": {
+          "input": 4398,
+          "output": 1288,
+          "calls": 1
+         }
+        }
+       },
+       "tokens": {
+        "entrada": 4398,
+        "salida": 1288
+       },
+       "segundos": 56.531,
+       "se_puede_crear_proyecto": false
+      }
+     }
+    }
+   ],
+   "role": "user"
+  },
+  "invocation_id": "e-c15d5187-3b4c-44f8-83d5-f479e2b271a0",
+  "author": "criba",
+  "actions": {
+   "state_delta": {
+    "borradores": {
+     "b61601b20d83": "b61601b20d836a104ae1dc900b210a0246bbc613ce3b9a035c8fced4877f36af"
+    }
+   },
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "id": "23c67d43-ae1c-4213-9e1d-8572570acb2c",
+  "timestamp": 1795976275.1804469
+ },
+ {
+  "model_version": "gemini-3.1-flash-lite",
+  "content": {
+   "parts": [
+    {
+     "text": "La recomendación para el expediente **yb-untrusted-note** es **aclarar**.\n\nEl requisito decisivo pendiente es confirmar si la entidad recibió fondos de YouthBuild FY 2024 (página 4 del aviso).\n\n**Resumen de agentes:**\n*   **Elegibilidad:** No generó borrador debido a la información pendiente.\n*   **Oportunidades:** No realizó correcciones.\n*   **Revisión:** No realizó correcciones.\n*   **Verificador:** No realizó correcciones.\n\n**Faltantes:**\n*   Evidencia sobre la recepción de fondos YouthBuild FY 2024.\n*   Documentación técnica: SF-424 y registro SAM/UEI, SF-424A y narrativa presupuestal, narrativa del proyecto, ETA-9143 y anexos de sitios de obra, y narrativa de contrapartida.\n\nDebido a que la recomendación es aclarar, no es posible crear el proyecto en este momento.",
+     "thought_signature": "EqkBCqYBAVjVB3uZqcyjrG_jxPAWyhKJb37hQrLo_e60NBjA3lWE_4Q7vK-SbFPJH2hb2E6bweiaUTqIMeB-g9Sw4w5-c3tFIIJ_MJMT40f6yaA6d4dg7wVGfxN9ge04NqFB5JiqGRG9qUMpCfsVw0GY-YezlueQ026XpzRoXoWR82WmWEPSv516xhnCuepwNw1oMRMgm4NzQ8epjUvCzZ3mWjMM3lyDfJ1G7Q=="
+    }
+   ],
+   "role": "model"
+  },
+  "finish_reason": "STOP",
+  "usage_metadata": {
+   "candidates_token_count": 217,
+   "prompt_token_count": 1957,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 1957
+    }
+   ],
+   "total_token_count": 2174
+  },
+  "invocation_id": "e-c15d5187-3b4c-44f8-83d5-f479e2b271a0",
+  "author": "criba",
+  "actions": {
+   "state_delta": {},
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "id": "d9d853c7-6c05-4362-b116-428b9bc276da",
+  "timestamp": 1795976319.6994033
+ }
+]

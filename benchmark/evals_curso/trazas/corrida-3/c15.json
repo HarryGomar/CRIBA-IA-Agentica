@@ -1,0 +1,198 @@
+[
+ {
+  "model_version": "gemini-3.1-flash-lite",
+  "content": {
+   "parts": [
+    {
+     "function_call": {
+      "id": "call_2787252191573439046",
+      "args": {
+       "busqueda": "Banco de Alimentos de Monterrey"
+      },
+      "name": "listar_expedientes"
+     },
+     "thought_signature": "EqkBCqYBAVjVB3udeUQ_Fb7GBYVgspgaADHYtTXdAb9iagFQr93wlSAzzpX4j5ryzzxntIVP090fgWAfHwDO3cslGIIgIZgpWrwVzoENB37ok4e7F2j1lwMNXBVTi8dejGAVNwP6F26AVFx_24M1LBvnPtYAClTs-ILGxXAuQBp4H6KbdscCg3XUb5RlnguEh0ICiVs3TuCImkgNakxxShIcfG2F4Jpn3qbdlg=="
+    }
+   ],
+   "role": "model"
+  },
+  "finish_reason": "STOP",
+  "usage_metadata": {
+   "candidates_token_count": 24,
+   "prompt_token_count": 1094,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 1094
+    }
+   ],
+   "total_token_count": 1118
+  },
+  "invocation_id": "e-fb45cbc9-f369-49e5-a6bb-4317099703a2",
+  "author": "criba",
+  "actions": {
+   "state_delta": {},
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "long_running_tool_ids": [],
+  "id": "35aae125-9237-4bb4-a363-efd4d8c72162",
+  "timestamp": 1795989860.6485114
+ },
+ {
+  "content": {
+   "parts": [
+    {
+     "function_response": {
+      "id": "call_2787252191573439046",
+      "name": "listar_expedientes",
+      "response": {
+       "total": 0,
+       "expedientes": []
+      }
+     }
+    }
+   ],
+   "role": "user"
+  },
+  "invocation_id": "e-fb45cbc9-f369-49e5-a6bb-4317099703a2",
+  "author": "criba",
+  "actions": {
+   "state_delta": {},
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "id": "97ccf0d6-a43d-4ac7-9fe5-7a9a4c9d7755",
+  "timestamp": 1795989860.7105622
+ },
+ {
+  "model_version": "gemini-3.1-flash-lite",
+  "content": {
+   "parts": [
+    {
+     "function_call": {
+      "id": "call_17351705727771678374",
+      "args": {
+       "tema": "YouthBuild"
+      },
+      "name": "buscar_convocatorias"
+     },
+     "thought_signature": "EqkBCqYBAVjVB3ucnnYLqdlB2-U0x-nGNrPvSLwdQAJytfo0hhF2f5yA_mDUMbO-ZDo8hvGjpNhu3KsHkLyFY_j5VJUjiF_MPB3ilhW4XTSfpkAaO7Lc8dUBUNnuB9ePf98Swwsnrh9dqGuvqb1kVDLlGDwbglxh2mDmphyBeHUGG_naP13u4zWf99qSNUcdgENIPM-5ulTRnulN0cVXaJALhB6FWRwPvVU2ng=="
+    }
+   ],
+   "role": "model"
+  },
+  "finish_reason": "STOP",
+  "usage_metadata": {
+   "candidates_token_count": 19,
+   "prompt_token_count": 1137,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 1137
+    }
+   ],
+   "total_token_count": 1156
+  },
+  "invocation_id": "e-fb45cbc9-f369-49e5-a6bb-4317099703a2",
+  "author": "criba",
+  "actions": {
+   "state_delta": {},
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "long_running_tool_ids": [],
+  "id": "bd6b03da-188b-4ba6-9be6-27b45da092fd",
+  "timestamp": 1795989861.5260916
+ },
+ {
+  "content": {
+   "parts": [
+    {
+     "function_response": {
+      "id": "call_17351705727771678374",
+      "name": "buscar_convocatorias",
+      "response": {
+       "total": 2,
+       "convocatorias": [
+        {
+         "numero": "FOA-ETA-26-38",
+         "titulo": "YouthBuild 2025",
+         "familia": "youthbuild"
+        },
+        {
+         "numero": "FOA-ETA-24-53",
+         "titulo": "YouthBuild, FOA-ETA-24-53",
+         "familia": "youthbuild"
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "role": "user"
+  },
+  "invocation_id": "e-fb45cbc9-f369-49e5-a6bb-4317099703a2",
+  "author": "criba",
+  "actions": {
+   "state_delta": {},
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "id": "a25ca355-8bcb-4bcf-962f-484081d2518c",
+  "timestamp": 1795989861.5383978
+ },
+ {
+  "model_version": "gemini-3.1-flash-lite",
+  "content": {
+   "parts": [
+    {
+     "text": "No puedo responder con un sí o un no, ya que no cuento con un expediente registrado para el \"Banco de Alimentos de Monterrey\" en mi base de datos.\n\nPara poder evaluar la elegibilidad, necesito que primero se cree o se cargue el expediente de la organización. Además, he encontrado las siguientes convocatorias de **YouthBuild** disponibles en el catálogo:\n\n1. **FOA-ETA-26-38**: YouthBuild 2025\n2. **FOA-ETA-24-53**: YouthBuild, FOA-ETA-24-53\n\nSi deseas que analice la posibilidad, por favor proporcióname la información necesaria para registrar el expediente de la organización o indícame si existe bajo otro nombre.",
+     "thought_signature": "EqkBCqYBAVjVB3u9CLPK_I-sk-BL_rssMQ9j5-OIeclk7RLvftvUmNp1UyNWsKid_LhQEi1N8qA0DoTAenzzuOTa7VyRJzD8QZiuQ3yFV1Qrt8YEdSPFKWy2VEE37M977_jK1BmyARopX650CZ5dL_yeZPkg7G7vm0cBgMT45cBGoohHbnc93XYYvnq_c4-pGeler1UamUVKK8WhelZPkCQGX-gvyrgjYuR-dg=="
+    }
+   ],
+   "role": "model"
+  },
+  "finish_reason": "STOP",
+  "usage_metadata": {
+   "candidates_token_count": 158,
+   "prompt_token_count": 1251,
+   "prompt_tokens_details": [
+    {
+     "modality": "TEXT",
+     "token_count": 1251
+    }
+   ],
+   "total_token_count": 1409
+  },
+  "invocation_id": "e-fb45cbc9-f369-49e5-a6bb-4317099703a2",
+  "author": "criba",
+  "actions": {
+   "state_delta": {},
+   "artifact_delta": {},
+   "requested_auth_configs": {},
+   "requested_tool_confirmations": {}
+  },
+  "node_info": {
+   "path": "criba@1"
+  },
+  "id": "d55d011b-38c7-4a84-b03b-67442ca1e912",
+  "timestamp": 1795989862.5676465
+ }
+]
