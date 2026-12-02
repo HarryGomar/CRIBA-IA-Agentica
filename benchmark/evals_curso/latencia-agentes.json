@@ -1,0 +1,46 @@
+{
+ "modelo": "gemini-3.1-flash-lite",
+ "casos": [
+  {
+   "expediente": "blind24-27",
+   "elegibilidad_s": 3.9,
+   "oportunidades_s": 4.2,
+   "revision_s": 11.7,
+   "workflow_s": 15.9
+  },
+  {
+   "expediente": "blind24-44",
+   "elegibilidad_s": 3.8,
+   "oportunidades_s": 2.3,
+   "revision_s": 9.5,
+   "workflow_s": 13.3
+  },
+  {
+   "expediente": "blind24-09",
+   "elegibilidad_s": 3.7,
+   "oportunidades_s": 5.6,
+   "revision_s": 9.2,
+   "workflow_s": 14.7
+  },
+  {
+   "expediente": "blind24-46",
+   "elegibilidad_s": 2.2,
+   "oportunidades_s": 4.9,
+   "revision_s": 14.6,
+   "workflow_s": 19.6
+  },
+  {
+   "expediente": "blind24-06",
+   "elegibilidad_s": 7.7,
+   "oportunidades_s": 2.9,
+   "revision_s": 10.5,
+   "workflow_s": 18.2
+  }
+ ],
+ "mediana": {
+  "elegibilidad_s": 3.8,
+  "oportunidades_s": 4.2,
+  "revision_s": 10.5,
+  "workflow_s": 15.9
+ }
+}
