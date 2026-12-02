@@ -1,0 +1,982 @@
+{
+  "cases": {
+    "blind8-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23535",
+      "deadline": "2023-04-11",
+      "version": "Inicial",
+      "citations": [
+        "23535:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23535:p7",
+        "clause": "The award amount will not exceed $300,000 for Track-4:NSF and $360,000 for RII Track-4:@NASA (additional $60K provided by NASA).",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "nasa_addition_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "RII Track-4:@NASA",
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 300000,
+            "observed_on": "2023-04-01"
+          },
+          {
+            "id": "exp:nasa_addition_usd:1",
+            "value": 60000,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-04"
+      },
+      "query": "The award amount will not exceed $300,000 for Track-4:NSF and $360,000 for RII Track-4:@NASA (additional $60K provided by NASA).",
+      "note": "Las dos aportaciones documentadas suman el tope de la modalidad NASA."
+    },
+    "blind8-02": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23558",
+      "deadline": "2023-05-23",
+      "version": "Inicial",
+      "citations": [
+        "23558:p15"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23558:p15",
+        "clause": "A Consolidated List of Personnel (CLP) list submitted as a Supplementary Document must be included.",
+        "check": "review_documents",
+        "facts": [
+          "consolidated_personnel_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:consolidated_personnel_uploaded:1",
+            "value": true,
+            "observed_on": "2023-05-13"
+          }
+        ],
+        "as_of": "2023-05-16"
+      },
+      "query": "A Consolidated List of Personnel (CLP) list submitted as a Supplementary Document must be included.",
+      "note": "El expediente contiene el listado exigido."
+    },
+    "blind8-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24549",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "24549:p11"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24549:p11",
+        "clause": "An individual may be listed as PI, co-PI, and/or senior/key personnel on only two proposals submitted in response to this solicitation.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_proposals_as_pi",
+          "prior_proposals_as_senior_personnel"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_proposals_as_pi:1",
+            "value": 0,
+            "observed_on": "2024-05-19"
+          },
+          {
+            "id": "exp:prior_proposals_as_senior_personnel:1",
+            "value": 1,
+            "observed_on": "2024-05-18"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "An individual may be listed as PI, co-PI, and/or senior/key personnel on only two proposals submitted in response to this solicitation.",
+      "note": "La propuesta actual es la segunda, incluso al contar el otro cargo."
+    },
+    "blind8-04": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23558",
+      "deadline": "2023-05-23",
+      "version": "Inicial",
+      "citations": [
+        "23558:p15"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23558:p15",
+        "clause": "The maximum budget shown on the Cover Sheet and on the budget sheets must not exceed $6,000,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 6150000,
+            "observed_on": "2023-05-14"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-05-15"
+          }
+        ],
+        "as_of": "2023-05-16"
+      },
+      "query": "The maximum budget shown on the Cover Sheet and on the budget sheets must not exceed $6,000,000.",
+      "note": "El monto editable excede el tope publicado."
+    },
+    "blind8-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24549",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "24549:p10"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24549:p10",
+        "clause": "NewSpectrum Track 1 Awards are expected to be up to three (3) years in duration with a total budget up to $800,000.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "project_years",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Track 1",
+            "observed_on": "2024-05-17"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 3,
+            "observed_on": "2024-05-16"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 775000,
+            "observed_on": "2024-05-20"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "NewSpectrum Track 1 Awards are expected to be up to three (3) years in duration with a total budget up to $800,000.",
+      "note": "El monto y la duración se ajustan a Track 1."
+    },
+    "blind8-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24549",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "24549:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24549:p11",
+        "clause": "An individual may be listed as PI, co-PI, and/or senior/key personnel on only two proposals submitted in response to this solicitation.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_proposals_as_pi",
+          "prior_proposals_as_senior_personnel",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_proposals_as_pi:1",
+            "value": 1,
+            "observed_on": "2024-05-19"
+          },
+          {
+            "id": "exp:prior_proposals_as_senior_personnel:1",
+            "value": 1,
+            "observed_on": "2024-05-18"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-16"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "An individual may be listed as PI, co-PI, and/or senior/key personnel on only two proposals submitted in response to this solicitation.",
+      "note": "La designación fija convertiría el expediente en un tercer envío para la misma persona."
+    },
+    "blind8-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23552",
+      "deadline": "2023-04-24",
+      "version": "Inicial",
+      "citations": [
+        "23552:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23552:p8",
+        "clause": "Researchers from foreign academic institutions who contribute essential expertise to the project may participate as senior personnel or collaborators but may not receive NSF support.",
+        "check": "review_budget",
+        "facts": [
+          "foreign_researcher_nsf_support_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:foreign_researcher_nsf_support_usd:1",
+            "value": 80000,
+            "observed_on": "2023-04-14"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-04-13"
+          }
+        ],
+        "as_of": "2023-04-17"
+      },
+      "query": "Researchers from foreign academic institutions who contribute essential expertise to the project may participate as senior personnel or collaborators but may not receive NSF support.",
+      "note": "El experto puede colaborar si se retira el pago con fondos NSF."
+    },
+    "blind8-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23552",
+      "deadline": "2023-04-24",
+      "version": "Inicial",
+      "citations": [
+        "23552:p8"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23552:p8",
+        "clause": "Proposers are not restricted from making use of the widely accessible products or services of industry partners.",
+        "check": "review_scope",
+        "facts": [
+          "uses_industry_funder_product",
+          "publicly_available_product_only"
+        ],
+        "observations": [
+          {
+            "id": "exp:uses_industry_funder_product:1",
+            "value": true,
+            "observed_on": "2023-04-13"
+          },
+          {
+            "id": "exp:publicly_available_product_only:1",
+            "value": true,
+            "observed_on": "2023-04-12"
+          }
+        ],
+        "as_of": "2023-04-17"
+      },
+      "query": "Proposers are not restricted from making use of the widely accessible products or services of industry partners.",
+      "note": "La compra utiliza la excepción para productos ampliamente accesibles."
+    },
+    "blind8-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23535",
+      "deadline": "2023-04-11",
+      "version": "Inicial",
+      "citations": [
+        "23535:p9"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23535:p9",
+        "clause": "At least one letter must be included from (i) a supervisory administrator at the home institution; (ii) a primary research collaborator at the host site; and (iii) the administrative manager(s) at the host institution.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "home_supervisor_letter_signed",
+          "host_collaborator_letter_signed",
+          "host_admin_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "RII Track-4:NSF",
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:home_supervisor_letter_signed:1",
+            "value": true,
+            "observed_on": "2023-03-30"
+          },
+          {
+            "id": "exp:host_collaborator_letter_signed:1",
+            "value": true,
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:host_admin_letter_signed:1",
+            "value": true,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-04"
+      },
+      "query": "At least one letter must be included from (i) a supervisory administrator at the home institution; (ii) a primary research collaborator at the host site; and (iii) the administrative manager(s) at the host institution.",
+      "note": "La vía NSF tiene las tres cartas requeridas."
+    },
+    "blind8-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23558",
+      "deadline": "2023-05-23",
+      "version": "Inicial",
+      "citations": [
+        "23558:p11"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23558:p11",
+        "clause": "A proposal can involve multiple organizations, but the proposal must be submitted by a lead organization with subawards to other participating organizations. Separately submitted collaborative proposals are not permitted.",
+        "check": "review_documents",
+        "facts": [
+          "separate_proposal_required",
+          "collaboration_as_subawards",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_proposal_required:1",
+            "value": true,
+            "observed_on": "2023-05-12"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": false,
+            "observed_on": "2023-05-15"
+          }
+        ],
+        "as_of": "2023-05-16"
+      },
+      "query": "A proposal can involve multiple organizations, but the proposal must be submitted by a lead organization with subawards to other participating organizations. Separately submitted collaborative proposals are not permitted.",
+      "note": "Se debe documentar un único envío con subadjudicaciones."
+    },
+    "blind8-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23558",
+      "deadline": "2023-05-23",
+      "version": "Inicial",
+      "citations": [
+        "23558:p11"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23558:p11",
+        "clause": "A proposal can involve multiple organizations, but the proposal must be submitted by a lead organization with subawards to other participating organizations. Separately submitted collaborative proposals are not permitted.",
+        "check": "review_scope",
+        "facts": [
+          "separate_proposal_required",
+          "collaboration_as_subawards",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_proposal_required:1",
+            "value": true,
+            "observed_on": "2023-05-12"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-15"
+          }
+        ],
+        "as_of": "2023-05-16"
+      },
+      "query": "A proposal can involve multiple organizations, but the proposal must be submitted by a lead organization with subawards to other participating organizations. Separately submitted collaborative proposals are not permitted.",
+      "note": "El convenio obliga a presentar los envíos separados prohibidos."
+    },
+    "blind8-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23552",
+      "deadline": "2023-04-24",
+      "version": "Inicial",
+      "citations": [
+        "23552:p9"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23552:p9",
+        "clause": "A partner company is not permitted to participate in proposals to the program.",
+        "check": "review_scope",
+        "facts": [
+          "industry_funder_collaboration",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:industry_funder_collaboration:1",
+            "value": true,
+            "observed_on": "2023-04-14"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-13"
+          }
+        ],
+        "as_of": "2023-04-17"
+      },
+      "query": "A partner company is not permitted to participate in proposals to the program.",
+      "note": "La participación fija de la empresa financiadora está excluida."
+    },
+    "blind8-13": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23535",
+      "deadline": "2023-04-11",
+      "version": "Inicial",
+      "citations": [
+        "23535:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23535:p9",
+        "clause": "At least one letter must be included from (i) a supervisory administrator at the home institution and (ii) a NASA EPSCoR coordinator.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "home_supervisor_letter_signed",
+          "coordinator_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "RII Track-4:@NASA",
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:home_supervisor_letter_signed:1",
+            "value": true,
+            "observed_on": "2023-03-30"
+          },
+          {
+            "id": "exp:coordinator_letter_signed:1",
+            "value": false,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-04"
+      },
+      "query": "At least one letter must be included from (i) a supervisory administrator at the home institution and (ii) a NASA EPSCoR coordinator.",
+      "note": "La constancia de coordinación aún no estaba firmada al corte."
+    },
+    "blind8-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23535",
+      "deadline": "2023-04-11",
+      "version": "Inicial",
+      "citations": [
+        "23535:p8"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23535:p8",
+        "clause": "The proposal section labeled Project Description may not exceed 10 pages, including text as well as any graphic or illustrative materials.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages",
+          "description_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 11,
+            "observed_on": "2023-03-31"
+          },
+          {
+            "id": "exp:description_revisable:1",
+            "value": true,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-04"
+      },
+      "query": "The proposal section labeled Project Description may not exceed 10 pages, including text as well as any graphic or illustrative materials.",
+      "note": "Debe reducirse la narrativa a diez páginas."
+    },
+    "blind8-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23535",
+      "deadline": "2023-04-11",
+      "version": "Inicial",
+      "citations": [
+        "23535:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23535:p7",
+        "clause": "PIs are not allowed to split their fellowship period between two or more host sites.",
+        "check": "review_scope",
+        "facts": [
+          "host_sites_count",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:host_sites_count:1",
+            "value": 2,
+            "observed_on": "2023-04-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-04"
+      },
+      "query": "PIs are not allowed to split their fellowship period between two or more host sites.",
+      "note": "El itinerario divide la estancia fija entre dos sedes."
+    },
+    "blind8-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24549",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "24549:p10"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24549:p10",
+        "clause": "NewSpectrum Track 2 Awards are expected to be up to three (3) years in duration with a total budget up to $400,000.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Track 2",
+            "observed_on": "2024-05-17"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 430000,
+            "observed_on": "2024-05-20"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-05-16"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "NewSpectrum Track 2 Awards are expected to be up to three (3) years in duration with a total budget up to $400,000.",
+      "note": "La modalidad permite menos de lo que pide el presupuesto editable."
+    },
+    "blind8-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23558",
+      "deadline": "2023-05-23",
+      "version": "Inicial",
+      "citations": [
+        "23558:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23558:p11",
+        "clause": "An eligible IHE can submit a maximum of one proposal as a lead organization per submission deadline",
+        "check": "review_applicant",
+        "facts": [
+          "lead_organization",
+          "other_lead_applications",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:lead_organization:1",
+            "value": true,
+            "observed_on": "2023-05-12"
+          },
+          {
+            "id": "exp:other_lead_applications:1",
+            "value": 1,
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-15"
+          }
+        ],
+        "as_of": "2023-05-16"
+      },
+      "query": "An eligible IHE can submit a maximum of one proposal as a lead organization per submission deadline",
+      "note": "La institución fija ya utilizó su único envío como líder."
+    },
+    "blind8-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24549",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "24549:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24549:p7",
+        "clause": "Proposals that are more suited for an existing disciplinary program should not be submitted to this solicitation and will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "cross_disciplinary_spectrum_research",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:cross_disciplinary_spectrum_research:1",
+            "value": false,
+            "observed_on": "2024-05-16"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-16"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "Proposals that are more suited for an existing disciplinary program should not be submitted to this solicitation and will be returned without review.",
+      "note": "El proyecto fijo pertenece a un programa disciplinario existente."
+    },
+    "blind8-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23558",
+      "deadline": "2023-05-23",
+      "version": "Inicial",
+      "citations": [
+        "23558:p11"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23558:p11",
+        "clause": "An eligible IHE can submit a maximum of one proposal as a lead organization per submission deadline",
+        "check": "review_applicant",
+        "facts": [
+          "lead_organization",
+          "other_lead_applications"
+        ],
+        "observations": [
+          {
+            "id": "exp:lead_organization:1",
+            "value": true,
+            "observed_on": "2023-05-12"
+          },
+          {
+            "id": "exp:other_lead_applications:1",
+            "value": 0,
+            "observed_on": "2023-05-11"
+          }
+        ],
+        "as_of": "2023-05-16"
+      },
+      "query": "An eligible IHE can submit a maximum of one proposal as a lead organization per submission deadline",
+      "note": "El expediente sería la primera propuesta dirigida por la institución en esta ronda."
+    },
+    "blind8-20": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23552",
+      "deadline": "2023-04-24",
+      "version": "Inicial",
+      "citations": [
+        "23552:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23552:p10",
+        "clause": "Proposers must not include letters of collaboration from any of the participating industry partners listed in this solicitation.",
+        "check": "review_documents",
+        "facts": [
+          "industry_funder_letter_uploaded",
+          "attachments_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:industry_funder_letter_uploaded:1",
+            "value": true,
+            "observed_on": "2023-04-13"
+          },
+          {
+            "id": "exp:attachments_revisable:1",
+            "value": true,
+            "observed_on": "2023-04-13"
+          }
+        ],
+        "as_of": "2023-04-17"
+      },
+      "query": "Proposers must not include letters of collaboration from any of the participating industry partners listed in this solicitation.",
+      "note": "Debe retirarse la carta que emitió un financiador del programa."
+    },
+    "blind8-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23552",
+      "deadline": "2023-04-24",
+      "version": "Inicial",
+      "citations": [
+        "23552:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23552:p9",
+        "clause": "do so strictly in their capacity at that other organization.",
+        "check": "review_applicant",
+        "facts": [
+          "affiliated_with_industry_funder",
+          "pi_primary_appointment",
+          "participates_in_company_capacity"
+        ],
+        "observations": [
+          {
+            "id": "exp:affiliated_with_industry_funder:1",
+            "value": true,
+            "observed_on": "2023-04-13"
+          },
+          {
+            "id": "exp:pi_primary_appointment:1",
+            "value": "us_academic_tenure_track",
+            "observed_on": "2023-04-13"
+          },
+          {
+            "id": "exp:participates_in_company_capacity:1",
+            "value": false,
+            "observed_on": "2023-04-12"
+          }
+        ],
+        "as_of": "2023-04-17"
+      },
+      "query": "do so strictly in their capacity at that other organization.",
+      "note": "Participa en su capacidad universitaria conforme a la excepción."
+    },
+    "blind8-22": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23552",
+      "deadline": "2023-04-24",
+      "version": "Inicial",
+      "citations": [
+        "23552:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23552:p8",
+        "clause": "Individuals with primary appointments at for-profit non-academic organizations, or at overseas branch campuses of U.S. IHEs are not eligible.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_primary_appointment",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_primary_appointment:1",
+            "value": "overseas_branch_us_ihe",
+            "observed_on": "2023-04-13"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-13"
+          }
+        ],
+        "as_of": "2023-04-17"
+      },
+      "query": "Individuals with primary appointments at for-profit non-academic organizations, or at overseas branch campuses of U.S. IHEs are not eligible.",
+      "note": "La sede del nombramiento fijo no reúne el requisito."
+    },
+    "blind8-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23535",
+      "deadline": "2023-04-11",
+      "version": "Inicial",
+      "citations": [
+        "23535:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23535:p8",
+        "clause": "transitional fixed-term postdoctoral appointments are not eligible to apply as PI",
+        "check": "review_applicant",
+        "facts": [
+          "pi_rank",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_rank:1",
+            "value": "transitional_fixed_term_postdoctoral",
+            "observed_on": "2023-03-30"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-04"
+      },
+      "query": "transitional fixed-term postdoctoral appointments are not eligible to apply as PI",
+      "note": "El nombramiento posdoctoral transitorio impide servir como PI."
+    },
+    "blind8-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24549",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "24549:p12"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24549:p12",
+        "clause": "a Collaboration Plan is required for any Track 1 proposal with more than one investigator",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "investigator_count",
+          "collaboration_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Track 1",
+            "observed_on": "2024-05-17"
+          },
+          {
+            "id": "exp:investigator_count:1",
+            "value": 2,
+            "observed_on": "2024-05-18"
+          },
+          {
+            "id": "exp:collaboration_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2024-05-18"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "a Collaboration Plan is required for any Track 1 proposal with more than one investigator",
+      "note": "El plan obligatorio aún no constaba al corte."
+    }
+  }
+}

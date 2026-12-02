@@ -1,0 +1,44 @@
+{
+  "registered_at_utc": "2026-11-18T23:22:44+00:00",
+  "cohort": "36 expedientes inéditos. Seis familias nuevas, seis casos por familia y 12 por decisión.",
+  "source_basis": "Avisos federales históricos completos y expedientes ficticios.",
+  "live_model": "gemini-3.5-flash-lite",
+  "modes": [
+    "fixed",
+    "single",
+    "team"
+  ],
+  "agent_protocol": "proof_audit",
+  "primary": [
+    "disposition_correct",
+    "passed"
+  ],
+  "comparison": "Se conservan todos los pares. Solo se publica la nueva tabla si el equipo aventaja al borrador en las dos medidas.",
+  "proof": "Se usa la misma puntuación estricta del conjunto de 60 casos, con valores y fechas exactos en el hallazgo de la cláusula.",
+  "boundary": "Cohorte íntegra, código y umbrales antes de inferencia. Se reintentan errores sin dictamen.",
+  "input_order_seed": 58621,
+  "implementation_sha256": {
+    "benchmark/blind_protocol.py": "dbb5bb7d05727b92f02de9b7a80a7771ba9647c35b0dadcfbad2ef67d62fdd60",
+    "benchmark/run.py": "f5126763769c7ca1d61dcaa9d1ae170c0aae99a12c86b7a146af2aa5ca93e077",
+    "src/grants/__init__.py": "ff23fe5283fc3d1e744f2297a5e6e2d0f0d1e6c7cd7f1d105af7039f5b5061e4",
+    "src/grants/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/grants/agents.py": "bde03eb1cedc3246d5e5b277ae461025a0bec144b5cc5d1245adae9b384b273b",
+    "src/grants/checks.py": "97178ef1b4116ebcbbfc676a3960bf3fe5a495199960f5a18592ba0349741dbb",
+    "src/grants/clause_checks.py": "32b971849a0e97cc548c6dd2439f2633fdf78c276171313c82c0f15fed1a0978",
+    "src/grants/cli.py": "f01186a281283bd8a12ee1fbe70d5f98c318d87ad0304069b5ce7cb39a866be3",
+    "src/grants/compact_agents.py": "c5ec93393e311f94a4c54b282c5070c9eafea11767d063dc94a5c6860e1e0080",
+    "src/grants/corpus.py": "b6f3b560c5dce07536cded5cb943e4487d4e6a2e9886992941dedfc76f0aa6e9",
+    "src/grants/dossier.py": "223f261f45e3659b377538d0b821c6a1d3475467cfd20cef7f3f644402b7fb9d",
+    "src/grants/finance_audit.py": "4a934c7fe00b67cd6f6a42acb92635b339ae4d003077b72e01819e7c56a595b3",
+    "src/grants/gemini_connection.py": "adcae269923d9d97e70249b563b9f77e7ef9dba204f9df31060af8479ed0460e",
+    "src/grants/grants_gov.py": "ca5f3af8ddfd1289e7b068db78ee711e8ef00e60d2b9f018996acd051e654dfa",
+    "src/grants/local_model.py": "a0e495bd8f3788aba621aae79019f336d5352658f5b1d452d0025e5c18e5556e",
+    "src/grants/mcp_server.py": "6559874cda9b4d3889728c296198a8531e01810702d69b5c2eea7d5227817943",
+    "src/grants/models.py": "8e2c32b0641ef75d7bac176ab38e25ae5e7219b2f437e5f6a4e6b0af6bbce5e9",
+    "src/grants/projects.py": "b8980fcf9da0e3e2b15da93b1c2e0b795e9e8fc35204d75dbc3adb901b141999",
+    "src/grants/proof_audit.py": "a74971778de96957b8255f1e7c2b8ac60bd7f5f9acd13cae610d8b9f4bcfbb42",
+    "src/grants/research.py": "ea3f7099df21da59fffe89792cc60a93be4b300f208156a68dfeb8cd116a18f1",
+    "src/grants/review.py": "857a29912556bc1b41eb313a3ed6cade553118ac73769d7b80525ec90a534cd7",
+    "src/grants/team_audit.py": "c74f5537f63cefc4dd933347fce08047385351838439a990c5d23a4dbe546593"
+  }
+}

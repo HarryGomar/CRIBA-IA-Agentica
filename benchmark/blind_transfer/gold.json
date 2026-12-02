@@ -1,0 +1,958 @@
+{
+  "cases": {
+    "blind6-01": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24555",
+      "deadline": "2024-06-04",
+      "version": "Inicial",
+      "citations": [
+        "24555:p8"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24555:p8",
+        "clause": "Small RPP proposals (maximum of $300,000 for up to 2 years, plus funds for embedded Research Experiences for Undergraduates supplements)",
+        "check": "review_budget",
+        "facts": [
+          "size_class",
+          "request_usd",
+          "embedded_reu_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:size_class:1",
+            "value": "Small RPP",
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 300001,
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:embedded_reu_usd:1",
+            "value": 0,
+            "observed_on": "2024-05-28"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-05-26"
+          }
+        ],
+        "as_of": "2024-05-29"
+      },
+      "query": "Small RPP proposals (maximum of $300,000 for up to 2 years, plus funds for embedded Research Experiences for Undergraduates supplements)",
+      "note": "El monto fijo queda un dólar arriba del tope."
+    },
+    "blind6-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22586",
+      "deadline": "2023-07-26",
+      "version": "Inicial",
+      "citations": [
+        "22586:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22586:p7",
+        "clause": "Be untenured; and Have not previously received a CAREER award.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_tenured",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_tenured:1",
+            "value": true,
+            "observed_on": "2023-07-13"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-14"
+          }
+        ],
+        "as_of": "2023-07-18"
+      },
+      "query": "Be untenured; and Have not previously received a CAREER award.",
+      "note": "La única investigadora designada ya tiene definitividad."
+    },
+    "blind6-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24555",
+      "deadline": "2024-06-04",
+      "version": "Inicial",
+      "citations": [
+        "24555:p8"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24555:p8",
+        "clause": "Small RPP proposals (maximum of $300,000 for up to 2 years, plus funds for embedded Research Experiences for Undergraduates supplements)",
+        "check": "review_budget",
+        "facts": [
+          "size_class",
+          "request_usd",
+          "project_years",
+          "embedded_reu_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:size_class:1",
+            "value": "Small RPP",
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 300000,
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 2,
+            "observed_on": "2024-05-25"
+          },
+          {
+            "id": "exp:embedded_reu_usd:1",
+            "value": 0,
+            "observed_on": "2024-05-28"
+          }
+        ],
+        "as_of": "2024-05-29"
+      },
+      "query": "Small RPP proposals (maximum of $300,000 for up to 2 years, plus funds for embedded Research Experiences for Undergraduates supplements)",
+      "note": "La propuesta pequeña documenta dos años y el tope exacto sin suplementos."
+    },
+    "blind6-04": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24555",
+      "deadline": "2024-06-04",
+      "version": "Inicial",
+      "citations": [
+        "24555:p5"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24555:p5",
+        "clause": "Proposals in the PreK-8 Strand, High School Strand, and the Pathways Strand must involve RPPs, whereas proposals in the Research Strand are not subject to this requirement.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "has_rpp",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "High School Strand",
+            "observed_on": "2024-05-25"
+          },
+          {
+            "id": "exp:has_rpp:1",
+            "value": false,
+            "observed_on": "2024-05-27"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": false,
+            "observed_on": "2024-05-27"
+          }
+        ],
+        "as_of": "2024-05-29"
+      },
+      "query": "Proposals in the PreK-8 Strand, High School Strand, and the Pathways Strand must involve RPPs, whereas proposals in the Research Strand are not subject to this requirement.",
+      "note": "La línea de secundaria exige acreditar una RPP."
+    },
+    "blind6-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23596",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "23596:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23596:p6",
+        "clause": "Partnership Development projects must include school partners and researchers.",
+        "check": "review_scope",
+        "facts": [
+          "school_partner_signed",
+          "researchers_committed"
+        ],
+        "observations": [
+          {
+            "id": "exp:school_partner_signed:1",
+            "value": false,
+            "observed_on": "2023-10-31"
+          },
+          {
+            "id": "exp:researchers_committed:1",
+            "value": true,
+            "observed_on": "2023-10-31"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "Partnership Development projects must include school partners and researchers.",
+      "note": "La confirmación escolar aún no existe al corte."
+    },
+    "blind6-06": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24555",
+      "deadline": "2024-06-04",
+      "version": "Inicial",
+      "citations": [
+        "24555:p5"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24555:p5",
+        "clause": "Proposals in the PreK-8 Strand, High School Strand, and the Pathways Strand must involve RPPs, whereas proposals in the Research Strand are not subject to this requirement.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "has_rpp"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Research Strand",
+            "observed_on": "2024-05-25"
+          },
+          {
+            "id": "exp:has_rpp:1",
+            "value": false,
+            "observed_on": "2024-05-27"
+          }
+        ],
+        "as_of": "2024-05-29"
+      },
+      "query": "Proposals in the PreK-8 Strand, High School Strand, and the Pathways Strand must involve RPPs, whereas proposals in the Research Strand are not subject to this requirement.",
+      "note": "Research Strand está exenta del requisito de constituir una RPP."
+    },
+    "blind6-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23596",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "23596:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23596:p8",
+        "clause": "Unaffiliated individuals are not eligible to submit proposals in response to this solicitation.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "unaffiliated_individual",
+            "observed_on": "2023-10-29"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-29"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "Unaffiliated individuals are not eligible to submit proposals in response to this solicitation.",
+      "note": "La convocatoria excluye al solicitante sin afiliación."
+    },
+    "blind6-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24555",
+      "deadline": "2024-06-04",
+      "version": "Inicial",
+      "citations": [
+        "24555:p5"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24555:p5",
+        "clause": "A proposal can be submitted to only one strand",
+        "check": "review_scope",
+        "facts": [
+          "strand_count",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:strand_count:1",
+            "value": 2,
+            "observed_on": "2024-05-28"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-27"
+          }
+        ],
+        "as_of": "2024-05-29"
+      },
+      "query": "A proposal can be submitted to only one strand",
+      "note": "El diseño obliga a presentar dos líneas en una propuesta."
+    },
+    "blind6-09": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23596",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "23596:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23596:p9",
+        "clause": "consist of no more than five pages.",
+        "check": "review_documents",
+        "facts": [
+          "budget_justification_pages",
+          "budget_justification_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:budget_justification_pages:1",
+            "value": 6,
+            "observed_on": "2023-10-27"
+          },
+          {
+            "id": "exp:budget_justification_revisable:1",
+            "value": true,
+            "observed_on": "2023-10-29"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "consist of no more than five pages.",
+      "note": "La justificación tiene una página adicional que puede retirarse."
+    },
+    "blind6-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22585",
+      "deadline": "2023-08-11",
+      "version": "Inicial",
+      "citations": [
+        "22585:p6"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22585:p6",
+        "clause": "Up to three years, up to $500,000",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "ETD",
+            "observed_on": "2023-07-31"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 500001,
+            "observed_on": "2023-07-30"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2023-07-31"
+          }
+        ],
+        "as_of": "2023-08-04"
+      },
+      "query": "Up to three years, up to $500,000",
+      "note": "La solicitud fija cruza el límite ETD por un dólar."
+    },
+    "blind6-11": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23596",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "23596:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23596:p6",
+        "clause": "Partnership Development projects must include school partners and researchers.",
+        "check": "review_scope",
+        "facts": [
+          "school_partner_signed",
+          "researchers_committed"
+        ],
+        "observations": [
+          {
+            "id": "exp:school_partner_signed:1",
+            "value": true,
+            "observed_on": "2023-10-27"
+          },
+          {
+            "id": "exp:researchers_committed:1",
+            "value": true,
+            "observed_on": "2023-10-31"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "Partnership Development projects must include school partners and researchers.",
+      "note": "La modalidad incorpora tanto al socio escolar como a investigadores."
+    },
+    "blind6-12": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24555",
+      "deadline": "2024-06-04",
+      "version": "Inicial",
+      "citations": [
+        "24555:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24555:p8",
+        "clause": "Small RPP proposals (maximum of $300,000 for up to 2 years, plus funds for embedded Research Experiences for Undergraduates supplements)",
+        "check": "review_budget",
+        "facts": [
+          "size_class",
+          "request_usd",
+          "budget_revisable",
+          "embedded_reu_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:size_class:1",
+            "value": "Small RPP",
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 324000,
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-05-26"
+          },
+          {
+            "id": "exp:embedded_reu_usd:1",
+            "value": 0,
+            "observed_on": "2024-05-28"
+          }
+        ],
+        "as_of": "2024-05-29"
+      },
+      "query": "Small RPP proposals (maximum of $300,000 for up to 2 years, plus funds for embedded Research Experiences for Undergraduates supplements)",
+      "note": "El importe editable debe ajustarse al límite de la clase."
+    },
+    "blind6-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22586",
+      "deadline": "2023-07-26",
+      "version": "Inicial",
+      "citations": [
+        "22586:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22586:p7",
+        "clause": "Have not previously received a CAREER award.",
+        "check": "review_applicant",
+        "facts": [
+          "previous_career_award",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:previous_career_award:1",
+            "value": true,
+            "observed_on": "2023-07-15"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-14"
+          }
+        ],
+        "as_of": "2023-07-18"
+      },
+      "query": "Have not previously received a CAREER award.",
+      "note": "La editabilidad del tema no cambia la adjudicación previa de la persona designada."
+    },
+    "blind6-14": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22586",
+      "deadline": "2023-07-26",
+      "version": "Inicial",
+      "citations": [
+        "22586:p11"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22586:p11",
+        "clause": "The Departmental Letter should be no more than 2 pages in length",
+        "check": "review_documents",
+        "facts": [
+          "department_letter_pages",
+          "department_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:department_letter_pages:1",
+            "value": 2,
+            "observed_on": "2023-07-17"
+          },
+          {
+            "id": "exp:department_letter_signed:1",
+            "value": true,
+            "observed_on": "2023-07-16"
+          }
+        ],
+        "as_of": "2023-07-18"
+      },
+      "query": "The Departmental Letter should be no more than 2 pages in length",
+      "note": "Dos páginas respetan el límite de la carta."
+    },
+    "blind6-15": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23596",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "23596:p9"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23596:p9",
+        "clause": "consist of no more than five pages.",
+        "check": "review_documents",
+        "facts": [
+          "budget_justification_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:budget_justification_pages:1",
+            "value": 5,
+            "observed_on": "2023-10-27"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "consist of no more than five pages.",
+      "note": "La justificación cumple el máximo de cinco páginas."
+    },
+    "blind6-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22586",
+      "deadline": "2023-07-26",
+      "version": "Inicial",
+      "citations": [
+        "22586:p13"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22586:p13",
+        "clause": "Co-PIs are not allowed in CAREER proposals.",
+        "check": "review_documents",
+        "facts": [
+          "copis_listed",
+          "cover_page_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:copis_listed:1",
+            "value": 1,
+            "observed_on": "2023-07-15"
+          },
+          {
+            "id": "exp:cover_page_revisable:1",
+            "value": true,
+            "observed_on": "2023-07-14"
+          }
+        ],
+        "as_of": "2023-07-18"
+      },
+      "query": "Co-PIs are not allowed in CAREER proposals.",
+      "note": "La portada debe retirar la función de co-PI."
+    },
+    "blind6-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22585",
+      "deadline": "2023-08-11",
+      "version": "Inicial",
+      "citations": [
+        "22585:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22585:p10",
+        "clause": "Project Description: This section is limited to a maximum of 15 pages.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages",
+          "description_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 17,
+            "observed_on": "2023-08-01"
+          },
+          {
+            "id": "exp:description_revisable:1",
+            "value": true,
+            "observed_on": "2023-08-03"
+          }
+        ],
+        "as_of": "2023-08-04"
+      },
+      "query": "Project Description: This section is limited to a maximum of 15 pages.",
+      "note": "La descripción debe reducirse a quince páginas."
+    },
+    "blind6-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23596",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "23596:p9"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23596:p9",
+        "clause": "Budgets cannot exceed a maximum request of $5M, nor a project duration of over five years.",
+        "check": "review_scope",
+        "facts": [
+          "project_years",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_years:1",
+            "value": 6,
+            "observed_on": "2023-10-28"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-29"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "Budgets cannot exceed a maximum request of $5M, nor a project duration of over five years.",
+      "note": "La vigencia fija excede los cinco años permitidos en el aviso."
+    },
+    "blind6-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22586",
+      "deadline": "2023-07-26",
+      "version": "Inicial",
+      "citations": [
+        "22586:p9"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22586:p9",
+        "clause": "The Project Description may not exceed 15 pages.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 15,
+            "observed_on": "2023-07-13"
+          }
+        ],
+        "as_of": "2023-07-18"
+      },
+      "query": "The Project Description may not exceed 15 pages.",
+      "note": "Quince páginas cumplen el máximo del plan."
+    },
+    "blind6-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22585",
+      "deadline": "2023-08-11",
+      "version": "Inicial",
+      "citations": [
+        "22585:p6"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22585:p6",
+        "clause": "Up to four years, up to $1,300,000",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "DTI",
+            "observed_on": "2023-07-31"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 1300000,
+            "observed_on": "2023-07-30"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 4,
+            "observed_on": "2023-08-02"
+          }
+        ],
+        "as_of": "2023-08-04"
+      },
+      "query": "Up to four years, up to $1,300,000",
+      "note": "Los límites de DTI incluyen el monto y la duración propuestos."
+    },
+    "blind6-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22585",
+      "deadline": "2023-08-11",
+      "version": "Inicial",
+      "citations": [
+        "22585:p6"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22585:p6",
+        "clause": "Up to three years, up to $500,000",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "ETD",
+            "observed_on": "2023-07-31"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 500000,
+            "observed_on": "2023-07-30"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 3,
+            "observed_on": "2023-08-02"
+          }
+        ],
+        "as_of": "2023-08-04"
+      },
+      "query": "Up to three years, up to $500,000",
+      "note": "La vía ETD admite el tope acreditado de dólares y tres años."
+    },
+    "blind6-22": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22586",
+      "deadline": "2023-07-26",
+      "version": "Inicial",
+      "citations": [
+        "22586:p11"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22586:p11",
+        "clause": "the proposal must include one (and only one) letter from the PI's department head",
+        "check": "review_documents",
+        "facts": [
+          "department_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:department_letter_signed:1",
+            "value": false,
+            "observed_on": "2023-07-16"
+          }
+        ],
+        "as_of": "2023-07-18"
+      },
+      "query": "the proposal must include one (and only one) letter from the PI's department head",
+      "note": "Falta la firma vigente al corte del expediente."
+    },
+    "blind6-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22585",
+      "deadline": "2023-08-11",
+      "version": "Inicial",
+      "citations": [
+        "22585:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22585:p6",
+        "clause": "Up to four years, up to $1,300,000",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_years",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "DTI",
+            "observed_on": "2023-07-31"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 5,
+            "observed_on": "2023-08-02"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-08-03"
+          }
+        ],
+        "as_of": "2023-08-04"
+      },
+      "query": "Up to four years, up to $1,300,000",
+      "note": "La vigencia fija excede el plazo de la modalidad DTI."
+    },
+    "blind6-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22585",
+      "deadline": "2023-08-11",
+      "version": "Inicial",
+      "citations": [
+        "22585:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22585:p10",
+        "clause": "are (1) letters of collaboration, (2) the data management plan",
+        "check": "review_documents",
+        "facts": [
+          "data_management_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:data_management_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2023-08-03"
+          }
+        ],
+        "as_of": "2023-08-04"
+      },
+      "query": "are (1) letters of collaboration, (2) the data management plan",
+      "note": "El estudio requiere el plan de gestión de datos."
+    }
+  }
+}

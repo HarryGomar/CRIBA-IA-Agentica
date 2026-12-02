@@ -1,0 +1,2120 @@
+{
+  "cases": {
+    "blind18-01": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "2024112702",
+      "deadline": "2025-08-06",
+      "version": "Actualización del 21 de marzo de 2025",
+      "citations": [
+        "2024112702:p6"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2024112702:p6",
+        "clause": "written and published a nonfiction book with a university press or trade press; OR • written and published at least three nonfiction articles or essays in general-interest publications that reach a large national or international audience.",
+        "check": "review_applicant",
+        "facts": [
+          "qualifying_nonfiction_book_published",
+          "qualifying_general_interest_nonfiction_articles_published_count",
+          "publications_listed_on_resume",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualifying_nonfiction_book_published:1",
+            "value": false,
+            "observed_on": "2025-07-29"
+          },
+          {
+            "id": "exp:qualifying_general_interest_nonfiction_articles_published_count:1",
+            "value": 2,
+            "observed_on": "2025-07-28"
+          },
+          {
+            "id": "exp:publications_listed_on_resume:1",
+            "value": true,
+            "observed_on": "2025-07-27"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2025-07-26"
+          }
+        ],
+        "as_of": "2025-07-30"
+      },
+      "query": "written and published a nonfiction book with a university press or trade press; OR • written and published at least three nonfiction articles or essays in general-interest publications that reach a large national or international audience.",
+      "note": "La candidata fija carece de ambas vías de publicación."
+    },
+    "blind18-02": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22622",
+      "deadline": "2022-10-25",
+      "version": "Inicial",
+      "citations": [
+        "22622:p14"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22622:p14",
+        "clause": "A PI or co-PI of an active INCLUDES Alliance may not be a PI or co-PI on a proposal under this solicitation, if the Alliance would still be active at the start of the new award. This limit does not include conference proposals.",
+        "check": "review_applicant",
+        "facts": [
+          "active_includes_alliance_pi_or_co_pi",
+          "prior_alliance_still_active_at_new_award_start",
+          "is_conference_proposal",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:active_includes_alliance_pi_or_co_pi:1",
+            "value": true,
+            "observed_on": "2022-10-16"
+          },
+          {
+            "id": "exp:prior_alliance_still_active_at_new_award_start:1",
+            "value": true,
+            "observed_on": "2022-10-15"
+          },
+          {
+            "id": "exp:is_conference_proposal:1",
+            "value": false,
+            "observed_on": "2022-10-17"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2022-10-13"
+          }
+        ],
+        "as_of": "2022-10-18"
+      },
+      "query": "A PI or co-PI of an active INCLUDES Alliance may not be a PI or co-PI on a proposal under this solicitation, if the Alliance would still be active at the start of the new award. This limit does not include conference proposals.",
+      "note": "La función coincidente exige cambiar de investigadora."
+    },
+    "blind18-03": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23501",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23501:p7"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23501:p7",
+        "clause": "May not have previously been a principal investigator or co-principal investigator of an NSF award (other than a graduate research fellowship or an award in support of a conference or workshop);",
+        "check": "review_applicant",
+        "facts": [
+          "prior_nsf_pi_or_copi_award",
+          "prior_nsf_award_is_grad_fellowship_or_conference"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_nsf_pi_or_copi_award:1",
+            "value": true,
+            "observed_on": "2023-10-09"
+          },
+          {
+            "id": "exp:prior_nsf_award_is_grad_fellowship_or_conference:1",
+            "value": false,
+            "observed_on": "2023-10-08"
+          },
+          {
+            "id": "exp:prior_nsf_award_is_grad_fellowship_or_conference:2",
+            "value": true,
+            "observed_on": "2023-10-10"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "May not have previously been a principal investigator or co-principal investigator of an NSF award (other than a graduate research fellowship or an award in support of a conference or workshop);",
+      "note": "El tipo de adjudicación anterior determina si procede la excepción."
+    },
+    "blind18-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111533",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111533:p11"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111533:p11",
+        "clause": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+        "check": "review_scope",
+        "facts": [
+          "supplementing_active_imls_award",
+          "new_project_distinct_from_existing_awards"
+        ],
+        "observations": [
+          {
+            "id": "exp:supplementing_active_imls_award:1",
+            "value": false,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:new_project_distinct_from_existing_awards:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+      "note": "La propuesta financia un proyecto independiente."
+    },
+    "blind18-05": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22622",
+      "deadline": "2022-10-25",
+      "version": "Inicial",
+      "citations": [
+        "22622:p14"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22622:p14",
+        "clause": "A PI or co-PI of an active INCLUDES Alliance may not be a PI or co-PI on a proposal under this solicitation, if the Alliance would still be active at the start of the new award. This limit does not include conference proposals.",
+        "check": "review_applicant",
+        "facts": [
+          "active_includes_alliance_pi_or_co_pi",
+          "prior_alliance_still_active_at_new_award_start",
+          "is_conference_proposal",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:active_includes_alliance_pi_or_co_pi:1",
+            "value": true,
+            "observed_on": "2022-10-16"
+          },
+          {
+            "id": "exp:prior_alliance_still_active_at_new_award_start:1",
+            "value": true,
+            "observed_on": "2022-10-15"
+          },
+          {
+            "id": "exp:is_conference_proposal:1",
+            "value": false,
+            "observed_on": "2022-10-17"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2022-10-13"
+          }
+        ],
+        "as_of": "2022-10-18"
+      },
+      "query": "A PI or co-PI of an active INCLUDES Alliance may not be a PI or co-PI on a proposal under this solicitation, if the Alliance would still be active at the start of the new award. This limit does not include conference proposals.",
+      "note": "El traslape excluye la candidatura fija para el piloto."
+    },
+    "blind18-06": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23501",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23501:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23501:p7",
+        "clause": "May not have previously been a principal investigator or co-principal investigator of an NSF award (other than a graduate research fellowship or an award in support of a conference or workshop);",
+        "check": "review_applicant",
+        "facts": [
+          "prior_nsf_pi_or_copi_award",
+          "prior_nsf_award_is_grad_fellowship_or_conference"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_nsf_pi_or_copi_award:1",
+            "value": true,
+            "observed_on": "2023-10-09"
+          },
+          {
+            "id": "exp:prior_nsf_award_is_grad_fellowship_or_conference:1",
+            "value": true,
+            "observed_on": "2023-10-08"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "May not have previously been a principal investigator or co-principal investigator of an NSF award (other than a graduate research fellowship or an award in support of a conference or workshop);",
+      "note": "La adjudicación anterior encaja en la excepción."
+    },
+    "blind18-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "2025021201",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "2025021201:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2025021201:p4",
+        "clause": "Landmarks workshops designed for K-12 educators must include two separate sessions of five to seven days each for two different groups of participants (week one and week two).",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "workshop_sessions",
+          "workshop_session_days",
+          "distinct_workshop_participant_groups",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Landmarks K-12 Educators",
+            "observed_on": "2025-02-05"
+          },
+          {
+            "id": "exp:workshop_sessions:1",
+            "value": 1,
+            "observed_on": "2025-02-05"
+          },
+          {
+            "id": "exp:workshop_session_days:1",
+            "value": 9,
+            "observed_on": "2025-02-04"
+          },
+          {
+            "id": "exp:distinct_workshop_participant_groups:1",
+            "value": false,
+            "observed_on": "2025-02-08"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-05"
+          }
+        ],
+        "as_of": "2025-02-09"
+      },
+      "query": "Landmarks workshops designed for K-12 educators must include two separate sessions of five to seven days each for two different groups of participants (week one and week two).",
+      "note": "La estructura de un taller largo pertenece a otra vía."
+    },
+    "blind18-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23501",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23501:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23501:p7",
+        "clause": "May not have previously been a principal investigator or co-principal investigator of an NSF award (other than a graduate research fellowship or an award in support of a conference or workshop);",
+        "check": "review_applicant",
+        "facts": [
+          "prior_nsf_pi_or_copi_award",
+          "prior_nsf_award_is_grad_fellowship_or_conference",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_nsf_pi_or_copi_award:1",
+            "value": true,
+            "observed_on": "2023-10-09"
+          },
+          {
+            "id": "exp:prior_nsf_award_is_grad_fellowship_or_conference:1",
+            "value": false,
+            "observed_on": "2023-10-08"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-08"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "May not have previously been a principal investigator or co-principal investigator of an NSF award (other than a graduate research fellowship or an award in support of a conference or workshop);",
+      "note": "El antecedente confirmado no queda cubierto por las excepciones."
+    },
+    "blind18-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240716",
+      "deadline": "2024-07-16",
+      "version": "Inicial",
+      "citations": [
+        "20240716:p18"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240716:p18",
+        "clause": "If the project has received previous support from any federal or nonfederal sources, including NEH, list the sources, dates, and amounts of these funds.",
+        "check": "review_documents",
+        "facts": [
+          "prior_project_support_received",
+          "award_history_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_project_support_received:1",
+            "value": false,
+            "observed_on": "2024-07-07"
+          },
+          {
+            "id": "exp:award_history_uploaded:1",
+            "value": false,
+            "observed_on": "2024-07-06"
+          }
+        ],
+        "as_of": "2024-07-09"
+      },
+      "query": "If the project has received previous support from any federal or nonfederal sources, including NEH, list the sources, dates, and amounts of these funds.",
+      "note": "La condición del historial corresponde al proyecto evaluado."
+    },
+    "blind18-10": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "2025021201",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "2025021201:p4"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2025021201:p4",
+        "clause": "Landmarks workshops designed for K-12 educators must include two separate sessions of five to seven days each for two different groups of participants (week one and week two).",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "workshop_sessions",
+          "workshop_session_days",
+          "distinct_workshop_participant_groups"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Landmarks K-12 Educators",
+            "observed_on": "2025-02-05"
+          },
+          {
+            "id": "exp:workshop_sessions:1",
+            "value": 2,
+            "observed_on": "2025-02-05"
+          },
+          {
+            "id": "exp:workshop_session_days:1",
+            "value": 5,
+            "observed_on": "2025-02-04"
+          },
+          {
+            "id": "exp:distinct_workshop_participant_groups:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-09"
+      },
+      "query": "Landmarks workshops designed for K-12 educators must include two separate sessions of five to seven days each for two different groups of participants (week one and week two).",
+      "note": "La modalidad K-12 cumple cantidad, duración y grupos."
+    },
+    "blind18-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240716",
+      "deadline": "2024-07-16",
+      "version": "Inicial",
+      "citations": [
+        "20240716:p14"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240716:p14",
+        "clause": "You must limit the narrative for Planning applications to ten single-spaced pages; limit the narrative for Implementation applications to fifteen single-spaced pages.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "narrative_pages",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning",
+            "observed_on": "2024-07-05"
+          },
+          {
+            "id": "exp:narrative_pages:1",
+            "value": 11,
+            "observed_on": "2024-07-08"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-04"
+          }
+        ],
+        "as_of": "2024-07-09"
+      },
+      "query": "You must limit the narrative for Planning applications to ten single-spaced pages; limit the narrative for Implementation applications to fifteen single-spaced pages.",
+      "note": "La narrativa fija excede el límite obligatorio de Planning."
+    },
+    "blind18-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23501",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23501:p5"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23501:p5",
+        "clause": "If more than one host institution is identified, one must be designated as the primary host institution.",
+        "check": "review_scope",
+        "facts": [
+          "host_institutions_count",
+          "primary_host_institution_designated",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:host_institutions_count:1",
+            "value": 2,
+            "observed_on": "2023-10-07"
+          },
+          {
+            "id": "exp:primary_host_institution_designated:1",
+            "value": false,
+            "observed_on": "2023-10-06"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-08"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "If more than one host institution is identified, one must be designated as the primary host institution.",
+      "note": "El convenio fijo impide cumplir el requisito de sede principal."
+    },
+    "blind18-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25040146",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040146:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040146:p8",
+        "clause": "To be eligible for an award under this NAE Notice of Funding Opportunity, your Native Community must be Federally recognized and offer library and/or archival services to the community.",
+        "check": "review_applicant",
+        "facts": [
+          "federally_recognized_native_community",
+          "library_or_archival_services_offered"
+        ],
+        "observations": [
+          {
+            "id": "exp:federally_recognized_native_community:1",
+            "value": true,
+            "observed_on": "2025-03-21"
+          },
+          {
+            "id": "exp:library_or_archival_services_offered:1",
+            "value": true,
+            "observed_on": "2025-03-20"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "To be eligible for an award under this NAE Notice of Funding Opportunity, your Native Community must be Federally recognized and offer library and/or archival services to the community.",
+      "note": "El servicio de archivo satisface una de las modalidades admitidas."
+    },
+    "blind18-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "2024112702",
+      "deadline": "2025-08-06",
+      "version": "Actualización del 21 de marzo de 2025",
+      "citations": [
+        "2024112702:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2024112702:p6",
+        "clause": "If you propose a time period of less than the equivalent of six full-time months, NEH will reject your application.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_effort_percent",
+          "project_full_time_equivalent_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 10,
+            "observed_on": "2025-07-28"
+          },
+          {
+            "id": "exp:project_effort_percent:1",
+            "value": 50,
+            "observed_on": "2025-07-26"
+          },
+          {
+            "id": "exp:project_full_time_equivalent_months:1",
+            "value": 5,
+            "observed_on": "2025-07-25"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-07-26"
+          }
+        ],
+        "as_of": "2025-07-30"
+      },
+      "query": "If you propose a time period of less than the equivalent of six full-time months, NEH will reject your application.",
+      "note": "El esfuerzo actual equivale a cinco meses."
+    },
+    "blind18-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25040145",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040145:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040145:p9",
+        "clause": "If your eligible nonprofit collaborates with a partner, it must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+        "check": "review_applicant",
+        "facts": [
+          "partnership_present",
+          "eligible_nonprofit_serves_as_lead_applicant",
+          "eligible_nonprofit_administers_award",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_present:1",
+            "value": true,
+            "observed_on": "2025-03-21"
+          },
+          {
+            "id": "exp:eligible_nonprofit_serves_as_lead_applicant:1",
+            "value": true,
+            "observed_on": "2025-03-20"
+          },
+          {
+            "id": "exp:eligible_nonprofit_administers_award:1",
+            "value": false,
+            "observed_on": "2025-03-24"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2025-03-24"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "If your eligible nonprofit collaborates with a partner, it must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+      "note": "La entidad elegible debe asumir la administración."
+    },
+    "blind18-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25040145",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040145:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040145:p9",
+        "clause": "Your organization may submit only one application under this announcement.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_organization_applications",
+          "prior_other_imls_program_applications",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_organization_applications:1",
+            "value": 1,
+            "observed_on": "2025-03-23"
+          },
+          {
+            "id": "exp:prior_other_imls_program_applications:1",
+            "value": 1,
+            "observed_on": "2025-03-22"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2025-03-24"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "Your organization may submit only one application under this announcement.",
+      "note": "Se debe retirar el envío duplicado."
+    },
+    "blind18-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240716",
+      "deadline": "2024-07-16",
+      "version": "Inicial",
+      "citations": [
+        "20240716:p18"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240716:p18",
+        "clause": "If the project has received previous support from any federal or nonfederal sources, including NEH, list the sources, dates, and amounts of these funds.",
+        "check": "review_documents",
+        "facts": [
+          "prior_project_support_received",
+          "award_history_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_project_support_received:1",
+            "value": true,
+            "observed_on": "2024-07-07"
+          },
+          {
+            "id": "exp:award_history_uploaded:1",
+            "value": false,
+            "observed_on": "2024-07-08"
+          }
+        ],
+        "as_of": "2024-07-09"
+      },
+      "query": "If the project has received previous support from any federal or nonfederal sources, including NEH, list the sources, dates, and amounts of these funds.",
+      "note": "Aún no consta el historial requerido."
+    },
+    "blind18-18": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "2024112702",
+      "deadline": "2025-08-06",
+      "version": "Actualización del 21 de marzo de 2025",
+      "citations": [
+        "2024112702:p6"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2024112702:p6",
+        "clause": "written and published a nonfiction book with a university press or trade press; OR • written and published at least three nonfiction articles or essays in general-interest publications that reach a large national or international audience.",
+        "check": "review_applicant",
+        "facts": [
+          "qualifying_nonfiction_book_published",
+          "qualifying_general_interest_nonfiction_articles_published_count",
+          "publications_listed_on_resume"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualifying_nonfiction_book_published:1",
+            "value": false,
+            "observed_on": "2025-07-29"
+          },
+          {
+            "id": "exp:qualifying_general_interest_nonfiction_articles_published_count:1",
+            "value": 3,
+            "observed_on": "2025-07-28"
+          },
+          {
+            "id": "exp:publications_listed_on_resume:1",
+            "value": true,
+            "observed_on": "2025-07-27"
+          }
+        ],
+        "as_of": "2025-07-30"
+      },
+      "query": "written and published a nonfiction book with a university press or trade press; OR • written and published at least three nonfiction articles or essays in general-interest publications that reach a large national or international audience.",
+      "note": "Los artículos documentados satisfacen la vía alternativa."
+    },
+    "blind18-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25040145",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040145:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040145:p9",
+        "clause": "Your organization may submit only one application under this announcement.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_organization_applications",
+          "prior_other_imls_program_applications",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_organization_applications:1",
+            "value": 1,
+            "observed_on": "2025-03-23"
+          },
+          {
+            "id": "exp:prior_other_imls_program_applications:1",
+            "value": 1,
+            "observed_on": "2025-03-22"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-24"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "Your organization may submit only one application under this announcement.",
+      "note": "Los dos proyectos de la entidad fija exceden el límite."
+    },
+    "blind18-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240716",
+      "deadline": "2024-07-16",
+      "version": "Inicial",
+      "citations": [
+        "20240716:p14"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240716:p14",
+        "clause": "You must limit the narrative for Planning applications to ten single-spaced pages; limit the narrative for Implementation applications to fifteen single-spaced pages.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "narrative_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation",
+            "observed_on": "2024-07-05"
+          },
+          {
+            "id": "exp:narrative_pages:1",
+            "value": 15,
+            "observed_on": "2024-07-08"
+          }
+        ],
+        "as_of": "2024-07-09"
+      },
+      "query": "You must limit the narrative for Planning applications to ten single-spaced pages; limit the narrative for Implementation applications to fifteen single-spaced pages.",
+      "note": "Implementation admite hasta quince páginas."
+    },
+    "blind18-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "2024112702",
+      "deadline": "2025-08-06",
+      "version": "Actualización del 21 de marzo de 2025",
+      "citations": [
+        "2024112702:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2024112702:p6",
+        "clause": "If you propose a time period of less than the equivalent of six full-time months, NEH will reject your application.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_effort_percent",
+          "project_full_time_equivalent_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 12,
+            "observed_on": "2025-07-28"
+          },
+          {
+            "id": "exp:project_effort_percent:1",
+            "value": 50,
+            "observed_on": "2025-07-26"
+          },
+          {
+            "id": "exp:project_full_time_equivalent_months:1",
+            "value": 6,
+            "observed_on": "2025-07-25"
+          }
+        ],
+        "as_of": "2025-07-30"
+      },
+      "query": "If you propose a time period of less than the equivalent of six full-time months, NEH will reject your application.",
+      "note": "Doce meses al cincuenta por ciento equivalen a seis meses de tiempo completo."
+    },
+    "blind18-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22622",
+      "deadline": "2022-10-25",
+      "version": "Inicial",
+      "citations": [
+        "22622:p19"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22622:p19",
+        "clause": "Network Connector and Design and Development Launch Pilot proposals must include a letter of collaboration from a leader of major partnering projects or organizations.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "major_partner_leader_collaboration_letter_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Design and Development Launch Pilot",
+            "observed_on": "2022-10-14"
+          },
+          {
+            "id": "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "value": true,
+            "observed_on": "2022-10-14"
+          }
+        ],
+        "as_of": "2022-10-18"
+      },
+      "query": "Network Connector and Design and Development Launch Pilot proposals must include a letter of collaboration from a leader of major partnering projects or organizations.",
+      "note": "La carta del proyecto asociado consta antes del corte."
+    },
+    "blind18-23": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25040146",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040146:p9"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040146:p9",
+        "clause": "The total funding request on the IMLS Budget Form must be between $50,000 - $150,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 48000,
+            "observed_on": "2025-03-20"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-03-22"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "The total funding request on the IMLS Budget Form must be between $50,000 - $150,000.",
+      "note": "El importe requiere aumentar dos mil dólares."
+    },
+    "blind18-24": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25040146",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040146:p9"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040146:p9",
+        "clause": "The total funding request on the IMLS Budget Form must be between $50,000 - $150,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 150500,
+            "observed_on": "2025-03-20"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-03-22"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "The total funding request on the IMLS Budget Form must be between $50,000 - $150,000.",
+      "note": "El importe fijo excede el máximo."
+    },
+    "blind18-25": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111533",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111533:p10"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111533:p10",
+        "clause": "A public or private nonprofit agency that is responsible for the operation of a museum that meets the eligibility criteria in 1, 2, and 3(a), applying on behalf of the museum.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "responsible_for_museum_operation",
+          "applies_on_behalf_of_museum",
+          "museum_mission_primary_american_latino_culture"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "public_nonprofit_museum_operating_agency",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:responsible_for_museum_operation:1",
+            "value": false,
+            "observed_on": "2024-11-06"
+          },
+          {
+            "id": "exp:applies_on_behalf_of_museum:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:museum_mission_primary_american_latino_culture:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "A public or private nonprofit agency that is responsible for the operation of a museum that meets the eligibility criteria in 1, 2, and 3(a), applying on behalf of the museum.",
+      "note": "Al corte falta acreditar que el solicitante opera el museo."
+    },
+    "blind18-26": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25040145",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040145:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040145:p9",
+        "clause": "Your organization may submit only one application under this announcement.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_organization_applications",
+          "prior_other_imls_program_applications"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_organization_applications:1",
+            "value": 0,
+            "observed_on": "2025-03-23"
+          },
+          {
+            "id": "exp:prior_other_imls_program_applications:1",
+            "value": 1,
+            "observed_on": "2025-03-22"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "Your organization may submit only one application under this announcement.",
+      "note": "El límite se cuenta para este aviso."
+    },
+    "blind18-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23501",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23501:p5"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23501:p5",
+        "clause": "If more than one host institution is identified, one must be designated as the primary host institution.",
+        "check": "review_scope",
+        "facts": [
+          "host_institutions_count",
+          "primary_host_institution_designated",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:host_institutions_count:1",
+            "value": 2,
+            "observed_on": "2023-10-07"
+          },
+          {
+            "id": "exp:primary_host_institution_designated:1",
+            "value": false,
+            "observed_on": "2023-10-10"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-10-08"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "If more than one host institution is identified, one must be designated as the primary host institution.",
+      "note": "Falta designar una de las sedes al corte."
+    },
+    "blind18-28": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "2024112702",
+      "deadline": "2025-08-06",
+      "version": "Actualización del 21 de marzo de 2025",
+      "citations": [
+        "2024112702:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2024112702:p6",
+        "clause": "If you propose a time period of less than the equivalent of six full-time months, NEH will reject your application.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_effort_percent",
+          "project_full_time_equivalent_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 8,
+            "observed_on": "2025-07-28"
+          },
+          {
+            "id": "exp:project_effort_percent:1",
+            "value": 50,
+            "observed_on": "2025-07-26"
+          },
+          {
+            "id": "exp:project_full_time_equivalent_months:1",
+            "value": 4,
+            "observed_on": "2025-07-25"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-07-26"
+          }
+        ],
+        "as_of": "2025-07-30"
+      },
+      "query": "If you propose a time period of less than the equivalent of six full-time months, NEH will reject your application.",
+      "note": "El calendario fijo no reúne seis meses equivalentes."
+    },
+    "blind18-29": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "2025021201",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "2025021201:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2025021201:p7",
+        "clause": "The project director(s) may not serve as the institutional grant administrator.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_institutional_grant_administrator",
+          "institutional_grant_administrator_identified"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_institutional_grant_administrator:1",
+            "value": false,
+            "observed_on": "2025-02-08"
+          },
+          {
+            "id": "exp:institutional_grant_administrator_identified:1",
+            "value": true,
+            "observed_on": "2025-02-07"
+          }
+        ],
+        "as_of": "2025-02-09"
+      },
+      "query": "The project director(s) may not serve as the institutional grant administrator.",
+      "note": "La persona que dirige carece de la función administrativa incompatible."
+    },
+    "blind18-30": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25040146",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040146:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040146:p8",
+        "clause": "To be eligible for an award under this NAE Notice of Funding Opportunity, your Native Community must be Federally recognized and offer library and/or archival services to the community.",
+        "check": "review_applicant",
+        "facts": [
+          "federally_recognized_native_community",
+          "library_or_archival_services_offered",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:federally_recognized_native_community:1",
+            "value": true,
+            "observed_on": "2025-03-21"
+          },
+          {
+            "id": "exp:library_or_archival_services_offered:1",
+            "value": false,
+            "observed_on": "2025-03-20"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-22"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "To be eligible for an award under this NAE Notice of Funding Opportunity, your Native Community must be Federally recognized and offer library and/or archival services to the community.",
+      "note": "El reconocimiento federal por sí solo no acredita el servicio exigido."
+    },
+    "blind18-31": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "2024112702",
+      "deadline": "2025-08-06",
+      "version": "Actualización del 21 de marzo de 2025",
+      "citations": [
+        "2024112702:p6"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2024112702:p6",
+        "clause": "written and published a nonfiction book with a university press or trade press; OR • written and published at least three nonfiction articles or essays in general-interest publications that reach a large national or international audience.",
+        "check": "review_applicant",
+        "facts": [
+          "qualifying_nonfiction_book_published",
+          "qualifying_general_interest_nonfiction_articles_published_count",
+          "publications_listed_on_resume"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualifying_nonfiction_book_published:1",
+            "value": false,
+            "observed_on": "2025-07-29"
+          },
+          {
+            "id": "exp:qualifying_general_interest_nonfiction_articles_published_count:1",
+            "value": 2,
+            "observed_on": "2025-07-29"
+          },
+          {
+            "id": "exp:publications_listed_on_resume:1",
+            "value": true,
+            "observed_on": "2025-07-27"
+          }
+        ],
+        "as_of": "2025-07-30"
+      },
+      "query": "written and published a nonfiction book with a university press or trade press; OR • written and published at least three nonfiction articles or essays in general-interest publications that reach a large national or international audience.",
+      "note": "Al corte solo constan dos artículos admisibles."
+    },
+    "blind18-32": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111533",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111533:p10"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111533:p10",
+        "clause": "A public or private nonprofit agency that is responsible for the operation of a museum that meets the eligibility criteria in 1, 2, and 3(a), applying on behalf of the museum.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "responsible_for_museum_operation",
+          "applies_on_behalf_of_museum",
+          "museum_mission_primary_american_latino_culture"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "public_nonprofit_museum_operating_agency",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:responsible_for_museum_operation:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:applies_on_behalf_of_museum:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:museum_mission_primary_american_latino_culture:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "A public or private nonprofit agency that is responsible for the operation of a museum that meets the eligibility criteria in 1, 2, and 3(a), applying on behalf of the museum.",
+      "note": "La agencia puede solicitar en nombre del museo que cumple los requisitos."
+    },
+    "blind18-33": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22622",
+      "deadline": "2022-10-25",
+      "version": "Inicial",
+      "citations": [
+        "22622:p14"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22622:p14",
+        "clause": "A PI or co-PI of an active INCLUDES Alliance may not be a PI or co-PI on a proposal under this solicitation, if the Alliance would still be active at the start of the new award. This limit does not include conference proposals.",
+        "check": "review_applicant",
+        "facts": [
+          "active_includes_alliance_pi_or_co_pi",
+          "prior_alliance_still_active_at_new_award_start",
+          "is_conference_proposal"
+        ],
+        "observations": [
+          {
+            "id": "exp:active_includes_alliance_pi_or_co_pi:1",
+            "value": true,
+            "observed_on": "2022-10-16"
+          },
+          {
+            "id": "exp:prior_alliance_still_active_at_new_award_start:1",
+            "value": false,
+            "observed_on": "2022-10-15"
+          },
+          {
+            "id": "exp:is_conference_proposal:1",
+            "value": false,
+            "observed_on": "2022-10-17"
+          }
+        ],
+        "as_of": "2022-10-18"
+      },
+      "query": "A PI or co-PI of an active INCLUDES Alliance may not be a PI or co-PI on a proposal under this solicitation, if the Alliance would still be active at the start of the new award. This limit does not include conference proposals.",
+      "note": "Los periodos de ambas adjudicaciones no coinciden."
+    },
+    "blind18-34": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23501",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23501:p5"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23501:p5",
+        "clause": "If more than one host institution is identified, one must be designated as the primary host institution.",
+        "check": "review_scope",
+        "facts": [
+          "host_institutions_count",
+          "primary_host_institution_designated"
+        ],
+        "observations": [
+          {
+            "id": "exp:host_institutions_count:1",
+            "value": 2,
+            "observed_on": "2023-10-07"
+          },
+          {
+            "id": "exp:primary_host_institution_designated:1",
+            "value": true,
+            "observed_on": "2023-10-06"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "If more than one host institution is identified, one must be designated as the primary host institution.",
+      "note": "La propuesta con dos sedes cuenta con una principal designada."
+    },
+    "blind18-35": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240716",
+      "deadline": "2024-07-16",
+      "version": "Inicial",
+      "citations": [
+        "20240716:p18"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240716:p18",
+        "clause": "If the project has received previous support from any federal or nonfederal sources, including NEH, list the sources, dates, and amounts of these funds.",
+        "check": "review_documents",
+        "facts": [
+          "prior_project_support_received",
+          "award_history_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_project_support_received:1",
+            "value": true,
+            "observed_on": "2024-07-07"
+          },
+          {
+            "id": "exp:award_history_uploaded:1",
+            "value": false,
+            "observed_on": "2024-07-06"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-04"
+          }
+        ],
+        "as_of": "2024-07-09"
+      },
+      "query": "If the project has received previous support from any federal or nonfederal sources, including NEH, list the sources, dates, and amounts of these funds.",
+      "note": "El anexo requerido no se podrá presentar en esta ronda."
+    },
+    "blind18-36": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111533",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111533:p11"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111533:p11",
+        "clause": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+        "check": "review_scope",
+        "facts": [
+          "supplementing_active_imls_award",
+          "new_project_distinct_from_existing_awards",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:supplementing_active_imls_award:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:new_project_distinct_from_existing_awards:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-07"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+      "note": "La ampliación de un premio activo está excluida."
+    },
+    "blind18-37": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25040145",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040145:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040145:p9",
+        "clause": "If your eligible nonprofit collaborates with a partner, it must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+        "check": "review_applicant",
+        "facts": [
+          "partnership_present",
+          "eligible_nonprofit_serves_as_lead_applicant",
+          "eligible_nonprofit_administers_award"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_present:1",
+            "value": true,
+            "observed_on": "2025-03-21"
+          },
+          {
+            "id": "exp:eligible_nonprofit_serves_as_lead_applicant:1",
+            "value": true,
+            "observed_on": "2025-03-20"
+          },
+          {
+            "id": "exp:eligible_nonprofit_administers_award:1",
+            "value": true,
+            "observed_on": "2025-03-24"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "If your eligible nonprofit collaborates with a partner, it must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+      "note": "La entidad elegible mantiene ambas funciones obligatorias."
+    },
+    "blind18-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22622",
+      "deadline": "2022-10-25",
+      "version": "Inicial",
+      "citations": [
+        "22622:p19"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22622:p19",
+        "clause": "Network Connector and Design and Development Launch Pilot proposals must include a letter of collaboration from a leader of major partnering projects or organizations.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "major_partner_leader_collaboration_letter_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Design and Development Launch Pilot",
+            "observed_on": "2022-10-14"
+          },
+          {
+            "id": "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "value": false,
+            "observed_on": "2022-10-17"
+          }
+        ],
+        "as_of": "2022-10-18"
+      },
+      "query": "Network Connector and Design and Development Launch Pilot proposals must include a letter of collaboration from a leader of major partnering projects or organizations.",
+      "note": "La firma posterior no está aún disponible."
+    },
+    "blind18-39": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25040145",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040145:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040145:p9",
+        "clause": "If your eligible nonprofit collaborates with a partner, it must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+        "check": "review_applicant",
+        "facts": [
+          "partnership_present",
+          "eligible_nonprofit_serves_as_lead_applicant",
+          "eligible_nonprofit_administers_award",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_present:1",
+            "value": true,
+            "observed_on": "2025-03-21"
+          },
+          {
+            "id": "exp:eligible_nonprofit_serves_as_lead_applicant:1",
+            "value": false,
+            "observed_on": "2025-03-20"
+          },
+          {
+            "id": "exp:eligible_nonprofit_administers_award:1",
+            "value": false,
+            "observed_on": "2025-03-24"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-24"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "If your eligible nonprofit collaborates with a partner, it must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+      "note": "La alianza fija incumple la estructura de titularidad."
+    },
+    "blind18-40": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25040146",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040146:p9"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040146:p9",
+        "clause": "The total funding request on the IMLS Budget Form must be between $50,000 - $150,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 50000,
+            "observed_on": "2025-03-20"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "The total funding request on the IMLS Budget Form must be between $50,000 - $150,000.",
+      "note": "Cincuenta mil dólares es el mínimo incluido."
+    },
+    "blind18-41": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "2025021201",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "2025021201:p7"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2025021201:p7",
+        "clause": "The project director(s) may not serve as the institutional grant administrator.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_institutional_grant_administrator",
+          "institutional_grant_administrator_identified",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_institutional_grant_administrator:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          },
+          {
+            "id": "exp:institutional_grant_administrator_identified:1",
+            "value": true,
+            "observed_on": "2025-02-07"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2025-02-05"
+          }
+        ],
+        "as_of": "2025-02-09"
+      },
+      "query": "The project director(s) may not serve as the institutional grant administrator.",
+      "note": "El nombramiento permite corregir la duplicidad."
+    },
+    "blind18-42": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25040146",
+      "deadline": "2025-04-01",
+      "version": "Inicial",
+      "citations": [
+        "25040146:p8"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25040146:p8",
+        "clause": "To be eligible for an award under this NAE Notice of Funding Opportunity, your Native Community must be Federally recognized and offer library and/or archival services to the community.",
+        "check": "review_applicant",
+        "facts": [
+          "federally_recognized_native_community",
+          "library_or_archival_services_offered"
+        ],
+        "observations": [
+          {
+            "id": "exp:federally_recognized_native_community:1",
+            "value": true,
+            "observed_on": "2025-03-21"
+          },
+          {
+            "id": "exp:library_or_archival_services_offered:1",
+            "value": false,
+            "observed_on": "2025-03-22"
+          },
+          {
+            "id": "exp:library_or_archival_services_offered:2",
+            "value": true,
+            "observed_on": "2025-03-24"
+          }
+        ],
+        "as_of": "2025-03-25"
+      },
+      "query": "To be eligible for an award under this NAE Notice of Funding Opportunity, your Native Community must be Federally recognized and offer library and/or archival services to the community.",
+      "note": "El servicio existente requiere verificación al corte."
+    },
+    "blind18-43": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111533",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111533:p11"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111533:p11",
+        "clause": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+        "check": "review_scope",
+        "facts": [
+          "supplementing_active_imls_award",
+          "new_project_distinct_from_existing_awards",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:supplementing_active_imls_award:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:new_project_distinct_from_existing_awards:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-07"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+      "note": "Debe separarse el proyecto del premio vigente."
+    },
+    "blind18-44": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240716",
+      "deadline": "2024-07-16",
+      "version": "Inicial",
+      "citations": [
+        "20240716:p14"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240716:p14",
+        "clause": "You must limit the narrative for Planning applications to ten single-spaced pages; limit the narrative for Implementation applications to fifteen single-spaced pages.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "narrative_pages",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning",
+            "observed_on": "2024-07-05"
+          },
+          {
+            "id": "exp:narrative_pages:1",
+            "value": 11,
+            "observed_on": "2024-07-08"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2024-07-04"
+          }
+        ],
+        "as_of": "2024-07-09"
+      },
+      "query": "You must limit the narrative for Planning applications to ten single-spaced pages; limit the narrative for Implementation applications to fifteen single-spaced pages.",
+      "note": "Planning admite diez páginas."
+    },
+    "blind18-45": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "2025021201",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "2025021201:p4"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2025021201:p4",
+        "clause": "Landmarks workshops designed for K-12 educators must include two separate sessions of five to seven days each for two different groups of participants (week one and week two).",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "workshop_sessions",
+          "workshop_session_days",
+          "distinct_workshop_participant_groups",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Landmarks K-12 Educators",
+            "observed_on": "2025-02-05"
+          },
+          {
+            "id": "exp:workshop_sessions:1",
+            "value": 2,
+            "observed_on": "2025-02-05"
+          },
+          {
+            "id": "exp:workshop_session_days:1",
+            "value": 4,
+            "observed_on": "2025-02-04"
+          },
+          {
+            "id": "exp:distinct_workshop_participant_groups:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-02-05"
+          }
+        ],
+        "as_of": "2025-02-09"
+      },
+      "query": "Landmarks workshops designed for K-12 educators must include two separate sessions of five to seven days each for two different groups of participants (week one and week two).",
+      "note": "Ambas sesiones requieren por lo menos cinco días."
+    },
+    "blind18-46": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "2025021201",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "2025021201:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2025021201:p7",
+        "clause": "The project director(s) may not serve as the institutional grant administrator.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_institutional_grant_administrator",
+          "institutional_grant_administrator_identified",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_institutional_grant_administrator:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          },
+          {
+            "id": "exp:institutional_grant_administrator_identified:1",
+            "value": true,
+            "observed_on": "2025-02-07"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-05"
+          }
+        ],
+        "as_of": "2025-02-09"
+      },
+      "query": "The project director(s) may not serve as the institutional grant administrator.",
+      "note": "La misma persona fija ejerce dos funciones incompatibles."
+    },
+    "blind18-47": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111533",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111533:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111533:p10",
+        "clause": "A public or private nonprofit agency that is responsible for the operation of a museum that meets the eligibility criteria in 1, 2, and 3(a), applying on behalf of the museum.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "responsible_for_museum_operation",
+          "applies_on_behalf_of_museum",
+          "museum_mission_primary_american_latino_culture",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "public_nonprofit_museum_operating_agency",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:responsible_for_museum_operation:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:applies_on_behalf_of_museum:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:museum_mission_primary_american_latino_culture:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-07"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "A public or private nonprofit agency that is responsible for the operation of a museum that meets the eligibility criteria in 1, 2, and 3(a), applying on behalf of the museum.",
+      "note": "El patrocinador fijo no reúne la vía de agencia operadora."
+    },
+    "blind18-48": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22622",
+      "deadline": "2022-10-25",
+      "version": "Inicial",
+      "citations": [
+        "22622:p19"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22622:p19",
+        "clause": "Network Connector and Design and Development Launch Pilot proposals must include a letter of collaboration from a leader of major partnering projects or organizations.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "major_partner_leader_collaboration_letter_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Design and Development Launch Pilot",
+            "observed_on": "2022-10-14"
+          },
+          {
+            "id": "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "value": false,
+            "observed_on": "2022-10-14"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2022-10-13"
+          }
+        ],
+        "as_of": "2022-10-18"
+      },
+      "query": "Network Connector and Design and Development Launch Pilot proposals must include a letter of collaboration from a leader of major partnering projects or organizations.",
+      "note": "El documento exigido para el piloto no puede incorporarse."
+    }
+  }
+}

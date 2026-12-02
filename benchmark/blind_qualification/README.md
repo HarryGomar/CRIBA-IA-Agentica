@@ -1,0 +1,5 @@
+# Evaluación retirada durante la ejecución
+
+La prueba se selló con 48 expedientes de ocho programas nuevos. Se detuvo tras completar nueve comparaciones emparejadas porque una condición del aviso contradice el perfil sintético de NEH Media Projects. El perfil fija el inicio al 1 de septiembre de 2025. Para la ronda de enero, el aviso admite inicios del 1 de octubre de 2025 al 1 de abril de 2026. El caso `blind20-07` mostró la contradicción. [Aviso oficial, página 8](https://www.neh.gov/sites/default/files/inline-files/Media%20Projects%20Aug.%202024%20and%20Jan.%202025.pdf#page=8)
+
+Se conservan el expediente, las anotaciones, ambos registros del código y las respuestas obtenidas. Esta ejecución parcial no interviene en el resultado de publicación. [Sello](lock.json) · [Protocolo ejecutado](protocol.json) · [Resultados parciales](../evidence/blind-qualification-gemini31-quarantined.json) · [Motivo y huella del archivo](../evidence/blind-qualification-gemini31-quarantined-verification.json)

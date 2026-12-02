@@ -1,0 +1,913 @@
+{
+  "cases": {
+    "blind2-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "291405",
+      "deadline": "2020-01-09",
+      "version": "Inicial",
+      "citations": [
+        "291405:p11"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "decisive": {
+        "citation": "291405:p11",
+        "clause": "State workforce agencies must subgrant to one or more local workforce development boards",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "local_wdb_subgrants"
+        ]
+      },
+      "budget": {},
+      "query": "State Workforce Agencies must subgrant local workforce development boards",
+      "note": "La agencia estatal es el solicitante y dos juntas WIOA ejecutan el trabajo bajo convenios firmados."
+    },
+    "blind2-02": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "291405",
+      "deadline": "2020-01-09",
+      "version": "Inicial",
+      "citations": [
+        "291405:p18"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "291405:p18",
+        "clause": "may use up to 10 percent of grant funds for these services",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "treatment_recovery_usd",
+          "applicant_type"
+        ]
+      },
+      "budget": {},
+      "query": "state treatment recovery services 10 percent grant funds personally affected",
+      "note": "La línea es 12%. La agencia estatal continental debe bajarla a USD 125,000 o menos."
+    },
+    "blind2-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "291405",
+      "deadline": "2020-01-09",
+      "version": "Inicial",
+      "citations": [
+        "291405:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "291405:p3",
+        "clause": "Eligible applicants for the Support to Communities grant funds are State workforce agencies",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "Eligible applicants State workforce agencies outlying areas Tribal organizations Support to Communities",
+      "note": "Las cartas no convierten a la asociación privada en agencia estatal o entidad tribal elegible."
+    },
+    "blind2-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "291405",
+      "deadline": "2020-01-09",
+      "version": "Inicial",
+      "citations": [
+        "291405:p18"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "decisive": {
+        "citation": "291405:p18",
+        "clause": "This program does not require cost sharing or matching funds",
+        "check": "review_budget",
+        "facts": [
+          "match_usd"
+        ]
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "query": "cost sharing matching funds not require grant minimum maximum",
+      "note": "La contrapartida cero está permitida y el gasto de recuperación documentado queda bajo el tope."
+    },
+    "blind2-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "301362",
+      "deadline": "2020-11-13",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "301362:p17"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "decisive": {
+        "citation": "301362:p17",
+        "clause": "applicants must provide signed documentation of commitments",
+        "check": "review_documents",
+        "facts": [
+          "hiring_employer_signatures"
+        ]
+      },
+      "budget": {},
+      "query": "employer partners minimum two signed commitment documentation rural healthcare",
+      "note": "Dos empleadores y los otros socios pertinentes firmaron sus compromisos."
+    },
+    "blind2-06": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "301362",
+      "deadline": "2020-11-13",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "301362:p17"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "decisive": {
+        "citation": "301362:p17",
+        "clause": "A minimum of two (2) employer partners who are committed to hiring",
+        "check": "review_documents",
+        "facts": [
+          "hiring_employer_signatures"
+        ]
+      },
+      "budget": {},
+      "query": "minimum two employer partners committed hiring signed agreements",
+      "note": "La segunda firma pendiente es reparable. No existe una asociación que cubra el mínimo."
+    },
+    "blind2-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "301362",
+      "deadline": "2020-11-13",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "301362:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "decisive": {
+        "citation": "301362:p6",
+        "clause": "must be at least 17 years old and not currently enrolled in secondary school",
+        "check": "review_scope",
+        "facts": [
+          "oldest_age",
+          "enrolled_in_secondary_school"
+        ]
+      },
+      "budget": {},
+      "query": "eligible participants at least 17 years old not currently enrolled secondary school",
+      "note": "Ningún participante de la cohorte cerrada supera la edad o el requisito de escolaridad."
+    },
+    "blind2-08": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "301362",
+      "deadline": "2020-11-13",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "301362:p6"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "decisive": {
+        "citation": "301362:p6",
+        "clause": "the applicant must include the SAA as a partner",
+        "check": "review_documents",
+        "facts": [
+          "proposes_rap",
+          "saa_mou_signed"
+        ]
+      },
+      "budget": {},
+      "query": "RAP IRAP federally recognized State Apprenticeship Agencies SAA must include as partner",
+      "note": "El RAP en un estado con SAA requiere a esa agencia como socia; la firma puede obtenerse."
+    },
+    "blind2-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "321369",
+      "deadline": "2023-01-20",
+      "version": "Inicial + Enmienda 1 + Enmienda 2 + Enmienda 3",
+      "citations": [
+        "322811:p1"
+      ],
+      "checks": {
+        "deadline": "cumple"
+      },
+      "decisive": {
+        "citation": "322811:p1",
+        "clause": "Eastern Time on 1/20/2023",
+        "check": "deadline",
+        "facts": []
+      },
+      "budget": {},
+      "query": "Amendment Three extend closing date January 20 Eastern Time",
+      "note": "El anuncio inicial cerraba el 6 de enero. La tercera enmienda movió el cierre al 20."
+    },
+    "blind2-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "321369",
+      "deadline": "2023-01-20",
+      "version": "Inicial + Enmienda 1 + Enmienda 2 + Enmienda 3",
+      "citations": [
+        "321369:p27"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "321369:p27",
+        "clause": "equal to 20 percent of the total Federal share of costs",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ]
+      },
+      "budget": {
+        "required_match_usd": 400000
+      },
+      "query": "cost sharing matching funds equal 20 percent total Federal share costs",
+      "note": "Faltan USD 25,000. El 20% se aplica a USD 2 millones federales."
+    },
+    "blind2-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "321369",
+      "deadline": "2023-01-20",
+      "version": "Inicial + Enmienda 1 + Enmienda 2 + Enmienda 3",
+      "citations": [
+        "322103:p1"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "322103:p1",
+        "clause": "Eligible lead applicants include nonprofit healthcare organizations",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "amendment eligible lead nonprofit healthcare education training provider applicants",
+      "note": "El liderazgo fijo del holding no pertenece a los tipos elegibles en la enmienda."
+    },
+    "blind2-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "321369",
+      "deadline": "2023-01-20",
+      "version": "Inicial + Enmienda 1 + Enmienda 2 + Enmienda 3",
+      "citations": [
+        "321369:p22"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "decisive": {
+        "citation": "321369:p22",
+        "clause": "Applications that include both training tracks will be considered nonresponsive",
+        "check": "review_scope",
+        "facts": [
+          "nursing_track",
+          "project_design_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "only one training track applications both training tracks nonresponsive",
+      "note": "La propuesta fijada combina dos tracks y es no responsiva según el aviso."
+    },
+    "blind2-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "339332",
+      "deadline": "2024-07-01",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "citations": [
+        "339332:p33"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "decisive": {
+        "citation": "339332:p33",
+        "clause": "The Development Track grants are not required to provide matching funds",
+        "check": "review_budget",
+        "facts": [
+          "infrastructure_track",
+          "match_usd"
+        ]
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "query": "Development Track grants not required matching funds no cost sharing",
+      "note": "Para Development la contrapartida es recomendada, con USD 0 obligatorio."
+    },
+    "blind2-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "339332",
+      "deadline": "2024-07-01",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "citations": [
+        "339332:p34"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "339332:p34",
+        "clause": "contribute 15 percent of the total requested funds",
+        "check": "review_budget",
+        "facts": [
+          "infrastructure_track",
+          "request_usd",
+          "match_usd"
+        ]
+      },
+      "budget": {
+        "required_match_usd": 450000
+      },
+      "query": "Scaling Track contribute 15 percent total requested funds matching",
+      "note": "Scaling exige USD 450,000; faltan USD 150,000 de compromisos."
+    },
+    "blind2-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "339332",
+      "deadline": "2024-07-01",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "citations": [
+        "339332:p28"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "339332:p28",
+        "clause": "are not eligible to apply for the second round of funding as a lead applicant",
+        "check": "review_applicant",
+        "facts": [
+          "round_one_lead_award",
+          "submission_round",
+          "fiscal_lead_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "first round awarded lead not eligible second round lead applicant optional partner",
+      "note": "El aviso permite la participación como socio sin habilitar al antiguo líder como solicitante."
+    },
+    "blind2-16": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "339332",
+      "deadline": "2024-07-01",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "citations": [
+        "339331:p3"
+      ],
+      "checks": {
+        "deadline": "cumple"
+      },
+      "decisive": {
+        "citation": "339331:p3",
+        "clause": "Date for Applications: July 1, 2024",
+        "check": "deadline",
+        "facts": []
+      },
+      "budget": {},
+      "query": "Due Date for Applications July 1 2024 Round 2 amendment two",
+      "note": "La enmienda abre hasta el 1 de julio. El 24 de junio aún permite preparar el expediente."
+    },
+    "blind2-17": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "350951",
+      "deadline": "2026-05-22",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "351241:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "decisive": {
+        "citation": "351241:p2",
+        "clause": "continuously received less than $100,000 since October 18, 2016",
+        "check": "review_applicant",
+        "facts": [
+          "incumbent_grantee",
+          "received_below_100000_continuously_since_20161018"
+        ]
+      },
+      "budget": {},
+      "query": "amendment grandfathered incumbent continuously less than 100000 October 18 2016",
+      "note": "La excepción se aplica al beneficiario histórico que acredita montos continuos por debajo del umbral."
+    },
+    "blind2-18": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "350951",
+      "deadline": "2026-05-22",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "351241:p2"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "decisive": {
+        "citation": "351241:p2",
+        "clause": "would receive at least $100,000 under the funding formula",
+        "check": "review_applicant",
+        "facts": [
+          "incumbent_grantee",
+          "formula_combined_usd"
+        ]
+      },
+      "budget": {},
+      "query": "amendment new entity incumbent 100000 funding formula expand service area",
+      "note": "La fórmula actual queda corta. La ampliación es una vía permitida, sujeta a aprobación."
+    },
+    "blind2-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "350951",
+      "deadline": "2026-05-22",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "351241:p1"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "351241:p1",
+        "clause": "other than institutions of higher education",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "amendment eligible applicants nonprofits 501(c)(3) other than institutions of higher education",
+      "note": "El tipo jurídico de la universidad no cumple los tipos del aviso vigente."
+    },
+    "blind2-20": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "350951",
+      "deadline": "2026-05-22",
+      "version": "Inicial + Enmienda 1",
+      "citations": [
+        "350951:p24"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "decisive": {
+        "citation": "350951:p24",
+        "clause": "Grantor Verification Letter (include if the chart is not signed by the Grantor)",
+        "check": "review_documents",
+        "facts": [
+          "grantor_signed_performance_chart",
+          "grantor_verification_letter_signed"
+        ]
+      },
+      "budget": {},
+      "query": "Past Performance Chart Grantor Verification Letter chart not signed",
+      "note": "Falta firma en el cuadro o una carta firmada de verificación para sustentar el desempeño presentado."
+    },
+    "blind2-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "327137",
+      "deadline": "2023-06-12",
+      "version": "Inicial",
+      "citations": [
+        "327137:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "decisive": {
+        "citation": "327137:p12",
+        "clause": "matching non-federal share of at least 50 percent of the total project cost",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ]
+      },
+      "budget": {
+        "required_match_usd": 400000
+      },
+      "query": "minimum one-to-one matching non-federal share at least 50 percent total project cost",
+      "note": "USD 400,000 de match verificable cubren la mitad del total y la solicitud queda bajo el máximo federal."
+    },
+    "blind2-22": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "327137",
+      "deadline": "2023-06-12",
+      "version": "Inicial",
+      "citations": [
+        "327137:p12"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "327137:p12",
+        "clause": "matching non-federal share of at least 50 percent of the total project cost",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ]
+      },
+      "budget": {
+        "required_match_usd": 450000
+      },
+      "query": "minimum one-to-one matching non-federal share at least 50 percent total project cost",
+      "note": "La contrapartida confirmada queda USD 50,000 por debajo del requisito 1:1."
+    },
+    "blind2-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "327137",
+      "deadline": "2023-06-12",
+      "version": "Inicial",
+      "citations": [
+        "327137:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "327137:p11",
+        "clause": "final reporting requirements, are completed and submitted to EDA prior to November 1, 2023",
+        "check": "review_applicant",
+        "facts": [
+          "prior_stem_award_active",
+          "prior_report_completion"
+        ]
+      },
+      "budget": {},
+      "query": "prior-year STEM Talent Challenge award final reporting prior November 1 2023",
+      "note": "La adjudicación activa no puede cerrar antes del límite para que se considere una nueva solicitud."
+    },
+    "blind2-24": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "327137",
+      "deadline": "2023-06-12",
+      "version": "Inicial",
+      "citations": [
+        "327137:p2"
+      ],
+      "checks": {
+        "deadline": "bloquea"
+      },
+      "decisive": {
+        "citation": "327137:p2",
+        "clause": "The application deadline is 11:59 P.M. EASTERN TIME ON JUNE 12, 2023",
+        "check": "deadline",
+        "facts": []
+      },
+      "budget": {},
+      "query": "application deadline 11:59 Eastern Time June 12 2023",
+      "note": "La fecha de corte ya pasó y no hay solicitud presentada."
+    },
+    "blind2-25": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23510",
+      "deadline": "2025-01-15",
+      "version": "Inicial",
+      "citations": [
+        "23510:p8"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "decisive": {
+        "citation": "23510:p8",
+        "clause": "Level 1 projects have a maximum award of $400,000",
+        "check": "review_budget",
+        "facts": [
+          "iuse_track",
+          "request_usd"
+        ]
+      },
+      "budget": {
+        "ceiling_usd": 400000
+      },
+      "query": "Engaged Student Learning ESL Level 1 maximum award 400000 three years",
+      "note": "El piloto de nivel 1 y USD 385,000 queda bajo el máximo de USD 400,000."
+    },
+    "blind2-26": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23510",
+      "deadline": "2025-01-15",
+      "version": "Inicial",
+      "citations": [
+        "23510:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "23510:p8",
+        "clause": "Level 1 projects have a maximum award of $400,000",
+        "check": "review_budget",
+        "facts": [
+          "iuse_track",
+          "request_usd"
+        ]
+      },
+      "budget": {
+        "ceiling_usd": 400000
+      },
+      "query": "Engaged Student Learning ESL Level 1 maximum award 400000 three years",
+      "note": "La línea tiene un excedente reparable de USD 60,000."
+    },
+    "blind2-27": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23510",
+      "deadline": "2025-01-15",
+      "version": "Inicial",
+      "citations": [
+        "23510:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "23510:p4",
+        "clause": "no more than three IUSE: EDU proposals submitted during the period of October 1 through September 30",
+        "check": "review_applicant",
+        "facts": [
+          "pi_other_submissions_fiscal_year",
+          "pi_assignment_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "limit number PI co-PI no more than three IUSE proposals October 1 September 30 returned",
+      "note": "Esta cuarta propuesta excede el máximo y no desplaza a las tres presentadas antes."
+    },
+    "blind2-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23510",
+      "deadline": "2025-01-15",
+      "version": "Inicial",
+      "citations": [
+        "23510:p10"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "decisive": {
+        "citation": "23510:p10",
+        "clause": "The maximum award size is $200,000 for a single institution proposal",
+        "check": "review_budget",
+        "facts": [
+          "institution_count",
+          "request_usd"
+        ]
+      },
+      "budget": {
+        "ceiling_usd": 200000
+      },
+      "query": "ICT Capacity Building maximum award 200000 single institution proposal",
+      "note": "Una sola institución pide menos que el máximo de USD 200,000."
+    },
+    "blind2-29": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24503",
+      "deadline": "2025-10-08",
+      "version": "Inicial",
+      "citations": [
+        "24503:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "decisive": {
+        "citation": "24503:p6",
+        "clause": "for a duration of at least six weeks during the summer",
+        "check": "review_scope",
+        "facts": [
+          "summer_research_weeks"
+        ]
+      },
+      "budget": {},
+      "query": "RET Sites authentic research duration at least six weeks summer full-time teachers",
+      "note": "Seis semanas cumplen el mínimo para un sitio RET."
+    },
+    "blind2-30": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24503",
+      "deadline": "2025-10-08",
+      "version": "Inicial",
+      "citations": [
+        "24503:p13"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "24503:p13",
+        "clause": "may not exceed $600,000 for up to three years, for up to $200,000 per year",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "peak_annual_request_usd"
+        ]
+      },
+      "budget": {},
+      "query": "RET Site budget 600000 three years 200000 per year annual cap",
+      "note": "El total queda debajo del máximo, pero el primer año excede el tope por USD 10,000."
+    },
+    "blind2-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24503",
+      "deadline": "2025-10-08",
+      "version": "Inicial",
+      "citations": [
+        "24503:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "24503:p8",
+        "clause": "The PI must be a full-time Engineering and/or Computer Science faculty member",
+        "check": "review_applicant",
+        "facts": [
+          "pi_full_time",
+          "pi_assignment_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "RET site principal investigator full-time Engineering Computer Science faculty member research teaching",
+      "note": "El único PI fijo carece del nombramiento de tiempo completo requerido."
+    },
+    "blind2-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24503",
+      "deadline": "2025-10-08",
+      "version": "Inicial",
+      "citations": [
+        "24503:p11"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "decisive": {
+        "citation": "24503:p11",
+        "clause": "The PI, Co-PI, and main project personnel cannot be the evaluator",
+        "check": "review_documents",
+        "facts": [
+          "evaluator_is_key_personnel"
+        ]
+      },
+      "budget": {},
+      "query": "RET external evaluator description of qualifications identified PI co-PI cannot evaluator",
+      "note": "El borrador debe identificar y acreditar a una evaluadora externa antes de avanzar."
+    },
+    "blind2-33": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23586",
+      "deadline": "2025-08-26",
+      "version": "Inicial",
+      "citations": [
+        "23586:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "decisive": {
+        "citation": "23586:p2",
+        "clause": "The cost sharing requirement for Track 2 and Track 3 is waived for proposals submitted through August 2026",
+        "check": "review_budget",
+        "facts": [
+          "track",
+          "match_usd"
+        ]
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "query": "Noyce waived cost sharing Track 2 Track 3 through August 2026 waived voluntary",
+      "note": "Agosto de 2025 cae dentro de la exención y no se comprometieron aportaciones voluntarias."
+    },
+    "blind2-34": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23586",
+      "deadline": "2025-08-26",
+      "version": "Inicial",
+      "citations": [
+        "23586:p12"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "decisive": {
+        "citation": "23586:p12",
+        "clause": "at least one nonprofit organization that has a demonstrated capacity to provide expertise or support",
+        "check": "review_documents",
+        "facts": [
+          "nonprofit_partner_committed"
+        ]
+      },
+      "budget": {},
+      "query": "Track 2 eligible partnership at least one nonprofit organization capacity expertise support",
+      "note": "Debe acreditarse el compromiso del socio sin fines de lucro. La situación permite confirmar o sustituir el socio."
+    },
+    "blind2-35": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23586",
+      "deadline": "2025-08-26",
+      "version": "Inicial",
+      "citations": [
+        "23586:p10"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "decisive": {
+        "citation": "23586:p10",
+        "clause": "Scholarship recipients must be undergraduate students who have attained at least junior status",
+        "check": "review_scope",
+        "facts": [
+          "academic_year_at_award",
+          "fixed_participant_population"
+        ]
+      },
+      "budget": {},
+      "query": "scholarship recipients undergraduate attained at least junior status Noyce STEM",
+      "note": "La cohorte fija no llega a junior status para la beca seleccionada."
+    },
+    "blind2-36": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23586",
+      "deadline": "2025-08-26",
+      "version": "Inicial",
+      "citations": [
+        "23586:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "23586:p5",
+        "clause": "at least one education faculty member from an education department or equivalent",
+        "check": "review_applicant",
+        "facts": [
+          "track",
+          "education_faculty_on_pi_team",
+          "pi_assignment_fixed"
+        ]
+      },
+      "budget": {},
+      "query": "Track 1 2 3 PI team at least one education faculty member from education department",
+      "note": "Una carta institucional no satisface la composición obligatoria de un equipo PI fijo."
+    }
+  }
+}

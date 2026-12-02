@@ -1,0 +1,60 @@
+{
+  "registered_at_utc": "2026-11-20T01:25:12+00:00",
+  "cohort": "36 expedientes sintéticos de seis programas ausentes de todas las pruebas anteriores, dos por decisión en cada programa.",
+  "source_basis": "Cuatro convocatorias de NSF y dos avisos de ED. Condiciones documentales, límites, elegibilidad y excepciones en las rondas históricas.",
+  "live_model": "gemini-3.1-flash-lite",
+  "modes": [
+    "fixed",
+    "single",
+    "team"
+  ],
+  "agent_protocol": "proof_audit",
+  "primary": [
+    "disposition_correct",
+    "passed"
+  ],
+  "publication_thresholds": {
+    "decision_gain": 5,
+    "complete_report_gain": 8,
+    "team_complete_reports": 24,
+    "team_premature_preparations": 0
+  },
+  "comparison": "Se conservan los umbrales absolutos de la prueba anterior. Se ejecutan los 36 expedientes en cada modo y se cotejan todos los pares.",
+  "boundary": "Anotaciones y código cerrados antes de inferencia. Los casos que produjeron la corrección sólo se consideran en la regresión de desarrollo.",
+  "input_order_seed": 194643,
+  "previous_complete_result_sha256": "70df02c9a007fef3c9a090371a44baaa8a12a3e6fbd2f598e7ac8fd98ebb1f45",
+  "development_replay": {
+    "file": "blind-broad-repairs-gemini.json",
+    "sha256": "157c80572ea547b07d7e4f0f9f50fe89701bb5f2abeea1f6be4fcc7f5da28c73"
+  },
+  "implementation_sha256": {
+    "src/grants/__init__.py": "ff23fe5283fc3d1e744f2297a5e6e2d0f0d1e6c7cd7f1d105af7039f5b5061e4",
+    "src/grants/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/grants/agents.py": "bde03eb1cedc3246d5e5b277ae461025a0bec144b5cc5d1245adae9b384b273b",
+    "src/grants/checks.py": "97178ef1b4116ebcbbfc676a3960bf3fe5a495199960f5a18592ba0349741dbb",
+    "src/grants/clause_checks.py": "09ba95084f2fbc8ba9ca6de981dcef72a959fd36c68b14e18e2b0f199d549f5d",
+    "src/grants/cli.py": "f01186a281283bd8a12ee1fbe70d5f98c318d87ad0304069b5ce7cb39a866be3",
+    "src/grants/compact_agents.py": "f4dba4c92831901899a181f6953770a9643d4ae0dd182c436194f2b670867a99",
+    "src/grants/corpus.py": "b6f3b560c5dce07536cded5cb943e4487d4e6a2e9886992941dedfc76f0aa6e9",
+    "src/grants/dossier.py": "223f261f45e3659b377538d0b821c6a1d3475467cfd20cef7f3f644402b7fb9d",
+    "src/grants/evidence_controls.py": "effc8ffd9835c2a011c30150a8afb7082c6d30121dfe30ea3dd994c5e5a3acc8",
+    "src/grants/finance_audit.py": "2da39f1ce795d9b9771337fb746af4ade26c208ff06155633a4ae2e5e9745482",
+    "src/grants/gemini_connection.py": "adcae269923d9d97e70249b563b9f77e7ef9dba204f9df31060af8479ed0460e",
+    "src/grants/grants_gov.py": "ca5f3af8ddfd1289e7b068db78ee711e8ef00e60d2b9f018996acd051e654dfa",
+    "src/grants/local_model.py": "a0e495bd8f3788aba621aae79019f336d5352658f5b1d452d0025e5c18e5556e",
+    "src/grants/mcp_server.py": "6559874cda9b4d3889728c296198a8531e01810702d69b5c2eea7d5227817943",
+    "src/grants/models.py": "8e2c32b0641ef75d7bac176ab38e25ae5e7219b2f437e5f6a4e6b0af6bbce5e9",
+    "src/grants/projects.py": "b8980fcf9da0e3e2b15da93b1c2e0b795e9e8fc35204d75dbc3adb901b141999",
+    "src/grants/proof_audit.py": "633a3d83cb521b7a06812a10a5e14e3e444f38c12a18960f749f62c942cfdc86",
+    "src/grants/research.py": "ea3f7099df21da59fffe89792cc60a93be4b300f208156a68dfeb8cd116a18f1",
+    "src/grants/review.py": "cba871771dff8fb4d9cf3d45c55d8f5d2786e70429494a3618b4691ecbbe7757",
+    "src/grants/team_audit.py": "c74f5537f63cefc4dd933347fce08047385351838439a990c5d23a4dbe546593",
+    "benchmark/run.py": "f5126763769c7ca1d61dcaa9d1ae170c0aae99a12c86b7a146af2aa5ca93e077",
+    "benchmark/blind_protocol.py": "10cfb672ed3ce2ffca713de2c95bc64a91e48e77ffad3c745b906502431c80d3",
+    "benchmark/analyze_blind.py": "d2dc96cfd55b888f62021e765a90be2e3f60edaaa205e693b74ac09071346f10",
+    "benchmark/verify_blind_run.py": "af388403ea1638fccc6005a597d919c5ffbaf5091b08f952bd0ef3c45b79c90b",
+    "pyproject.toml": "5bea81c5a1dd9567149963b77d0bf2cdaa8668431bc45765661e6bd62f3781b1",
+    "uv.lock": "316599bdbfa6582c2d9f20107cc0f13fdeadd091438131d0de48daf268568cd2"
+  },
+  "gold_sha256_before_seal": "672547eb20596918b9ec7a5dfa91065735c3238e19a3c5084bc4f2a120801678"
+}

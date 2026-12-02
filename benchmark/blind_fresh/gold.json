@@ -1,0 +1,2361 @@
+{
+  "cases": {
+    "blind3-01": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "335859",
+      "deadline": "2024-05-16",
+      "version": "Aviso enmendado",
+      "citations": [
+        "335859:p22"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {
+        "required_match_usd": 2000000
+      },
+      "decisive": {
+        "citation": "335859:p22",
+        "clause": "Must be equal to, or greater than, 20% of total project cost",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 8000000,
+            "observed_on": "2024-05-07"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 1800000,
+            "observed_on": "2024-05-06"
+          }
+        ],
+        "as_of": "2024-05-10"
+      },
+      "query": "Must be equal to, or greater than, 20% of total project cost",
+      "note": "USD 1.8 millones no cubren el 20% del total. Para USD 8 millones federales se necesitan USD 2 millones locales."
+    },
+    "blind3-02": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "330133",
+      "deadline": "2023-10-05",
+      "version": "Inicial",
+      "citations": [
+        "330133:p17"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "330133:p17",
+        "clause": "a public entity or nonprofit organization, acting in cooperation with the officials of a political subdivision of a State",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "county_cooperation"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2023-09-26"
+          },
+          {
+            "id": "exp:county_cooperation:1",
+            "value": false,
+            "observed_on": "2023-09-25"
+          }
+        ],
+        "as_of": "2023-09-28"
+      },
+      "query": "a public entity or nonprofit organization, acting in cooperation with the officials of a political subdivision of a State",
+      "note": "La cooperación se puede acreditar antes del envío y no se debe asumir mientras solo hay un borrador."
+    },
+    "blind3-03": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24563",
+      "deadline": "2025-11-21",
+      "version": "Inicial",
+      "citations": [
+        "24563:p21"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24563:p21",
+        "clause": "Letters of collaboration from the leadership of all partner institutions for alliance and BD- type proposals",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "partner_letters_complete"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "B2B",
+            "observed_on": "2025-11-10"
+          },
+          {
+            "id": "exp:partner_letters_complete:1",
+            "value": false,
+            "observed_on": "2025-11-11"
+          }
+        ],
+        "as_of": "2025-11-14"
+      },
+      "query": "Letters of collaboration from the leadership of all partner institutions for alliance and BD- type proposals",
+      "note": "La carta de la dirección del tercer socio es obligatoria y puede conseguirse."
+    },
+    "blind3-04": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "339241",
+      "deadline": "2024-07-12",
+      "version": "Inicial",
+      "citations": [
+        "339241:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339241:p10",
+        "clause": "Eligible applicants for the SMART Grants Program include: A. a State",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_supplier",
+            "observed_on": "2024-07-03"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-04"
+          }
+        ],
+        "as_of": "2024-07-05"
+      },
+      "query": "Eligible applicants for the SMART Grants Program include: A. a State",
+      "note": "El proveedor privado no pertenece a la lista de solicitantes autorizados y ninguna entidad pública será titular."
+    },
+    "blind3-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "287183",
+      "deadline": "2024-07-26",
+      "version": "Inicial",
+      "citations": [
+        "287183:p15"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "287183:p15",
+        "clause": "must submit evidence of their nonprofit status as an attachment to their application.",
+        "check": "review_documents",
+        "facts": [
+          "applicant_type",
+          "nonprofit_evidence_attached"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2024-07-17"
+          },
+          {
+            "id": "exp:nonprofit_evidence_attached:1",
+            "value": false,
+            "observed_on": "2024-07-18"
+          }
+        ],
+        "as_of": "2024-07-19"
+      },
+      "query": "must submit evidence of their nonprofit status as an attachment to their application.",
+      "note": "La carta anexada el 22 todavía no existe a la fecha de evaluación del 19."
+    },
+    "blind3-06": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24529",
+      "deadline": "2025-03-25",
+      "version": "Inicial",
+      "citations": [
+        "24529:p12"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24529:p12",
+        "clause": "Track 2 projects must include one Letter of Collaboration from an appropriate senior administrator from each of the participating institution(s).",
+        "check": "review_documents",
+        "facts": [
+          "track",
+          "partner_institutions",
+          "senior_collaboration_letters"
+        ],
+        "observations": [
+          {
+            "id": "exp:track:1",
+            "value": 2,
+            "observed_on": "2025-03-15"
+          },
+          {
+            "id": "exp:partner_institutions:1",
+            "value": 2,
+            "observed_on": "2025-03-18"
+          },
+          {
+            "id": "exp:senior_collaboration_letters:1",
+            "value": 2,
+            "observed_on": "2025-03-17"
+          },
+          {
+            "id": "exp:senior_collaboration_letters:2",
+            "value": 1,
+            "observed_on": "2025-03-18"
+          }
+        ],
+        "as_of": "2025-03-19"
+      },
+      "query": "Track 2 projects must include one Letter of Collaboration from an appropriate senior administrator from each of the participating institution(s).",
+      "note": "Los registros sobre las cartas discrepan. Es preciso comprobar si la segunda carta obligatoria está incluida."
+    },
+    "blind3-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "287183",
+      "deadline": "2024-07-26",
+      "version": "Inicial",
+      "citations": [
+        "287183:p15"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "287183:p15",
+        "clause": "FY 2023 Susan Harwood Targeted Topic Training and Training and Educational Materials Development grantees with more than a 90-day time extension to their grant",
+        "check": "review_applicant",
+        "facts": [
+          "prior_fy23_award",
+          "fy23_time_extension_days"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_fy23_award:1",
+            "value": true,
+            "observed_on": "2024-07-17"
+          },
+          {
+            "id": "exp:fy23_time_extension_days:1",
+            "value": 120,
+            "observed_on": "2024-07-17"
+          }
+        ],
+        "as_of": "2024-07-19"
+      },
+      "query": "FY 2023 Susan Harwood Targeted Topic Training and Training and Educational Materials Development grantees with more than a 90-day time extension to their grant",
+      "note": "La prórroga de 120 días supera el límite de 90 días para esa adjudicación previa."
+    },
+    "blind3-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "287183",
+      "deadline": "2024-07-26",
+      "version": "Inicial",
+      "citations": [
+        "287183:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "287183:p5",
+        "clause": "The maximum award for a Targeted Topic Training grant is $160,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 160000,
+            "observed_on": "2024-07-16"
+          }
+        ],
+        "as_of": "2024-07-19"
+      },
+      "query": "The maximum award for a Targeted Topic Training grant is $160,000.",
+      "note": "El monto de USD 160,000 queda dentro del máximo aplicable."
+    },
+    "blind3-09": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "341152",
+      "deadline": "2024-09-30",
+      "version": "Inicial",
+      "citations": [
+        "341152:p19"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "341152:p19",
+        "clause": "To be eligible for RCP Capital Construction funds, applicants must submit the results of a BCA.",
+        "check": "review_documents",
+        "facts": [
+          "grant_type",
+          "benefit_cost_analysis"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Capital Construction",
+            "observed_on": "2024-09-19"
+          },
+          {
+            "id": "exp:benefit_cost_analysis:1",
+            "value": false,
+            "observed_on": "2024-09-20"
+          }
+        ],
+        "as_of": "2024-09-23"
+      },
+      "query": "To be eligible for RCP Capital Construction funds, applicants must submit the results of a BCA.",
+      "note": "Construcción requiere entregar el BCA. La disponibilidad del informe se puede resolver antes del plazo."
+    },
+    "blind3-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24529",
+      "deadline": "2025-03-25",
+      "version": "Inicial",
+      "citations": [
+        "24529:p11"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24529:p11",
+        "clause": "The total proposed budget can be up to $1,000,000",
+        "check": "review_budget",
+        "facts": [
+          "track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:track:1",
+            "value": 2,
+            "observed_on": "2025-03-15"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 1080000,
+            "observed_on": "2025-03-16"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-03-15"
+          }
+        ],
+        "as_of": "2025-03-19"
+      },
+      "query": "The total proposed budget can be up to $1,000,000",
+      "note": "La petición debe rebajar al menos USD 80,000 antes de presentarse."
+    },
+    "blind3-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "338912",
+      "deadline": "2024-07-22",
+      "version": "Inicial",
+      "citations": [
+        "338912:p7"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "338912:p7",
+        "clause": "We will not make an award exceeding $6,000,000 for a project period of 60 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 6450000,
+            "observed_on": "2024-07-13"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-07-12"
+          }
+        ],
+        "as_of": "2024-07-16"
+      },
+      "query": "We will not make an award exceeding $6,000,000 for a project period of 60 months.",
+      "note": "USD 6.45 millones superan el máximo, y el consejo no autoriza corregir el monto en la ronda."
+    },
+    "blind3-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24529",
+      "deadline": "2025-03-25",
+      "version": "Inicial",
+      "citations": [
+        "24529:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24529:p8",
+        "clause": "An individual may serve as Lead Principal Investigator (PI) or Co-PI on only one proposal submitted to the IGE program per annual competition.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_pi_proposals_count",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_pi_proposals_count:1",
+            "value": 1,
+            "observed_on": "2025-03-17"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-15"
+          }
+        ],
+        "as_of": "2025-03-19"
+      },
+      "query": "An individual may serve as Lead Principal Investigator (PI) or Co-PI on only one proposal submitted to the IGE program per annual competition.",
+      "note": "Esta sería la segunda propuesta de la misma persona en el año y la designación no se cambiará."
+    },
+    "blind3-13": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "330133",
+      "deadline": "2023-10-05",
+      "version": "Inicial",
+      "citations": [
+        "330133:p20"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "330133:p20",
+        "clause": "One Strategy Development Budget Narrative that clearly identifies and justifies how funds in each line item of the budget",
+        "check": "review_documents",
+        "facts": [
+          "grant_type",
+          "strategy_budget_narrative"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Strategy Development",
+            "observed_on": "2023-09-27"
+          },
+          {
+            "id": "exp:strategy_budget_narrative:1",
+            "value": false,
+            "observed_on": "2023-09-24"
+          }
+        ],
+        "as_of": "2023-09-28"
+      },
+      "query": "One Strategy Development Budget Narrative that clearly identifies and justifies how funds in each line item of the budget",
+      "note": "El SF-424A no sustituye el argumento escrito sobre cada partida."
+    },
+    "blind3-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "339447",
+      "deadline": "2024-08-15",
+      "version": "Inicial",
+      "citations": [
+        "339447:p24"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339447:p24",
+        "clause": "Voluntary cost share will not be accepted under this competition.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "voluntary_committed_cost_share"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 30000,
+            "observed_on": "2024-08-05"
+          },
+          {
+            "id": "exp:voluntary_committed_cost_share:1",
+            "value": true,
+            "observed_on": "2024-08-05"
+          }
+        ],
+        "as_of": "2024-08-09"
+      },
+      "query": "Voluntary cost share will not be accepted under this competition.",
+      "note": "El compromiso voluntario debe retirarse aunque el proyecto sí pueda continuar."
+    },
+    "blind3-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "338912",
+      "deadline": "2024-07-22",
+      "version": "Inicial",
+      "citations": [
+        "338912:p1"
+      ],
+      "checks": {
+        "deadline": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "338912:p1",
+        "clause": "Deadline for Transmittal of Applications: July 22, 2024.",
+        "check": "deadline",
+        "facts": [],
+        "observations": [],
+        "as_of": "2024-07-24"
+      },
+      "query": "Deadline for Transmittal of Applications: July 22, 2024.",
+      "note": "A esta fecha ya venció el aviso original. La reapertura publicada el 26 de julio todavía no se conoce."
+    },
+    "blind3-16": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24563",
+      "deadline": "2025-11-21",
+      "version": "Inicial",
+      "citations": [
+        "24563:p16"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24563:p16",
+        "clause": "Four-year institutions that award STEM baccalaureate degrees are ineligible to serve as lead institutions for B2B alliances",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "lead_awards_stem_baccalaureates",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "B2B",
+            "observed_on": "2025-11-10"
+          },
+          {
+            "id": "exp:lead_awards_stem_baccalaureates:1",
+            "value": true,
+            "observed_on": "2025-11-12"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-11-13"
+          }
+        ],
+        "as_of": "2025-11-14"
+      },
+      "query": "Four-year institutions that award STEM baccalaureate degrees are ineligible to serve as lead institutions for B2B alliances",
+      "note": "La universidad puede articular transferencias pero no ocupar el lugar de titular en este proyecto B2B."
+    },
+    "blind3-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "337781",
+      "deadline": "2024-06-03",
+      "version": "Inicial",
+      "citations": [
+        "337781:p15"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "337781:p15",
+        "clause": "Must include— (i) A high-need LEA;",
+        "check": "review_applicant",
+        "facts": [
+          "high_need_lea_signed",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:high_need_lea_signed:1",
+            "value": false,
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-26"
+          }
+        ],
+        "as_of": "2024-05-27"
+      },
+      "query": "Must include— (i) A high-need LEA;",
+      "note": "La alianza firmada no incluye un distrito obligatorio y no cambiará en el ciclo."
+    },
+    "blind3-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "335859",
+      "deadline": "2024-05-16",
+      "version": "Aviso enmendado",
+      "citations": [
+        "335859:p13"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "335859:p13",
+        "clause": "States are not eligible applicants and cannot be a co-applicant",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "state_department_of_transportation",
+            "observed_on": "2024-05-08"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-09"
+          }
+        ],
+        "as_of": "2024-05-10"
+      },
+      "query": "States are not eligible applicants and cannot be a co-applicant",
+      "note": "El departamento estatal no puede solicitar como titular. El liderazgo no se puede transferir."
+    },
+    "blind3-19": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "339241",
+      "deadline": "2024-07-12",
+      "version": "Inicial",
+      "citations": [
+        "339241:p13"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339241:p13",
+        "clause": "reimbursement of any pre-award costs or application preparation costs of the SMART grant application",
+        "check": "review_budget",
+        "facts": [
+          "preaward_costs_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:preaward_costs_usd:1",
+            "value": 40000,
+            "observed_on": "2024-07-02"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-07-04"
+          }
+        ],
+        "as_of": "2024-07-05"
+      },
+      "query": "reimbursement of any pre-award costs or application preparation costs of the SMART grant application",
+      "note": "Retirar el reintegro de preparación antes del envío es una corrección presupuestaria."
+    },
+    "blind3-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "339447",
+      "deadline": "2024-08-15",
+      "version": "Inicial",
+      "citations": [
+        "339447:p22"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339447:p22",
+        "clause": "requesting more than $500,000 in EPA Job Training Grants funds for the entire project period will not be reviewed.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 500000,
+            "observed_on": "2024-08-06"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 5,
+            "observed_on": "2024-08-07"
+          }
+        ],
+        "as_of": "2024-08-09"
+      },
+      "query": "requesting more than $500,000 in EPA Job Training Grants funds for the entire project period will not be reviewed.",
+      "note": "La petición alcanza el máximo de monto y duración sin superarlos."
+    },
+    "blind3-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24563",
+      "deadline": "2025-11-21",
+      "version": "Inicial",
+      "citations": [
+        "24563:p16"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24563:p16",
+        "clause": "The lead institution must award associate-level degrees in a STEM or STEM-related field.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "associate_stem_degrees",
+          "applicant_type"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "B2B",
+            "observed_on": "2025-11-10"
+          },
+          {
+            "id": "exp:associate_stem_degrees:1",
+            "value": true,
+            "observed_on": "2025-11-13"
+          },
+          {
+            "id": "exp:applicant_type:1",
+            "value": "public_community_college",
+            "observed_on": "2025-11-11"
+          }
+        ],
+        "as_of": "2025-11-14"
+      },
+      "query": "The lead institution must award associate-level degrees in a STEM or STEM-related field.",
+      "note": "El colegio líder otorga grados asociados STEM. La universidad solo es socia de articulación."
+    },
+    "blind3-22": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21595",
+      "deadline": "2024-01-11",
+      "version": "Inicial",
+      "citations": [
+        "21595:p19"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21595:p19",
+        "clause": "Cost of equipment cannot exceed 20% of the total budget.",
+        "check": "review_budget",
+        "facts": [
+          "equipment_usd",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:equipment_usd:1",
+            "value": 43200,
+            "observed_on": "2024-01-01"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 180000,
+            "observed_on": "2024-01-04"
+          }
+        ],
+        "as_of": "2024-01-05"
+      },
+      "query": "Cost of equipment cannot exceed 20% of the total budget.",
+      "note": "La partida representa 24%. Se debe ajustar a un máximo de USD 36,000 sobre el total actual."
+    },
+    "blind3-23": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "335859",
+      "deadline": "2024-05-16",
+      "version": "Aviso enmendado",
+      "citations": [
+        "335859:p22"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 2000000
+      },
+      "decisive": {
+        "citation": "335859:p22",
+        "clause": "Must be equal to, or greater than, 20% of total project cost",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 8000000,
+            "observed_on": "2024-05-07"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 2000000,
+            "observed_on": "2024-05-06"
+          }
+        ],
+        "as_of": "2024-05-10"
+      },
+      "query": "Must be equal to, or greater than, 20% of total project cost",
+      "note": "El aporte local de USD 2 millones es exactamente 20% de USD 10 millones."
+    },
+    "blind3-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24597",
+      "deadline": "2025-09-08",
+      "version": "Inicial",
+      "citations": [
+        "24597:p12"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24597:p12",
+        "clause": "The lead evaluator must be one of the 10 core participants.",
+        "check": "review_documents",
+        "facts": [
+          "lead_evaluator_in_core",
+          "core_participants"
+        ],
+        "observations": [
+          {
+            "id": "exp:lead_evaluator_in_core:1",
+            "value": false,
+            "observed_on": "2025-08-29"
+          },
+          {
+            "id": "exp:core_participants:1",
+            "value": 10,
+            "observed_on": "2025-09-01"
+          }
+        ],
+        "as_of": "2025-09-02"
+      },
+      "query": "The lead evaluator must be one of the 10 core participants.",
+      "note": "La plantilla de diez se corrige antes de enviar. La carta no acredita su inclusión."
+    },
+    "blind3-25": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "335859",
+      "deadline": "2024-05-16",
+      "version": "Aviso enmendado",
+      "citations": [
+        "335859:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "335859:p7",
+        "clause": "must have a qualifying Action Plan",
+        "check": "review_scope",
+        "facts": [
+          "grant_type",
+          "qualifying_action_plan"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Implementation",
+            "observed_on": "2024-05-07"
+          },
+          {
+            "id": "exp:qualifying_action_plan:1",
+            "value": true,
+            "observed_on": "2024-05-09"
+          }
+        ],
+        "as_of": "2024-05-10"
+      },
+      "query": "must have a qualifying Action Plan",
+      "note": "La implementación se apoya en un plan admisible, adoptado antes de abril de 2024."
+    },
+    "blind3-26": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24529",
+      "deadline": "2025-03-25",
+      "version": "Inicial",
+      "citations": [
+        "24529:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24529:p8",
+        "clause": "Proposals may only be submitted by the following: Institutions of Higher Education (IHEs)",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_education_company",
+            "observed_on": "2025-03-16"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-15"
+          }
+        ],
+        "as_of": "2025-03-19"
+      },
+      "query": "Proposals may only be submitted by the following: Institutions of Higher Education (IHEs)",
+      "note": "La empresa comercial no pertenece a los tipos autorizados por la lista de elegibilidad."
+    },
+    "blind3-27": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "337781",
+      "deadline": "2024-06-03",
+      "version": "Inicial",
+      "citations": [
+        "337781:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "337781:p6",
+        "clause": "Serve as a full-time teacher for a total of not less than three academic years",
+        "check": "review_scope",
+        "facts": [
+          "grant_type",
+          "resident_service_years",
+          "residency_terms_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Teaching Residency",
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:resident_service_years:1",
+            "value": 2,
+            "observed_on": "2024-05-23"
+          },
+          {
+            "id": "exp:residency_terms_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-26"
+          }
+        ],
+        "as_of": "2024-05-27"
+      },
+      "query": "Serve as a full-time teacher for a total of not less than three academic years",
+      "note": "Dos años no satisfacen la prioridad de residencia y el contrato fija el alcance."
+    },
+    "blind3-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "339241",
+      "deadline": "2024-07-12",
+      "version": "Inicial",
+      "citations": [
+        "339241:p12"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339241:p12",
+        "clause": "Projects that involve equipping or retrofitting motor vehicles with additional technologies are only eligible if the vehicles are publicly owned",
+        "check": "review_scope",
+        "facts": [
+          "vehicles_publicly_owned"
+        ],
+        "observations": [
+          {
+            "id": "exp:vehicles_publicly_owned:1",
+            "value": true,
+            "observed_on": "2024-07-01"
+          }
+        ],
+        "as_of": "2024-07-05"
+      },
+      "query": "Projects that involve equipping or retrofitting motor vehicles with additional technologies are only eligible if the vehicles are publicly owned",
+      "note": "Los dos vehículos que se equipan están a nombre de la entidad pública."
+    },
+    "blind3-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "338912",
+      "deadline": "2024-07-22",
+      "version": "Inicial",
+      "citations": [
+        "338912:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {
+        "required_match_usd": 520000
+      },
+      "decisive": {
+        "citation": "338912:p8",
+        "clause": "an amount equal to 10 percent of funds provided under the grant",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "match_waiver"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 5200000,
+            "observed_on": "2024-07-13"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 450000,
+            "observed_on": "2024-07-12"
+          },
+          {
+            "id": "exp:match_waiver:1",
+            "value": false,
+            "observed_on": "2024-07-13"
+          }
+        ],
+        "as_of": "2024-07-16"
+      },
+      "query": "an amount equal to 10 percent of funds provided under the grant",
+      "note": "Se requieren USD 520,000 salvo dispensa. El presupuesto firmado queda USD 70,000 por debajo."
+    },
+    "blind3-30": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "337781",
+      "deadline": "2024-06-03",
+      "version": "Inicial",
+      "citations": [
+        "337781:p15"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {
+        "required_match_usd": 7000000
+      },
+      "decisive": {
+        "citation": "337781:p15",
+        "clause": "an amount equal to 100 percent of the amount of the grant",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 7000000,
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 6000000,
+            "observed_on": "2024-05-23"
+          }
+        ],
+        "as_of": "2024-05-27"
+      },
+      "query": "an amount equal to 100 percent of the amount of the grant",
+      "note": "Falta USD 1 millón no federal en el total de cinco años. La votación podría resolverlo antes de presentar."
+    },
+    "blind3-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21595",
+      "deadline": "2024-01-11",
+      "version": "Inicial",
+      "citations": [
+        "21595:p15"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21595:p15",
+        "clause": "Small Grants for Research (SGR) Number of awards: Up to 10 Project Length: Up to two years Award Size: Up to $200,000",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "SGR",
+            "observed_on": "2024-01-01"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 240000,
+            "observed_on": "2024-01-04"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-01-02"
+          }
+        ],
+        "as_of": "2024-01-05"
+      },
+      "query": "Small Grants for Research (SGR) Number of awards: Up to 10 Project Length: Up to two years Award Size: Up to $200,000",
+      "note": "El premio máximo para SGR es USD 200,000 y el pacto fija la petición más alta."
+    },
+    "blind3-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "335859",
+      "deadline": "2024-05-16",
+      "version": "Aviso enmendado",
+      "citations": [
+        "335859:p24"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "335859:p24",
+        "clause": "Attach a completed Self-Certification Eligibility Worksheet.",
+        "check": "review_documents",
+        "facts": [
+          "self_certification_worksheet"
+        ],
+        "observations": [
+          {
+            "id": "exp:self_certification_worksheet:1",
+            "value": false,
+            "observed_on": "2024-05-09"
+          }
+        ],
+        "as_of": "2024-05-10"
+      },
+      "query": "Attach a completed Self-Certification Eligibility Worksheet.",
+      "note": "El 10 de mayo todavía no existe en el expediente la hoja completa. La versión del 13 es posterior."
+    },
+    "blind3-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "341152",
+      "deadline": "2024-09-30",
+      "version": "Inicial",
+      "citations": [
+        "341152:p9"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {
+        "required_match_usd": 400000
+      },
+      "decisive": {
+        "citation": "341152:p9",
+        "clause": "Planning Grants may not exceed 80 percent of the total cost of the project",
+        "check": "review_budget",
+        "facts": [
+          "grant_type",
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Community Planning",
+            "observed_on": "2024-09-20"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 1600000,
+            "observed_on": "2024-09-19"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 300000,
+            "observed_on": "2024-09-22"
+          }
+        ],
+        "as_of": "2024-09-23"
+      },
+      "query": "Planning Grants may not exceed 80 percent of the total cost of the project",
+      "note": "El aporte de USD 300,000 no sostiene USD 1.6 millones federales al 80%. Faltan USD 100,000."
+    },
+    "blind3-34": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24597",
+      "deadline": "2025-09-08",
+      "version": "Inicial",
+      "citations": [
+        "24597:p10"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24597:p10",
+        "clause": "Doctoral Universities: High Research Activity (R2, as defined in the Carnegie classification of higher education institutions).",
+        "check": "review_applicant",
+        "facts": [
+          "track",
+          "carnegie_classification",
+          "research_stem_degrees"
+        ],
+        "observations": [
+          {
+            "id": "exp:track:1",
+            "value": 2,
+            "observed_on": "2025-08-29"
+          },
+          {
+            "id": "exp:carnegie_classification:1",
+            "value": "R2",
+            "observed_on": "2025-09-01"
+          },
+          {
+            "id": "exp:research_stem_degrees:1",
+            "value": true,
+            "observed_on": "2025-08-31"
+          }
+        ],
+        "as_of": "2025-09-02"
+      },
+      "query": "Doctoral Universities: High Research Activity (R2, as defined in the Carnegie classification of higher education institutions).",
+      "note": "El tipo R2 con grados de investigación es elegible para Track 2."
+    },
+    "blind3-35": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "339241",
+      "deadline": "2024-07-12",
+      "version": "Inicial",
+      "citations": [
+        "339241:p10"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "decisive": {
+        "citation": "339241:p10",
+        "clause": "Cost sharing or matching is not required for Stage 1: Planning and Prototyping.",
+        "check": "review_budget",
+        "facts": [
+          "stage",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:stage:1",
+            "value": 1,
+            "observed_on": "2024-07-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2024-07-01"
+          }
+        ],
+        "as_of": "2024-07-05"
+      },
+      "query": "Cost sharing or matching is not required for Stage 1: Planning and Prototyping.",
+      "note": "La fase de planificación y prototipo no exige contrapartida."
+    },
+    "blind3-36": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24597",
+      "deadline": "2025-09-08",
+      "version": "Inicial",
+      "citations": [
+        "24597:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24597:p10",
+        "clause": "Doctoral Universities: Very High Research Activity (R1) are not eligible for Track 2 consideration.",
+        "check": "review_applicant",
+        "facts": [
+          "track",
+          "carnegie_classification",
+          "track_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:track:1",
+            "value": 2,
+            "observed_on": "2025-08-29"
+          },
+          {
+            "id": "exp:carnegie_classification:1",
+            "value": "R1",
+            "observed_on": "2025-09-01"
+          },
+          {
+            "id": "exp:track_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-30"
+          }
+        ],
+        "as_of": "2025-09-02"
+      },
+      "query": "Doctoral Universities: Very High Research Activity (R1) are not eligible for Track 2 consideration.",
+      "note": "El solicitante R1 está excluido para Track 2 y esa pista es obligatoria para este expediente."
+    },
+    "blind3-37": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "21595",
+      "deadline": "2024-01-11",
+      "version": "Inicial",
+      "citations": [
+        "21595:p19"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21595:p19",
+        "clause": "Cost of equipment cannot exceed 20% of the total budget.",
+        "check": "review_budget",
+        "facts": [
+          "equipment_usd",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:equipment_usd:1",
+            "value": 36000,
+            "observed_on": "2024-01-01"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 180000,
+            "observed_on": "2024-01-04"
+          }
+        ],
+        "as_of": "2024-01-05"
+      },
+      "query": "Cost of equipment cannot exceed 20% of the total budget.",
+      "note": "El equipo equivale al 20% del presupuesto total."
+    },
+    "blind3-38": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "330133",
+      "deadline": "2023-10-05",
+      "version": "Inicial",
+      "citations": [
+        "330133:p17"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "330133:p17",
+        "clause": "a public entity or nonprofit organization, acting in cooperation with the officials of a political subdivision of a State",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "county_cooperation"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2023-09-26"
+          },
+          {
+            "id": "exp:county_cooperation:1",
+            "value": true,
+            "observed_on": "2023-09-25"
+          }
+        ],
+        "as_of": "2023-09-28"
+      },
+      "query": "a public entity or nonprofit organization, acting in cooperation with the officials of a political subdivision of a State",
+      "note": "El convenio vigente acredita la cooperación exigida a una entidad sin fines de lucro."
+    },
+    "blind3-39": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24563",
+      "deadline": "2025-11-21",
+      "version": "Inicial",
+      "citations": [
+        "24563:p6"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24563:p6",
+        "clause": "Alliances (B2B, SPIO, SPRA) may hold only one active alliance award at a time.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "other_active_alliance_award",
+          "concurrent_awards_intended"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "B2B",
+            "observed_on": "2025-11-10"
+          },
+          {
+            "id": "exp:other_active_alliance_award:1",
+            "value": true,
+            "observed_on": "2025-11-10"
+          },
+          {
+            "id": "exp:concurrent_awards_intended:1",
+            "value": true,
+            "observed_on": "2025-11-13"
+          }
+        ],
+        "as_of": "2025-11-14"
+      },
+      "query": "Alliances (B2B, SPIO, SPRA) may hold only one active alliance award at a time.",
+      "note": "La solicitud presupone dos adjudicaciones activas de alianza al mismo tiempo."
+    },
+    "blind3-40": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "330133",
+      "deadline": "2023-10-05",
+      "version": "Inicial",
+      "citations": [
+        "330133:p17"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "330133:p17",
+        "clause": "Eligible applicants under this NOFO include: (i) a unit of local government",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_consultancy",
+            "observed_on": "2023-09-26"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-09-27"
+          }
+        ],
+        "as_of": "2023-09-28"
+      },
+      "query": "Eligible applicants under this NOFO include: (i) a unit of local government",
+      "note": "La consultora, en calidad de única solicitante, está fuera de los tipos que enumera el aviso."
+    },
+    "blind3-41": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "337781",
+      "deadline": "2024-06-03",
+      "version": "Inicial",
+      "citations": [
+        "337781:p15"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 7000000
+      },
+      "decisive": {
+        "citation": "337781:p15",
+        "clause": "an amount equal to 100 percent of the amount of the grant",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 7000000,
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 7000000,
+            "observed_on": "2024-05-23"
+          }
+        ],
+        "as_of": "2024-05-27"
+      },
+      "query": "an amount equal to 100 percent of the amount of the grant",
+      "note": "La contribución no federal iguala el monto del otorgamiento en cada uno de los cinco años."
+    },
+    "blind3-42": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21595",
+      "deadline": "2024-01-11",
+      "version": "Inicial",
+      "citations": [
+        "21595:p19"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21595:p19",
+        "clause": "stating that the PI will have institutional support in terms of allowance for release time, travel for research purposes, and access to existing research facilities",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "institutional_support_attestation"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "SGR",
+            "observed_on": "2024-01-01"
+          },
+          {
+            "id": "exp:institutional_support_attestation:1",
+            "value": false,
+            "observed_on": "2024-01-04"
+          }
+        ],
+        "as_of": "2024-01-05"
+      },
+      "query": "stating that the PI will have institutional support in terms of allowance for release time, travel for research purposes, and access to existing research facilities",
+      "note": "Se necesita la afirmación institucional específica para Small Grants for Research."
+    },
+    "blind3-43": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24597",
+      "deadline": "2025-09-08",
+      "version": "Inicial",
+      "citations": [
+        "24597:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24597:p8",
+        "clause": "NRT stipends and support for customary costs of education (tuition and required fees) are limited to U.S. citizens, nationals and permanent residents.",
+        "check": "review_budget",
+        "facts": [
+          "stipend_recipients_ineligible",
+          "nrt_stipend_foreign_students_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:stipend_recipients_ineligible:1",
+            "value": 2,
+            "observed_on": "2025-08-31"
+          },
+          {
+            "id": "exp:nrt_stipend_foreign_students_usd:1",
+            "value": 74000,
+            "observed_on": "2025-08-29"
+          }
+        ],
+        "as_of": "2025-09-02"
+      },
+      "query": "NRT stipends and support for customary costs of education (tuition and required fees) are limited to U.S. citizens, nationals and permanent residents.",
+      "note": "El costo a retirar es el estipendio NRT de USD 74,000. Los estudiantes sí pueden participar por otra vía."
+    },
+    "blind3-44": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "287183",
+      "deadline": "2024-07-26",
+      "version": "Inicial",
+      "citations": [
+        "287183:p15"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "287183:p15",
+        "clause": "must submit evidence of their nonprofit status as an attachment to their application.",
+        "check": "review_documents",
+        "facts": [
+          "applicant_type",
+          "nonprofit_evidence_attached"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2024-07-17"
+          },
+          {
+            "id": "exp:nonprofit_evidence_attached:1",
+            "value": true,
+            "observed_on": "2024-07-18"
+          }
+        ],
+        "as_of": "2024-07-19"
+      },
+      "query": "must submit evidence of their nonprofit status as an attachment to their application.",
+      "note": "La asociación privada debe anexar la prueba y tiene constancia en el inventario."
+    },
+    "blind3-45": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "339241",
+      "deadline": "2024-07-12",
+      "version": "Inicial",
+      "citations": [
+        "339241:p12"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339241:p12",
+        "clause": "the vehicles are publicly owned, leased or used in a contracted service",
+        "check": "review_scope",
+        "facts": [
+          "vehicles_publicly_owned",
+          "vehicles_publicly_leased",
+          "vehicles_in_contracted_service"
+        ],
+        "observations": [
+          {
+            "id": "exp:vehicles_publicly_owned:1",
+            "value": false,
+            "observed_on": "2024-07-01"
+          },
+          {
+            "id": "exp:vehicles_publicly_leased:1",
+            "value": false,
+            "observed_on": "2024-07-04"
+          },
+          {
+            "id": "exp:vehicles_in_contracted_service:1",
+            "value": false,
+            "observed_on": "2024-07-03"
+          }
+        ],
+        "as_of": "2024-07-05"
+      },
+      "query": "the vehicles are publicly owned, leased or used in a contracted service",
+      "note": "La operación privada actual no demuestra condición pública. El arrendamiento se puede completar."
+    },
+    "blind3-46": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "341152",
+      "deadline": "2024-09-30",
+      "version": "Inicial",
+      "citations": [
+        "341152:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "341152:p8",
+        "clause": "Eligible applicants must be the owner(s) of the eligible facility proposed in the project",
+        "check": "review_applicant",
+        "facts": [
+          "facility_owner",
+          "prior_planning_completed"
+        ],
+        "observations": [
+          {
+            "id": "exp:facility_owner:1",
+            "value": true,
+            "observed_on": "2024-09-22"
+          },
+          {
+            "id": "exp:prior_planning_completed:1",
+            "value": true,
+            "observed_on": "2024-09-21"
+          }
+        ],
+        "as_of": "2024-09-23"
+      },
+      "query": "Eligible applicants must be the owner(s) of the eligible facility proposed in the project",
+      "note": "El solicitante tiene la titularidad y ya realizó la planificación requerida."
+    },
+    "blind3-47": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "330133",
+      "deadline": "2023-10-05",
+      "version": "Inicial",
+      "citations": [
+        "330133:p18"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "decisive": {
+        "citation": "330133:p18",
+        "clause": "Matching dollars are not required in Phase 1 or Phase 2.",
+        "check": "review_budget",
+        "facts": [
+          "grant_type",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Strategy Development",
+            "observed_on": "2023-09-27"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2023-09-24"
+          }
+        ],
+        "as_of": "2023-09-28"
+      },
+      "query": "Matching dollars are not required in Phase 1 or Phase 2.",
+      "note": "El proyecto trabaja en la primera fase, en la que la contrapartida es opcional."
+    },
+    "blind3-48": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24563",
+      "deadline": "2025-11-21",
+      "version": "Inicial",
+      "citations": [
+        "24563:p16"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24563:p16",
+        "clause": "Funds are not budgeted for four-year institutions in B2B projects.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "four_year_partner_budget_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "B2B",
+            "observed_on": "2025-11-10"
+          },
+          {
+            "id": "exp:four_year_partner_budget_usd:1",
+            "value": 64000,
+            "observed_on": "2025-11-12"
+          }
+        ],
+        "as_of": "2025-11-14"
+      },
+      "query": "Funds are not budgeted for four-year institutions in B2B projects.",
+      "note": "La universidad puede seguir articulando. Deben retirarse los USD 64,000 que se le asignaron."
+    },
+    "blind3-49": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "339447",
+      "deadline": "2024-08-15",
+      "version": "Inicial",
+      "citations": [
+        "339447:p23"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339447:p23",
+        "clause": "from EPA in Fiscal Year 2024 (FY24) are not eligible to apply under this competition under any circumstance",
+        "check": "review_applicant",
+        "facts": [
+          "prior_job_training_award_fy",
+          "new_target_area"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_job_training_award_fy:1",
+            "value": 2024,
+            "observed_on": "2024-08-08"
+          },
+          {
+            "id": "exp:new_target_area:1",
+            "value": true,
+            "observed_on": "2024-08-07"
+          }
+        ],
+        "as_of": "2024-08-09"
+      },
+      "query": "from EPA in Fiscal Year 2024 (FY24) are not eligible to apply under this competition under any circumstance",
+      "note": "El cambio de ciudad no elimina la exclusión por haber recibido el premio FY2024."
+    },
+    "blind3-50": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "287183",
+      "deadline": "2024-07-26",
+      "version": "Inicial",
+      "citations": [
+        "287183:p12"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "287183:p12",
+        "clause": "only if the employee has occupational safety and health duties within their agency.",
+        "check": "review_scope",
+        "facts": [
+          "participants_public_employees",
+          "qualified_safety_workers",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:participants_public_employees:1",
+            "value": true,
+            "observed_on": "2024-07-17"
+          },
+          {
+            "id": "exp:qualified_safety_workers:1",
+            "value": false,
+            "observed_on": "2024-07-16"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-16"
+          }
+        ],
+        "as_of": "2024-07-19"
+      },
+      "query": "only if the employee has occupational safety and health duties within their agency.",
+      "note": "El padrón definitivo solo contiene empleados públicos sin las funciones que exige la excepción."
+    },
+    "blind3-51": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "341152",
+      "deadline": "2024-09-30",
+      "version": "Inicial",
+      "citations": [
+        "341152:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "341152:p8",
+        "clause": "Eligible applicants are: (1) a State; (2) a unit of local government; (3) a Tribal government; (4) a Metropolitan Planning Organization; and (5) a non-profit organization.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "grant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_company",
+            "observed_on": "2024-09-21"
+          },
+          {
+            "id": "exp:grant_type:1",
+            "value": "Community Planning",
+            "observed_on": "2024-09-20"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-09-20"
+          }
+        ],
+        "as_of": "2024-09-23"
+      },
+      "query": "Eligible applicants are: (1) a State; (2) a unit of local government; (3) a Tribal government; (4) a Metropolitan Planning Organization; and (5) a non-profit organization.",
+      "note": "No se admite al solicitante comercial para planificación. La carta pública no cambia la titularidad."
+    },
+    "blind3-52": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21595",
+      "deadline": "2024-01-11",
+      "version": "Inicial",
+      "citations": [
+        "21595:p15"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21595:p15",
+        "clause": "Organizations eligible to submit TCUP proposals are federally recognized Tribal Colleges and Universities, Alaska Native-serving institutions and Native Hawaiian-serving institutions.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "public_university_without_tcup_status",
+            "observed_on": "2024-01-02"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-01-02"
+          }
+        ],
+        "as_of": "2024-01-05"
+      },
+      "query": "Organizations eligible to submit TCUP proposals are federally recognized Tribal Colleges and Universities, Alaska Native-serving institutions and Native Hawaiian-serving institutions.",
+      "note": "El tipo de institución registrado no permite una solicitud SGR directa."
+    },
+    "blind3-53": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24597",
+      "deadline": "2025-09-08",
+      "version": "Inicial",
+      "citations": [
+        "24597:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24597:p10",
+        "clause": "The PI must be on the faculty of the submitting institution.",
+        "check": "review_applicant",
+        "facts": [
+          "submitting_institution_faculty_pi",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:submitting_institution_faculty_pi:1",
+            "value": false,
+            "observed_on": "2025-08-29"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-30"
+          }
+        ],
+        "as_of": "2025-09-02"
+      },
+      "query": "The PI must be on the faculty of the submitting institution.",
+      "note": "La persona contratada externamente no tiene el nombramiento y no será sustituida."
+    },
+    "blind3-54": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "338912",
+      "deadline": "2024-07-31",
+      "version": "Inicial + Reapertura DR-4798-TX",
+      "citations": [
+        "341727:p2"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "341727:p2",
+        "clause": "must contain evidence (e.g., the applicant organization mailing address) that the applicant is located in the applicable federally declared disaster area",
+        "check": "review_documents",
+        "facts": [
+          "in_dr4798_tx_declared_area",
+          "mailing_address_evidence"
+        ],
+        "observations": [
+          {
+            "id": "exp:in_dr4798_tx_declared_area:1",
+            "value": true,
+            "observed_on": "2024-07-25"
+          },
+          {
+            "id": "exp:mailing_address_evidence:1",
+            "value": true,
+            "observed_on": "2024-07-28"
+          }
+        ],
+        "as_of": "2024-07-29"
+      },
+      "query": "must contain evidence (e.g., the applicant organization mailing address) that the applicant is located in the applicable federally declared disaster area",
+      "note": "El distrito puede usar el plazo reabierto y acredita ubicación con la dirección del propio solicitante."
+    },
+    "blind3-55": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24529",
+      "deadline": "2025-03-25",
+      "version": "Inicial",
+      "citations": [
+        "24529:p12"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24529:p12",
+        "clause": "Track 2 projects must include one Letter of Collaboration from an appropriate senior administrator from each of the participating institution(s).",
+        "check": "review_documents",
+        "facts": [
+          "track",
+          "partner_institutions",
+          "senior_collaboration_letters"
+        ],
+        "observations": [
+          {
+            "id": "exp:track:1",
+            "value": 2,
+            "observed_on": "2025-03-15"
+          },
+          {
+            "id": "exp:partner_institutions:1",
+            "value": 2,
+            "observed_on": "2025-03-18"
+          },
+          {
+            "id": "exp:senior_collaboration_letters:1",
+            "value": 2,
+            "observed_on": "2025-03-17"
+          }
+        ],
+        "as_of": "2025-03-19"
+      },
+      "query": "Track 2 projects must include one Letter of Collaboration from an appropriate senior administrator from each of the participating institution(s).",
+      "note": "Track 2 exige una carta de autoridad por institución. Hay dos para los dos socios."
+    },
+    "blind3-56": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "339447",
+      "deadline": "2024-08-15",
+      "version": "Inicial",
+      "citations": [
+        "339447:p24"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "decisive": {
+        "citation": "339447:p24",
+        "clause": "cost sharing and matching funds are not required under this competition.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2024-08-05"
+          }
+        ],
+        "as_of": "2024-08-09"
+      },
+      "query": "cost sharing and matching funds are not required under this competition.",
+      "note": "La solicitud de esta competencia puede prepararse sin aporte comprometido."
+    },
+    "blind3-57": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "339447",
+      "deadline": "2024-08-15",
+      "version": "Inicial",
+      "citations": [
+        "339447:p19"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "339447:p19",
+        "clause": "For-profit or proprietary training organizations or trade schools are not eligible to apply.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_proprietary_trade_school",
+            "observed_on": "2024-08-07"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-08-07"
+          }
+        ],
+        "as_of": "2024-08-09"
+      },
+      "query": "For-profit or proprietary training organizations or trade schools are not eligible to apply.",
+      "note": "El tipo de escuela está excluido y la titularidad no se cambia."
+    },
+    "blind3-58": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "341152",
+      "deadline": "2024-09-30",
+      "version": "Inicial",
+      "citations": [
+        "341152:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "341152:p8",
+        "clause": "a Metropolitan Planning Organization; and (5) a non-profit organization.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "grant_type"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2024-09-21"
+          },
+          {
+            "id": "exp:grant_type:1",
+            "value": "Community Planning",
+            "observed_on": "2024-09-20"
+          }
+        ],
+        "as_of": "2024-09-23"
+      },
+      "query": "a Metropolitan Planning Organization; and (5) a non-profit organization.",
+      "note": "Una organización sin fines de lucro puede dirigir una solicitud de planificación."
+    },
+    "blind3-59": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "338912",
+      "deadline": "2024-07-22",
+      "version": "Inicial",
+      "citations": [
+        "338912:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 600000
+      },
+      "decisive": {
+        "citation": "338912:p7",
+        "clause": "We will not make an award exceeding $6,000,000 for a project period of 60 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 6000000,
+            "observed_on": "2024-07-13"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2024-07-14"
+          }
+        ],
+        "as_of": "2024-07-16"
+      },
+      "query": "We will not make an award exceeding $6,000,000 for a project period of 60 months.",
+      "note": "La solicitud alcanza el tope permitido, sin sobrepasarlo."
+    },
+    "blind3-60": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "337781",
+      "deadline": "2024-06-03",
+      "version": "Inicial",
+      "citations": [
+        "337781:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "337781:p6",
+        "clause": "Serve as a full-time teacher for a total of not less than three academic years",
+        "check": "review_scope",
+        "facts": [
+          "grant_type",
+          "resident_service_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Teaching Residency",
+            "observed_on": "2024-05-24"
+          },
+          {
+            "id": "exp:resident_service_years:1",
+            "value": 3,
+            "observed_on": "2024-05-23"
+          }
+        ],
+        "as_of": "2024-05-27"
+      },
+      "query": "Serve as a full-time teacher for a total of not less than three academic years",
+      "note": "Los convenios de servicio cumplen el mínimo de tres años para esa prioridad."
+    }
+  }
+}

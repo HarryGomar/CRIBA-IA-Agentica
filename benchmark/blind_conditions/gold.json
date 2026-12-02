@@ -1,0 +1,2008 @@
+{
+  "cases": {
+    "blind15-01": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24524",
+      "deadline": "2024-04-22",
+      "version": "Inicial",
+      "citations": [
+        "24524:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24524:p10",
+        "clause": "Phase 2 Project proposals must include a 1-3 page Collaboration Plan section that must be submitted as a Supplementary Document.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "collaboration_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Phase 2 Project",
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:collaboration_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2024-04-13"
+          }
+        ],
+        "as_of": "2024-04-15"
+      },
+      "query": "Phase 2 Project proposals must include a 1-3 page Collaboration Plan section that must be submitted as a Supplementary Document.",
+      "note": "El plan obligatorio aún no consta en la versión del expediente evaluada."
+    },
+    "blind15-02": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45313",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45313:p13"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45313:p13",
+        "clause": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources. To calculate the minimum required cost share, subtract Student Support costs (direct costs only) from the total requested IMLS funds (direct and indirect costs).",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "student_support_direct_costs_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "National Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 420000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:student_support_direct_costs_usd:1",
+            "value": 120000,
+            "observed_on": "2025-03-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 300000,
+            "observed_on": "2025-02-28"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources. To calculate the minimum required cost share, subtract Student Support costs (direct costs only) from the total requested IMLS funds (direct and indirect costs).",
+      "note": "La base exigida descuenta únicamente las ayudas directas a estudiantes."
+    },
+    "blind15-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250109",
+      "deadline": "2025-05-22",
+      "version": "Inicial",
+      "citations": [
+        "20250109:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250109:p9",
+        "clause": "Full-time degree candidates may not be project directors or co-directors but may serve in other project roles and be compensated in the budget.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_full_time_degree_candidate",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_full_time_degree_candidate:1",
+            "value": true,
+            "observed_on": "2025-05-13"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2025-05-11"
+          }
+        ],
+        "as_of": "2025-05-15"
+      },
+      "query": "Full-time degree candidates may not be project directors or co-directors but may serve in other project roles and be compensated in the budget.",
+      "note": "La matrícula excluye la dirección del proyecto y la asignación no se puede cambiar."
+    },
+    "blind15-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24524",
+      "deadline": "2024-04-22",
+      "version": "Inicial",
+      "citations": [
+        "24524:p10"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24524:p10",
+        "clause": "Phase 2 Project proposals must include a 1-3 page Collaboration Plan section that must be submitted as a Supplementary Document.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "collaboration_plan_uploaded",
+          "collaboration_plan_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Phase 2 Project",
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:collaboration_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2024-04-12"
+          },
+          {
+            "id": "exp:collaboration_plan_pages:1",
+            "value": 3,
+            "observed_on": "2024-04-11"
+          }
+        ],
+        "as_of": "2024-04-15"
+      },
+      "query": "Phase 2 Project proposals must include a 1-3 page Collaboration Plan section that must be submitted as a Supplementary Document.",
+      "note": "El plan suplementario de Fase 2 está confirmado y cabe en tres páginas."
+    },
+    "blind15-05": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24524",
+      "deadline": "2024-04-22",
+      "version": "Inicial",
+      "citations": [
+        "24524:p4"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24524:p4",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 100000,
+            "observed_on": "2024-04-11"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-04-14"
+          }
+        ],
+        "as_of": "2024-04-15"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "La contrapartida está prohibida y el presupuesto no puede cambiar."
+    },
+    "blind15-06": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250109",
+      "deadline": "2025-05-22",
+      "version": "Inicial",
+      "citations": [
+        "20250109:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250109:p2",
+        "clause": "May deadline: projects must start between January 1, and March 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-12-01",
+            "observed_on": "2025-05-12"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-05-11"
+          }
+        ],
+        "as_of": "2025-05-15"
+      },
+      "query": "May deadline: projects must start between January 1, and March 1, 2026.",
+      "note": "El calendario debe colocarse en la ventana de la ronda."
+    },
+    "blind15-07": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202028583",
+      "deadline": "2021-02-26",
+      "version": "Inicial",
+      "citations": [
+        "202028583:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202028583:p2",
+        "clause": "For an applicant that is not currently receiving a Talent Search Program grant, the maximum award amount is $277,375. All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+        "check": "review_budget",
+        "facts": [
+          "receives_current_talent_search_grant",
+          "annual_request_usd",
+          "annual_participants"
+        ],
+        "observations": [
+          {
+            "id": "exp:receives_current_talent_search_grant:1",
+            "value": false,
+            "observed_on": "2021-02-15"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 277375,
+            "observed_on": "2021-02-18"
+          },
+          {
+            "id": "exp:annual_participants:1",
+            "value": 500,
+            "observed_on": "2021-02-14"
+          }
+        ],
+        "as_of": "2021-02-19"
+      },
+      "query": "For an applicant that is not currently receiving a Talent Search Program grant, the maximum award amount is $277,375. All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+      "note": "El importe cabe en el máximo y el padrón satisface el mínimo."
+    },
+    "blind15-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24606",
+      "deadline": "2025-09-02",
+      "version": "Inicial",
+      "citations": [
+        "24606:p12"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24606:p12",
+        "clause": "a single organization must serve as the lead and all other organizations as sub-awardees. Collaborative proposals arranged as separate submissions from multiple organizations will not be accepted in response to this solicitation.",
+        "check": "review_documents",
+        "facts": [
+          "separate_awards",
+          "collaboration_as_subawards"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_awards:1",
+            "value": false,
+            "observed_on": "2025-08-21"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": true,
+            "observed_on": "2025-08-21"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "a single organization must serve as the lead and all other organizations as sub-awardees. Collaborative proposals arranged as separate submissions from multiple organizations will not be accepted in response to this solicitation.",
+      "note": "La forma conjunta cumple la regla de presentación."
+    },
+    "blind15-09": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45313",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45313:p12"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45313:p12",
+        "clause": "selected applicants will be invited to submit full proposals (Invited Full Proposals).",
+        "check": "review_applicant",
+        "facts": [
+          "application_stage",
+          "phase_ii_invitation_received"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_stage:1",
+            "value": "Phase II",
+            "observed_on": "2025-02-26"
+          },
+          {
+            "id": "exp:phase_ii_invitation_received:1",
+            "value": false,
+            "observed_on": "2025-03-02"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "selected applicants will be invited to submit full proposals (Invited Full Proposals).",
+      "note": "La invitación aún no está acreditada al corte de esta revisión."
+    },
+    "blind15-10": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45312",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45312:p13"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45312:p13",
+        "clause": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "National Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 450000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 450000,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources.",
+      "note": "La modalidad nacional a este monto requiere una contrapartida de uno a uno."
+    },
+    "blind15-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45313",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45313:p13"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45313:p13",
+        "clause": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources. To calculate the minimum required cost share, subtract Student Support costs (direct costs only) from the total requested IMLS funds (direct and indirect costs).",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "student_support_direct_costs_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "National Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 420000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:student_support_direct_costs_usd:1",
+            "value": 120000,
+            "observed_on": "2025-03-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 299000,
+            "observed_on": "2025-02-28"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources. To calculate the minimum required cost share, subtract Student Support costs (direct costs only) from the total requested IMLS funds (direct and indirect costs).",
+      "note": "La contrapartida conserva un déficit de mil dólares después de calcular su base."
+    },
+    "blind15-12": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21580",
+      "deadline": "2021-07-28",
+      "version": "Inicial",
+      "citations": [
+        "21580:p8"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21580:p8",
+        "clause": "All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.",
+        "check": "review_documents",
+        "facts": [
+          "separate_awards",
+          "submission_channel",
+          "submission_channel_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_awards:1",
+            "value": true,
+            "observed_on": "2021-07-16"
+          },
+          {
+            "id": "exp:submission_channel:1",
+            "value": "Grants.gov",
+            "observed_on": "2021-07-18"
+          },
+          {
+            "id": "exp:submission_channel_revisable:1",
+            "value": true,
+            "observed_on": "2021-07-16"
+          }
+        ],
+        "as_of": "2021-07-21"
+      },
+      "query": "All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.",
+      "note": "Las solicitudes separadas deben remitirse por Research.gov."
+    },
+    "blind15-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "21580",
+      "deadline": "2021-07-28",
+      "version": "Inicial",
+      "citations": [
+        "21580:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21580:p7",
+        "clause": "An individual may participate as PI, Co-PI, or Senior Personnel on only one (1) proposal per annual SFS competition.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_sfs_competition_participation"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_sfs_competition_participation:1",
+            "value": 0,
+            "observed_on": "2021-07-19"
+          }
+        ],
+        "as_of": "2021-07-21"
+      },
+      "query": "An individual may participate as PI, Co-PI, or Senior Personnel on only one (1) proposal per annual SFS competition.",
+      "note": "La candidatura actual es la única participación personal."
+    },
+    "blind15-14": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202028583",
+      "deadline": "2021-02-26",
+      "version": "Inicial",
+      "citations": [
+        "202028583:p4"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202028583:p4",
+        "clause": "An applicant that is an institution of higher education must include in its application commitments from the target schools and community organizations;",
+        "check": "review_documents",
+        "facts": [
+          "applicant_type",
+          "target_school_partner_commitments_uploaded",
+          "community_partner_commitments_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "accredited_us_public_university",
+            "observed_on": "2021-02-16"
+          },
+          {
+            "id": "exp:target_school_partner_commitments_uploaded:1",
+            "value": true,
+            "observed_on": "2021-02-18"
+          },
+          {
+            "id": "exp:community_partner_commitments_uploaded:1",
+            "value": true,
+            "observed_on": "2021-02-17"
+          }
+        ],
+        "as_of": "2021-02-19"
+      },
+      "query": "An applicant that is an institution of higher education must include in its application commitments from the target schools and community organizations;",
+      "note": "La institución documenta compromisos de las escuelas y de las organizaciones comunitarias."
+    },
+    "blind15-15": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45313",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45313:p12"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45313:p12",
+        "clause": "selected applicants will be invited to submit full proposals (Invited Full Proposals).",
+        "check": "review_applicant",
+        "facts": [
+          "application_stage",
+          "phase_ii_invitation_received"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_stage:1",
+            "value": "Phase II",
+            "observed_on": "2025-02-26"
+          },
+          {
+            "id": "exp:phase_ii_invitation_received:1",
+            "value": true,
+            "observed_on": "2025-02-27"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "selected applicants will be invited to submit full proposals (Invited Full Proposals).",
+      "note": "La selección de Fase I habilita la solicitud completa."
+    },
+    "blind15-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p6",
+        "clause": "You must provide at least twenty hours of free admission to the general public each month to NEH-supported exhibitions during the period of performance.",
+        "check": "review_scope",
+        "facts": [
+          "free_public_hours_per_month",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:free_public_hours_per_month:1",
+            "value": 18,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-12-31"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You must provide at least twenty hours of free admission to the general public each month to NEH-supported exhibitions during the period of performance.",
+      "note": "Faltan dos horas mensuales y el museo puede incorporarlas."
+    },
+    "blind15-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21580",
+      "deadline": "2021-07-28",
+      "version": "Inicial",
+      "citations": [
+        "21580:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21580:p7",
+        "clause": "Community colleges are eligible only as sub-awardees of the partnering four-year SFS institutions as described in the Program Description section.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_community_college",
+          "community_college_is_subawardee",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_community_college:1",
+            "value": true,
+            "observed_on": "2021-07-16"
+          },
+          {
+            "id": "exp:community_college_is_subawardee:1",
+            "value": false,
+            "observed_on": "2021-07-20"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2021-07-16"
+          }
+        ],
+        "as_of": "2021-07-21"
+      },
+      "query": "Community colleges are eligible only as sub-awardees of the partnering four-year SFS institutions as described in the Program Description section.",
+      "note": "Un colegio comunitario solo puede actuar como subadjudicatario."
+    },
+    "blind15-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p15"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p15",
+        "clause": "If you have already applied for a project under a prior deadline, NEH will not accept a second application for the same project while the first is still under review.",
+        "check": "review_scope",
+        "facts": [
+          "same_project_neh_application_under_review",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:same_project_neh_application_under_review:1",
+            "value": true,
+            "observed_on": "2024-12-28"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-31"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "If you have already applied for a project under a prior deadline, NEH will not accept a second application for the same project while the first is still under review.",
+      "note": "La segunda solicitud de este mismo proyecto no se acepta mientras siga en revisión la primera."
+    },
+    "blind15-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p6",
+        "clause": "You must provide at least twenty hours of free admission to the general public each month to NEH-supported exhibitions during the period of performance.",
+        "check": "review_scope",
+        "facts": [
+          "free_public_hours_per_month"
+        ],
+        "observations": [
+          {
+            "id": "exp:free_public_hours_per_month:1",
+            "value": 20,
+            "observed_on": "2025-01-01"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You must provide at least twenty hours of free admission to the general public each month to NEH-supported exhibitions during the period of performance.",
+      "note": "El horario de acceso público cumple el mínimo de la exposición."
+    },
+    "blind15-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24606",
+      "deadline": "2025-09-02",
+      "version": "Inicial",
+      "citations": [
+        "24606:p14"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24606:p14",
+        "clause": "The training team must include at least two participants who are members of the core project team (e.g., principal investigator (PI) and co-principal investigator (co-PI)) and one participant who is external to the core project team.",
+        "check": "review_scope",
+        "facts": [
+          "core_training_team_participants",
+          "external_training_team_participants",
+          "training_team_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:core_training_team_participants:1",
+            "value": 1,
+            "observed_on": "2025-08-25"
+          },
+          {
+            "id": "exp:external_training_team_participants:1",
+            "value": 2,
+            "observed_on": "2025-08-24"
+          },
+          {
+            "id": "exp:training_team_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-23"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "The training team must include at least two participants who are members of the core project team (e.g., principal investigator (PI) and co-principal investigator (co-PI)) and one participant who is external to the core project team.",
+      "note": "Los mentores externos no cubren la plaza interna faltante."
+    },
+    "blind15-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45312",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45312:p13"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45312:p13",
+        "clause": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "National Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 450000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 440000,
+            "observed_on": "2025-03-01"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources.",
+      "note": "La contrapartida nacional requiere diez mil dólares adicionales."
+    },
+    "blind15-22": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45312",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45312:p13"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45312:p13",
+        "clause": "Community-Centered Implementation $25,000 - $100,000 No cost share required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Community-Centered Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 101000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-02-28"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "Community-Centered Implementation $25,000 - $100,000 No cost share required.",
+      "note": "El monto de la modalidad comunitaria requiere un recorte."
+    },
+    "blind15-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24606",
+      "deadline": "2025-09-02",
+      "version": "Inicial",
+      "citations": [
+        "24606:p12"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24606:p12",
+        "clause": "a single organization must serve as the lead and all other organizations as sub-awardees. Collaborative proposals arranged as separate submissions from multiple organizations will not be accepted in response to this solicitation.",
+        "check": "review_scope",
+        "facts": [
+          "separate_awards",
+          "collaboration_as_subawards",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_awards:1",
+            "value": true,
+            "observed_on": "2025-08-21"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2025-08-21"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-23"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "a single organization must serve as the lead and all other organizations as sub-awardees. Collaborative proposals arranged as separate submissions from multiple organizations will not be accepted in response to this solicitation.",
+      "note": "La estructura de envío fijada está prohibida."
+    },
+    "blind15-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "21580",
+      "deadline": "2021-07-28",
+      "version": "Inicial",
+      "citations": [
+        "21580:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21580:p7",
+        "clause": "Community colleges are eligible only as sub-awardees of the partnering four-year SFS institutions as described in the Program Description section.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_community_college",
+          "community_college_is_subawardee"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_community_college:1",
+            "value": false,
+            "observed_on": "2021-07-16"
+          },
+          {
+            "id": "exp:community_college_is_subawardee:1",
+            "value": true,
+            "observed_on": "2021-07-20"
+          }
+        ],
+        "as_of": "2021-07-21"
+      },
+      "query": "Community colleges are eligible only as sub-awardees of the partnering four-year SFS institutions as described in the Program Description section.",
+      "note": "El colegio participa en el papel permitido y la titular es una universidad de cuatro años."
+    },
+    "blind15-25": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24524",
+      "deadline": "2024-04-22",
+      "version": "Inicial",
+      "citations": [
+        "24524:p8"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24524:p8",
+        "clause": "these projects which are required to be transdisciplinary in nature involving multi-sector expertise.",
+        "check": "review_scope",
+        "facts": [
+          "multisector_expertise_confirmed",
+          "transdisciplinary_project_confirmed",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:multisector_expertise_confirmed:1",
+            "value": false,
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:transdisciplinary_project_confirmed:1",
+            "value": false,
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-14"
+          }
+        ],
+        "as_of": "2024-04-15"
+      },
+      "query": "these projects which are required to be transdisciplinary in nature involving multi-sector expertise.",
+      "note": "El equipo fijado carece de la composición requerida."
+    },
+    "blind15-26": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45313",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45313:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45313:p11",
+        "clause": "You may only submit one application under the Community -Centered Implementation project type.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "prior_community_implementation_applications",
+          "institutional_slot_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Community-Centered Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:prior_community_implementation_applications:1",
+            "value": 1,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:institutional_slot_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "You may only submit one application under the Community -Centered Implementation project type.",
+      "note": "El tipo comunitario permite una sola solicitud por titular."
+    },
+    "blind15-27": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45312",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45312:p13"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45312:p13",
+        "clause": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "National Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 450000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 300000,
+            "observed_on": "2025-03-01"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources.",
+      "note": "La aportación obligatoria no se puede cubrir."
+    },
+    "blind15-28": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202028583",
+      "deadline": "2021-02-26",
+      "version": "Inicial",
+      "citations": [
+        "202028583:p2"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202028583:p2",
+        "clause": "For an applicant that is not currently receiving a Talent Search Program grant, the maximum award amount is $277,375. All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+        "check": "review_budget",
+        "facts": [
+          "receives_current_talent_search_grant",
+          "annual_request_usd",
+          "annual_participants",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:receives_current_talent_search_grant:1",
+            "value": false,
+            "observed_on": "2021-02-15"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 277500,
+            "observed_on": "2021-02-18"
+          },
+          {
+            "id": "exp:annual_participants:1",
+            "value": 500,
+            "observed_on": "2021-02-14"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2021-02-18"
+          }
+        ],
+        "as_of": "2021-02-19"
+      },
+      "query": "For an applicant that is not currently receiving a Talent Search Program grant, the maximum award amount is $277,375. All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+      "note": "El monto excede el máximo para una entidad nueva y no se puede reducir."
+    },
+    "blind15-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24524",
+      "deadline": "2024-04-22",
+      "version": "Inicial",
+      "citations": [
+        "24524:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24524:p10",
+        "clause": "Phase 2 Project proposals must include a 1-3 page Collaboration Plan section that must be submitted as a Supplementary Document.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "collaboration_plan_pages",
+          "collaboration_plan_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Phase 2 Project",
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:collaboration_plan_pages:1",
+            "value": 4,
+            "observed_on": "2024-04-11"
+          },
+          {
+            "id": "exp:collaboration_plan_revisable:1",
+            "value": true,
+            "observed_on": "2024-04-14"
+          }
+        ],
+        "as_of": "2024-04-15"
+      },
+      "query": "Phase 2 Project proposals must include a 1-3 page Collaboration Plan section that must be submitted as a Supplementary Document.",
+      "note": "El plan puede recortarse al máximo de tres páginas."
+    },
+    "blind15-30": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250109",
+      "deadline": "2025-05-22",
+      "version": "Inicial",
+      "citations": [
+        "20250109:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250109:p2",
+        "clause": "May deadline: projects must start between January 1, and March 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-03-01",
+            "observed_on": "2025-05-12"
+          }
+        ],
+        "as_of": "2025-05-15"
+      },
+      "query": "May deadline: projects must start between January 1, and March 1, 2026.",
+      "note": "El inicio se encuentra dentro de la ventana de esta ronda."
+    },
+    "blind15-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45312",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45312:p12"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45312:p12",
+        "clause": "selected applicants will be invited to submit full proposals (Invited Full Proposals).",
+        "check": "review_applicant",
+        "facts": [
+          "application_stage",
+          "phase_ii_invitation_received",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_stage:1",
+            "value": "Phase II",
+            "observed_on": "2025-02-26"
+          },
+          {
+            "id": "exp:phase_ii_invitation_received:1",
+            "value": false,
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "selected applicants will be invited to submit full proposals (Invited Full Proposals).",
+      "note": "El expediente cerrado de Fase I no habilita acceso a Fase II."
+    },
+    "blind15-32": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250109",
+      "deadline": "2025-05-22",
+      "version": "Inicial",
+      "citations": [
+        "20250109:p5"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250109:p5",
+        "clause": "Must document completion of a planning or prototyping stage, current user statistics, and dissemination plans beyond the applicant institution",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "planning_stage_completed",
+          "current_user_statistics_uploaded",
+          "dissemination_beyond_applicant_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Level III",
+            "observed_on": "2025-05-11"
+          },
+          {
+            "id": "exp:planning_stage_completed:1",
+            "value": true,
+            "observed_on": "2025-05-11"
+          },
+          {
+            "id": "exp:current_user_statistics_uploaded:1",
+            "value": true,
+            "observed_on": "2025-05-10"
+          },
+          {
+            "id": "exp:dissemination_beyond_applicant_confirmed:1",
+            "value": true,
+            "observed_on": "2025-05-14"
+          }
+        ],
+        "as_of": "2025-05-15"
+      },
+      "query": "Must document completion of a planning or prototyping stage, current user statistics, and dissemination plans beyond the applicant institution",
+      "note": "Los tres respaldos del Nivel III constan en el expediente."
+    },
+    "blind15-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250109",
+      "deadline": "2025-05-22",
+      "version": "Inicial",
+      "citations": [
+        "20250109:p5"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250109:p5",
+        "clause": "Must document completion of a planning or prototyping stage, current user statistics, and dissemination plans beyond the applicant institution",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "planning_stage_completed",
+          "current_user_statistics_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Level III",
+            "observed_on": "2025-05-11"
+          },
+          {
+            "id": "exp:planning_stage_completed:1",
+            "value": true,
+            "observed_on": "2025-05-11"
+          },
+          {
+            "id": "exp:current_user_statistics_uploaded:1",
+            "value": false,
+            "observed_on": "2025-05-13"
+          }
+        ],
+        "as_of": "2025-05-15"
+      },
+      "query": "Must document completion of a planning or prototyping stage, current user statistics, and dissemination plans beyond the applicant institution",
+      "note": "Se requieren las estadísticas de usuarios que todavía faltaban al corte."
+    },
+    "blind15-34": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45312",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45312:p13"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45312:p13",
+        "clause": "Applied Research $50,000 - $750,000 No cost share required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Applied Research",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 500000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "Applied Research $50,000 - $750,000 No cost share required.",
+      "note": "La contrapartida no se exige en la etapa Applied Research."
+    },
+    "blind15-35": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24606",
+      "deadline": "2025-09-02",
+      "version": "Inicial",
+      "citations": [
+        "24606:p14"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24606:p14",
+        "clause": "The training team must include at least two participants who are members of the core project team (e.g., principal investigator (PI) and co-principal investigator (co-PI)) and one participant who is external to the core project team.",
+        "check": "review_scope",
+        "facts": [
+          "core_training_team_participants",
+          "external_training_team_participants",
+          "training_team_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:core_training_team_participants:1",
+            "value": 2,
+            "observed_on": "2025-08-25"
+          },
+          {
+            "id": "exp:external_training_team_participants:1",
+            "value": 0,
+            "observed_on": "2025-08-24"
+          },
+          {
+            "id": "exp:training_team_fixed:1",
+            "value": false,
+            "observed_on": "2025-08-23"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "The training team must include at least two participants who are members of the core project team (e.g., principal investigator (PI) and co-principal investigator (co-PI)) and one participant who is external to the core project team.",
+      "note": "El equipo puede incorporar una persona externa."
+    },
+    "blind15-36": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45313",
+      "deadline": "2025-03-10",
+      "version": "Inicial",
+      "citations": [
+        "45313:p13"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45313:p13",
+        "clause": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources. To calculate the minimum required cost share, subtract Student Support costs (direct costs only) from the total requested IMLS funds (direct and indirect costs).",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "student_support_direct_costs_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "National Implementation",
+            "observed_on": "2025-02-27"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 420000,
+            "observed_on": "2025-03-02"
+          },
+          {
+            "id": "exp:student_support_direct_costs_usd:1",
+            "value": 120000,
+            "observed_on": "2025-03-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 280000,
+            "observed_on": "2025-02-28"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-03-01"
+          }
+        ],
+        "as_of": "2025-03-03"
+      },
+      "query": "National Implementation $50,000 - $1,000,000 Requests of more than $249,999 in IMLS funds require at least 1:1 cost share from non-federal sources. To calculate the minimum required cost share, subtract Student Support costs (direct costs only) from the total requested IMLS funds (direct and indirect costs).",
+      "note": "La aportación faltante no se puede incorporar al presupuesto fijo."
+    },
+    "blind15-37": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202028583",
+      "deadline": "2021-02-26",
+      "version": "Inicial",
+      "citations": [
+        "202028583:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202028583:p2",
+        "clause": "All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+        "check": "review_scope",
+        "facts": [
+          "annual_participants",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_participants:1",
+            "value": 490,
+            "observed_on": "2021-02-14"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": true,
+            "observed_on": "2021-02-18"
+          }
+        ],
+        "as_of": "2021-02-19"
+      },
+      "query": "All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+      "note": "El padrón cerrado queda por debajo del mínimo del programa."
+    },
+    "blind15-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p13"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p13",
+        "clause": "If you apply to the January 2025 deadline, your period of performance must start between September 1, 2025, and March 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-05-01",
+            "observed_on": "2024-12-28"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-12-31"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "If you apply to the January 2025 deadline, your period of performance must start between September 1, 2025, and March 1, 2026.",
+      "note": "Ese inicio corresponde a la otra ronda y debe reprogramarse."
+    },
+    "blind15-39": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p14"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p14",
+        "clause": "NEH does not require cost sharing in this program unless you request federal matching funds.",
+        "check": "review_budget",
+        "facts": [
+          "grant_requests_matching_funds",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_requests_matching_funds:1",
+            "value": false,
+            "observed_on": "2024-12-31"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2025-01-01"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "NEH does not require cost sharing in this program unless you request federal matching funds.",
+      "note": "La excepción aplica porque no hay fondos federales de contrapartida solicitados."
+    },
+    "blind15-40": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24524",
+      "deadline": "2024-04-22",
+      "version": "Inicial",
+      "citations": [
+        "24524:p8"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24524:p8",
+        "clause": "these projects which are required to be transdisciplinary in nature involving multi-sector expertise.",
+        "check": "review_scope",
+        "facts": [
+          "multisector_expertise_confirmed",
+          "transdisciplinary_project_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:multisector_expertise_confirmed:1",
+            "value": true,
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:transdisciplinary_project_confirmed:1",
+            "value": true,
+            "observed_on": "2024-04-13"
+          }
+        ],
+        "as_of": "2024-04-15"
+      },
+      "query": "these projects which are required to be transdisciplinary in nature involving multi-sector expertise.",
+      "note": "El equipo documenta la naturaleza transdisciplinaria y multisectorial."
+    },
+    "blind15-41": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202028583",
+      "deadline": "2021-02-26",
+      "version": "Inicial",
+      "citations": [
+        "202028583:p2"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202028583:p2",
+        "clause": "Applicants must include, in the one- page abstract submitted with the application, a statement indicating which, if any, of the competitive preference priorities are addressed.",
+        "check": "review_documents",
+        "facts": [
+          "abstract_priority_statement_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:abstract_priority_statement_uploaded:1",
+            "value": false,
+            "observed_on": "2021-02-18"
+          }
+        ],
+        "as_of": "2021-02-19"
+      },
+      "query": "Applicants must include, in the one- page abstract submitted with the application, a statement indicating which, if any, of the competitive preference priorities are addressed.",
+      "note": "La declaración sigue pendiente al corte."
+    },
+    "blind15-42": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202028583",
+      "deadline": "2021-02-26",
+      "version": "Inicial",
+      "citations": [
+        "202028583:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202028583:p2",
+        "clause": "For an applicant that is not currently receiving a Talent Search Program grant, the maximum award amount is $277,375. All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+        "check": "review_budget",
+        "facts": [
+          "receives_current_talent_search_grant",
+          "annual_request_usd",
+          "annual_participants",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:receives_current_talent_search_grant:1",
+            "value": false,
+            "observed_on": "2021-02-15"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 280000,
+            "observed_on": "2021-02-18"
+          },
+          {
+            "id": "exp:annual_participants:1",
+            "value": 510,
+            "observed_on": "2021-02-14"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2021-02-18"
+          }
+        ],
+        "as_of": "2021-02-19"
+      },
+      "query": "For an applicant that is not currently receiving a Talent Search Program grant, the maximum award amount is $277,375. All projects must serve a minimum of 500 participants annually and have a per participant cost of no more than $555.",
+      "note": "La anualidad supera el máximo del nuevo solicitante."
+    },
+    "blind15-43": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21580",
+      "deadline": "2021-07-28",
+      "version": "Inicial",
+      "citations": [
+        "21580:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21580:p7",
+        "clause": "An individual may participate as PI, Co-PI, or Senior Personnel on only one (1) proposal per annual SFS competition.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_sfs_competition_participation",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_sfs_competition_participation:1",
+            "value": 1,
+            "observed_on": "2021-07-19"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2021-07-16"
+          }
+        ],
+        "as_of": "2021-07-21"
+      },
+      "query": "An individual may participate as PI, Co-PI, or Senior Personnel on only one (1) proposal per annual SFS competition.",
+      "note": "El límite incluye participar como personal sénior en otra candidatura."
+    },
+    "blind15-44": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24606",
+      "deadline": "2025-09-02",
+      "version": "Inicial",
+      "citations": [
+        "24606:p14"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24606:p14",
+        "clause": "The training team must include at least two participants who are members of the core project team (e.g., principal investigator (PI) and co-principal investigator (co-PI)) and one participant who is external to the core project team.",
+        "check": "review_scope",
+        "facts": [
+          "core_training_team_participants",
+          "external_training_team_participants"
+        ],
+        "observations": [
+          {
+            "id": "exp:core_training_team_participants:1",
+            "value": 2,
+            "observed_on": "2025-08-25"
+          },
+          {
+            "id": "exp:external_training_team_participants:1",
+            "value": 1,
+            "observed_on": "2025-08-24"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "The training team must include at least two participants who are members of the core project team (e.g., principal investigator (PI) and co-principal investigator (co-PI)) and one participant who is external to the core project team.",
+      "note": "El equipo satisface los dos mínimos en categorías distintas."
+    },
+    "blind15-45": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p6",
+        "clause": "You must provide at least twenty hours of free admission to the general public each month to NEH-supported exhibitions during the period of performance.",
+        "check": "review_scope",
+        "facts": [
+          "free_public_hours_per_month",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:free_public_hours_per_month:1",
+            "value": 16,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-31"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You must provide at least twenty hours of free admission to the general public each month to NEH-supported exhibitions during the period of performance.",
+      "note": "El horario fijo queda por debajo del mínimo de acceso."
+    },
+    "blind15-46": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250109",
+      "deadline": "2025-05-22",
+      "version": "Inicial",
+      "citations": [
+        "20250109:p5"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250109:p5",
+        "clause": "Level III • $150,001 to $350,000 and up to 36 months",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Level III",
+            "observed_on": "2025-05-11"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2025-05-14"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-05-11"
+          }
+        ],
+        "as_of": "2025-05-15"
+      },
+      "query": "Level III • $150,001 to $350,000 and up to 36 months",
+      "note": "El Nivel III permite hasta treinta y seis meses."
+    },
+    "blind15-47": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21580",
+      "deadline": "2021-07-28",
+      "version": "Inicial",
+      "citations": [
+        "21580:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21580:p7",
+        "clause": "A proposing institution must provide clearly documented evidence of a strong existing program in cybersecurity.",
+        "check": "review_documents",
+        "facts": [
+          "existing_cybersecurity_program_evidence_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:existing_cybersecurity_program_evidence_uploaded:1",
+            "value": false,
+            "observed_on": "2021-07-20"
+          }
+        ],
+        "as_of": "2021-07-21"
+      },
+      "query": "A proposing institution must provide clearly documented evidence of a strong existing program in cybersecurity.",
+      "note": "La experiencia debe constar al revisar la candidatura."
+    },
+    "blind15-48": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24606",
+      "deadline": "2025-09-02",
+      "version": "Inicial",
+      "citations": [
+        "24606:p6"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24606:p6",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 20000,
+            "observed_on": "2025-08-22"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-08-23"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "La aportación comprometida se debe retirar."
+    }
+  }
+}

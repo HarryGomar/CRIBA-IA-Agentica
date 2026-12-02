@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "sealed_at_utc": "2026-11-18T04:35:39+00:00",
+  "cohort": "15 casos sintéticos de seis familias excluidas del desarrollo",
+  "source_corpus": {
+    "opportunities": 6,
+    "documents": 11,
+    "pages": 309,
+    "pages_without_text": []
+  },
+  "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+  "blindness": "El evaluador lee gold.json. Los agentes reciben un expediente y el corpus, sin anotaciones.",
+  "authoring": "Etiquetas y pasajes elaborados a partir de las convocatorias antes de ejecutar los modos.",
+  "files": {
+    "gold.json": "0e922cdf019c26056f8e98ed02c0572be6501650d08fd65f708d69d6a1cddd75",
+    "corpus/sources/corpus.json": "6fcd21595fc6227cb855cff0acc27268c113d24c7e9dc0d8eba5ec7f85b2025f",
+    "corpus/sources/manifest.json": "f25f0771123eddab7e498b39018eefe279319bfe2607e2db969d85ab6104131f",
+    "dossiers/reserve-01.json": "bc8f899b306694201a8d1c9dfa0c3b611fe2cbdf7a5e65a931f01c181b16e7a9",
+    "dossiers/reserve-02.json": "9e8e582e13b050ef43c0e6db3acd932c76ee0f5dfeec73b61ab6ee47373ee43b",
+    "dossiers/reserve-03.json": "9b9de23d162367d221895aa19c75c94cefc2c3d68c9f1a40878d7e1f9b5238be",
+    "dossiers/reserve-04.json": "73f4938480c545009320e77d16849838a75e482a4cd6d2621c12282bed716a3b",
+    "dossiers/reserve-05.json": "01988113554693dc13d306c2cf9a0f0d9d8b854b2bbbec7ef8ea2b59e623d616",
+    "dossiers/reserve-06.json": "2c5f56996ef7ff282ae7841778dcc95a222e1c42ba20d89bcaf0b0c7933dcaaf",
+    "dossiers/reserve-07.json": "daabc66f0dd794a12c77944e3fb7cf9d89ada60ab67513a347add5a44c7d91ef",
+    "dossiers/reserve-08.json": "2b4bc9efe91f061dd61eb5a0ee171538974dceada1fb269e77161e6334da5723",
+    "dossiers/reserve-09.json": "a27f9d8194cf7488099d9f9aeaaacf6fef5e245ca8c5041076d049c6dc56c572",
+    "dossiers/reserve-10.json": "308bb3b12446f639ac3f74f2544130978cfd1926a0e3663c2c85f9fc9b6d6c9c",
+    "dossiers/reserve-11.json": "51eb9a6037cd44992fa035cbb29fddd8fe6b3934b5fafc1fb6cd4df6d47f4e75",
+    "dossiers/reserve-12.json": "b7e2b441e2a1fbb61eeb20a45471a8194463fd447cd62de375b8e96feba72c3e",
+    "dossiers/reserve-13.json": "77b56ce160fd7d3fce46dbab2dab15c5098d4036b3b53d3d63c3c92eeeadc2eb",
+    "dossiers/reserve-14.json": "54bc77f9ffdc371cc9dc2f7fdb503e1c6c181649ff4328219a0593ee7b2d608c",
+    "dossiers/reserve-15.json": "fd26898f14a4fdec0e276c367c458a8c41e27f63ddb9b02c6800a4752d558018",
+    "corpus/data/raw/notices/24584.pdf": "0dd2cff9bdb90b5271a8bb7e0f0a27e8546d66fe1325d45bf184ceac3242ba03",
+    "corpus/data/raw/notices/25514.pdf": "18a18c1d56ac7ec9d2be6c9a43ad56869af8e30cb9cc45bf0b25ffd773ff092b",
+    "corpus/data/raw/notices/336391.pdf": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+    "corpus/data/raw/notices/336502.pdf": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+    "corpus/data/raw/notices/338727.pdf": "114b3c01267c0e3ea7423feafab6d7061c7eac18c95feae8f41527456203f872",
+    "corpus/data/raw/notices/338794.pdf": "31aab0c9f13a46f4b6bb39ee19effa595ef20feec421cc862fae4018c7ee3775",
+    "corpus/data/raw/notices/348608.pdf": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+    "corpus/data/raw/notices/348764.pdf": "e201af1d0d8964db77c07a361de2a184d0eb2cd22ebbcbad8a3cdcc13456df08",
+    "corpus/data/raw/notices/350066.pdf": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+    "corpus/data/raw/notices/350186.pdf": "eea5dccf16df07847df5a5581d7e38c9f72a93dc6ed980af93260050ebd2c4da",
+    "corpus/data/raw/notices/350221.pdf": "53406803e8b80e3b9ed694789cf0b553e9769edbf36cfbb220f702ba67113149"
+  },
+  "accepted_clause_pages": {
+    "reserve-01": [
+      "348764:p1"
+    ],
+    "reserve-02": [
+      "348608:p6"
+    ],
+    "reserve-03": [
+      "348608:p6"
+    ],
+    "reserve-04": [
+      "336391:p28",
+      "336391:p29",
+      "338727:p3",
+      "338727:p4"
+    ],
+    "reserve-05": [
+      "336391:p9",
+      "338727:p2"
+    ],
+    "reserve-06": [
+      "336391:p4",
+      "336391:p9",
+      "336391:p11",
+      "336391:p20",
+      "336391:p23",
+      "336391:p34",
+      "336391:p65"
+    ],
+    "reserve-07": [
+      "336502:p15"
+    ],
+    "reserve-08": [
+      "336502:p1"
+    ],
+    "reserve-09": [
+      "350186:p1"
+    ],
+    "reserve-10": [
+      "350186:p1"
+    ],
+    "reserve-11": [
+      "350066:p6"
+    ],
+    "reserve-12": [
+      "24584:p2"
+    ],
+    "reserve-13": [
+      "24584:p14"
+    ],
+    "reserve-14": [
+      "25514:p9",
+      "25514:p10"
+    ],
+    "reserve-15": [
+      "25514:p9",
+      "25514:p10"
+    ]
+  }
+}

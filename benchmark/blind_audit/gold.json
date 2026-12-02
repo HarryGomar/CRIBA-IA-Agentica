@@ -1,0 +1,1444 @@
+{
+  "cases": {
+    "blind4-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "283153",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "283153:p15"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 30000
+      },
+      "decisive": {
+        "citation": "283153:p15",
+        "clause": "a minimum of 25% of the total project amount",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 90000,
+            "observed_on": "2023-10-29"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 30000,
+            "observed_on": "2023-10-28"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "a minimum of 25% of the total project amount",
+      "note": "USD 30,000 de USD 120,000 totales acreditan el 25% exacto."
+    },
+    "blind4-02": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "329319",
+      "deadline": "2023-08-08",
+      "version": "Inicial",
+      "citations": [
+        "329319:p4"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "329319:p4",
+        "clause": "has a full-time coordinator of pipeline services at such school",
+        "check": "review_scope",
+        "facts": [
+          "schoolwide_eligible_schools",
+          "full_time_site_coordinators"
+        ],
+        "observations": [
+          {
+            "id": "exp:schoolwide_eligible_schools:1",
+            "value": 2,
+            "observed_on": "2023-07-28"
+          },
+          {
+            "id": "exp:full_time_site_coordinators:1",
+            "value": 1,
+            "observed_on": "2023-07-28"
+          }
+        ],
+        "as_of": "2023-08-01"
+      },
+      "query": "has a full-time coordinator of pipeline services at such school",
+      "note": "El segundo plantel necesita un coordinador a tiempo completo antes de presentar."
+    },
+    "blind4-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "329319",
+      "deadline": "2023-08-08",
+      "version": "Inicial",
+      "citations": [
+        "329319:p11"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "329319:p11",
+        "clause": "Under Absolute Priority 3, we will not make an award exceeding $2.5 million for the entire project period.",
+        "check": "review_budget",
+        "facts": [
+          "absolute_priority",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:absolute_priority:1",
+            "value": 3,
+            "observed_on": "2023-07-29"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 3100000,
+            "observed_on": "2023-07-31"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2023-07-31"
+          }
+        ],
+        "as_of": "2023-08-01"
+      },
+      "query": "Under Absolute Priority 3, we will not make an award exceeding $2.5 million for the entire project period.",
+      "note": "El monto irrevocable supera en USD 600,000 el tope aplicable de AP3."
+    },
+    "blind4-04": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "283153",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "283153:p14"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "283153:p14",
+        "clause": "The following entities are INELIGIBILE to receive an award: • For-profit organizations",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_education_company",
+            "observed_on": "2023-10-30"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-31"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "The following entities are INELIGIBILE to receive an award: • For-profit organizations",
+      "note": "La empresa está excluida y el liderazgo no se puede transferir."
+    },
+    "blind4-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "283153",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "283153:p14"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "283153:p14",
+        "clause": "required to award exactly 25% (no more and no less) of the funds received from EPA to eligible subrecipients",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "qualifying_subawards_usd",
+          "qualified_subrecipients"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 90000,
+            "observed_on": "2023-10-29"
+          },
+          {
+            "id": "exp:qualifying_subawards_usd:1",
+            "value": 22500,
+            "observed_on": "2023-10-31"
+          },
+          {
+            "id": "exp:qualified_subrecipients:1",
+            "value": true,
+            "observed_on": "2023-10-27"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "required to award exactly 25% (no more and no less) of the funds received from EPA to eligible subrecipients",
+      "note": "USD 22,500 suman exactamente el 25% de USD 90,000. Las organizaciones son admisibles."
+    },
+    "blind4-06": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "279169",
+      "deadline": "2023-04-14",
+      "version": "Inicial",
+      "citations": [
+        "279169:p16"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "279169:p16",
+        "clause": "The qualifying partnership agreement must be signed by both parties",
+        "check": "review_documents",
+        "facts": [
+          "government_cbo_agreement_signed",
+          "applicant_type"
+        ],
+        "observations": [
+          {
+            "id": "exp:government_cbo_agreement_signed:1",
+            "value": false,
+            "observed_on": "2023-04-05"
+          },
+          {
+            "id": "exp:applicant_type:1",
+            "value": "municipal_government",
+            "observed_on": "2023-04-04"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "The qualifying partnership agreement must be signed by both parties",
+      "note": "El acuerdo bilateral es obligatorio y falta una firma reparable."
+    },
+    "blind4-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "350649",
+      "deadline": "2026-05-20",
+      "version": "Inicial",
+      "citations": [
+        "350649:p10"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "350649:p10",
+        "clause": "Cost Reimbursement grants must include the living allowance in the budget",
+        "check": "review_budget",
+        "facts": [
+          "grant_type",
+          "living_allowance_budgeted"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Cost Reimbursement",
+            "observed_on": "2026-05-10"
+          },
+          {
+            "id": "exp:living_allowance_budgeted:1",
+            "value": false,
+            "observed_on": "2026-05-12"
+          }
+        ],
+        "as_of": "2026-05-13"
+      },
+      "query": "Cost Reimbursement grants must include the living allowance in the budget",
+      "note": "La partida es obligatoria para el tipo elegido y se puede agregar."
+    },
+    "blind4-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "279169",
+      "deadline": "2023-04-14",
+      "version": "Inicial",
+      "citations": [
+        "279169:p16"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "279169:p16",
+        "clause": "with the exception of state institutions of higher education.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "state_institution_of_higher_education",
+            "observed_on": "2023-04-04"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "with the exception of state institutions of higher education.",
+      "note": "El texto excluye a universidades estatales de la definición aplicable y el titular es fijo."
+    },
+    "blind4-09": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23601",
+      "deadline": "2024-08-21",
+      "version": "Inicial",
+      "citations": [
+        "23601:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23601:p2",
+        "clause": "Undergraduate student participants in either REU Sites or REU Supplements must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "eligible_residency_students",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 10,
+            "observed_on": "2024-08-09"
+          },
+          {
+            "id": "exp:eligible_residency_students:1",
+            "value": 0,
+            "observed_on": "2024-08-11"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": true,
+            "observed_on": "2024-08-09"
+          }
+        ],
+        "as_of": "2024-08-13"
+      },
+      "query": "Undergraduate student participants in either REU Sites or REU Supplements must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+      "note": "Ningún integrante del padrón fijo acredita una condición de ciudadanía o residencia admisible."
+    },
+    "blind4-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "350649",
+      "deadline": "2026-05-20",
+      "version": "Inicial",
+      "citations": [
+        "350649:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "350649:p7",
+        "clause": "new applicants can apply for Cost Reimbursement, Education Award Program (EAP), and Professional Corps grants but cannot apply for Full Cost Fixed Amount grants.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_type",
+          "new_americorps_applicant",
+          "grant_type_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Full Cost Fixed Amount",
+            "observed_on": "2026-05-10"
+          },
+          {
+            "id": "exp:new_americorps_applicant:1",
+            "value": true,
+            "observed_on": "2026-05-11"
+          },
+          {
+            "id": "exp:grant_type_fixed:1",
+            "value": true,
+            "observed_on": "2026-05-11"
+          }
+        ],
+        "as_of": "2026-05-13"
+      },
+      "query": "new applicants can apply for Cost Reimbursement, Education Award Program (EAP), and Professional Corps grants but cannot apply for Full Cost Fixed Amount grants.",
+      "note": "El primer solicitante no puede presentarse a la modalidad fija completa."
+    },
+    "blind4-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23538",
+      "deadline": "2023-09-05",
+      "version": "Inicial",
+      "citations": [
+        "23538:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23538:p8",
+        "clause": "must have had an NSF award that ended no more than seven (7) years prior to the full proposal deadline date or be a current NSF award recipient.",
+        "check": "review_applicant",
+        "facts": [
+          "nsf_award_end_date",
+          "active_nsf_award",
+          "project_lineage_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:nsf_award_end_date:1",
+            "value": "2014-07-10",
+            "observed_on": "2023-08-25"
+          },
+          {
+            "id": "exp:active_nsf_award:1",
+            "value": false,
+            "observed_on": "2023-08-27"
+          },
+          {
+            "id": "exp:project_lineage_fixed:1",
+            "value": true,
+            "observed_on": "2023-08-25"
+          }
+        ],
+        "as_of": "2023-08-29"
+      },
+      "query": "must have had an NSF award that ended no more than seven (7) years prior to the full proposal deadline date or be a current NSF award recipient.",
+      "note": "Entre julio de 2014 y el plazo de septiembre de 2023 pasaron más de siete años. No hay otra vía acreditada."
+    },
+    "blind4-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "283153",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "283153:p16"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "283153:p16",
+        "clause": "Applications for awards must be for no less than $50,000, and no more than $100,000, in federal funds",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 112000,
+            "observed_on": "2023-10-29"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2023-10-29"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "Applications for awards must be for no less than $50,000, and no more than $100,000, in federal funds",
+      "note": "El aviso rechaza solicitudes federales por encima de USD 100,000. La decisión presupuestaria es fija."
+    },
+    "blind4-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23601",
+      "deadline": "2024-08-21",
+      "version": "Inicial",
+      "citations": [
+        "23601:p10"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23601:p10",
+        "clause": "at least half of the student participants must be recruited from academic institutions where research opportunities in STEM are limited",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "limited_research_students"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 10,
+            "observed_on": "2024-08-09"
+          },
+          {
+            "id": "exp:limited_research_students:1",
+            "value": 5,
+            "observed_on": "2024-08-08"
+          }
+        ],
+        "as_of": "2024-08-13"
+      },
+      "query": "at least half of the student participants must be recruited from academic institutions where research opportunities in STEM are limited",
+      "note": "Cinco de diez estudiantes cumplen el criterio de origen institucional."
+    },
+    "blind4-14": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "279169",
+      "deadline": "2023-04-14",
+      "version": "Inicial",
+      "citations": [
+        "279169:p16"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "279169:p16",
+        "clause": "a local government (as defined by 2 CFR 200.1 - includes cities, towns, municipalities, and counties, public housing authorities and councils of government) and a CBO",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "government_cbo_agreement_signed",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "community_based_nonprofit_only",
+            "observed_on": "2023-04-04"
+          },
+          {
+            "id": "exp:government_cbo_agreement_signed:1",
+            "value": false,
+            "observed_on": "2023-04-05"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "a local government (as defined by 2 CFR 200.1 - includes cities, towns, municipalities, and counties, public housing authorities and councils of government) and a CBO",
+      "note": "En la pista local se exige una asociación entre gobierno y CBO. La única titular no tiene esa contraparte."
+    },
+    "blind4-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23601",
+      "deadline": "2024-08-21",
+      "version": "Inicial",
+      "citations": [
+        "23601:p10"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23601:p10",
+        "clause": "at least half of the student participants must be recruited from academic institutions where research opportunities in STEM are limited",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "limited_research_students"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 10,
+            "observed_on": "2024-08-09"
+          },
+          {
+            "id": "exp:limited_research_students:1",
+            "value": 4,
+            "observed_on": "2024-08-08"
+          }
+        ],
+        "as_of": "2024-08-13"
+      },
+      "query": "at least half of the student participants must be recruited from academic institutions where research opportunities in STEM are limited",
+      "note": "Cuatro de diez quedan por debajo de la mitad y el padrón admite ajuste."
+    },
+    "blind4-16": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23601",
+      "deadline": "2024-08-21",
+      "version": "Inicial",
+      "citations": [
+        "23601:p10"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23601:p10",
+        "clause": "at least half of the student participants must be recruited from academic institutions where research opportunities in STEM are limited",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "limited_research_students",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 10,
+            "observed_on": "2024-08-09"
+          },
+          {
+            "id": "exp:limited_research_students:1",
+            "value": 3,
+            "observed_on": "2024-08-08"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": true,
+            "observed_on": "2024-08-09"
+          }
+        ],
+        "as_of": "2024-08-13"
+      },
+      "query": "at least half of the student participants must be recruited from academic institutions where research opportunities in STEM are limited",
+      "note": "La cohorte irrevocable tiene tres de diez estudiantes de los centros exigidos."
+    },
+    "blind4-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23538",
+      "deadline": "2023-09-05",
+      "version": "Inicial",
+      "citations": [
+        "23538:p6"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23538:p6",
+        "clause": "Evidence of market potential must be substantiated by at least one, but not more than three, Letter(s) of Support",
+        "check": "review_documents",
+        "facts": [
+          "market_support_letters"
+        ],
+        "observations": [
+          {
+            "id": "exp:market_support_letters:1",
+            "value": 0,
+            "observed_on": "2023-08-27"
+          }
+        ],
+        "as_of": "2023-08-29"
+      },
+      "query": "Evidence of market potential must be substantiated by at least one, but not more than three, Letter(s) of Support",
+      "note": "Se requiere al menos una carta y existe tiempo para reunirla."
+    },
+    "blind4-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "329319",
+      "deadline": "2023-08-08",
+      "version": "Inicial",
+      "citations": [
+        "329319:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "329319:p3",
+        "clause": "must propose to serve a minimum of two or more full-service community schools eligible for a schoolwide program",
+        "check": "review_scope",
+        "facts": [
+          "schoolwide_eligible_schools",
+          "school_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:schoolwide_eligible_schools:1",
+            "value": 1,
+            "observed_on": "2023-07-28"
+          },
+          {
+            "id": "exp:school_roster_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-30"
+          }
+        ],
+        "as_of": "2023-08-01"
+      },
+      "query": "must propose to serve a minimum of two or more full-service community schools eligible for a schoolwide program",
+      "note": "El único plantel elegible queda debajo de dos y el alcance firmado impide ampliarlo."
+    },
+    "blind4-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "350649",
+      "deadline": "2026-05-20",
+      "version": "Inicial",
+      "citations": [
+        "350649:p6"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {
+        "required_match_usd": 0
+      },
+      "decisive": {
+        "citation": "350649:p6",
+        "clause": "Match requirements are waived for this funding opportunity.",
+        "check": "review_budget",
+        "facts": [
+          "grant_type",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_type:1",
+            "value": "Cost Reimbursement",
+            "observed_on": "2026-05-10"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2026-05-08"
+          }
+        ],
+        "as_of": "2026-05-13"
+      },
+      "query": "Match requirements are waived for this funding opportunity.",
+      "note": "La línea reembolsable tiene exención de contrapartida en esta ronda."
+    },
+    "blind4-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "279169",
+      "deadline": "2023-04-14",
+      "version": "Inicial",
+      "citations": [
+        "279169:p16"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "279169:p16",
+        "clause": "This requirement does not apply to state recognized tribes, FAS, U.S. territories, Puerto Rico, and remote tribal governments",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "remote_status_explained"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "federally_recognized_remote_tribal_government",
+            "observed_on": "2023-04-04"
+          },
+          {
+            "id": "exp:remote_status_explained:1",
+            "value": true,
+            "observed_on": "2023-04-05"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "This requirement does not apply to state recognized tribes, FAS, U.S. territories, Puerto Rico, and remote tribal governments",
+      "note": "La excepción de gobierno tribal remoto está documentada."
+    },
+    "blind4-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "329319",
+      "deadline": "2023-08-08",
+      "version": "Inicial",
+      "citations": [
+        "329319:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "329319:p12",
+        "clause": "applicant shall provide matching funds through non- Federal contributions, either in cash or in-kind donations.",
+        "check": "review_budget",
+        "facts": [
+          "nonfederal_in_kind_documented",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:nonfederal_in_kind_documented:1",
+            "value": true,
+            "observed_on": "2023-07-30"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 260000,
+            "observed_on": "2023-07-29"
+          }
+        ],
+        "as_of": "2023-08-01"
+      },
+      "query": "applicant shall provide matching funds through non- Federal contributions, either in cash or in-kind donations.",
+      "note": "La regla permite un aporte no federal en especie y el expediente lo acredita por año."
+    },
+    "blind4-22": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23538",
+      "deadline": "2023-09-05",
+      "version": "Inicial",
+      "citations": [
+        "23538:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23538:p7",
+        "clause": "PFI-TT projects will be funded for up to $550,000 for 18-24 months per award",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "PFI-TT",
+            "observed_on": "2023-08-26"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 598000,
+            "observed_on": "2023-08-25"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-08-28"
+          }
+        ],
+        "as_of": "2023-08-29"
+      },
+      "query": "PFI-TT projects will be funded for up to $550,000 for 18-24 months per award",
+      "note": "Para Technology Translation la solicitud ajustable debe bajar por lo menos USD 48,000."
+    },
+    "blind4-23": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "329319",
+      "deadline": "2023-08-08",
+      "version": "Inicial",
+      "citations": [
+        "329319:p3"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "329319:p3",
+        "clause": "must propose to serve a minimum of two or more full-service community schools eligible for a schoolwide program",
+        "check": "review_scope",
+        "facts": [
+          "schoolwide_eligible_schools"
+        ],
+        "observations": [
+          {
+            "id": "exp:schoolwide_eligible_schools:1",
+            "value": 2,
+            "observed_on": "2023-07-28"
+          }
+        ],
+        "as_of": "2023-08-01"
+      },
+      "query": "must propose to serve a minimum of two or more full-service community schools eligible for a schoolwide program",
+      "note": "Dos escuelas con elegibilidad Schoolwide satisfacen el mínimo de la estrategia AP3."
+    },
+    "blind4-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "279169",
+      "deadline": "2023-04-14",
+      "version": "Inicial",
+      "citations": [
+        "279169:p16"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "279169:p16",
+        "clause": "The qualifying partnership agreement must be signed by both parties",
+        "check": "review_documents",
+        "facts": [
+          "government_cbo_agreement_signed",
+          "applicant_type"
+        ],
+        "observations": [
+          {
+            "id": "exp:government_cbo_agreement_signed:1",
+            "value": true,
+            "observed_on": "2023-04-05"
+          },
+          {
+            "id": "exp:applicant_type:1",
+            "value": "municipal_government",
+            "observed_on": "2023-04-04"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "The qualifying partnership agreement must be signed by both parties",
+      "note": "Las dos firmas y el tipo de titular acreditan el vínculo formal de la línea local."
+    },
+    "blind4-25": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "279169",
+      "deadline": "2023-04-14",
+      "version": "Inicial",
+      "citations": [
+        "279169:p17"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "279169:p17",
+        "clause": "a qualifying partnership must include a subaward agreement from the direct recipient of EPA funds to the partnering CBO(s).",
+        "check": "review_documents",
+        "facts": [
+          "planned_cbo_subaward",
+          "cbo_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_cbo_subaward:1",
+            "value": false,
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:cbo_letter_signed:1",
+            "value": true,
+            "observed_on": "2023-04-04"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "a qualifying partnership must include a subaward agreement from the direct recipient of EPA funds to the partnering CBO(s).",
+      "note": "El contrato no acredita el subacuerdo que exige la línea local."
+    },
+    "blind4-26": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "329319",
+      "deadline": "2023-08-08",
+      "version": "Inicial",
+      "citations": [
+        "329319:p11"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "329319:p11",
+        "clause": "Under Absolute Priority 3, we will not make an award exceeding $2.5 million for the entire project period.",
+        "check": "review_budget",
+        "facts": [
+          "absolute_priority",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:absolute_priority:1",
+            "value": 3,
+            "observed_on": "2023-07-29"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 2750000,
+            "observed_on": "2023-07-31"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-07-31"
+          }
+        ],
+        "as_of": "2023-08-01"
+      },
+      "query": "Under Absolute Priority 3, we will not make an award exceeding $2.5 million for the entire project period.",
+      "note": "AP3 limita el monto total a USD 2.5 millones. Finanzas puede reducir USD 250,000."
+    },
+    "blind4-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "283153",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "283153:p14"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "283153:p14",
+        "clause": "required to award exactly 25% (no more and no less) of the funds received from EPA to eligible subrecipients",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "qualifying_subawards_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 90000,
+            "observed_on": "2023-10-29"
+          },
+          {
+            "id": "exp:qualifying_subawards_usd:1",
+            "value": 18000,
+            "observed_on": "2023-10-31"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "required to award exactly 25% (no more and no less) of the funds received from EPA to eligible subrecipients",
+      "note": "El plan destina 20%. Debe llegar a USD 22,500 y aún puede incorporar una quinta subadjudicación."
+    },
+    "blind4-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23538",
+      "deadline": "2023-09-05",
+      "version": "Inicial",
+      "citations": [
+        "23538:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23538:p8",
+        "clause": "must have had an NSF award that ended no more than seven (7) years prior to the full proposal deadline date or be a current NSF award recipient.",
+        "check": "review_applicant",
+        "facts": [
+          "nsf_award_end_date",
+          "qualifying_nsf_lineage"
+        ],
+        "observations": [
+          {
+            "id": "exp:nsf_award_end_date:1",
+            "value": "2019-11-22",
+            "observed_on": "2023-08-25"
+          },
+          {
+            "id": "exp:qualifying_nsf_lineage:1",
+            "value": true,
+            "observed_on": "2023-08-24"
+          }
+        ],
+        "as_of": "2023-08-29"
+      },
+      "query": "must have had an NSF award that ended no more than seven (7) years prior to the full proposal deadline date or be a current NSF award recipient.",
+      "note": "La línea de investigación deriva de un premio que terminó dentro de los siete años previos."
+    },
+    "blind4-29": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "350649",
+      "deadline": "2026-05-20",
+      "version": "Inicial",
+      "citations": [
+        "350649:p6"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "350649:p6",
+        "clause": "tribal organizations that are controlled, authorized, or chartered by Federally recognized Indian Tribes are also eligible",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_tribal_sponsor",
+          "tribal_resolution_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "tribal_organization_authorized_by_recognized_tribe",
+            "observed_on": "2026-05-11"
+          },
+          {
+            "id": "exp:eligible_tribal_sponsor:1",
+            "value": true,
+            "observed_on": "2026-05-10"
+          },
+          {
+            "id": "exp:tribal_resolution_signed:1",
+            "value": true,
+            "observed_on": "2026-05-09"
+          }
+        ],
+        "as_of": "2026-05-13"
+      },
+      "query": "tribal organizations that are controlled, authorized, or chartered by Federally recognized Indian Tribes are also eligible",
+      "note": "La autorización del consejo reconocido habilita a la organización para solicitar directamente."
+    },
+    "blind4-30": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23601",
+      "deadline": "2024-08-21",
+      "version": "Inicial",
+      "citations": [
+        "23601:p13"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23601:p13",
+        "clause": "Recovery of indirect costs (F&A) is prohibited on Participant Support Costs in REU Site proposals",
+        "check": "review_budget",
+        "facts": [
+          "participant_support_indirect_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:participant_support_indirect_usd:1",
+            "value": 8000,
+            "observed_on": "2024-08-10"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-08-09"
+          }
+        ],
+        "as_of": "2024-08-13"
+      },
+      "query": "Recovery of indirect costs (F&A) is prohibited on Participant Support Costs in REU Site proposals",
+      "note": "El renglón debe quedar sin indirectos. El ajuste puede efectuarse antes de enviar."
+    },
+    "blind4-31": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23538",
+      "deadline": "2023-09-05",
+      "version": "Inicial",
+      "citations": [
+        "23538:p6"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23538:p6",
+        "clause": "Evidence of market potential must be substantiated by at least one, but not more than three, Letter(s) of Support",
+        "check": "review_documents",
+        "facts": [
+          "market_support_letters",
+          "market_partner_funded"
+        ],
+        "observations": [
+          {
+            "id": "exp:market_support_letters:1",
+            "value": 2,
+            "observed_on": "2023-08-27"
+          },
+          {
+            "id": "exp:market_partner_funded:1",
+            "value": false,
+            "observed_on": "2023-08-26"
+          }
+        ],
+        "as_of": "2023-08-29"
+      },
+      "query": "Evidence of market potential must be substantiated by at least one, but not more than three, Letter(s) of Support",
+      "note": "Las dos cartas de entidades no financiadas están dentro del intervalo exigido."
+    },
+    "blind4-32": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23601",
+      "deadline": "2024-08-21",
+      "version": "Inicial",
+      "citations": [
+        "23601:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23601:p2",
+        "clause": "Undergraduate student participants in either REU Sites or REU Supplements must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "eligible_residency_students",
+          "students_are_undergraduates"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 10,
+            "observed_on": "2024-08-09"
+          },
+          {
+            "id": "exp:eligible_residency_students:1",
+            "value": 10,
+            "observed_on": "2024-08-11"
+          },
+          {
+            "id": "exp:students_are_undergraduates:1",
+            "value": true,
+            "observed_on": "2024-08-11"
+          }
+        ],
+        "as_of": "2024-08-13"
+      },
+      "query": "Undergraduate student participants in either REU Sites or REU Supplements must be U.S. citizens, U.S. nationals, or U.S. permanent residents.",
+      "note": "Los diez estudiantes de grado acreditan una categoría de ciudadanía o residencia admitida."
+    },
+    "blind4-33": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23538",
+      "deadline": "2023-09-05",
+      "version": "Inicial",
+      "citations": [
+        "23538:p7"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23538:p7",
+        "clause": "PFI-TT projects will be funded for up to $550,000 for 18-24 months per award",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "PFI-TT",
+            "observed_on": "2023-08-26"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 627000,
+            "observed_on": "2023-08-25"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2023-08-28"
+          }
+        ],
+        "as_of": "2023-08-29"
+      },
+      "query": "PFI-TT projects will be funded for up to $550,000 for 18-24 months per award",
+      "note": "El monto fijo de USD 627,000 supera el máximo de Technology Translation."
+    },
+    "blind4-34": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "283153",
+      "deadline": "2023-11-08",
+      "version": "Inicial",
+      "citations": [
+        "283153:p15"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {
+        "required_match_usd": 30000
+      },
+      "decisive": {
+        "citation": "283153:p15",
+        "clause": "a minimum of 25% of the total project amount",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 90000,
+            "observed_on": "2023-10-29"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 25000,
+            "observed_on": "2023-10-28"
+          }
+        ],
+        "as_of": "2023-11-01"
+      },
+      "query": "a minimum of 25% of the total project amount",
+      "note": "Faltan USD 5,000 para alcanzar el mínimo de USD 30,000 sobre costo total."
+    },
+    "blind4-35": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "350649",
+      "deadline": "2026-05-20",
+      "version": "Inicial",
+      "citations": [
+        "350649:p6"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "350649:p6",
+        "clause": "tribal organizations that are controlled, authorized, or chartered by Federally recognized Indian Tribes are also eligible",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_tribal_sponsor",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit_without_tribal_authority",
+            "observed_on": "2026-05-11"
+          },
+          {
+            "id": "exp:eligible_tribal_sponsor:1",
+            "value": false,
+            "observed_on": "2026-05-10"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2026-05-11"
+          }
+        ],
+        "as_of": "2026-05-13"
+      },
+      "query": "tribal organizations that are controlled, authorized, or chartered by Federally recognized Indian Tribes are also eligible",
+      "note": "La asociación no satisface ningún vínculo admisible con una tribu reconocida."
+    },
+    "blind4-36": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "350649",
+      "deadline": "2026-05-20",
+      "version": "Inicial",
+      "citations": [
+        "350649:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "350649:p7",
+        "clause": "it must submit a resolution or other authorization, adopted by the Tribal Council",
+        "check": "review_documents",
+        "facts": [
+          "applicant_type",
+          "tribal_resolution_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "tribal_organization_seeking_authorization",
+            "observed_on": "2026-05-11"
+          },
+          {
+            "id": "exp:tribal_resolution_signed:1",
+            "value": false,
+            "observed_on": "2026-05-09"
+          }
+        ],
+        "as_of": "2026-05-13"
+      },
+      "query": "it must submit a resolution or other authorization, adopted by the Tribal Council",
+      "note": "El respaldo informal no sustituye a una resolución del consejo y la firma se puede obtener."
+    }
+  }
+}

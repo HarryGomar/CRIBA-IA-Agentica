@@ -1,0 +1,1911 @@
+{
+  "cases": {
+    "blind22-01": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202414054",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "202414054:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202414054:p2",
+        "clause": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 510000,
+            "observed_on": "2024-08-31"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-08-31"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+      "note": "Todavía excede el máximo anual."
+    },
+    "blind22-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24030131",
+      "deadline": "2024-03-01",
+      "version": "Inicial",
+      "citations": [
+        "24030131:p6"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24030131:p6",
+        "clause": "In order to be eligible, the Institution of Higher Education must engage in the project with one or more museums that are eligible under 1, 2, and 3(a).",
+        "check": "review_applicant",
+        "facts": [
+          "qualified_museum_partner_confirmed",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualified_museum_partner_confirmed:1",
+            "value": false,
+            "observed_on": "2024-02-19"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": true,
+            "observed_on": "2024-02-20"
+          }
+        ],
+        "as_of": "2024-02-23"
+      },
+      "query": "In order to be eligible, the Institution of Higher Education must engage in the project with one or more museums that are eligible under 1, 2, and 3(a).",
+      "note": "La alianza fija no cumple el requisito de la universidad solicitante."
+    },
+    "blind22-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24030131",
+      "deadline": "2024-03-01",
+      "version": "Inicial",
+      "citations": [
+        "24030131:p29"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24030131:p29",
+        "clause": "IMLS requires that the Project Director be a different person than the Authorized Representative.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_authorized_representative"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_authorized_representative:1",
+            "value": false,
+            "observed_on": "2024-02-20"
+          }
+        ],
+        "as_of": "2024-02-23"
+      },
+      "query": "IMLS requires that the Project Director be a different person than the Authorized Representative.",
+      "note": "Los cargos se ejercen por separado."
+    },
+    "blind22-04": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240626",
+      "deadline": "2024-06-12",
+      "version": "Inicial",
+      "citations": [
+        "20240626:p16"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240626:p16",
+        "clause": "Your project team must include at least one humanities scholar or public interpretive specialist, and at least one community expert such as a local historian, community elder, or knowledge bearer.",
+        "check": "review_scope",
+        "facts": [
+          "humanities_scholar_or_public_interpretive_specialist_confirmed",
+          "community_expert_on_project_team",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:humanities_scholar_or_public_interpretive_specialist_confirmed:1",
+            "value": true,
+            "observed_on": "2024-06-02"
+          },
+          {
+            "id": "exp:community_expert_on_project_team:1",
+            "value": false,
+            "observed_on": "2024-06-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-03"
+          }
+        ],
+        "as_of": "2024-06-05"
+      },
+      "query": "Your project team must include at least one humanities scholar or public interpretive specialist, and at least one community expert such as a local historian, community elder, or knowledge bearer.",
+      "note": "Falta un integrante exigido para el equipo fijo."
+    },
+    "blind22-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20241211",
+      "deadline": "2024-12-11",
+      "version": "Inicial",
+      "citations": [
+        "20241211:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241211:p9",
+        "clause": "Current recipients of this program are not eligible to apply.",
+        "check": "review_applicant",
+        "facts": [
+          "current_neh_ai_center_recipient"
+        ],
+        "observations": [
+          {
+            "id": "exp:current_neh_ai_center_recipient:1",
+            "value": false,
+            "observed_on": "2024-12-03"
+          }
+        ],
+        "as_of": "2024-12-04"
+      },
+      "query": "Current recipients of this program are not eligible to apply.",
+      "note": "El titular no está excluido por una adjudicación vigente."
+    },
+    "blind22-06": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202005357",
+      "deadline": "2020-06-15",
+      "version": "Inicial + Prórroga del 7 de mayo",
+      "citations": [
+        "202005357:p4"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202005357:p4",
+        "clause": "Project Period: Up to 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2020-05-24"
+          }
+        ],
+        "as_of": "2020-05-29"
+      },
+      "query": "Project Period: Up to 60 months.",
+      "note": "El periodo no pasa de sesenta meses."
+    },
+    "blind22-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202005357",
+      "deadline": "2020-06-15",
+      "version": "Inicial + Prórroga del 7 de mayo",
+      "citations": [
+        "202005357:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202005357:p4",
+        "clause": "Project Period: Up to 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 72,
+            "observed_on": "2020-05-24"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2020-05-24"
+          }
+        ],
+        "as_of": "2020-05-29"
+      },
+      "query": "Project Period: Up to 60 months.",
+      "note": "La duración fija excede el máximo."
+    },
+    "blind22-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20241211",
+      "deadline": "2024-12-11",
+      "version": "Inicial",
+      "citations": [
+        "20241211:p7"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241211:p7",
+        "clause": "Each applicant may request up to $500,000, (with a maximum of $200,000 per year)",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "annual_request_usd",
+          "federal_matching_funds_requested",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 490000,
+            "observed_on": "2024-12-02"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 205000,
+            "observed_on": "2024-12-01"
+          },
+          {
+            "id": "exp:federal_matching_funds_requested:1",
+            "value": false,
+            "observed_on": "2024-11-29"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-12-01"
+          }
+        ],
+        "as_of": "2024-12-04"
+      },
+      "query": "Each applicant may request up to $500,000, (with a maximum of $200,000 per year)",
+      "note": "El primer periodo fijo queda fuera del límite anual."
+    },
+    "blind22-09": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20241211",
+      "deadline": "2024-12-11",
+      "version": "Inicial",
+      "citations": [
+        "20241211:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241211:p9",
+        "clause": "Current recipients of this program are not eligible to apply.",
+        "check": "review_applicant",
+        "facts": [
+          "current_neh_ai_center_recipient",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:current_neh_ai_center_recipient:1",
+            "value": true,
+            "observed_on": "2024-12-03"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-01"
+          }
+        ],
+        "as_of": "2024-12-04"
+      },
+      "query": "Current recipients of this program are not eligible to apply.",
+      "note": "El titular actual está excluido."
+    },
+    "blind22-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20241211",
+      "deadline": "2024-12-11",
+      "version": "Inicial",
+      "citations": [
+        "20241211:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241211:p7",
+        "clause": "Each applicant may request up to $500,000, (with a maximum of $200,000 per year)",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "annual_request_usd",
+          "federal_matching_funds_requested",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 490000,
+            "observed_on": "2024-12-02"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 205000,
+            "observed_on": "2024-12-01"
+          },
+          {
+            "id": "exp:federal_matching_funds_requested:1",
+            "value": false,
+            "observed_on": "2024-11-29"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-12-01"
+          }
+        ],
+        "as_of": "2024-12-04"
+      },
+      "query": "Each applicant may request up to $500,000, (with a maximum of $200,000 per year)",
+      "note": "El primer periodo debe volver al tope anual."
+    },
+    "blind22-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24030131",
+      "deadline": "2024-03-01",
+      "version": "Inicial",
+      "citations": [
+        "24030131:p29"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24030131:p29",
+        "clause": "IMLS requires that the Project Director be a different person than the Authorized Representative.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_authorized_representative",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_authorized_representative:1",
+            "value": true,
+            "observed_on": "2024-02-20"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2024-02-20"
+          }
+        ],
+        "as_of": "2024-02-23"
+      },
+      "query": "IMLS requires that the Project Director be a different person than the Authorized Representative.",
+      "note": "Hay que separar las dos funciones antes de preparar."
+    },
+    "blind22-12": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202414054",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "202414054:p10"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202414054:p10",
+        "clause": "An applicant proposing a project that meets Absolute Priority 2—Rural Applicants or Absolute Priority 3— Tribal Communities must obtain matching funds or in-kind donations equal to at least 50 percent of its grant award.",
+        "check": "review_budget",
+        "facts": [
+          "absolute_priority",
+          "request_usd",
+          "match_usd",
+          "match_waiver",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:absolute_priority:1",
+            "value": 2,
+            "observed_on": "2024-08-29"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 960000,
+            "observed_on": "2024-09-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 450000,
+            "observed_on": "2024-08-30"
+          },
+          {
+            "id": "exp:match_waiver:1",
+            "value": false,
+            "observed_on": "2024-08-29"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-08-31"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "An applicant proposing a project that meets Absolute Priority 2—Rural Applicants or Absolute Priority 3— Tribal Communities must obtain matching funds or in-kind donations equal to at least 50 percent of its grant award.",
+      "note": "La aportación queda corta al corte."
+    },
+    "blind22-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20241211",
+      "deadline": "2024-12-11",
+      "version": "Inicial",
+      "citations": [
+        "20241211:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241211:p7",
+        "clause": "Each applicant may request up to $500,000, (with a maximum of $200,000 per year)",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "annual_request_usd",
+          "federal_matching_funds_requested"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 450000,
+            "observed_on": "2024-12-02"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 150000,
+            "observed_on": "2024-12-01"
+          },
+          {
+            "id": "exp:federal_matching_funds_requested:1",
+            "value": false,
+            "observed_on": "2024-11-29"
+          }
+        ],
+        "as_of": "2024-12-04"
+      },
+      "query": "Each applicant may request up to $500,000, (with a maximum of $200,000 per year)",
+      "note": "El total y la anualidad están dentro de sus límites."
+    },
+    "blind22-14": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202404358",
+      "deadline": "2024-05-31",
+      "version": "Inicial + Prórroga del 30 de abril",
+      "citations": [
+        "202404358:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202404358:p5",
+        "clause": "Eligible Applicants: SEAs, as defined in 20 U.S.C. 7801(49), or LEAs, as defined in 20 U.S.C. 7801(30), including consortia of LEAs.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_sea_or_lea_or_lea_consortium"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_sea_or_lea_or_lea_consortium:1",
+            "value": true,
+            "observed_on": "2024-05-23"
+          }
+        ],
+        "as_of": "2024-05-24"
+      },
+      "query": "Eligible Applicants: SEAs, as defined in 20 U.S.C. 7801(49), or LEAs, as defined in 20 U.S.C. 7801(30), including consortia of LEAs.",
+      "note": "La LEA forma parte de las entidades elegibles."
+    },
+    "blind22-15": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202217932",
+      "deadline": "2022-10-03",
+      "version": "Inicial + Corrección del monto",
+      "citations": [
+        "202218947:p1"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202218947:p1",
+        "clause": "We will not make an award exceeding $800,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 700000,
+            "observed_on": "2022-09-17"
+          }
+        ],
+        "as_of": "2022-09-19"
+      },
+      "query": "We will not make an award exceeding $800,000 for a single budget period of 12 months.",
+      "note": "La cifra anual queda dentro del tope corregido."
+    },
+    "blind22-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20241211",
+      "deadline": "2024-12-11",
+      "version": "Inicial",
+      "citations": [
+        "20241211:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241211:p9",
+        "clause": "Current recipients of this program are not eligible to apply.",
+        "check": "review_applicant",
+        "facts": [
+          "current_neh_ai_center_recipient"
+        ],
+        "observations": [
+          {
+            "id": "exp:current_neh_ai_center_recipient:1",
+            "value": true,
+            "observed_on": "2024-12-01"
+          },
+          {
+            "id": "exp:current_neh_ai_center_recipient:2",
+            "value": false,
+            "observed_on": "2024-12-03"
+          }
+        ],
+        "as_of": "2024-12-04"
+      },
+      "query": "Current recipients of this program are not eligible to apply.",
+      "note": "La vigencia debe confirmarse."
+    },
+    "blind22-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202217932",
+      "deadline": "2022-10-03",
+      "version": "Inicial + Corrección del monto",
+      "citations": [
+        "202218947:p1"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202218947:p1",
+        "clause": "We will not make an award exceeding $800,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 815000,
+            "observed_on": "2022-09-17"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2022-09-17"
+          }
+        ],
+        "as_of": "2022-09-19"
+      },
+      "query": "We will not make an award exceeding $800,000 for a single budget period of 12 months.",
+      "note": "Aún supera el máximo anual vigente y se puede corregir."
+    },
+    "blind22-18": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202414054",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "202414054:p10"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202414054:p10",
+        "clause": "An applicant proposing a project that meets Absolute Priority 2—Rural Applicants or Absolute Priority 3— Tribal Communities must obtain matching funds or in-kind donations equal to at least 50 percent of its grant award.",
+        "check": "review_budget",
+        "facts": [
+          "absolute_priority",
+          "request_usd",
+          "match_usd",
+          "match_waiver"
+        ],
+        "observations": [
+          {
+            "id": "exp:absolute_priority:1",
+            "value": 2,
+            "observed_on": "2024-08-29"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 960000,
+            "observed_on": "2024-09-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 500000,
+            "observed_on": "2024-08-30"
+          },
+          {
+            "id": "exp:match_waiver:1",
+            "value": false,
+            "observed_on": "2024-08-29"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "An applicant proposing a project that meets Absolute Priority 2—Rural Applicants or Absolute Priority 3— Tribal Communities must obtain matching funds or in-kind donations equal to at least 50 percent of its grant award.",
+      "note": "La rama rural requiere la mitad de la adjudicación."
+    },
+    "blind22-19": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20030001",
+      "deadline": "2020-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20030001:p16"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20030001:p16",
+        "clause": "Eligible applicants are accredited, two-year, public community colleges; accredited, public, two- and four-year historically Black colleges and universities or HBCUs, and accredited, two- and four-year tribal colleges and universities or TCCUs",
+        "check": "review_applicant",
+        "facts": [
+          "eligible_accredited_public_college_confirmed",
+          "public_two_year_community_college",
+          "eligible_public_hbcu_or_tccu",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:eligible_accredited_public_college_confirmed:1",
+            "value": false,
+            "observed_on": "2019-12-30"
+          },
+          {
+            "id": "exp:public_two_year_community_college:1",
+            "value": false,
+            "observed_on": "2019-12-29"
+          },
+          {
+            "id": "exp:eligible_public_hbcu_or_tccu:1",
+            "value": false,
+            "observed_on": "2019-12-28"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2019-12-30"
+          }
+        ],
+        "as_of": "2020-01-02"
+      },
+      "query": "Eligible applicants are accredited, two-year, public community colleges; accredited, public, two- and four-year historically Black colleges and universities or HBCUs, and accredited, two- and four-year tribal colleges and universities or TCCUs",
+      "note": "La institución solicitante debe cambiar."
+    },
+    "blind22-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202005357",
+      "deadline": "2020-06-15",
+      "version": "Inicial + Prórroga del 7 de mayo",
+      "citations": [
+        "202005357:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202005357:p4",
+        "clause": "an entity must be a public telecommunications entity",
+        "check": "review_applicant",
+        "facts": [
+          "public_telecommunications_entity_confirmed",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:public_telecommunications_entity_confirmed:1",
+            "value": false,
+            "observed_on": "2020-05-25"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2020-05-24"
+          }
+        ],
+        "as_of": "2020-05-29"
+      },
+      "query": "an entity must be a public telecommunications entity",
+      "note": "La entidad fijada no reúne la condición exigida."
+    },
+    "blind22-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20030001",
+      "deadline": "2020-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20030001:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20030001:p4",
+        "clause": "the maximum amount of each grant is $1,186,900.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 1175000,
+            "observed_on": "2020-01-01"
+          }
+        ],
+        "as_of": "2020-01-02"
+      },
+      "query": "the maximum amount of each grant is $1,186,900.",
+      "note": "La solicitud queda bajo el tope global."
+    },
+    "blind22-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24030131",
+      "deadline": "2024-03-01",
+      "version": "Inicial",
+      "citations": [
+        "24030131:p6"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24030131:p6",
+        "clause": "In order to be eligible, the Institution of Higher Education must engage in the project with one or more museums that are eligible under 1, 2, and 3(a).",
+        "check": "review_applicant",
+        "facts": [
+          "qualified_museum_partner_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualified_museum_partner_confirmed:1",
+            "value": true,
+            "observed_on": "2024-02-19"
+          }
+        ],
+        "as_of": "2024-02-23"
+      },
+      "query": "In order to be eligible, the Institution of Higher Education must engage in the project with one or more museums that are eligible under 1, 2, and 3(a).",
+      "note": "La alianza cuenta con un museo admisible."
+    },
+    "blind22-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202404358",
+      "deadline": "2024-05-31",
+      "version": "Inicial + Prórroga del 30 de abril",
+      "citations": [
+        "202404358:p3"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202404358:p3",
+        "clause": "all applicants must include non-Federal matching funds in the amount of at least 25 percent of their budgets.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2400000,
+            "observed_on": "2024-05-23"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 720000,
+            "observed_on": "2024-05-21"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-05-22"
+          }
+        ],
+        "as_of": "2024-05-24"
+      },
+      "query": "all applicants must include non-Federal matching funds in the amount of at least 25 percent of their budgets.",
+      "note": "La aportación fija no llega a la proporción exigida."
+    },
+    "blind22-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202404358",
+      "deadline": "2024-05-31",
+      "version": "Inicial + Prórroga del 30 de abril",
+      "citations": [
+        "202404358:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202404358:p3",
+        "clause": "all applicants must include non-Federal matching funds in the amount of at least 25 percent of their budgets.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2400000,
+            "observed_on": "2024-05-23"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 720000,
+            "observed_on": "2024-05-21"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-05-22"
+          }
+        ],
+        "as_of": "2024-05-24"
+      },
+      "query": "all applicants must include non-Federal matching funds in the amount of at least 25 percent of their budgets.",
+      "note": "El 25% del costo total queda sin cubrir."
+    },
+    "blind22-25": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24030131",
+      "deadline": "2024-03-01",
+      "version": "Inicial",
+      "citations": [
+        "24030131:p29"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24030131:p29",
+        "clause": "IMLS requires that the Project Director be a different person than the Authorized Representative.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_authorized_representative",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_authorized_representative:1",
+            "value": true,
+            "observed_on": "2024-02-20"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-02-20"
+          }
+        ],
+        "as_of": "2024-02-23"
+      },
+      "query": "IMLS requires that the Project Director be a different person than the Authorized Representative.",
+      "note": "La designación fija incumple la separación obligatoria."
+    },
+    "blind22-26": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202404358",
+      "deadline": "2024-05-31",
+      "version": "Inicial + Prórroga del 30 de abril",
+      "citations": [
+        "202404358:p5"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202404358:p5",
+        "clause": "Eligible Applicants: SEAs, as defined in 20 U.S.C. 7801(49), or LEAs, as defined in 20 U.S.C. 7801(30), including consortia of LEAs.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_sea_or_lea_or_lea_consortium",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_sea_or_lea_or_lea_consortium:1",
+            "value": false,
+            "observed_on": "2024-05-23"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2024-05-22"
+          }
+        ],
+        "as_of": "2024-05-24"
+      },
+      "query": "Eligible Applicants: SEAs, as defined in 20 U.S.C. 7801(49), or LEAs, as defined in 20 U.S.C. 7801(30), including consortia of LEAs.",
+      "note": "La entidad solicitante debe cambiar."
+    },
+    "blind22-27": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202414054",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "202414054:p10"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202414054:p10",
+        "clause": "An applicant proposing a project that meets Absolute Priority 2—Rural Applicants or Absolute Priority 3— Tribal Communities must obtain matching funds or in-kind donations equal to at least 50 percent of its grant award.",
+        "check": "review_budget",
+        "facts": [
+          "absolute_priority",
+          "request_usd",
+          "match_usd",
+          "match_waiver",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:absolute_priority:1",
+            "value": 2,
+            "observed_on": "2024-08-29"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 960000,
+            "observed_on": "2024-09-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 450000,
+            "observed_on": "2024-08-30"
+          },
+          {
+            "id": "exp:match_waiver:1",
+            "value": false,
+            "observed_on": "2024-08-29"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-08-31"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "An applicant proposing a project that meets Absolute Priority 2—Rural Applicants or Absolute Priority 3— Tribal Communities must obtain matching funds or in-kind donations equal to at least 50 percent of its grant award.",
+      "note": "La aportación fija no llega al mínimo de la vía rural."
+    },
+    "blind22-28": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240626",
+      "deadline": "2024-06-12",
+      "version": "Inicial",
+      "citations": [
+        "20240626:p9"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240626:p9",
+        "clause": "You may request a period of performance up to two years with a start date between March 1, 2025, and May 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 18,
+            "observed_on": "2024-05-31"
+          },
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-02-01",
+            "observed_on": "2024-06-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-06-03"
+          }
+        ],
+        "as_of": "2024-06-05"
+      },
+      "query": "You may request a period of performance up to two years with a start date between March 1, 2025, and May 1, 2025.",
+      "note": "El inicio válido aún no es el vigente al corte."
+    },
+    "blind22-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202217932",
+      "deadline": "2022-10-03",
+      "version": "Inicial + Corrección del monto",
+      "citations": [
+        "202217932:p4"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202217932:p4",
+        "clause": "Eligible applicants for this program are local educational agencies (LEAs), as defined in 20 U.S.C. 7801(30).",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_local_education_agency",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_local_education_agency:1",
+            "value": false,
+            "observed_on": "2022-09-15"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2022-09-17"
+          }
+        ],
+        "as_of": "2022-09-19"
+      },
+      "query": "Eligible applicants for this program are local educational agencies (LEAs), as defined in 20 U.S.C. 7801(30).",
+      "note": "La solicitud requiere titularidad de una agencia educativa local."
+    },
+    "blind22-30": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20030001",
+      "deadline": "2020-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20030001:p16"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20030001:p16",
+        "clause": "Eligible applicants are accredited, two-year, public community colleges; accredited, public, two- and four-year historically Black colleges and universities or HBCUs, and accredited, two- and four-year tribal colleges and universities or TCCUs",
+        "check": "review_applicant",
+        "facts": [
+          "eligible_accredited_public_college_confirmed",
+          "public_two_year_community_college",
+          "eligible_public_hbcu_or_tccu"
+        ],
+        "observations": [
+          {
+            "id": "exp:eligible_accredited_public_college_confirmed:1",
+            "value": true,
+            "observed_on": "2019-12-30"
+          },
+          {
+            "id": "exp:public_two_year_community_college:1",
+            "value": true,
+            "observed_on": "2019-12-29"
+          },
+          {
+            "id": "exp:eligible_public_hbcu_or_tccu:1",
+            "value": false,
+            "observed_on": "2019-12-28"
+          }
+        ],
+        "as_of": "2020-01-02"
+      },
+      "query": "Eligible applicants are accredited, two-year, public community colleges; accredited, public, two- and four-year historically Black colleges and universities or HBCUs, and accredited, two- and four-year tribal colleges and universities or TCCUs",
+      "note": "El colegio pertenece a una de las vías admisibles."
+    },
+    "blind22-31": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240626",
+      "deadline": "2024-06-12",
+      "version": "Inicial",
+      "citations": [
+        "20240626:p16"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240626:p16",
+        "clause": "Your project team must include at least one humanities scholar or public interpretive specialist, and at least one community expert such as a local historian, community elder, or knowledge bearer.",
+        "check": "review_scope",
+        "facts": [
+          "humanities_scholar_or_public_interpretive_specialist_confirmed",
+          "community_expert_on_project_team",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:humanities_scholar_or_public_interpretive_specialist_confirmed:1",
+            "value": true,
+            "observed_on": "2024-06-02"
+          },
+          {
+            "id": "exp:community_expert_on_project_team:1",
+            "value": false,
+            "observed_on": "2024-06-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-06-03"
+          }
+        ],
+        "as_of": "2024-06-05"
+      },
+      "query": "Your project team must include at least one humanities scholar or public interpretive specialist, and at least one community expert such as a local historian, community elder, or knowledge bearer.",
+      "note": "El experto aún no está confirmado en el expediente."
+    },
+    "blind22-32": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202414054",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "202414054:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202414054:p2",
+        "clause": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 480000,
+            "observed_on": "2024-08-31"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+      "note": "El máximo es por periodo de doce meses."
+    },
+    "blind22-33": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240626",
+      "deadline": "2024-06-12",
+      "version": "Inicial",
+      "citations": [
+        "20240626:p9"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240626:p9",
+        "clause": "You may request a period of performance up to two years with a start date between March 1, 2025, and May 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_start_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 18,
+            "observed_on": "2024-05-31"
+          },
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-04-01",
+            "observed_on": "2024-06-04"
+          }
+        ],
+        "as_of": "2024-06-05"
+      },
+      "query": "You may request a period of performance up to two years with a start date between March 1, 2025, and May 1, 2025.",
+      "note": "El inicio y la duración son admisibles."
+    },
+    "blind22-34": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240626",
+      "deadline": "2024-06-12",
+      "version": "Inicial",
+      "citations": [
+        "20240626:p9"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240626:p9",
+        "clause": "You may request a period of performance up to two years with a start date between March 1, 2025, and May 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 18,
+            "observed_on": "2024-05-31"
+          },
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-06-01",
+            "observed_on": "2024-06-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-03"
+          }
+        ],
+        "as_of": "2024-06-05"
+      },
+      "query": "You may request a period of performance up to two years with a start date between March 1, 2025, and May 1, 2025.",
+      "note": "El inicio fijado queda fuera de la ventana."
+    },
+    "blind22-35": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202005357",
+      "deadline": "2020-06-15",
+      "version": "Inicial + Prórroga del 7 de mayo",
+      "citations": [
+        "202005357:p4"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202005357:p4",
+        "clause": "Project Period: Up to 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 72,
+            "observed_on": "2020-05-24"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2020-05-24"
+          }
+        ],
+        "as_of": "2020-05-29"
+      },
+      "query": "Project Period: Up to 60 months.",
+      "note": "El periodo aún rebasa los sesenta meses."
+    },
+    "blind22-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202217932",
+      "deadline": "2022-10-03",
+      "version": "Inicial + Corrección del monto",
+      "citations": [
+        "202217932:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202217932:p4",
+        "clause": "Eligible applicants for this program are local educational agencies (LEAs), as defined in 20 U.S.C. 7801(30).",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_local_education_agency"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_local_education_agency:1",
+            "value": true,
+            "observed_on": "2022-09-15"
+          }
+        ],
+        "as_of": "2022-09-19"
+      },
+      "query": "Eligible applicants for this program are local educational agencies (LEAs), as defined in 20 U.S.C. 7801(30).",
+      "note": "La titularidad corresponde a un distrito elegible."
+    },
+    "blind22-37": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24030131",
+      "deadline": "2024-03-01",
+      "version": "Inicial",
+      "citations": [
+        "24030131:p6"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24030131:p6",
+        "clause": "In order to be eligible, the Institution of Higher Education must engage in the project with one or more museums that are eligible under 1, 2, and 3(a).",
+        "check": "review_applicant",
+        "facts": [
+          "qualified_museum_partner_confirmed",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualified_museum_partner_confirmed:1",
+            "value": false,
+            "observed_on": "2024-02-22"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": false,
+            "observed_on": "2024-02-20"
+          }
+        ],
+        "as_of": "2024-02-23"
+      },
+      "query": "In order to be eligible, the Institution of Higher Education must engage in the project with one or more museums that are eligible under 1, 2, and 3(a).",
+      "note": "El socio requerido todavía no consta al corte."
+    },
+    "blind22-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202005357",
+      "deadline": "2020-06-15",
+      "version": "Inicial + Prórroga del 7 de mayo",
+      "citations": [
+        "202005357:p4"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202005357:p4",
+        "clause": "an entity must be a public telecommunications entity",
+        "check": "review_applicant",
+        "facts": [
+          "public_telecommunications_entity_confirmed",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:public_telecommunications_entity_confirmed:1",
+            "value": false,
+            "observed_on": "2020-05-25"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2020-05-24"
+          }
+        ],
+        "as_of": "2020-05-29"
+      },
+      "query": "an entity must be a public telecommunications entity",
+      "note": "La titularidad necesita ajuste."
+    },
+    "blind22-39": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240626",
+      "deadline": "2024-06-12",
+      "version": "Inicial",
+      "citations": [
+        "20240626:p16"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240626:p16",
+        "clause": "Your project team must include at least one humanities scholar or public interpretive specialist, and at least one community expert such as a local historian, community elder, or knowledge bearer.",
+        "check": "review_scope",
+        "facts": [
+          "humanities_scholar_or_public_interpretive_specialist_confirmed",
+          "community_expert_on_project_team"
+        ],
+        "observations": [
+          {
+            "id": "exp:humanities_scholar_or_public_interpretive_specialist_confirmed:1",
+            "value": true,
+            "observed_on": "2024-06-02"
+          },
+          {
+            "id": "exp:community_expert_on_project_team:1",
+            "value": true,
+            "observed_on": "2024-06-01"
+          }
+        ],
+        "as_of": "2024-06-05"
+      },
+      "query": "Your project team must include at least one humanities scholar or public interpretive specialist, and at least one community expert such as a local historian, community elder, or knowledge bearer.",
+      "note": "Las dos competencias requeridas están confirmadas."
+    },
+    "blind22-40": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20030001",
+      "deadline": "2020-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20030001:p16"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20030001:p16",
+        "clause": "Eligible applicants are accredited, two-year, public community colleges; accredited, public, two- and four-year historically Black colleges and universities or HBCUs, and accredited, two- and four-year tribal colleges and universities or TCCUs",
+        "check": "review_applicant",
+        "facts": [
+          "eligible_accredited_public_college_confirmed",
+          "public_two_year_community_college",
+          "eligible_public_hbcu_or_tccu",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:eligible_accredited_public_college_confirmed:1",
+            "value": false,
+            "observed_on": "2019-12-30"
+          },
+          {
+            "id": "exp:public_two_year_community_college:1",
+            "value": false,
+            "observed_on": "2019-12-29"
+          },
+          {
+            "id": "exp:eligible_public_hbcu_or_tccu:1",
+            "value": false,
+            "observed_on": "2019-12-28"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2019-12-30"
+          }
+        ],
+        "as_of": "2020-01-02"
+      },
+      "query": "Eligible applicants are accredited, two-year, public community colleges; accredited, public, two- and four-year historically Black colleges and universities or HBCUs, and accredited, two- and four-year tribal colleges and universities or TCCUs",
+      "note": "Ninguna vía permite al titular fijo."
+    },
+    "blind22-41": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202404358",
+      "deadline": "2024-05-31",
+      "version": "Inicial + Prórroga del 30 de abril",
+      "citations": [
+        "202404358:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202404358:p3",
+        "clause": "all applicants must include non-Federal matching funds in the amount of at least 25 percent of their budgets.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2400000,
+            "observed_on": "2024-05-23"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 800000,
+            "observed_on": "2024-05-21"
+          }
+        ],
+        "as_of": "2024-05-24"
+      },
+      "query": "all applicants must include non-Federal matching funds in the amount of at least 25 percent of their budgets.",
+      "note": "La aportación cubre el 25% del total."
+    },
+    "blind22-42": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20030001",
+      "deadline": "2020-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20030001:p4"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20030001:p4",
+        "clause": "the maximum amount of each grant is $1,186,900.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 1200000,
+            "observed_on": "2020-01-01"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2019-12-30"
+          }
+        ],
+        "as_of": "2020-01-02"
+      },
+      "query": "the maximum amount of each grant is $1,186,900.",
+      "note": "El monto fijo excede el tope."
+    },
+    "blind22-43": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202217932",
+      "deadline": "2022-10-03",
+      "version": "Inicial + Corrección del monto",
+      "citations": [
+        "202217932:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202217932:p4",
+        "clause": "Eligible applicants for this program are local educational agencies (LEAs), as defined in 20 U.S.C. 7801(30).",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_local_education_agency",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_local_education_agency:1",
+            "value": false,
+            "observed_on": "2022-09-15"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2022-09-17"
+          }
+        ],
+        "as_of": "2022-09-19"
+      },
+      "query": "Eligible applicants for this program are local educational agencies (LEAs), as defined in 20 U.S.C. 7801(30).",
+      "note": "La institución fija no es una LEA."
+    },
+    "blind22-44": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202414054",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "202414054:p2"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202414054:p2",
+        "clause": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 510000,
+            "observed_on": "2024-08-31"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-08-31"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+      "note": "La anualidad fija no cumple el máximo."
+    },
+    "blind22-45": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202404358",
+      "deadline": "2024-05-31",
+      "version": "Inicial + Prórroga del 30 de abril",
+      "citations": [
+        "202404358:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202404358:p5",
+        "clause": "Eligible Applicants: SEAs, as defined in 20 U.S.C. 7801(49), or LEAs, as defined in 20 U.S.C. 7801(30), including consortia of LEAs.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_sea_or_lea_or_lea_consortium",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_sea_or_lea_or_lea_consortium:1",
+            "value": false,
+            "observed_on": "2024-05-23"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-22"
+          }
+        ],
+        "as_of": "2024-05-24"
+      },
+      "query": "Eligible Applicants: SEAs, as defined in 20 U.S.C. 7801(49), or LEAs, as defined in 20 U.S.C. 7801(30), including consortia of LEAs.",
+      "note": "El titular fijado queda fuera de la lista."
+    },
+    "blind22-46": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202217932",
+      "deadline": "2022-10-03",
+      "version": "Inicial + Corrección del monto",
+      "citations": [
+        "202218947:p1"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202218947:p1",
+        "clause": "We will not make an award exceeding $800,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 815000,
+            "observed_on": "2022-09-17"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2022-09-17"
+          }
+        ],
+        "as_of": "2022-09-19"
+      },
+      "query": "We will not make an award exceeding $800,000 for a single budget period of 12 months.",
+      "note": "El monto fijo incumple el máximo vigente."
+    },
+    "blind22-47": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202005357",
+      "deadline": "2020-06-15",
+      "version": "Inicial + Prórroga del 7 de mayo",
+      "citations": [
+        "202005357:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202005357:p4",
+        "clause": "an entity must be a public telecommunications entity",
+        "check": "review_applicant",
+        "facts": [
+          "public_telecommunications_entity_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:public_telecommunications_entity_confirmed:1",
+            "value": true,
+            "observed_on": "2020-05-25"
+          }
+        ],
+        "as_of": "2020-05-29"
+      },
+      "query": "an entity must be a public telecommunications entity",
+      "note": "El titular reúne la condición de entidad de telecomunicaciones públicas."
+    },
+    "blind22-48": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20030001",
+      "deadline": "2020-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20030001:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20030001:p4",
+        "clause": "the maximum amount of each grant is $1,186,900.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 1200000,
+            "observed_on": "2020-01-01"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2019-12-30"
+          }
+        ],
+        "as_of": "2020-01-02"
+      },
+      "query": "the maximum amount of each grant is $1,186,900.",
+      "note": "La oficina debe bajar el importe total."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "blind5-43",
+  "opportunity": "EPA-EE-23-01",
+  "as_of": "2023-11-03",
+  "synthetic": true,
+  "organization": "Entidad Ficticia Estanque Sureste",
+  "project_title": "Aporte redondeado hacia abajo",
+  "project_summary": "Un centro de Massachusetts documenta USD 33,333 de aporte sobre una solicitud federal de USD 100,000. La tesorería puede autorizar un dólar adicional; las subadjudicaciones son admisibles.",
+  "facts": {
+    "sam_active": [
+      {
+        "value": true,
+        "source": "Constancia sam active · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-11-02"
+      }
+    ],
+    "applicant_type": [
+      {
+        "value": "us_501c3_nonprofit",
+        "source": "Constancia applicant type · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-11-01"
+      }
+    ],
+    "request_usd": [
+      {
+        "value": 100000,
+        "source": "Constancia request usd · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-10-31"
+      }
+    ],
+    "match_usd": [
+      {
+        "value": 33333,
+        "source": "Constancia match usd · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-10-30"
+      }
+    ],
+    "qualified_subrecipients": [
+      {
+        "value": true,
+        "source": "Constancia qualified subrecipients · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-10-29"
+      }
+    ],
+    "qualifying_subawards_usd": [
+      {
+        "value": 25000,
+        "source": "Constancia qualifying subawards usd · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-11-02"
+      }
+    ],
+    "subaward_max_usd": [
+      {
+        "value": 5000,
+        "source": "Constancia subaward max usd · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-11-01"
+      }
+    ],
+    "budget_revisable": [
+      {
+        "value": true,
+        "source": "Constancia budget revisable · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-10-31"
+      }
+    ],
+    "region": [
+      {
+        "value": "New England (Region 1)",
+        "source": "Constancia region · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-10-30"
+      }
+    ],
+    "education_priority": [
+      {
+        "value": "community environmental literacy",
+        "source": "Constancia education priority · Entidad Ficticia Estanque Sureste · simulación",
+        "observed_on": "2023-10-29"
+      }
+    ]
+  },
+  "documents": [
+    "Registro federal",
+    "Plan de trabajo y alcance",
+    "Presupuesto y constancias del expediente"
+  ]
+}

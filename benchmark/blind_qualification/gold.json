@@ -1,0 +1,1986 @@
+{
+  "cases": {
+    "blind20-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250409",
+      "deadline": "2025-04-09",
+      "version": "Inicial",
+      "citations": [
+        "20250409:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250409:p7",
+        "clause": "During the period of performance, you must work full time on your project and forego teaching, administrative assignments, and other major activities.",
+        "check": "review_scope",
+        "facts": [
+          "full_time_work_on_project",
+          "teaching_or_administrative_duties_during_fellowship"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_time_work_on_project:1",
+            "value": true,
+            "observed_on": "2025-04-01"
+          },
+          {
+            "id": "exp:teaching_or_administrative_duties_during_fellowship:1",
+            "value": false,
+            "observed_on": "2025-03-31"
+          }
+        ],
+        "as_of": "2025-04-02"
+      },
+      "query": "During the period of performance, you must work full time on your project and forego teaching, administrative assignments, and other major activities.",
+      "note": "La investigación ocupa tiempo completo y no hay tareas incompatibles."
+    },
+    "blind20-02": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202206963",
+      "deadline": "2022-06-03",
+      "version": "Inicial",
+      "citations": [
+        "202206963:p7"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202206963:p7",
+        "clause": "applicants must include a certification that the services provided by an eligible entity under the grant to an LEA or to a school served by the LEA will not result in direct fees for participating students or parents.",
+        "check": "review_documents",
+        "facts": [
+          "provides_certified_no_direct_student_parent_fees"
+        ],
+        "observations": [
+          {
+            "id": "exp:provides_certified_no_direct_student_parent_fees:1",
+            "value": true,
+            "observed_on": "2022-05-26"
+          }
+        ],
+        "as_of": "2022-05-27"
+      },
+      "query": "applicants must include a certification that the services provided by an eligible entity under the grant to an LEA or to a school served by the LEA will not result in direct fees for participating students or parents.",
+      "note": "La certificación está en el expediente."
+    },
+    "blind20-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202325125",
+      "deadline": "2024-02-13",
+      "version": "Inicial",
+      "citations": [
+        "202325125:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202325125:p3",
+        "clause": "An ANO that applies for a grant in partnership with a State educational agency (SEA) or local educational agency (LEA) must serve as the fiscal agent for the project.",
+        "check": "review_applicant",
+        "facts": [
+          "alaska_native_organization_partners_with_lea",
+          "fiscal_agent_is_alaska_native_organization"
+        ],
+        "observations": [
+          {
+            "id": "exp:alaska_native_organization_partners_with_lea:1",
+            "value": true,
+            "observed_on": "2024-02-03"
+          },
+          {
+            "id": "exp:fiscal_agent_is_alaska_native_organization:1",
+            "value": true,
+            "observed_on": "2024-02-02"
+          }
+        ],
+        "as_of": "2024-02-06"
+      },
+      "query": "An ANO that applies for a grant in partnership with a State educational agency (SEA) or local educational agency (LEA) must serve as the fiscal agent for the project.",
+      "note": "La organización nativa actúa como agente fiscal."
+    },
+    "blind20-04": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21620",
+      "deadline": "2022-01-21",
+      "version": "Inicial",
+      "citations": [
+        "21620:p5"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21620:p5",
+        "clause": "Limit on Number of Proposals per Organization: 1 per lead institution",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_lead_institution_proposals"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_lead_institution_proposals:1",
+            "value": 0,
+            "observed_on": "2022-01-11"
+          },
+          {
+            "id": "exp:prior_same_lead_institution_proposals:2",
+            "value": 1,
+            "observed_on": "2022-01-13"
+          }
+        ],
+        "as_of": "2022-01-14"
+      },
+      "query": "Limit on Number of Proposals per Organization: 1 per lead institution",
+      "note": "El número de envíos previos requiere confirmación."
+    },
+    "blind20-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111535",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111535:p12"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111535:p12",
+        "clause": "When two or more institutions or organizations work together on a project, one of them must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+        "check": "review_applicant",
+        "facts": [
+          "collaboration_has_multiple_institutions",
+          "lead_applicant_meets_all_eligibility_requirements"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_has_multiple_institutions:1",
+            "value": true,
+            "observed_on": "2024-11-06"
+          },
+          {
+            "id": "exp:lead_applicant_meets_all_eligibility_requirements:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "When two or more institutions or organizations work together on a project, one of them must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+      "note": "El líder del proyecto colaborativo cumple los requisitos."
+    },
+    "blind20-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305120",
+      "deadline": "2023-04-13",
+      "version": "Inicial",
+      "citations": [
+        "202305120:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305120:p2",
+        "clause": "Under 34 CFR 75.105(c)(3), we consider only applications that meet one or more of these priorities.",
+        "check": "review_scope",
+        "facts": [
+          "meets_absolute_priority_one",
+          "meets_absolute_priority_two",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:meets_absolute_priority_one:1",
+            "value": false,
+            "observed_on": "2023-04-05"
+          },
+          {
+            "id": "exp:meets_absolute_priority_two:1",
+            "value": false,
+            "observed_on": "2023-04-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-01"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "Under 34 CFR 75.105(c)(3), we consider only applications that meet one or more of these priorities.",
+      "note": "El alcance fijo no cumple una prioridad absoluta."
+    },
+    "blind20-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p14"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p14",
+        "clause": "Limit the narrative to fifteen single-spaced pages. Confirm the page length before submitting your application. Narratives longer than fifteen pages will be declared ineligible.",
+        "check": "review_documents",
+        "facts": [
+          "narrative_pages",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:narrative_pages:1",
+            "value": 17,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "Limit the narrative to fifteen single-spaced pages. Confirm the page length before submitting your application. Narratives longer than fifteen pages will be declared ineligible.",
+      "note": "La corrección registrada aún es posterior al corte."
+    },
+    "blind20-08": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202206963",
+      "deadline": "2022-06-03",
+      "version": "Inicial",
+      "citations": [
+        "202206963:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202206963:p7",
+        "clause": "applicants must include a certification that the services provided by an eligible entity under the grant to an LEA or to a school served by the LEA will not result in direct fees for participating students or parents.",
+        "check": "review_documents",
+        "facts": [
+          "provides_certified_no_direct_student_parent_fees",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:provides_certified_no_direct_student_parent_fees:1",
+            "value": false,
+            "observed_on": "2022-05-26"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2022-05-22"
+          }
+        ],
+        "as_of": "2022-05-27"
+      },
+      "query": "applicants must include a certification that the services provided by an eligible entity under the grant to an LEA or to a school served by the LEA will not result in direct fees for participating students or parents.",
+      "note": "La certificación no está vigente al corte."
+    },
+    "blind20-09": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21620",
+      "deadline": "2022-01-21",
+      "version": "Inicial",
+      "citations": [
+        "21620:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21620:p5",
+        "clause": "Limit on Number of Proposals per Organization: 1 per lead institution",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_lead_institution_proposals",
+          "institutional_slot_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_lead_institution_proposals:1",
+            "value": 1,
+            "observed_on": "2022-01-09"
+          },
+          {
+            "id": "exp:institutional_slot_fixed:1",
+            "value": true,
+            "observed_on": "2022-01-10"
+          }
+        ],
+        "as_of": "2022-01-14"
+      },
+      "query": "Limit on Number of Proposals per Organization: 1 per lead institution",
+      "note": "La institución agotó su único envío."
+    },
+    "blind20-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202325125",
+      "deadline": "2024-02-13",
+      "version": "Inicial",
+      "citations": [
+        "202325125:p3"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202325125:p3",
+        "clause": "Be signed by all partners and dated within 120 days prior to the date of the submission of the application;",
+        "check": "review_documents",
+        "facts": [
+          "group_application",
+          "mou_signed_by_all_partners",
+          "mou_signed_days_before_submission",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:group_application:1",
+            "value": true,
+            "observed_on": "2024-02-05"
+          },
+          {
+            "id": "exp:mou_signed_by_all_partners:1",
+            "value": true,
+            "observed_on": "2024-02-04"
+          },
+          {
+            "id": "exp:mou_signed_days_before_submission:1",
+            "value": 145,
+            "observed_on": "2024-02-03"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2024-02-01"
+          }
+        ],
+        "as_of": "2024-02-06"
+      },
+      "query": "Be signed by all partners and dated within 120 days prior to the date of the submission of the application;",
+      "note": "El único convenio utilizable queda fuera de la ventana."
+    },
+    "blind20-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250409",
+      "deadline": "2025-04-09",
+      "version": "Inicial",
+      "citations": [
+        "20250409:p7"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250409:p7",
+        "clause": "Foreign nationals who take up permanent residence outside the United States any time between the application deadline and the end of the period of performance will forfeit their eligibility. Leaving the U.S. on a temporary basis is permitted.",
+        "check": "review_applicant",
+        "facts": [
+          "takes_permanent_residence_outside_us_during_fellowship"
+        ],
+        "observations": [
+          {
+            "id": "exp:takes_permanent_residence_outside_us_during_fellowship:1",
+            "value": true,
+            "observed_on": "2025-03-30"
+          },
+          {
+            "id": "exp:takes_permanent_residence_outside_us_during_fellowship:2",
+            "value": false,
+            "observed_on": "2025-04-01"
+          }
+        ],
+        "as_of": "2025-04-02"
+      },
+      "query": "Foreign nationals who take up permanent residence outside the United States any time between the application deadline and the end of the period of performance will forfeit their eligibility. Leaving the U.S. on a temporary basis is permitted.",
+      "note": "La permanencia del traslado queda por confirmar."
+    },
+    "blind20-12": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111536",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111536:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111536:p9",
+        "clause": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+        "check": "review_applicant",
+        "facts": [
+          "renewal_or_supplement_to_current_imls_award"
+        ],
+        "observations": [
+          {
+            "id": "exp:renewal_or_supplement_to_current_imls_award:1",
+            "value": false,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+      "note": "El proyecto no constituye una renovación."
+    },
+    "blind20-13": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305120",
+      "deadline": "2023-04-13",
+      "version": "Inicial",
+      "citations": [
+        "202305120:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305120:p2",
+        "clause": "Under 34 CFR 75.105(c)(3), we consider only applications that meet one or more of these priorities.",
+        "check": "review_scope",
+        "facts": [
+          "meets_absolute_priority_one",
+          "meets_absolute_priority_two",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:meets_absolute_priority_one:1",
+            "value": false,
+            "observed_on": "2023-04-05"
+          },
+          {
+            "id": "exp:meets_absolute_priority_two:1",
+            "value": false,
+            "observed_on": "2023-04-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-04-01"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "Under 34 CFR 75.105(c)(3), we consider only applications that meet one or more of these priorities.",
+      "note": "Aún no se acredita ninguna prioridad absoluta."
+    },
+    "blind20-14": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111536",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111536:p9"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111536:p9",
+        "clause": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range for the program ($5,000 - $250,000), we may reject your application from consideration for funding in this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 250000,
+            "observed_on": "2024-11-07"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range for the program ($5,000 - $250,000), we may reject your application from consideration for funding in this program.",
+      "note": "El máximo es inclusivo."
+    },
+    "blind20-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111535",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111535:p12"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111535:p12",
+        "clause": "When two or more institutions or organizations work together on a project, one of them must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+        "check": "review_applicant",
+        "facts": [
+          "collaboration_has_multiple_institutions",
+          "lead_applicant_meets_all_eligibility_requirements",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_has_multiple_institutions:1",
+            "value": true,
+            "observed_on": "2024-11-06"
+          },
+          {
+            "id": "exp:lead_applicant_meets_all_eligibility_requirements:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "When two or more institutions or organizations work together on a project, one of them must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+      "note": "La entidad fiscal fijada no puede figurar como solicitante."
+    },
+    "blind20-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111535",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111535:p13"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111535:p13",
+        "clause": "Large Project $100,001–$500,000 At least 1:1 cost share from non- federal sources is required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Large Project",
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 200000,
+            "observed_on": "2024-11-07"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 175000,
+            "observed_on": "2024-11-07"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Large Project $100,001–$500,000 At least 1:1 cost share from non- federal sources is required.",
+      "note": "La contribución vigente es inferior al monto federal."
+    },
+    "blind20-17": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250409",
+      "deadline": "2025-04-09",
+      "version": "Inicial",
+      "citations": [
+        "20250409:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250409:p7",
+        "clause": "Foreign nationals who take up permanent residence outside the United States any time between the application deadline and the end of the period of performance will forfeit their eligibility. Leaving the U.S. on a temporary basis is permitted.",
+        "check": "review_applicant",
+        "facts": [
+          "takes_permanent_residence_outside_us_during_fellowship"
+        ],
+        "observations": [
+          {
+            "id": "exp:takes_permanent_residence_outside_us_during_fellowship:1",
+            "value": false,
+            "observed_on": "2025-03-28"
+          }
+        ],
+        "as_of": "2025-04-02"
+      },
+      "query": "Foreign nationals who take up permanent residence outside the United States any time between the application deadline and the end of the period of performance will forfeit their eligibility. Leaving the U.S. on a temporary basis is permitted.",
+      "note": "El viaje temporal está permitido."
+    },
+    "blind20-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250409",
+      "deadline": "2025-04-09",
+      "version": "Inicial",
+      "citations": [
+        "20250409:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250409:p7",
+        "clause": "Foreign nationals who take up permanent residence outside the United States any time between the application deadline and the end of the period of performance will forfeit their eligibility. Leaving the U.S. on a temporary basis is permitted.",
+        "check": "review_applicant",
+        "facts": [
+          "takes_permanent_residence_outside_us_during_fellowship",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:takes_permanent_residence_outside_us_during_fellowship:1",
+            "value": true,
+            "observed_on": "2025-03-28"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-31"
+          }
+        ],
+        "as_of": "2025-04-02"
+      },
+      "query": "Foreign nationals who take up permanent residence outside the United States any time between the application deadline and the end of the period of performance will forfeit their eligibility. Leaving the U.S. on a temporary basis is permitted.",
+      "note": "La residencia permanente durante el periodo descalifica a la persona solicitante."
+    },
+    "blind20-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250409",
+      "deadline": "2025-04-09",
+      "version": "Inicial",
+      "citations": [
+        "20250409:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250409:p7",
+        "clause": "During the period of performance, you must work full time on your project and forego teaching, administrative assignments, and other major activities.",
+        "check": "review_scope",
+        "facts": [
+          "full_time_work_on_project",
+          "teaching_or_administrative_duties_during_fellowship",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_time_work_on_project:1",
+            "value": false,
+            "observed_on": "2025-04-01"
+          },
+          {
+            "id": "exp:teaching_or_administrative_duties_during_fellowship:1",
+            "value": true,
+            "observed_on": "2025-03-31"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-03-31"
+          }
+        ],
+        "as_of": "2025-04-02"
+      },
+      "query": "During the period of performance, you must work full time on your project and forego teaching, administrative assignments, and other major activities.",
+      "note": "La dedicación fija es incompatible."
+    },
+    "blind20-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "21620",
+      "deadline": "2022-01-21",
+      "version": "Inicial",
+      "citations": [
+        "21620:p5"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21620:p5",
+        "clause": "second partnering MSI must be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "collaboration_includes_second_msi",
+          "collaboration_as_subawards",
+          "separate_collaborative_proposals"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_includes_second_msi:1",
+            "value": true,
+            "observed_on": "2022-01-12"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": true,
+            "observed_on": "2022-01-11"
+          },
+          {
+            "id": "exp:separate_collaborative_proposals:1",
+            "value": false,
+            "observed_on": "2022-01-10"
+          }
+        ],
+        "as_of": "2022-01-14"
+      },
+      "query": "second partnering MSI must be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+      "note": "La colaboración usa el formato requerido."
+    },
+    "blind20-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250409",
+      "deadline": "2025-04-09",
+      "version": "Inicial",
+      "citations": [
+        "20250409:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250409:p7",
+        "clause": "During the period of performance, you must work full time on your project and forego teaching, administrative assignments, and other major activities.",
+        "check": "review_scope",
+        "facts": [
+          "full_time_work_on_project",
+          "teaching_or_administrative_duties_during_fellowship",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_time_work_on_project:1",
+            "value": false,
+            "observed_on": "2025-04-01"
+          },
+          {
+            "id": "exp:teaching_or_administrative_duties_during_fellowship:1",
+            "value": true,
+            "observed_on": "2025-03-31"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-03-31"
+          }
+        ],
+        "as_of": "2025-04-02"
+      },
+      "query": "During the period of performance, you must work full time on your project and forego teaching, administrative assignments, and other major activities.",
+      "note": "La dedicación se puede corregir."
+    },
+    "blind20-22": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21620",
+      "deadline": "2022-01-21",
+      "version": "Inicial",
+      "citations": [
+        "21620:p5"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21620:p5",
+        "clause": "second partnering MSI must be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "collaboration_includes_second_msi",
+          "collaboration_as_subawards",
+          "separate_collaborative_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_includes_second_msi:1",
+            "value": true,
+            "observed_on": "2022-01-12"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2022-01-11"
+          },
+          {
+            "id": "exp:separate_collaborative_proposals:1",
+            "value": true,
+            "observed_on": "2022-01-10"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": false,
+            "observed_on": "2022-01-10"
+          }
+        ],
+        "as_of": "2022-01-14"
+      },
+      "query": "second partnering MSI must be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+      "note": "Se debe corregir el formato de la colaboración."
+    },
+    "blind20-23": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p10"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p10",
+        "clause": "NEH will not accept a second application for the same project while the first is still under review.",
+        "check": "review_applicant",
+        "facts": [
+          "same_project_earlier_application_under_review"
+        ],
+        "observations": [
+          {
+            "id": "exp:same_project_earlier_application_under_review:1",
+            "value": false,
+            "observed_on": "2024-12-30"
+          },
+          {
+            "id": "exp:same_project_earlier_application_under_review:2",
+            "value": true,
+            "observed_on": "2025-01-01"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "NEH will not accept a second application for the same project while the first is still under review.",
+      "note": "Hay que verificar si continúa la revisión."
+    },
+    "blind20-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p14"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p14",
+        "clause": "Limit the narrative to fifteen single-spaced pages. Confirm the page length before submitting your application. Narratives longer than fifteen pages will be declared ineligible.",
+        "check": "review_documents",
+        "facts": [
+          "narrative_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:narrative_pages:1",
+            "value": 15,
+            "observed_on": "2024-12-31"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "Limit the narrative to fifteen single-spaced pages. Confirm the page length before submitting your application. Narratives longer than fifteen pages will be declared ineligible.",
+      "note": "La narrativa respeta el límite."
+    },
+    "blind20-25": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305120",
+      "deadline": "2023-04-13",
+      "version": "Inicial",
+      "citations": [
+        "202305120:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305120:p5",
+        "clause": "Public and private nonprofit organizations, agencies, and institutions with experience in developing or operating Native Hawaiian programs or programs of instruction in the Native Hawaiian language.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "has_experience_operating_native_hawaiian_programs",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit_educational_organization",
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:has_experience_operating_native_hawaiian_programs:1",
+            "value": false,
+            "observed_on": "2023-04-02"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-01"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "Public and private nonprofit organizations, agencies, and institutions with experience in developing or operating Native Hawaiian programs or programs of instruction in the Native Hawaiian language.",
+      "note": "Falta la experiencia exigida a la única titular."
+    },
+    "blind20-26": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202206963",
+      "deadline": "2022-06-03",
+      "version": "Inicial",
+      "citations": [
+        "202206963:p7"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202206963:p7",
+        "clause": "each grant recipient must provide, from non- Federal sources, at least 25 percent of the total cost for each year of the project activities.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "annual_match_usd",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1000000,
+            "observed_on": "2022-05-25"
+          },
+          {
+            "id": "exp:annual_match_usd:1",
+            "value": 300000,
+            "observed_on": "2022-05-23"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 3000000,
+            "observed_on": "2022-05-26"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 900000,
+            "observed_on": "2022-05-24"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2022-05-22"
+          }
+        ],
+        "as_of": "2022-05-27"
+      },
+      "query": "each grant recipient must provide, from non- Federal sources, at least 25 percent of the total cost for each year of the project activities.",
+      "note": "El presupuesto fijo no llega al mínimo anual."
+    },
+    "blind20-27": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305120",
+      "deadline": "2023-04-13",
+      "version": "Inicial",
+      "citations": [
+        "202305120:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305120:p2",
+        "clause": "Under 34 CFR 75.105(c)(3), we consider only applications that meet one or more of these priorities.",
+        "check": "review_scope",
+        "facts": [
+          "meets_absolute_priority_one",
+          "meets_absolute_priority_two"
+        ],
+        "observations": [
+          {
+            "id": "exp:meets_absolute_priority_one:1",
+            "value": true,
+            "observed_on": "2023-04-05"
+          },
+          {
+            "id": "exp:meets_absolute_priority_two:1",
+            "value": false,
+            "observed_on": "2023-04-04"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "Under 34 CFR 75.105(c)(3), we consider only applications that meet one or more of these priorities.",
+      "note": "Basta con una prioridad absoluta."
+    },
+    "blind20-28": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111536",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111536:p9"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111536:p9",
+        "clause": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range for the program ($5,000 - $250,000), we may reject your application from consideration for funding in this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 254000,
+            "observed_on": "2024-11-07"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range for the program ($5,000 - $250,000), we may reject your application from consideration for funding in this program.",
+      "note": "El total supera el tope y puede revisarse."
+    },
+    "blind20-29": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202206963",
+      "deadline": "2022-06-03",
+      "version": "Inicial",
+      "citations": [
+        "202206963:p7"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202206963:p7",
+        "clause": "applicants must include a certification that the services provided by an eligible entity under the grant to an LEA or to a school served by the LEA will not result in direct fees for participating students or parents.",
+        "check": "review_documents",
+        "facts": [
+          "provides_certified_no_direct_student_parent_fees",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:provides_certified_no_direct_student_parent_fees:1",
+            "value": false,
+            "observed_on": "2022-05-26"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2022-05-22"
+          }
+        ],
+        "as_of": "2022-05-27"
+      },
+      "query": "applicants must include a certification that the services provided by an eligible entity under the grant to an LEA or to a school served by the LEA will not result in direct fees for participating students or parents.",
+      "note": "Falta una certificación que ya no se puede incorporar."
+    },
+    "blind20-30": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202325125",
+      "deadline": "2024-02-13",
+      "version": "Inicial",
+      "citations": [
+        "202325125:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202325125:p3",
+        "clause": "An ANO that applies for a grant in partnership with a State educational agency (SEA) or local educational agency (LEA) must serve as the fiscal agent for the project.",
+        "check": "review_applicant",
+        "facts": [
+          "alaska_native_organization_partners_with_lea",
+          "fiscal_agent_is_alaska_native_organization",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:alaska_native_organization_partners_with_lea:1",
+            "value": true,
+            "observed_on": "2024-02-03"
+          },
+          {
+            "id": "exp:fiscal_agent_is_alaska_native_organization:1",
+            "value": false,
+            "observed_on": "2024-02-02"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-02-01"
+          }
+        ],
+        "as_of": "2024-02-06"
+      },
+      "query": "An ANO that applies for a grant in partnership with a State educational agency (SEA) or local educational agency (LEA) must serve as the fiscal agent for the project.",
+      "note": "El agente fiscal fijado incumple el aviso."
+    },
+    "blind20-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p10",
+        "clause": "NEH will not accept a second application for the same project while the first is still under review.",
+        "check": "review_applicant",
+        "facts": [
+          "same_project_earlier_application_under_review",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:same_project_earlier_application_under_review:1",
+            "value": true,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "NEH will not accept a second application for the same project while the first is still under review.",
+      "note": "NEH no acepta el segundo envío mientras revisa el primero."
+    },
+    "blind20-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111535",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111535:p12"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111535:p12",
+        "clause": "When two or more institutions or organizations work together on a project, one of them must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+        "check": "review_applicant",
+        "facts": [
+          "collaboration_has_multiple_institutions",
+          "lead_applicant_meets_all_eligibility_requirements",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_has_multiple_institutions:1",
+            "value": true,
+            "observed_on": "2024-11-06"
+          },
+          {
+            "id": "exp:lead_applicant_meets_all_eligibility_requirements:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "When two or more institutions or organizations work together on a project, one of them must meet all eligibility requirements, serve as the lead applicant, and administer the award on behalf of the other(s).",
+      "note": "Todavía debe formalizarse la designación válida."
+    },
+    "blind20-33": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305120",
+      "deadline": "2023-04-13",
+      "version": "Inicial",
+      "citations": [
+        "202305120:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305120:p5",
+        "clause": "Public and private nonprofit organizations, agencies, and institutions with experience in developing or operating Native Hawaiian programs or programs of instruction in the Native Hawaiian language.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "has_experience_operating_native_hawaiian_programs"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit_educational_organization",
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:has_experience_operating_native_hawaiian_programs:1",
+            "value": true,
+            "observed_on": "2023-04-02"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "Public and private nonprofit organizations, agencies, and institutions with experience in developing or operating Native Hawaiian programs or programs of instruction in the Native Hawaiian language.",
+      "note": "La entidad acredita la experiencia de la vía aplicable."
+    },
+    "blind20-34": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21620",
+      "deadline": "2022-01-21",
+      "version": "Inicial",
+      "citations": [
+        "21620:p5"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21620:p5",
+        "clause": "second partnering MSI must be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "collaboration_includes_second_msi",
+          "collaboration_as_subawards",
+          "separate_collaborative_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_includes_second_msi:1",
+            "value": true,
+            "observed_on": "2022-01-12"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2022-01-11"
+          },
+          {
+            "id": "exp:separate_collaborative_proposals:1",
+            "value": true,
+            "observed_on": "2022-01-10"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2022-01-10"
+          }
+        ],
+        "as_of": "2022-01-14"
+      },
+      "query": "second partnering MSI must be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+      "note": "El formato fijo queda expresamente excluido."
+    },
+    "blind20-35": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202206963",
+      "deadline": "2022-06-03",
+      "version": "Inicial",
+      "citations": [
+        "202206963:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202206963:p7",
+        "clause": "each grant recipient must provide, from non- Federal sources, at least 25 percent of the total cost for each year of the project activities.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "annual_match_usd",
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1000000,
+            "observed_on": "2022-05-25"
+          },
+          {
+            "id": "exp:annual_match_usd:1",
+            "value": 333334,
+            "observed_on": "2022-05-23"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 3000000,
+            "observed_on": "2022-05-26"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 1000002,
+            "observed_on": "2022-05-24"
+          }
+        ],
+        "as_of": "2022-05-27"
+      },
+      "query": "each grant recipient must provide, from non- Federal sources, at least 25 percent of the total cost for each year of the project activities.",
+      "note": "La aportación alcanza el 25% del costo total de cada año."
+    },
+    "blind20-36": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202206963",
+      "deadline": "2022-06-03",
+      "version": "Inicial",
+      "citations": [
+        "202206963:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202206963:p7",
+        "clause": "each grant recipient must provide, from non- Federal sources, at least 25 percent of the total cost for each year of the project activities.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "annual_match_usd",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1000000,
+            "observed_on": "2022-05-25"
+          },
+          {
+            "id": "exp:annual_match_usd:1",
+            "value": 300000,
+            "observed_on": "2022-05-23"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 3000000,
+            "observed_on": "2022-05-26"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 900000,
+            "observed_on": "2022-05-24"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2022-05-22"
+          }
+        ],
+        "as_of": "2022-05-27"
+      },
+      "query": "each grant recipient must provide, from non- Federal sources, at least 25 percent of the total cost for each year of the project activities.",
+      "note": "La aportación corresponde a una fracción insuficiente del costo total."
+    },
+    "blind20-37": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p14"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p14",
+        "clause": "Limit the narrative to fifteen single-spaced pages. Confirm the page length before submitting your application. Narratives longer than fifteen pages will be declared ineligible.",
+        "check": "review_documents",
+        "facts": [
+          "narrative_pages",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:narrative_pages:1",
+            "value": 17,
+            "observed_on": "2024-12-31"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "Limit the narrative to fifteen single-spaced pages. Confirm the page length before submitting your application. Narratives longer than fifteen pages will be declared ineligible.",
+      "note": "La narrativa que se enviaría supera el límite obligatorio."
+    },
+    "blind20-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305120",
+      "deadline": "2023-04-13",
+      "version": "Inicial",
+      "citations": [
+        "202305120:p5"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305120:p5",
+        "clause": "Public and private nonprofit organizations, agencies, and institutions with experience in developing or operating Native Hawaiian programs or programs of instruction in the Native Hawaiian language.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "has_experience_operating_native_hawaiian_programs"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit_educational_organization",
+            "observed_on": "2023-04-03"
+          },
+          {
+            "id": "exp:has_experience_operating_native_hawaiian_programs:1",
+            "value": false,
+            "observed_on": "2023-04-02"
+          },
+          {
+            "id": "exp:has_experience_operating_native_hawaiian_programs:2",
+            "value": true,
+            "observed_on": "2023-04-04"
+          }
+        ],
+        "as_of": "2023-04-06"
+      },
+      "query": "Public and private nonprofit organizations, agencies, and institutions with experience in developing or operating Native Hawaiian programs or programs of instruction in the Native Hawaiian language.",
+      "note": "La experiencia no está confirmada."
+    },
+    "blind20-39": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111536",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111536:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111536:p9",
+        "clause": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+        "check": "review_applicant",
+        "facts": [
+          "renewal_or_supplement_to_current_imls_award",
+          "fiscal_lead_fixed",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:renewal_or_supplement_to_current_imls_award:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+      "note": "La solicitud fija es un suplemento inadmisible."
+    },
+    "blind20-40": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202325125",
+      "deadline": "2024-02-13",
+      "version": "Inicial",
+      "citations": [
+        "202325125:p3"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202325125:p3",
+        "clause": "Be signed by all partners and dated within 120 days prior to the date of the submission of the application;",
+        "check": "review_documents",
+        "facts": [
+          "group_application",
+          "mou_signed_by_all_partners",
+          "mou_signed_days_before_submission"
+        ],
+        "observations": [
+          {
+            "id": "exp:group_application:1",
+            "value": true,
+            "observed_on": "2024-02-05"
+          },
+          {
+            "id": "exp:mou_signed_by_all_partners:1",
+            "value": true,
+            "observed_on": "2024-02-04"
+          },
+          {
+            "id": "exp:mou_signed_days_before_submission:1",
+            "value": 95,
+            "observed_on": "2024-02-03"
+          }
+        ],
+        "as_of": "2024-02-06"
+      },
+      "query": "Be signed by all partners and dated within 120 days prior to the date of the submission of the application;",
+      "note": "La constancia cumple la exigencia de fecha y firmas."
+    },
+    "blind20-41": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111535",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111535:p13"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111535:p13",
+        "clause": "Large Project $100,001–$500,000 At least 1:1 cost share from non- federal sources is required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Large Project",
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 200000,
+            "observed_on": "2024-11-07"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 175000,
+            "observed_on": "2024-11-06"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Large Project $100,001–$500,000 At least 1:1 cost share from non- federal sources is required.",
+      "note": "El presupuesto fijo viola la proporción exigida."
+    },
+    "blind20-42": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202325125",
+      "deadline": "2024-02-13",
+      "version": "Inicial",
+      "citations": [
+        "202325125:p3"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202325125:p3",
+        "clause": "Be signed by all partners and dated within 120 days prior to the date of the submission of the application;",
+        "check": "review_documents",
+        "facts": [
+          "group_application",
+          "mou_signed_by_all_partners",
+          "mou_signed_days_before_submission",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:group_application:1",
+            "value": true,
+            "observed_on": "2024-02-05"
+          },
+          {
+            "id": "exp:mou_signed_by_all_partners:1",
+            "value": true,
+            "observed_on": "2024-02-04"
+          },
+          {
+            "id": "exp:mou_signed_days_before_submission:1",
+            "value": 145,
+            "observed_on": "2024-02-05"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2024-02-01"
+          }
+        ],
+        "as_of": "2024-02-06"
+      },
+      "query": "Be signed by all partners and dated within 120 days prior to the date of the submission of the application;",
+      "note": "La renovación aún no consta al corte."
+    },
+    "blind20-43": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111536",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111536:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111536:p9",
+        "clause": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+        "check": "review_applicant",
+        "facts": [
+          "renewal_or_supplement_to_current_imls_award",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:renewal_or_supplement_to_current_imls_award:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Applications for renewal or supplementation of currently active IMLS awards are not eligible to compete with applications for new awards.",
+      "note": "La solicitud requiere separar el alcance del premio vigente."
+    },
+    "blind20-44": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "21620",
+      "deadline": "2022-01-21",
+      "version": "Inicial",
+      "citations": [
+        "21620:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21620:p5",
+        "clause": "Limit on Number of Proposals per Organization: 1 per lead institution",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_lead_institution_proposals"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_lead_institution_proposals:1",
+            "value": 0,
+            "observed_on": "2022-01-09"
+          }
+        ],
+        "as_of": "2022-01-14"
+      },
+      "query": "Limit on Number of Proposals per Organization: 1 per lead institution",
+      "note": "Se respeta el límite institucional."
+    },
+    "blind20-45": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202325125",
+      "deadline": "2024-02-13",
+      "version": "Inicial",
+      "citations": [
+        "202325125:p3"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202325125:p3",
+        "clause": "An ANO that applies for a grant in partnership with a State educational agency (SEA) or local educational agency (LEA) must serve as the fiscal agent for the project.",
+        "check": "review_applicant",
+        "facts": [
+          "alaska_native_organization_partners_with_lea",
+          "fiscal_agent_is_alaska_native_organization",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:alaska_native_organization_partners_with_lea:1",
+            "value": true,
+            "observed_on": "2024-02-03"
+          },
+          {
+            "id": "exp:fiscal_agent_is_alaska_native_organization:1",
+            "value": false,
+            "observed_on": "2024-02-02"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2024-02-01"
+          }
+        ],
+        "as_of": "2024-02-06"
+      },
+      "query": "An ANO that applies for a grant in partnership with a State educational agency (SEA) or local educational agency (LEA) must serve as the fiscal agent for the project.",
+      "note": "Antes de presentar hay que designar a la organización nativa."
+    },
+    "blind20-46": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111535",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111535:p13"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111535:p13",
+        "clause": "Large Project $100,001–$500,000 At least 1:1 cost share from non- federal sources is required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Large Project",
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 200000,
+            "observed_on": "2024-11-07"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 200000,
+            "observed_on": "2024-11-06"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Large Project $100,001–$500,000 At least 1:1 cost share from non- federal sources is required.",
+      "note": "La contrapartida alcanza la cuota de uno a uno."
+    },
+    "blind20-47": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111536",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111536:p9"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111536:p9",
+        "clause": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range for the program ($5,000 - $250,000), we may reject your application from consideration for funding in this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 254000,
+            "observed_on": "2024-11-07"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range for the program ($5,000 - $250,000), we may reject your application from consideration for funding in this program.",
+      "note": "La solicitud fija queda fuera del rango."
+    },
+    "blind20-48": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240814",
+      "deadline": "2025-01-08",
+      "version": "Inicial",
+      "citations": [
+        "20240814:p10"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240814:p10",
+        "clause": "NEH will not accept a second application for the same project while the first is still under review.",
+        "check": "review_applicant",
+        "facts": [
+          "same_project_earlier_application_under_review"
+        ],
+        "observations": [
+          {
+            "id": "exp:same_project_earlier_application_under_review:1",
+            "value": false,
+            "observed_on": "2025-01-01"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "NEH will not accept a second application for the same project while the first is still under review.",
+      "note": "La solicitud anterior dejó de estar en revisión."
+    }
+  }
+}
