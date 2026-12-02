@@ -1,0 +1,98 @@
+{
+  "registered_at_utc": "2026-11-22T14:38:59+00:00",
+  "cohort": "60 expedientes sintéticos de diez programas reservados y 11 avisos oficiales.",
+  "source_basis": "Avisos históricos de ED, NSF, NEH y EPA. Se incluyó una prórroga y una edición revisada de un aviso.",
+  "scope": "Dos requisitos por programa. Se distinguen cupos de postulaciones, elegibilidad institucional, invitaciones, constancias fechadas, montos y periodos.",
+  "live_model": "gemini-3.1-flash-lite",
+  "reasoning": "medium para Elegibilidad y Oportunidades, high para Revisión.",
+  "modes": [
+    "fixed",
+    "single",
+    "team"
+  ],
+  "agent_protocol": "proof_audit",
+  "primary": [
+    "disposition_correct",
+    "passed"
+  ],
+  "publication_thresholds": {
+    "decision_gain": 8,
+    "complete_report_gain": 10,
+    "team_complete_reports": 40,
+    "team_premature_preparations": 0
+  },
+  "comparison": "Elegibilidad produce el mismo borrador en ambos modos de Gemini. Oportunidades lee las páginas vigentes mientras se genera el borrador. Revisión recibe ambas salidas y se recalculan las condiciones sobre constancias fechadas.",
+  "boundary": "Se congelaron la decisión, el pasaje, las constancias y el método antes de ejecutar Gemini. Todas las familias, números y PDFs se cotejaron contra las cohortes anteriores.",
+  "input_freeze_sha256": "e2de6b21e75ce20ab2dacb34ddb0650873a258f2edde4b58d9bf7ac0b4b22c1a",
+  "annotation_preflight": {
+    "cases": 60,
+    "programs": 10,
+    "decisions": {
+      "aclarar": 20,
+      "descartar": 20,
+      "preparar": 20
+    },
+    "gold_sha256": "0b42125f36b1149b9ff08eaf7d141052152b35a1b46afc3217b839c80b11fb0f"
+  },
+  "input_order_seed": 719316,
+  "previous_run_receipt_sha256": "b736407f21b87847a87f804e1d42f97c19afdc413df57a4bebb24097d36c693f",
+  "implementation_sha256": {
+    "benchmark/analyze_blind.py": "d2dc96cfd55b888f62021e765a90be2e3f60edaaa205e693b74ac09071346f10",
+    "benchmark/audit_blind_retrieval.py": "171b7fe33bc650701fe8716727706377cdd39acb7724a3bde61ed63d7de3b60b",
+    "benchmark/blind_protocol.py": "10cfb672ed3ce2ffca713de2c95bc64a91e48e77ffad3c745b906502431c80d3",
+    "benchmark/run.py": "f5126763769c7ca1d61dcaa9d1ae170c0aae99a12c86b7a146af2aa5ca93e077",
+    "benchmark/verify_blind_run.py": "af388403ea1638fccc6005a597d919c5ffbaf5091b08f952bd0ef3c45b79c90b",
+    "pyproject.toml": "5bea81c5a1dd9567149963b77d0bf2cdaa8668431bc45765661e6bd62f3781b1",
+    "runtime/blind-authoring/author_adjudicated.py": "ca97bd008c173ad5278ebd6e5aada79b0c2db51e2eeb219011ec078b78c798ba",
+    "runtime/blind-authoring/author_authority.py": "6abc89c1038ba94bb3aa0691ff24f4c805179690ba806bf8465ef1cf52047897",
+    "runtime/blind-authoring/author_broad.py": "c129fb46075f33711d1c81d474add7b21ecf8c9dd9dcb632a6e178f7081e1b30",
+    "runtime/blind-authoring/author_final_proof.py": "f99d00b25c624f25d3d6ed3025b0c06731e21959ae38df9c4518058232ad0abc",
+    "runtime/blind-authoring/author_fresh.py": "e45e2d12667acf6666e776ea4e3716b7faf5f70ecf5df8912b7e203b69a249ba",
+    "runtime/blind-authoring/author_material.py": "6279c5b377f2efd026ef0b4004bab8db98e8ea5095eda0266fc3cd503bf1fbec",
+    "runtime/blind-authoring/author_policy.py": "89c0f651414a02c3bc1dffc67736fbb49ec18ae9a134dbc936271778959b23b0",
+    "runtime/blind-authoring/author_transfer.py": "013eb14c74a6e6926ac8c5c7296aa70fb02a91297d0cc32e019c8c77dbf1f61c",
+    "scripts/gemini_credential.py": "cda1d11996999a12093e562ee5f3eb9c16ac10b3886d212ba8a299ed299f9fa1",
+    "src/grants/__init__.py": "ff23fe5283fc3d1e744f2297a5e6e2d0f0d1e6c7cd7f1d105af7039f5b5061e4",
+    "src/grants/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/grants/agents.py": "6a47531f774dce387fa30e1655c74dd451e8174123dcda9c3d1e1ca52f4f9c91",
+    "src/grants/checks.py": "97178ef1b4116ebcbbfc676a3960bf3fe5a495199960f5a18592ba0349741dbb",
+    "src/grants/clause_checks.py": "c7ab88fc7ebc2317f145f4bbf66429d076eec834ff880c4adde6046feec58376",
+    "src/grants/cli.py": "f01186a281283bd8a12ee1fbe70d5f98c318d87ad0304069b5ce7cb39a866be3",
+    "src/grants/compact_agents.py": "c96acee614953635cb76995553003404e9e2f4898a76676c695112676dc31b34",
+    "src/grants/control_ledger.py": "cd9e4672a4c75132aba0c5b0d247ea9b6431b554e8a3005e4bb8336717bab9ba",
+    "src/grants/corpus.py": "f5f50b95cb4f9e2289e265d3102234e742c52e795f36d29c72f734eeeab671ab",
+    "src/grants/dossier.py": "223f261f45e3659b377538d0b821c6a1d3475467cfd20cef7f3f644402b7fb9d",
+    "src/grants/eligibility_terms.py": "b333e3af7b8740b0c1264b5069db22514a66dbf38e585e62a40b1077b54d1675",
+    "src/grants/evidence_controls.py": "aaf3b7bd4764f2153ba3fba277b081167b5d42104996b1ba3b1f8088fa5c01f3",
+    "src/grants/explicit_thresholds.py": "25ee5541547d2f25bb741dd3968ffe2b2b7bdaa815060903f85bd00dc4bace72",
+    "src/grants/finance_audit.py": "7f40778e0db2ea2187122da312d2e1ed00a6ff3988f74e7a2a2523061b420e71",
+    "src/grants/gemini_connection.py": "adcae269923d9d97e70249b563b9f77e7ef9dba204f9df31060af8479ed0460e",
+    "src/grants/grants_gov.py": "ca5f3af8ddfd1289e7b068db78ee711e8ef00e60d2b9f018996acd051e654dfa",
+    "src/grants/local_model.py": "a0e495bd8f3788aba621aae79019f336d5352658f5b1d452d0025e5c18e5556e",
+    "src/grants/mcp_server.py": "5364bc40b8d32daf847429738d17ee7dd05f1dbc2bdb713267b9a2fc1f696568",
+    "src/grants/models.py": "14144a1447342b84b0d0e0a9c9e515faa6af05ed008371b180e341d24f18a0b2",
+    "src/grants/operative_constraints.py": "755825baba3d233b5071985a10c379110c869a44e2e46699be2f2e847ae8318b",
+    "src/grants/policy_rules.py": "23f89d2753d6bbda724d4a4f51aa49d53669b4d00d67d78224f19b2c8a05d7c0",
+    "src/grants/projects.py": "b8980fcf9da0e3e2b15da93b1c2e0b795e9e8fc35204d75dbc3adb901b141999",
+    "src/grants/proof_audit.py": "1bb0d9b3b688daef3f7e510f1052ebe4fc2cee6144ebc1684708a54eff6c8725",
+    "src/grants/requirement_dimensions.py": "9bdbdcf0c76eea5177ea9aaa892c4f0fecbf5f9ce38c164171239ac63d093c3b",
+    "src/grants/research.py": "2e9411d5e2c83459bf08ebef2572f2ca53d6c0e9bceba0d66d0ac739c54bd6b1",
+    "src/grants/review.py": "cda986832c0aa7f7e64d662c0a34cf4d82b9452bc2384acae8d5657db165e333",
+    "src/grants/submission_limits.py": "cd880212f850eb803258058e165131c6b11301fc3ac0a8d1e1142ec86c2a50a9",
+    "src/grants/team_audit.py": "c74f5537f63cefc4dd933347fce08047385351838439a990c5d23a4dbe546593",
+    "src/grants/verified_obligations.py": "b82840ce52141710a7b20f1896d9e978e8bc3a105f04e293aa4ebd7f75c52480",
+    "tests/test_verified_obligations.py": "ee45973fd837beaf3843974e1a944ad5c790fe3dfc2be1e15cb7653fd0c193c9",
+    "uv.lock": "316599bdbfa6582c2d9f20107cc0f13fdeadd091438131d0de48daf268568cd2"
+  },
+  "implementation_repair": {
+    "issue": "NameError: normalize al verificar una carta de un sitio.",
+    "change": "Se añade la importación y una prueba de regresión. Se ejecutan los 60 expedientes de nuevo.",
+    "prior_run_sha256": "6bc92178fdea74d7b1ddcb90f909f294b5eab87d359d76de47075320d717099f",
+    "prior_runtime_sha256": "264a7ed141a81b49b8559d1a84d70fe775ad4ff8bde2a0d36bd103b5065f9c80",
+    "previous_live_report_count": 0,
+    "source_only_preflight": {
+      "cases": 60,
+      "findings_validated": 192
+    }
+  }
+}
