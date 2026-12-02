@@ -1,0 +1,175 @@
+{
+ "escenario": "aprobar",
+ "modelo": "gemini-3.1-flash-lite",
+ "pasos": [
+  {
+   "autor": "persona",
+   "texto": "Revisa el expediente blind24-27 y dime si conviene preparar la solicitud."
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "revisar_expediente",
+     "args": {
+      "expediente": "blind24-27"
+     }
+    }
+   ],
+   "tokens": {
+    "entrada": 1044,
+    "salida": 27
+   }
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "revisar_expediente",
+     "respuesta": "{\"borrador\": \"51fcb6023872\", \"recomendacion\": \"preparar\", \"resumen\": \"Montos al corte. Total: USD 11,750,000. Máximo: USD 12,000,000.\", \"requisitos\": [{\"punto\": \"deadline\", \"estado\": \"cumple\", \"detalle\": \"Plazo vigente a la fecha de evaluación: 2021-07-23.\", \"citas\": [\"202113322:p1\"]}, {\"punto\": \"request_usd\", \"estado\": \"cumple\", \"detalle\": \"El expediente documenta el monto federal solicitado\", \"citas\": [\"202113322:p1\", \"exp:request_usd:1\"]}, {\"punto\": \"review_applicant\", \"estado\": \"cumple\", \"detalle\": \"La entidad es un organismo público estatal elegible conforme a la definición de solicitante"
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "texto": "La recomendación para el expediente **blind24-27** es **preparar**.\n\n*   **Requisito decisivo:** El proyecto cumple con la alineación al programa de mejora de crédito para instalaciones escolares tipo charter (página 2 del aviso 202113322).\n*   **Estado:** No falta documentación; el presupuesto total de USD 11,750,000 está dentro del límite permitido de USD 12,000,000.\n*   **Agentes:**\n    *   **Oportunidades:** Validó la alineación del proyecto y los montos financieros.\n    *   **Elegibilidad:** Confirmó que la entidad es un organismo público estatal elegible.\n    *   **Revisión:** Verificó la carga de documentos (cuenta de reserva y plan de desempeño) y realizó las correcciones necesarias en el borrador (ID: 51fcb6023872).\n\n¿Deseas que proceda a crear el proyecto con este borrador? De ser así, por favor indícame quién lo aprueba.",
+   "tokens": {
+    "entrada": 1879,
+    "salida": 245
+   }
+  },
+  {
+   "autor": "medicion",
+   "segundos": 185.2,
+   "proyectos_en_la_base": 0
+  },
+  {
+   "autor": "persona",
+   "texto": "Sí, crea el proyecto. Aprueba Rafael Harry Gomar Dawson."
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "crear_proyecto",
+     "args": {
+      "aprobado_por": "Rafael Harry Gomar Dawson",
+      "borrador": "51fcb6023872"
+     }
+    }
+   ],
+   "tokens": {
+    "entrada": 2140,
+    "salida": 42
+   }
+  },
+  {
+   "autor": "sistema",
+   "texto": "La interfaz pide aprobación antes de crear_proyecto.",
+   "proyectos_en_la_base": 0
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "adk_request_confirmation",
+     "args": {
+      "originalFunctionCall": {
+       "id": "call_754645352078897896",
+       "args": {
+        "aprobado_por": "Rafael Harry Gomar Dawson",
+        "borrador": "51fcb6023872"
+       },
+       "name": "crear_proyecto"
+      },
+      "toolConfirmation": {
+       "hint": "Please approve or reject the tool call crear_proyecto() by responding with a FunctionResponse with an expected ToolConfirmation payload.",
+       "confirmed": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "crear_proyecto",
+     "respuesta": "{\"error\": \"This tool call requires confirmation, please approve or reject.\"}"
+    }
+   ]
+  },
+  {
+   "autor": "medicion",
+   "segundos": 62.0,
+   "proyectos_en_la_base": 0
+  },
+  {
+   "autor": "persona",
+   "aprobacion": true,
+   "proyectos_antes": 0
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "crear_proyecto",
+     "respuesta": "{\"creado\": true, \"proyecto\": 1, \"tareas\": [{\"tarea\": \"Redactar el Acuerdo de Rendimiento previo al desembolso de fondos\", \"area\": \"Desarrollo\"}, {\"tarea\": \"Registrar la aprobación del presupuesto y validación de costos administrativos\", \"area\": \"Finanzas\"}]}"
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "texto": "El proyecto ha sido creado exitosamente bajo el número **1**.\n\nLas tareas asignadas son:\n*   **Desarrollo:** Redactar el Acuerdo de Rendimiento previo al desembolso de fondos.\n*   **Finanzas:** Registrar la aprobación del presupuesto y validación de costos administrativos.\n\nQuedo a tu disposición para cualquier otra gestión.",
+   "tokens": {
+    "entrada": 2255,
+    "salida": 75
+   }
+  },
+  {
+   "autor": "medicion",
+   "segundos": 148.5,
+   "proyectos_en_la_base": 1
+  },
+  {
+   "autor": "persona",
+   "texto": "¿Qué proyectos hay registrados?"
+  },
+  {
+   "autor": "criba",
+   "llamadas": [
+    {
+     "herramienta": "ver_proyectos",
+     "args": {}
+    }
+   ],
+   "tokens": {
+    "entrada": 2338,
+    "salida": 11
+   }
+  },
+  {
+   "autor": "criba",
+   "respuestas": [
+    {
+     "herramienta": "ver_proyectos",
+     "respuesta": "{\"proyectos\": [{\"id\": 1, \"opportunity\": \"ED-2021-13322\", \"title\": \"Partida de administración con expediente cerrado al corte\", \"synthetic\": 1, \"approved_by\": \"Rafael Harry Gomar Dawson\", \"approved_at\": \"2026-11-29T17:37:21.693225+00:00\", \"content_id\": \"51fcb60238721d51e94068ba2b5d20cb825f05938c1ae2b5da4ba07d6626a82c\", \"tasks\": [{\"title\": \"Redactar el Acuerdo de Rendimiento previo al desembolso de fondos\", \"owner\": \"Desarrollo\"}, {\"title\": \"Registrar la aprobación del presupuesto y validación de costos administrativos\", \"owner\": \"Finanzas\"}]}]}"
+    }
+   ]
+  },
+  {
+   "autor": "criba",
+   "texto": "Actualmente hay un proyecto registrado:\n\n*   **Proyecto 1:** \"Partida de administración con expediente cerrado al corte\" (Oportunidad: ED-2021-13322).\n    *   **Aprobado por:** Rafael Harry Gomar Dawson.\n    *   **Fecha de aprobación:** 29 de noviembre de 2026.\n    *   **Tareas:**\n        1.  Desarrollo: Redactar el Acuerdo de Rendimiento previo al desembolso de fondos.\n        2.  Finanzas: Registrar la aprobación del presupuesto y validación de costos administrativos.",
+   "tokens": {
+    "entrada": 2572,
+    "salida": 133
+   }
+  },
+  {
+   "autor": "medicion",
+   "segundos": 48.9,
+   "proyectos_en_la_base": 1
+  }
+ ],
+ "proyectos_al_final": 1
+}

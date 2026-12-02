@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="grants-session" content="__GRANTS_SESSION__">
+<title>CRIBA · Mesa de revisión</title>
+<style>
+  :root {
+    --ink:#1b1f24; --text:#2f353d; --mute:#5f6873; --faint:#8a929c;
+    --rule:#dde1e6; --rule-soft:#eceff2; --paper:#fff; --side:#f7f8f9;
+    --accent:#1f4f8a; --accent-ink:#173d6b; --accent-tint:#eef3f9;
+    --ok:#1f6b3d; --warn:#8a5600; --stop:#a42a20;
+    --serif:Georgia,"Times New Roman",serif;
+    --mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
+  }
+  *,*::before,*::after { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  @media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }
+  body { margin:0; background:var(--paper); color:var(--text); font:15.5px/1.55 system-ui,"Segoe UI",sans-serif; }
+  h1,h2,h3,p,ol,ul,dl,dd,blockquote { margin:0; }
+  h1,h2,h3 { color:var(--ink); }
+  button,select,input { font:inherit; color:inherit; }
+  button { cursor:pointer; }
+  [hidden] { display:none !important; }
+  a { color:var(--accent); text-underline-offset:.18em; }
+  :is(button,select,input,a,summary):focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .mono { font-family:var(--mono); font-size:.86em; }
+  .muted { color:var(--mute); }
+  .small { font-size:.86rem; }
+
+  /* Barra superior */
+  .top { border-bottom:1px solid var(--rule); background:var(--paper); }
+  .top-inner { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; padding:.85rem clamp(1rem,3vw,2rem); }
+  .brand { display:flex; align-items:baseline; gap:.75rem; }
+  .brand b { font-size:1.15rem; color:var(--ink); letter-spacing:.04em; }
+  .brand abbr { text-decoration:none; cursor:help; }
+  .brand span { color:var(--mute); font-size:.92rem; }
+  .top nav { display:flex; gap:1.4rem; }
+  .link-button { background:none; border:0; padding:0; color:var(--accent); text-decoration:underline; text-decoration-color:transparent; text-underline-offset:.2em; }
+  .link-button:hover { text-decoration-color:currentColor; }
+
+  /* Distribución */
+  .layout { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:calc(100vh - 3.2rem); }
+  .side { background:var(--side); border-right:1px solid var(--rule); padding:1.5rem 1.25rem; }
+  .doc { padding:2rem clamp(1rem,4vw,3.5rem) 4rem; max-width:62rem; min-width:0; }
+
+  /* Panel lateral */
+  .side h2 { font-size:.8rem; font-weight:600; color:var(--mute); margin-bottom:.5rem; }
+  .examples { list-style:none; padding:0; border-top:1px solid var(--rule); }
+  .examples li { border-bottom:1px solid var(--rule); }
+  .example { display:block; width:100%; text-align:left; background:none; border:0; padding:.6rem .5rem; font-size:.92rem; color:var(--text); }
+  .example:hover { color:var(--accent); }
+  .example[aria-pressed="true"] { color:var(--accent-ink); font-weight:600; background:var(--accent-tint); }
+  .example:disabled { cursor:wait; }
+  .side form { display:grid; gap:.85rem; margin-top:2rem; }
+  label { display:block; font-size:.85rem; font-weight:600; color:var(--ink); margin-bottom:.3rem; }
+  select,input:not([type="checkbox"]) { width:100%; min-width:0; border:1px solid #c4cad2; border-radius:3px; background:var(--paper); min-height:2.35rem; padding:.35rem .5rem; }
+  .primary { background:var(--accent); color:#fff; border:1px solid var(--accent); border-radius:3px; padding:.55rem .9rem; font-weight:600; }
+  .primary:hover { background:var(--accent-ink); }
+  .primary:disabled { opacity:.55; cursor:wait; }
+  .secondary { background:var(--paper); border:1px solid #c4cad2; border-radius:3px; padding:.4rem .75rem; }
+  .secondary:hover { border-color:var(--accent); color:var(--accent); }
+  #run-status { min-height:1.4em; margin-top:.6rem; font-size:.86rem; color:var(--mute); }
+  .error { color:var(--stop) !important; }
+  .side-note { margin-top:1.75rem; font-size:.82rem; color:var(--mute); }
+
+  /* Encabezado del documento */
+  .eyebrow { font-size:.86rem; color:var(--mute); }
+  .doc h1 { font-size:clamp(1.55rem,2.6vw,2.05rem); line-height:1.2; font-weight:650; letter-spacing:-.012em; margin:.35rem 0 .4rem; max-width:36ch; }
+  .org { color:var(--text); }
+
+  /* Decisión */
+  .decision { margin-top:1.75rem; border-top:2px solid var(--ink); padding-top:1rem; }
+  .decision-label { font-size:.86rem; font-weight:600; color:var(--mute); }
+  .scale { list-style:none; padding:0; display:grid; grid-template-columns:repeat(3,1fr); margin-top:.5rem; border:1px solid var(--rule); }
+  .scale li { padding:.6rem .8rem; color:var(--faint); }
+  .scale li + li { border-left:1px solid var(--rule); }
+  .scale b { display:block; font-size:1.05rem; font-weight:600; }
+  .scale span { font-size:.82rem; }
+  .scale li[aria-current="true"] { background:var(--accent); color:#fff; }
+  .scale li[aria-current="true"] span { color:#dbe6f3; }
+  .summary { margin-top:1rem; font-size:1.05rem; color:var(--ink); max-width:70ch; }
+  .tally { margin-top:.6rem; font-size:.9rem; }
+  .next { margin-top:.35rem; font-size:.9rem; }
+  .terms { display:grid; grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr)); gap:.75rem 1.5rem; margin-top:1.25rem; padding-top:1rem; border-top:1px solid var(--rule); }
+  .terms dt { font-size:.8rem; color:var(--mute); }
+  .terms dd { color:var(--ink); font-weight:600; font-variant-numeric:tabular-nums; }
+  .run-info { margin-top:1rem; font-size:.82rem; color:var(--mute); }
+
+  /* Secciones */
+  .part { margin-top:2.5rem; }
+  .part > h2 { font-size:1.15rem; font-weight:650; padding-bottom:.45rem; border-bottom:1px solid var(--rule); display:flex; gap:.6rem; align-items:baseline; }
+  .lead { margin-top:.6rem; font-size:.9rem; color:var(--mute); max-width:70ch; }
+
+  /* Condiciones */
+  .conditions { list-style:none; padding:0; }
+  .condition { display:grid; grid-template-columns:6.5rem minmax(0,1fr); gap:1rem; padding:.95rem 0; border-bottom:1px solid var(--rule-soft); }
+  .status { font-size:.86rem; font-weight:650; }
+  .status[data-status="cumple"] { color:var(--ok); }
+  .status[data-status="pendiente"] { color:var(--warn); }
+  .status[data-status="bloquea"] { color:var(--stop); }
+  .condition-name { font-size:.8rem; color:var(--mute); }
+  .condition-detail { color:var(--ink); }
+  .passage { margin:.55rem 0 0; padding-left:1rem; font-family:var(--serif); font-size:.95rem; line-height:1.5; color:var(--text); max-width:68ch; }
+  .passage::before { content:"«"; } .passage::after { content:"»"; }
+  .sources { display:flex; flex-wrap:wrap; gap:.2rem 1.1rem; margin-top:.45rem; font-size:.84rem; }
+  .sources-label { color:var(--mute); }
+  .source { background:none; border:0; padding:0; text-align:left; color:var(--accent); text-decoration:underline; text-decoration-color:#b6c6db; text-underline-offset:.2em; }
+  .source:hover { text-decoration-color:currentColor; }
+  .source .mono { color:var(--mute); margin-right:.35rem; }
+
+  /* Por aclarar */
+  .plain-list { margin-top:.75rem; padding-left:1.25rem; }
+  .plain-list li { margin-bottom:.4rem; }
+  .subhead { font-size:.9rem; font-weight:650; color:var(--ink); margin-top:1rem; }
+
+  /* Hallazgos */
+  .findings { list-style:none; padding:0; }
+  .finding { padding:.95rem 0; border-bottom:1px solid var(--rule-soft); }
+  .finding > p { color:var(--ink); max-width:72ch; }
+
+  /* Agentes */
+  .roles { display:grid; grid-template-columns:repeat(auto-fit,minmax(14rem,1fr)); gap:1.5rem; margin-top:1rem; }
+  .role h3 { font-size:1rem; font-weight:650; }
+  .role .role-task { font-size:.85rem; color:var(--mute); margin-bottom:.55rem; }
+  .calls { padding-left:1.4rem; font-size:.86rem; }
+  .calls li { margin-bottom:.3rem; padding-left:.15rem; }
+  .calls li::marker { color:var(--faint); font-variant-numeric:tabular-nums; }
+  .calls .mono { color:var(--faint); }
+  .calls .source { font-size:inherit; }
+  details { margin-top:1.1rem; }
+  details > summary { cursor:pointer; font-weight:600; color:var(--ink); font-size:.92rem; }
+  details[open] > summary { margin-bottom:.6rem; }
+  #tool-sequence { font-size:.84rem; }
+
+  /* Aprobación */
+  .tasks { width:100%; border-collapse:collapse; margin-top:.75rem; font-size:.94rem; }
+  .tasks :is(th,td) { text-align:left; padding:.55rem .5rem .55rem 0; border-bottom:1px solid var(--rule-soft); vertical-align:top; }
+  .tasks th { font-size:.8rem; font-weight:600; color:var(--mute); border-bottom-color:var(--rule); }
+  .tasks td:first-child { color:var(--faint); width:2rem; font-variant-numeric:tabular-nums; }
+  .tasks td:last-child { white-space:nowrap; color:var(--mute); }
+  .approve-line { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; margin-top:1.1rem; }
+  #approval-receipt { font-size:.92rem; color:var(--ok); font-weight:600; }
+
+  .empty { margin-top:2rem; color:var(--mute); max-width:60ch; }
+
+  /* Diálogos */
+  dialog { width:min(46rem,calc(100% - 1.5rem)); max-height:calc(100dvh - 2rem); border:1px solid #b9c0c9; border-radius:4px; padding:0; color:var(--text); box-shadow:0 12px 40px #0f182433; }
+  dialog::backdrop { background:#141b2466; }
+  .dialog-top { position:sticky; top:0; background:var(--paper); display:flex; align-items:baseline; justify-content:space-between; gap:1rem; padding:1.1rem 1.4rem .8rem; border-bottom:1px solid var(--rule); }
+  .dialog-top h2 { font-size:1.1rem; font-weight:650; overflow-wrap:anywhere; }
+  .dialog-body { padding:1rem 1.4rem 1.4rem; }
+  .evidence-meta { font-size:.86rem; color:var(--mute); }
+  .page-text { margin-top:.9rem; padding:1rem 1.1rem; background:var(--side); border:1px solid var(--rule-soft); white-space:pre-wrap; overflow-wrap:anywhere; font-family:var(--serif); font-size:.92rem; line-height:1.55; max-height:55vh; overflow:auto; }
+  mark { background:#fbe9a6; color:inherit; padding:0 .05em; }
+  #evidence-link { margin-top:.8rem; font-size:.92rem; }
+  .digest { display:block; margin:.3rem 0 1rem; font-family:var(--mono); font-size:.78rem; color:var(--mute); overflow-wrap:anywhere; }
+  .approval-summary { margin-bottom:.4rem; }
+  .approval-summary dt { font-size:.8rem; color:var(--mute); }
+  .approval-summary dd { color:var(--ink); font-weight:600; margin-bottom:.5rem; }
+  .check-label { display:flex; gap:.55rem; align-items:flex-start; margin:.9rem 0 1.1rem; font-weight:400; color:var(--text); font-size:.92rem; }
+  .check-label input { width:1rem; height:1rem; margin-top:.2rem; flex:none; }
+  #approval-status { margin-top:.6rem; font-size:.88rem; }
+  .projects { list-style:none; padding:0; }
+  .projects > li { padding:.8rem 0; border-bottom:1px solid var(--rule-soft); }
+  .projects > li > strong { color:var(--ink); }
+  .projects .plain-list { margin-top:.4rem; font-size:.9rem; }
+
+  #evaluation { width:min(60rem,calc(100% - 1.5rem)); }
+  .evaluation-count { font-size:1.05rem; font-weight:650; color:var(--ink); }
+  .table-scroll { overflow-x:auto; margin-top:.75rem; }
+  .evaluation-table { width:100%; border-collapse:collapse; font-size:.88rem; text-align:left; }
+  .evaluation-table :is(th,td) { padding:.55rem .6rem .55rem 0; border-bottom:1px solid var(--rule-soft); vertical-align:top; }
+  .evaluation-table th { font-size:.8rem; font-weight:600; color:var(--mute); border-bottom-color:var(--rule); }
+  .evaluation-table .source { font-weight:600; }
+  .evaluation-table .miss { color:var(--stop); font-weight:600; }
+  .evaluation-table .pass { color:var(--ok); font-weight:600; }
+
+  /* Expediente y convocatoria */
+  .facts { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:1.25rem 2.5rem; margin-top:1.75rem; padding:1.1rem 0 0; border-top:1px solid var(--rule); }
+  .facts h2 { font-size:.8rem; font-weight:600; color:var(--mute); margin-bottom:.45rem; }
+  .facts .description { color:var(--ink); max-width:62ch; }
+  .facts dl { display:grid; grid-template-columns:auto minmax(0,1fr); gap:.3rem 1rem; margin-top:.75rem; font-size:.9rem; }
+  .facts dl > div { display:contents; }
+  .facts dt { color:var(--mute); }
+  .facts dd { color:var(--ink); font-weight:600; font-variant-numeric:tabular-nums; }
+  .facts .sources { margin-top:.6rem; }
+
+  /* Progreso de la revisión */
+  .busy { margin-top:1.75rem; border-top:2px solid var(--ink); padding-top:1rem; color:var(--ink); }
+  .busy p + p { margin-top:.25rem; font-size:.88rem; color:var(--mute); }
+  .busy .bar { height:2px; background:var(--rule); margin-top:.8rem; overflow:hidden; position:relative; }
+  .busy .bar::after { content:""; position:absolute; inset:0 auto 0 0; width:30%; background:var(--accent); animation:slide 1.4s ease-in-out infinite; }
+  @keyframes slide { from { left:-30%; } to { left:100%; } }
+  @media (prefers-reduced-motion:reduce) { .busy .bar::after { animation:none; width:100%; opacity:.4; } }
+  .mode-help { margin-top:.35rem; font-size:.8rem; color:var(--mute); line-height:1.45; }
+
+  /* Numeración automática de las secciones visibles */
+  #sections { counter-reset:part; }
+  .part:not([hidden]) { counter-increment:part; }
+  .part > h2::before { content:counter(part); color:var(--faint); font-weight:500; font-variant-numeric:tabular-nums; }
+  .part, .condition { scroll-margin-top:1rem; }
+  .next a { font-weight:600; }
+
+  /* Índice lateral */
+  .rail { display:none; }
+  @media (min-width:1180px) {
+    .layout { grid-template-columns:17rem minmax(0,1fr) 15rem; }
+    .rail { display:block; padding:2rem 1.25rem 2rem 0; }
+    .rail-inner { position:sticky; top:1.25rem; }
+    .rail h2 { font-size:.8rem; font-weight:600; color:var(--mute); }
+    .rail-verdict { font-size:1.05rem; font-weight:650; color:var(--accent-ink); margin:.2rem 0 .9rem; }
+    .toc { list-style:none; padding:0; border-left:1px solid var(--rule); font-size:.88rem; }
+    .toc a { display:flex; justify-content:space-between; gap:.6rem; padding:.3rem 0 .3rem .8rem; margin-left:-1px; border-left:2px solid transparent; color:var(--text); text-decoration:none; }
+    .toc a:hover { color:var(--accent); }
+    .toc a[aria-current="true"] { border-left-color:var(--accent); color:var(--accent-ink); font-weight:600; }
+    .toc .count { color:var(--faint); font-variant-numeric:tabular-nums; font-weight:400; }
+    .rail .primary { width:100%; margin-top:1.1rem; }
+  }
+
+  @media (max-width:820px) {
+    .facts { grid-template-columns:1fr; }
+    .layout { grid-template-columns:1fr; }
+    .side { border-right:0; border-bottom:1px solid var(--rule); }
+    .side form { margin-top:1.25rem; }
+    .condition { grid-template-columns:1fr; gap:.2rem; }
+    .scale li { padding:.5rem .6rem; } .scale span { display:none; }
+    .brand span { display:none; }
+  }
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner">
+  <div class="brand"><b><abbr title="Cotejo de Requisitos e Investigación Basada en Agentes">CRIBA</abbr></b><span>Qué convocatorias preparar</span></div>
+  <nav aria-label="Consultas"><button type="button" class="link-button" id="show-evaluation">Evaluación</button>
+    <button type="button" class="link-button" id="show-projects">Proyectos guardados</button></nav>
+</div></header>
+
+<div class="layout">
+  <aside class="side" aria-labelledby="case-heading">
+    <h2 id="case-heading">Expedientes de demostración</h2>
+    <ul class="examples" id="examples">
+      <li><button type="button" class="example" data-case="aba2-unsigned-explanation">ABA · la alternativa en la enmienda</button></li>
+      <li><button type="button" class="example" data-case="saef-competitive-after-extension">SAEF · cambio de plazo</button></li>
+      <li><button type="button" class="example" data-case="hhs-before-revision">HHS · preparar y aprobar</button></li>
+      <li><button type="button" class="example" data-case="worc-rural-consortium">WORC · investigar y preparar</button></li>
+    </ul>
+    <form id="review-form">
+      <div><label for="case">Expediente</label><select id="case" required></select></div>
+      <div><label for="mode">Modo de revisión</label><select id="mode">
+        <optgroup label="Ejecuciones guardadas">
+          <option value="recorded">Ejecución de Gemini guardada</option>
+          <option value="recorded_single">Un agente · ejecución guardada</option>
+          <option value="benchmark">Dictamen guardado del benchmark</option>
+        </optgroup>
+        <optgroup label="Ejecutar ahora">
+          <option value="triage">Reglas y agente focalizado</option>
+          <option value="fixed">Flujo fijo (solo reglas)</option>
+          <option value="single">Un agente</option>
+          <option value="team">Tres agentes · auditar borrador</option>
+        </optgroup>
+      </select><p class="mode-help" id="mode-help"></p></div>
+      <button type="submit" class="primary" id="run" disabled>Revisar expediente</button>
+    </form>
+    <p role="status" id="run-status"></p>
+    <p class="side-note">Los modos de «Ejecutar ahora» con agentes consultan Gemini y requieren una clave configurada.</p>
+  </aside>
+
+  <main class="doc" aria-live="polite">
+    <p class="eyebrow" id="case-context">Caso sintético</p>
+    <h1 id="review-title">Revisión de convocatorias</h1>
+    <p class="org" id="case-title"></p>
+
+    <section class="busy" id="busy" hidden>
+      <p><b>Revisando el expediente</b> · <span id="busy-time">0 s</span></p>
+      <p id="busy-detail"></p>
+      <div class="bar" aria-hidden="true"></div>
+    </section>
+    <p class="empty" id="empty-state">Elige un expediente y pulsa «Revisar expediente» para ver el dictamen.</p>
+
+    <section class="decision" id="outcome" aria-labelledby="decision-label" hidden>
+      <p class="decision-label" id="decision-label">Recomendación</p>
+      <ol class="scale" id="scale">
+        <li data-value="descartar"><b>Descartar</b><span>No conviene presentar</span></li>
+        <li data-value="aclarar"><b>Aclarar</b><span>Falta resolver algo antes de decidir</span></li>
+        <li data-value="preparar"><b>Preparar</b><span>Se puede preparar la solicitud</span></li>
+      </ol>
+      <p class="summary" id="conclusion"></p>
+      <p class="tally" id="tally"></p>
+      <p class="next muted" id="next-step"></p>
+    </section>
+
+    <section class="facts" id="facts" aria-label="Expediente y convocatoria" hidden>
+      <div>
+        <h2>Expediente del solicitante</h2>
+        <p class="description" id="dossier-summary"></p>
+        <dl id="dossier-terms"></dl>
+      </div>
+      <div id="notice-block" hidden>
+        <h2>Convocatoria</h2>
+        <dl id="terms"></dl>
+      </div>
+    </section>
+    <p class="run-info" id="trace-status"></p>
+
+    <div id="sections" hidden>
+      <section class="part" id="checks-section" aria-labelledby="checks-heading">
+        <h2 id="checks-heading">Condiciones comprobadas</h2>
+        <p class="lead">Cada condición muestra el pasaje que la sostiene y la página de origen. Pulsa una fuente para abrir la página completa con el pasaje resaltado.</p>
+        <ul class="conditions" id="checks"></ul>
+      </section>
+
+      <section class="part" id="open-section" aria-labelledby="open-heading" hidden>
+        <h2 id="open-heading">Por aclarar</h2>
+        <div id="questions-block"><p class="subhead">Preguntas</p><ul class="plain-list" id="questions"></ul></div>
+        <div id="missing-block"><p class="subhead">Documentos faltantes</p><ul class="plain-list" id="missing"></ul></div>
+      </section>
+
+      <section class="part" id="findings-section" aria-labelledby="findings-heading">
+        <h2 id="findings-heading">Evidencia del agente</h2>
+        <p class="lead" id="findings-lead"></p>
+        <ul class="findings" id="findings"></ul>
+      </section>
+
+      <section class="part" id="tools-section" aria-labelledby="tools-heading">
+        <h2 id="tools-heading">Actividad de ADK</h2>
+        <p class="lead" id="tools-lead">Qué consultó cada rol, en orden.</p>
+        <div class="roles" id="tools"></div>
+        <details id="corrections-section" hidden><summary>Correcciones verificadas</summary>
+          <p class="small muted" id="audit-decisions"></p><ul class="findings" id="corrections"></ul>
+        </details>
+        <details id="trajectory"><summary>Secuencia completa de llamadas</summary><ol class="calls" id="tool-sequence"></ol></details>
+      </section>
+
+      <section class="part" id="tasks-section" aria-labelledby="tasks-heading">
+        <h2 id="tasks-heading">Aprobación</h2>
+        <p class="lead" id="approval-lead"></p>
+        <table class="tasks" id="tasks-table"><thead><tr><th scope="col">#</th><th scope="col">Tarea propuesta</th><th scope="col">Responsable</th></tr></thead>
+          <tbody id="tasks"></tbody></table>
+        <div class="approve-line"><button type="button" class="primary" id="review-approval">Revisar para aprobar</button>
+          <span id="approval-receipt" role="status"></span></div>
+      </section>
+    </div>
+  </main>
+
+  <aside class="rail" aria-label="Índice del dictamen">
+    <div class="rail-inner" id="rail" hidden>
+      <h2>Recomendación</h2>
+      <p class="rail-verdict" id="rail-verdict"></p>
+      <h2>En este dictamen</h2>
+      <ol class="toc" id="toc"></ol>
+      <button type="button" class="primary" id="rail-approval" hidden>Revisar para aprobar</button>
+    </div>
+  </aside>
+</div>
+
+<dialog id="evidence" aria-labelledby="evidence-heading">
+  <div class="dialog-top"><h2 id="evidence-heading">Evidencia</h2><form method="dialog"><button class="secondary">Cerrar</button></form></div>
+  <div class="dialog-body">
+    <p class="evidence-meta" id="evidence-meta"></p>
+    <div id="evidence-text" class="page-text"></div>
+    <p id="evidence-link"></p>
+  </div>
+</dialog>
+
+<dialog id="approval" aria-labelledby="approval-heading">
+  <div class="dialog-top"><h2 id="approval-heading">Confirmar creación del proyecto</h2><form method="dialog"><button class="secondary">Cancelar</button></form></div>
+  <div class="dialog-body">
+    <dl class="approval-summary"><dt>Proyecto</dt><dd id="approval-case"></dd><dt>Tareas que se crearán</dt><dd id="approval-tasks"></dd></dl>
+    <p class="small muted">Huella del dictamen revisado</p><code class="digest" id="approval-digest"></code>
+    <form id="approval-form">
+      <label for="reviewer">Nombre de quien aprueba</label><input id="reviewer" maxlength="100" required autocomplete="off">
+      <label class="check-label"><input type="checkbox" id="confirm" required> He revisado este dictamen y autorizo la creación del proyecto y sus tareas.</label>
+      <button class="primary" id="approve" type="submit">Crear proyecto de prueba</button>
+      <p class="error" role="status" id="approval-status"></p>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="projects" aria-labelledby="project-heading">
+  <div class="dialog-top"><h2 id="project-heading">Proyectos guardados</h2><form method="dialog"><button class="secondary">Cerrar</button></form></div>
+  <div class="dialog-body" id="project-list"></div>
+</dialog>
+
+<dialog id="evaluation" aria-labelledby="evaluation-heading">
+  <div class="dialog-top"><h2 id="evaluation-heading">Evaluación de expedientes</h2><form method="dialog"><button class="secondary">Cerrar</button></form></div>
+  <div class="dialog-body">
+    <p id="evaluation-count" class="evaluation-count"></p>
+    <p class="small muted" id="evaluation-caption"></p>
+    <label class="check-label"><input type="checkbox" id="only-misses" checked> Mostrar solo los casos que requieren revisión</label>
+    <div class="table-scroll"><table class="evaluation-table" aria-label="Decisiones por expediente">
+      <thead><tr><th scope="col">Programa y expediente</th><th scope="col">Esperado</th><th scope="col">Flujo fijo</th><th scope="col">Ruta nueva</th><th scope="col">Resultado</th></tr></thead>
+      <tbody id="evaluation-cases"></tbody>
+    </table></div>
+  </div>
+</dialog>
+
+<script>
+const byId = id => document.getElementById(id);
+const session = document.querySelector('meta[name="grants-session"]').content;
+const money = new Intl.NumberFormat('es-MX', {style:'currency', currency:'USD', currencyDisplay:'code', maximumFractionDigits:0});
+const agents = {oportunidades:'Oportunidades', elegibilidad:'Elegibilidad', revisor:'Revisión',
+  investigador_unico:'Agente único', investigador_focalizado:'Agente focalizado'};
+const roleTasks = {elegibilidad:'Borrador a partir del expediente', oportunidades:'Requisitos del aviso y sus enmiendas',
+  revisor:'Coteja ambos resultados con las constancias fechadas', investigador_unico:'Revisa el expediente completo',
+  investigador_focalizado:'Investiga las condiciones que las reglas dejaron abiertas'};
+const roleOrder = ['elegibilidad', 'oportunidades', 'revisor', 'investigador_unico', 'investigador_focalizado'];
+const conditionNames = {notice:'Convocatoria', deadline:'Plazo', request_usd:'Monto solicitado', applicant_type:'Tipo de solicitante',
+  match_usd:'Contrapartida', review_applicant:'Solicitante', review_scope:'Encaje con el programa',
+  review_budget:'Monto y contrapartida', review_documents:'Documentos requeridos', review_audit:'Auditoría'};
+const fieldNames = {summary:'descripción del proyecto', documents:'inventario documental', request_usd:'monto solicitado',
+  match_usd:'contrapartida', applicant_type:'tipo de solicitante', signed_sector_partners:'socios firmados',
+  representative_explanation_signed:'explicación firmada'};
+const statusNames = {cumple:'Cumple', pendiente:'Pendiente', bloquea:'Bloquea'};
+const dates = new Intl.DateTimeFormat('es-MX', {dateStyle:'medium', timeZone:'UTC'});
+const date = day => day ? dates.format(new Date(day + 'T00:00:00Z')) : 'Pendiente';
+const modeHelp = {
+  recorded:'Muestra una ejecución real de Gemini guardada, con sus llamadas a herramientas. No consulta Gemini.',
+  recorded_single:'Ejecución guardada de un solo agente, para compararla con la del equipo de tres.',
+  benchmark:'Dictamen puntuado en la evaluación de expedientes. Solo consulta.',
+  triage:'Aplica las reglas y llama a un agente de Gemini solo para las condiciones que quedan abiertas.',
+  fixed:'Solo reglas deterministas. No usa Gemini.',
+  single:'Un agente de Gemini revisa el expediente completo.',
+  team:'Elegibilidad y Oportunidades trabajan en paralelo y Revisión audita el borrador. Puede tardar varios minutos.',
+};
+const busyHelp = {recorded:'Cargando la ejecución guardada.', recorded_single:'Cargando la ejecución guardada.',
+  benchmark:'Cargando el dictamen del benchmark.', fixed:'Aplicando las reglas.'};
+let cases = new Map();
+let active;
+let evaluation;
+let sourcesById = new Map();
+let selectionToken = 0;
+let busyTimer;
+
+function element(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+
+async function api(path, body) {
+  const headers = {'X-Grants-Session':session};
+  const config = {headers};
+  if (body !== undefined) {
+    headers['Content-Type'] = 'application/json';
+    Object.assign(config, {method:'POST', body:JSON.stringify(body)});
+  }
+  const response = await fetch(path, config);
+  const result = await response.json();
+  if (!response.ok) throw Error(typeof result.detail === 'string' ? result.detail : 'Comprueba los datos de la revisión.');
+  return result;
+}
+
+function term(label, value) {
+  const item = element('div');
+  item.append(element('dt', label), element('dd', value));
+  return item;
+}
+
+// Nombre legible de una fuente citada: documento y página, o campo del expediente.
+function sourceName(reference) {
+  const source = sourcesById.get(reference);
+  if (source?.pdf_page) return `${source.title}, p. ${source.pdf_page}`;
+  const field = reference.match(/^exp:([^:]+)/);
+  if (field) return `Expediente · ${fieldNames[field[1]] || field[1].replaceAll('_', ' ')}`;
+  return source?.title || '';
+}
+
+function sourceButton(reference, caseId, quote) {
+  const button = element('button', null, 'source');
+  button.type = 'button';
+  button.append(element('span', reference, 'mono'), sourceName(reference));
+  button.setAttribute('aria-label', `Abrir evidencia ${reference}`);
+  button.addEventListener('click', () => showEvidence(caseId, reference, quote));
+  return button;
+}
+
+function citeButtons(citations, caseId, quotes = new Map()) {
+  const list = element('div', null, 'sources');
+  if (!citations.length) return list;
+  list.append(element('span', citations.length > 1 ? 'Fuentes' : 'Fuente', 'sources-label'));
+  for (const reference of citations) list.append(sourceButton(reference, caseId, quotes.get(reference)));
+  return list;
+}
+
+// Los hallazgos traen el texto «Pasaje ID «cita»»; se separa la explicación del pasaje literal.
+function splitFinding(detail) {
+  const quotes = new Map();
+  for (const match of detail.matchAll(/Pasaje (\S+) «([\s\S]*?)»/g)) quotes.set(match[1], match[2].trim());
+  const text = detail.replace(/\n?Pasaje \S+ «[\s\S]*?»/g, '').trim();
+  return {text, quotes};
+}
+
+function passage(text) {
+  return element('blockquote', text, 'passage');
+}
+
+// Resalta el pasaje citado dentro de la página completa, tolerando cambios de espacios.
+function highlight(container, text, quote) {
+  container.replaceChildren();
+  const words = (quote || '').split(/\s+/).filter(Boolean).slice(0, 30);
+  let match = null;
+  if (words.length >= 3) {
+    const pattern = words.map(word => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s+');
+    match = new RegExp(pattern, 'i').exec(text);
+  }
+  if (!match) { container.textContent = text; return null; }
+  const mark = element('mark', match[0]);
+  container.append(text.slice(0, match.index), mark, text.slice(match.index + match[0].length));
+  return mark;
+}
+
+async function showEvidence(caseId, reference, quote) {
+  byId('evidence-heading').textContent = sourceName(reference) || reference;
+  byId('evidence-heading').dataset.reference = reference;
+  byId('evidence-meta').textContent = 'Cargando la fuente…';
+  byId('evidence-text').textContent = '';
+  byId('evidence-link').replaceChildren();
+  byId('evidence').showModal();
+  try {
+    const result = await api(`/api/evidence/${encodeURIComponent(caseId)}/${encodeURIComponent(reference)}`);
+    if (byId('evidence-heading').dataset.reference !== reference) return;
+    const source = result.source;
+    byId('evidence-heading').textContent = source.pdf_page ? `${source.title}, página ${source.pdf_page}` : source.title;
+    const parts = [reference];
+    if (source.section) parts.push(source.section);
+    if (source.version) parts.push(`Versión ${source.version}`);
+    if (source.pdf_page) parts.push(result.applicable ? 'Vigente a la fecha del expediente' : 'Versión anterior');
+    parts.push(`Disponible desde ${date(source.available_on)}`);
+    byId('evidence-meta').textContent = parts.join(' · ');
+    const text = result.text ?? JSON.stringify(source.observed_value, null, 2);
+    const mark = highlight(byId('evidence-text'), text, quote);
+    if (mark) mark.scrollIntoView({block:'center'});
+    if (source.url && new URL(source.url).protocol === 'https:') {
+      const link = element('a', source.pdf_page ? `Abrir el PDF oficial en la página ${source.pdf_page}` : 'Abrir el PDF oficial');
+      link.href = source.url + `#page=${source.pdf_page}`;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      byId('evidence-link').append(link);
+    }
+  } catch (error) {
+    byId('evidence-meta').textContent = error.message;
+  }
+}
+
+function showSelection() {
+  active = undefined;
+  const item = cases.get(byId('case').value);
+  if (!item) return;
+  byId('outcome').hidden = true;
+  byId('sections').hidden = true;
+  byId('rail').hidden = true;
+  byId('notice-block').hidden = true;
+  byId('trace-status').textContent = '';
+  byId('empty-state').hidden = false;
+  byId('empty-state').textContent = 'Pulsa «Revisar expediente» para ver el dictamen de este expediente.';
+  byId('case-context').textContent = `${item.opportunity} · expediente al ${date(item.as_of)}`;
+  byId('review-title').textContent = item.title;
+  byId('case-title').textContent = item.organization;
+  showDossier(item);
+  const savedMode = byId('mode').querySelector('[value="recorded"]');
+  savedMode.disabled = !item.recorded;
+  savedMode.textContent = item.recorded_single ? 'Tres agentes · ejecución guardada' : 'Ejecución de Gemini guardada';
+  byId('mode').querySelector('[value="recorded_single"]').disabled = !item.recorded_single;
+  if (byId('mode').selectedOptions[0]?.disabled) byId('mode').value = 'triage';
+  byId('run-status').textContent = '';
+  byId('run-status').classList.remove('error');
+  for (const button of byId('examples').querySelectorAll('[data-case]')) button.setAttribute('aria-pressed', String(button.dataset.case === item.id));
+  updateModeHelp();
+}
+
+function updateModeHelp() {
+  byId('mode-help').textContent = modeHelp[byId('mode').value] || '';
+}
+
+// Expediente del solicitante: descripción del proyecto (exp:summary:0) y datos básicos.
+async function showDossier(item) {
+  const token = ++selectionToken;
+  byId('facts').hidden = false;
+  byId('dossier-summary').textContent = 'Cargando la descripción del proyecto…';
+  byId('dossier-terms').replaceChildren(term('Solicitante', item.organization), term('Fecha del expediente', date(item.as_of)));
+  try {
+    const result = await api(`/api/evidence/${encodeURIComponent(item.id)}/${encodeURIComponent('exp:summary:0')}`);
+    if (token !== selectionToken) return;
+    byId('dossier-summary').textContent = result.text || 'El expediente no incluye una descripción del proyecto.';
+  } catch (error) {
+    if (token === selectionToken) byId('dossier-summary').textContent = error.message;
+  }
+}
+
+function link(text, target) {
+  const anchor = element('a', text);
+  anchor.href = `#${target}`;
+  return anchor;
+}
+
+function setBusy(mode) {
+  clearInterval(busyTimer);
+  byId('busy').hidden = !mode;
+  if (!mode) return;
+  byId('empty-state').hidden = true;
+  byId('busy-detail').textContent = busyHelp[mode] || 'Gemini está investigando el expediente. Puede tardar varios minutos.';
+  const started = Date.now();
+  const tick = () => { byId('busy-time').textContent = `${Math.round((Date.now() - started) / 1000)} s`; };
+  tick();
+  busyTimer = setInterval(tick, 1000);
+}
+
+// Índice lateral con las secciones visibles y resaltado de la sección en pantalla.
+const sectionObserver = new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    for (const anchor of byId('toc').querySelectorAll('a')) anchor.setAttribute('aria-current', String(anchor.hash === `#${entry.target.id}`));
+  }
+}, {rootMargin:'0px 0px -70% 0px'});
+
+function buildToc(counts) {
+  sectionObserver.disconnect();
+  const items = [];
+  for (const section of byId('sections').querySelectorAll('.part')) {
+    if (section.hidden) continue;
+    const anchor = link('', section.id);
+    anchor.append(element('span', section.querySelector('h2').textContent), element('span', counts[section.id] ?? '', 'count'));
+    const item = element('li');
+    item.append(anchor);
+    items.push(item);
+    sectionObserver.observe(section);
+  }
+  byId('toc').replaceChildren(...items);
+}
+
+function describeStep({tool, args}, caseId) {
+  const item = element('li');
+  const label = {
+    find_opportunities: () => `Buscó la convocatoria «${args?.query ?? ''}»`,
+    get_opportunity: () => 'Leyó la ficha de la convocatoria',
+    get_review_context: () => 'Leyó el expediente, la versión vigente, las condiciones verificadas y los extractos candidatos',
+    get_dossier: () => args?.keys?.length ? `Leyó del expediente: ${args.keys.join(', ')}` : 'Leyó el expediente',
+    search_evidence: () => `Buscó «${args?.query ?? ''}» en ${args?.source_id ?? 'las fuentes vigentes'}`,
+    verify_conditions: () => 'Verificó las condiciones',
+    verify_budget: () => 'Verificó el presupuesto',
+    set_model_response: () => 'Entregó su respuesta estructurada',
+    read_page: () => 'Abrió la página ',
+  }[tool];
+  item.append(label ? label() : tool);
+  if (tool === 'read_page' && args?.source_id && args?.page) {
+    const reference = `${args.source_id}:p${args.page}`;
+    const open = element('button', reference, 'source mono');
+    open.type = 'button';
+    open.setAttribute('aria-label', `Abrir evidencia ${reference}`);
+    open.addEventListener('click', () => showEvidence(caseId, reference));
+    item.append(open);
+  }
+  item.append(' ', element('span', tool, 'mono'));
+  return item;
+}
+
+function showReview(result, mode) {
+  active = result;
+  const {report} = result.draft;
+  const {metrics} = result;
+  const caseId = report.dossier_id;
+  sourcesById = new Map((report.sources || []).map(source => [source.id, source]));
+  byId('empty-state').hidden = true;
+  byId('case-context').textContent = `${report.opportunity} · expediente al ${date(report.as_of)}`;
+  byId('review-title').textContent = report.opportunity_title;
+  byId('case-title').textContent = `${report.organization} · ${report.project_title}`;
+
+  // Decisión
+  for (const option of byId('scale').children) option.setAttribute('aria-current', String(option.dataset.value === report.recommendation));
+  byId('scale').setAttribute('aria-label', `Recomendación: ${report.recommendation}`);
+  byId('conclusion').textContent = report.summary;
+  const counts = {cumple:0, pendiente:0, bloquea:0};
+  for (const check of report.checks) counts[check.status] = (counts[check.status] || 0) + 1;
+  const tallyParts = [`${counts.cumple} cumplen`];
+  if (counts.pendiente) tallyParts.push(`${counts.pendiente} pendientes`);
+  if (counts.bloquea) tallyParts.push(`${counts.bloquea} bloquean`);
+  byId('tally').textContent = `${report.checks.length} condiciones: ${tallyParts.join(', ')}.`;
+  const openItems = openQuestions(report).length + report.missing_documents.length;
+  const next = byId('next-step');
+  if (mode === 'benchmark') next.replaceChildren('Dictamen guardado del benchmark: solo consulta.');
+  else if (result.approvable) next.replaceChildren('Siguiente paso: revisa las tareas propuestas y ', link('aprueba el proyecto', 'tasks-section'), '.');
+  else if (report.recommendation === 'descartar') next.replaceChildren('No se creará un proyecto para esta convocatoria.');
+  else if (openItems) next.replaceChildren('Siguiente paso: resuelve ', link(openItems === 1 ? 'el punto por aclarar' : `los ${openItems} puntos por aclarar`, 'open-section'), ' antes de preparar la solicitud.');
+  else if (counts.pendiente || counts.bloquea) {
+    const pending = counts.pendiente + counts.bloquea;
+    next.replaceChildren('Siguiente paso: revisa ', link(pending === 1 ? 'la condición sin cumplir' : `las ${pending} condiciones sin cumplir`, 'checks-section'), ' antes de preparar la solicitud.');
+  }
+  else next.replaceChildren('Este dictamen no habilita la creación de un proyecto.');
+
+  // Expediente y convocatoria
+  const dossierTerms = [term('Solicitante', report.organization), term('Proyecto', report.project_title), term('Fecha del expediente', date(report.as_of))];
+  if (report.request_usd != null) dossierTerms.push(term('Monto solicitado', money.format(report.request_usd)));
+  if (report.match_usd != null) dossierTerms.push(term('Contrapartida ofrecida', money.format(report.match_usd)));
+  byId('dossier-terms').replaceChildren(...dossierTerms);
+  const deadline = date(report.deadline) + (report.deadline_time_et ? ` · ${report.deadline_time_et} ET` : '');
+  const terms = [term('Aviso', report.opportunity), term('Versión vigente', report.notice_version || 'Pendiente'), term('Cierre', deadline)];
+  if (report.ceiling_usd != null) terms.push(term('Tope publicado', money.format(report.ceiling_usd)));
+  if (report.required_match_usd != null) terms.push(term('Contrapartida mínima', money.format(report.required_match_usd)));
+  byId('terms').replaceChildren(...terms);
+  byId('notice-block').hidden = false;
+  const recordedMode = {team:'tres agentes', single:'un agente'}[metrics.mode];
+  const savedLabel = metrics.revalidated ? 'Ejecución guardada con presupuesto revalidado' :
+    (recordedMode ? `Ejecución guardada de ${recordedMode}` : 'Ejecución guardada');
+  const runLabel = metrics.recorded ? savedLabel : metrics.route === 'agent' ? 'Revisión en vivo' : 'Reglas verificadas';
+  const runParts = [runLabel, `${metrics.seconds} s`, `${metrics.input_tokens.toLocaleString('es-MX')} tokens de entrada`];
+  if (metrics.model) runParts.push(metrics.model);
+  byId('trace-status').textContent = runParts.join(' · ');
+
+  // Pasajes literales disponibles por fuente citada
+  const findings = report.findings.map(finding => ({...finding, ...splitFinding(finding.detail)}));
+  // Cada hallazgo se asocia a la condición con la que comparte más fuentes (índice de Jaccard).
+  const checkQuotes = report.checks.map(() => new Map());
+  const unattached = [];
+  for (const finding of findings) {
+    let best = -1, bestScore = 0;
+    report.checks.forEach((check, index) => {
+      const shared = check.citations.filter(reference => finding.citations.includes(reference)).length;
+      const score = shared / new Set([...check.citations, ...finding.citations]).size;
+      if (score > bestScore) { best = index; bestScore = score; }
+    });
+    if (best >= 0 && finding.quotes.size) for (const [reference, text] of finding.quotes) checkQuotes[best].set(reference, text);
+    else unattached.push(finding);
+  }
+
+  // 1. Condiciones
+  byId('checks').replaceChildren(...report.checks.map((check, index) => {
+    const quotes = checkQuotes[index];
+    const row = element('li', null, 'condition');
+    const state = element('div');
+    const status = element('p', statusNames[check.status] || check.status, 'status');
+    status.dataset.status = check.status;
+    state.append(status);
+    if (conditionNames[check.id]) state.append(element('p', conditionNames[check.id], 'condition-name'));
+    const body = element('div');
+    body.append(element('p', check.detail, 'condition-detail'));
+    for (const text of quotes.values()) body.append(passage(text));
+    if (check.citations.length) body.append(citeButtons(check.citations, caseId, quotes));
+    row.append(state, body);
+    return row;
+  }));
+
+  // 2. Por aclarar
+  const questions = openQuestions(report);
+  byId('questions').replaceChildren(...questions.map(text => element('li', text)));
+  byId('missing').replaceChildren(...report.missing_documents.map(text => element('li', text)));
+  byId('questions-block').hidden = !questions.length;
+  byId('missing-block').hidden = !report.missing_documents.length;
+  byId('open-section').hidden = !questions.length && !report.missing_documents.length;
+
+  // 3. Evidencia
+  // Solo los hallazgos que no aparecen ya bajo una condición.
+  byId('findings-section').hidden = !unattached.length;
+  byId('findings-lead').textContent = unattached.length === findings.length
+    ? 'Hallazgos del dictamen con el pasaje literal que cita cada uno.'
+    : `Hallazgos que no corresponden a una condición de la lista. Los otros ${findings.length - unattached.length} aparecen junto a su condición.`;
+  byId('findings').replaceChildren(...unattached.map(finding => {
+    const item = element('li', null, 'finding');
+    item.append(element('p', finding.text));
+    for (const text of finding.quotes.values()) item.append(passage(text));
+    item.append(citeButtons(finding.citations, caseId, finding.quotes));
+    return item;
+  }));
+
+  // 4. Actividad de ADK
+  const steps = metrics.tool_steps || [];
+  const byRole = new Map();
+  for (const step of steps) {
+    if (!byRole.has(step.agent)) byRole.set(step.agent, []);
+    byRole.get(step.agent).push(step);
+  }
+  const rank = name => roleOrder.includes(name) ? roleOrder.indexOf(name) : roleOrder.length;
+  const roles = [...byRole.keys()].sort((a, b) => rank(a) - rank(b));
+  byId('tools-section').hidden = !steps.length;
+  byId('tools-lead').textContent = roles.length > 1 ? 'Qué consultó cada rol, en orden. Las llamadas de los roles se intercalan; la secuencia completa está al final.' : 'Qué consultó el agente, en orden.';
+  byId('tools').replaceChildren(...roles.map(name => {
+    const column = element('div', null, 'role');
+    column.append(element('h3', agents[name] || name));
+    if (roleTasks[name]) column.append(element('p', roleTasks[name], 'role-task'));
+    const list = element('ol', null, 'calls');
+    list.append(...byRole.get(name).map(step => describeStep(step, caseId)));
+    column.append(list);
+    return column;
+  }));
+  byId('trajectory').open = false;
+  byId('tool-sequence').replaceChildren(...steps.map(step => {
+    const item = describeStep(step, caseId);
+    item.prepend(`${agents[step.agent] || step.agent}: `);
+    return item;
+  }));
+  const corrections = metrics.corrections || [];
+  byId('corrections-section').hidden = !metrics.paired_baseline;
+  byId('corrections-section').open = Boolean(corrections.length);
+  if (metrics.paired_baseline) {
+    const first = metrics.paired_baseline.draft.report.recommendation;
+    byId('audit-decisions').textContent = `Borrador ${first} · revisión ${report.recommendation} · ${corrections.length} correcciones aplicadas`;
+  }
+  byId('corrections').replaceChildren(...corrections.map(correction => {
+    const item = element('li', null, 'finding');
+    item.append(element('p', `${agents[correction.agent] || correction.agent}: ${correction.detail}`),
+      citeButtons(correction.citations, caseId));
+    return item;
+  }));
+
+  // 5. Aprobación
+  byId('tasks').replaceChildren(...report.tasks.map((task, index) => {
+    const row = element('tr');
+    row.append(element('td', String(index + 1)), element('td', task.title), element('td', task.owner));
+    return row;
+  }));
+  byId('tasks-table').hidden = !report.tasks.length;
+  byId('approval-lead').textContent = result.approvable
+    ? 'El dictamen cumple todas las condiciones. Revisa las tareas; al aprobar se crean el proyecto y sus tareas en la base local.'
+    : mode === 'benchmark' ? 'Los dictámenes del benchmark solo se consultan. Para aprobar, abre una ejecución guardada o genera una revisión nueva.'
+    : 'Este dictamen no puede crear un proyecto. La aprobación requiere la recomendación «preparar», tareas propuestas y todas las condiciones en «cumple».';
+  byId('review-approval').hidden = !result.approvable;
+  byId('approval-receipt').textContent = '';
+  byId('outcome').hidden = false;
+  byId('sections').hidden = false;
+
+  // Índice lateral
+  byId('rail-verdict').textContent = statusLabel(report.recommendation);
+  byId('rail-approval').hidden = !result.approvable;
+  buildToc({
+    'checks-section': `${counts.cumple}/${report.checks.length}`,
+    'open-section': String(openItems),
+    'findings-section': String(unattached.length),
+    'tools-section': String(steps.length),
+    'tasks-section': report.tasks.length ? String(report.tasks.length) : '',
+  });
+  byId('rail').hidden = false;
+}
+
+function statusLabel(value) {
+  return value ? value[0].toUpperCase() + value.slice(1) : '';
+}
+
+// Preguntas abiertas sin repetir las condiciones pendientes, que ya aparecen en «Condiciones comprobadas».
+function openQuestions(report) {
+  const pending = new Set(report.checks.map(check => check.detail.trim()));
+  return report.questions.filter(question => !pending.has(question.trim()));
+}
+
+byId('case').addEventListener('change', showSelection);
+byId('mode').addEventListener('change', updateModeHelp);
+byId('rail-approval').addEventListener('click', () => byId('review-approval').click());
+byId('examples').addEventListener('click', event => {
+  const button = event.target.closest('[data-case]');
+  if (!button || byId('run').disabled || !cases.has(button.dataset.case)) return;
+  byId('case').value = button.dataset.case;
+  showSelection();
+  const item = cases.get(button.dataset.case);
+  byId('mode').value = item.recorded ? 'recorded' : 'triage';
+  byId('review-form').requestSubmit();
+});
+byId('review-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const caseId = byId('case').value;
+  const mode = byId('mode').value;
+  showSelection();
+  const controls = ['case', 'mode', 'run'].map(byId).concat([...byId('examples').querySelectorAll('button')]);
+  controls.forEach(item => { item.disabled = true; });
+  byId('run-status').textContent = 'Revisando el expediente…';
+  setBusy(mode);
+  try {
+    const result = await api('/api/reviews', {case:caseId, mode});
+    setBusy(null);
+    showReview(result, mode);
+    byId('run-status').textContent = 'Dictamen disponible.';
+  } catch (error) {
+    setBusy(null);
+    byId('run-status').classList.add('error');
+    byId('run-status').textContent = error.message;
+    byId('empty-state').hidden = false;
+    byId('empty-state').textContent = `No se pudo completar la revisión: ${error.message}`;
+  } finally {
+    controls.forEach(item => { item.disabled = false; });
+  }
+});
+
+byId('review-approval').addEventListener('click', () => {
+  if (!active?.approvable) return;
+  byId('approval-form').reset();
+  byId('approval-status').textContent = '';
+  byId('approval-case').textContent = active.draft.report.project_title;
+  byId('approval-tasks').textContent = String(active.draft.report.tasks.length);
+  byId('approval-digest').textContent = active.draft.sha256;
+  byId('approval').showModal();
+});
+byId('approval-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  if (!active?.approvable || !byId('confirm').checked) return;
+  byId('approve').disabled = true;
+  try {
+    const project = await api('/api/projects', {digest:active.draft.sha256, approved_by:byId('reviewer').value, confirmed:true});
+    byId('approval').close();
+    byId('approval-receipt').textContent = `Proyecto ${project.id} ${project.created ? 'creado' : 'ya guardado'} · ${project.tasks} tareas`;
+  } catch (error) {
+    byId('approval-status').textContent = error.message;
+  } finally {
+    byId('approve').disabled = false;
+  }
+});
+byId('show-projects').addEventListener('click', async () => {
+  const display = byId('project-list');
+  display.textContent = 'Cargando proyectos…';
+  byId('projects').showModal();
+  try {
+    const projects = await api('/api/projects');
+    if (!projects.length) { display.textContent = 'Aún no hay proyectos aprobados.'; return; }
+    const list = element('ul', null, 'projects');
+    for (const project of projects) {
+      const row = element('li');
+      row.append(element('strong', project.title), element('p', `${project.opportunity} · aprobado por ${project.approved_by}`, 'small muted'));
+      const tasks = element('ul', null, 'plain-list');
+      for (const task of project.tasks) tasks.append(element('li', `${task.title} (${task.owner})`));
+      row.append(tasks);
+      list.append(row);
+    }
+    display.replaceChildren(list);
+  } catch (error) { display.textContent = error.message; }
+});
+
+function renderEvaluation() {
+  const onlyMisses = byId('only-misses').checked;
+  const list = evaluation.cases.filter(row => !onlyMisses || !row.passed);
+  byId('evaluation-cases').replaceChildren(...list.map(row => {
+    const tr = element('tr');
+    const program = element('td');
+    const inspect = element('button', row.program, 'source');
+    inspect.type = 'button';
+    inspect.setAttribute('aria-label', `Abrir dictamen de ${cases.get(row.id).title}`);
+    inspect.addEventListener('click', () => {
+      if (byId('run').disabled) return;
+      byId('evaluation').close();
+      byId('case').value = row.id;
+      byId('mode').value = 'benchmark';
+      byId('review-form').requestSubmit();
+    });
+    program.append(inspect, element('p', cases.get(row.id).title, 'small muted'));
+    const scored = element('td');
+    scored.append(element('p', row.passed ? 'Pasó' : 'Revisar', row.passed ? 'pass' : 'miss'));
+    if (row.missing_citations.length) scored.append(element('p', `Citas ausentes: ${row.missing_citations.join(', ')}`, 'small muted'));
+    if (row.invalid_citations.length) scored.append(element('p', `Citas descartadas: ${row.invalid_citations.join(', ')}`, 'small muted'));
+    tr.append(program, element('td', row.expected), element('td', row.fixed), element('td', row.recommendation), scored);
+    return tr;
+  }));
+}
+byId('only-misses').addEventListener('change', () => { if (evaluation) renderEvaluation(); });
+byId('show-evaluation').addEventListener('click', async () => {
+  byId('evaluation').showModal();
+  try {
+    evaluation ??= await api('/api/evaluation');
+    const {summary, baseline} = evaluation;
+    byId('evaluation-count').textContent = `${summary.passed}/${summary.cases} casos con todos los criterios · ${baseline.passed}/${baseline.cases} en flujo fijo`;
+    byId('evaluation-caption').textContent = `Ejecución de referencia del 17 de noviembre. ${summary.dispositions_correct} decisiones correctas, ${summary.answered_by_rules} expedientes por reglas y ${summary.answered_by_agent} con Gemini.`;
+    renderEvaluation();
+  } catch (error) { byId('evaluation-caption').textContent = error.message; }
+});
+
+async function start() {
+  try {
+    const items = await api('/api/cases');
+    cases = new Map(items.map(item => [item.id, item]));
+    byId('case').replaceChildren(...items.map(item => new Option(item.title + ' · ' + item.opportunity, item.id)));
+    byId('case').value = 'aba2-unsigned-explanation';
+    showSelection();
+    byId('run').disabled = false;
+    if (cases.get(byId('case').value).recorded) {
+      byId('mode').value = 'recorded';
+      byId('review-form').requestSubmit();
+    }
+  } catch (error) {
+    byId('run-status').classList.add('error');
+    byId('run-status').textContent = error.message;
+  }
+}
+start();
+</script>
+</body>
+</html>
