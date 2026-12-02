@@ -1,0 +1,23 @@
+# Solo se sube lo que CRIBA lee en ejecución (lista blanca).
+/*
+!/Dockerfile
+!/requirements.txt
+!/src/
+!/sources/
+!/adk_demo/
+/adk_demo/*
+!/adk_demo/criba/
+!/data/
+/data/*
+!/data/raw/
+!/data/processed/
+!/data/synthetic/
+!/benchmark/
+/benchmark/*
+!/benchmark/blind_final_proof/
+!/benchmark/caso_real_perscholas/
+/benchmark/caso_real_perscholas/resultados/
+**/__pycache__/
+**/*.pyc
+.env
+.env.*
