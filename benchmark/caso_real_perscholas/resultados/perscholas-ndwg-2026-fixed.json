@@ -1,0 +1,102 @@
+{
+  "draft": {
+    "schema_version": 1,
+    "sha256": "f37571ab1a0bbc5f65cc6558f097c868b8c25c64c60bb84f92e6a4e6b969966d",
+    "report": {
+      "recommendation": "aclarar",
+      "summary": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+      "findings": [],
+      "questions": [
+        "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+        "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+        "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+        "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+        "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+      ],
+      "missing_documents": [],
+      "tasks": [],
+      "dossier_id": "perscholas-ndwg-2026",
+      "dossier_sha256": "d00b3155c3de5b9211583e8c6f756f85bc5ba4ce614eb0256513d366c1f3963d",
+      "organization": "Per Scholas Inc",
+      "project_title": "Per Scholas ante National Dislocated Worker Grants",
+      "synthetic": false,
+      "opportunity": "ETA-TEGL-09-24-CH1",
+      "opportunity_title": "National Dislocated Worker Grants, TEGL 09-24 Change 1",
+      "as_of": "2026-11-27",
+      "notice_id": "351889",
+      "notice_version": "Cambio 1",
+      "deadline": "2028-12-31",
+      "deadline_time_et": "23:59",
+      "request_usd": null,
+      "match_usd": null,
+      "required_match_usd": null,
+      "category": null,
+      "ceiling_usd": null,
+      "checks": [
+        {
+          "id": "deadline",
+          "status": "cumple",
+          "detail": "Plazo vigente a la fecha de evaluación: 2028-12-31.",
+          "citations": [
+            "351889:p1"
+          ]
+        },
+        {
+          "id": "request_usd",
+          "status": "pendiente",
+          "detail": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+          "citations": [
+            "351889:p1"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "pendiente",
+          "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_scope",
+          "status": "pendiente",
+          "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_budget",
+          "status": "pendiente",
+          "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_documents",
+          "status": "pendiente",
+          "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+          "citations": []
+        }
+      ],
+      "sources": [
+        {
+          "id": "351889:p1",
+          "title": "TEGL 09-24 Change 1",
+          "available_on": "2026-05-08",
+          "section": "Purpose and addressees",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/351889",
+          "version": "Cambio 1",
+          "pdf_page": 1,
+          "sha256": "9dd19e20926253c1ca973d6109bd77963c3be5882eb686a7be6319dbb8f8702a",
+          "retrieved_on": "2026-11-27",
+          "observed_value": null
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "mode": "fixed",
+    "route": "rules",
+    "tool_calls": [],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "invalid_citation_ids": [],
+    "seconds": 0.008
+  }
+}

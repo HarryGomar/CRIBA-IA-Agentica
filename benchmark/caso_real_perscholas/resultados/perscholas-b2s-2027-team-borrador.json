@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "sha256": "e2d21185bab119e2891e9babf65ecbd6607952784632eef41ec0eb87c6871b60",
+  "report": {
+    "recommendation": "aclarar",
+    "summary": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+    "findings": [
+      {
+        "detail": "Las organizaciones sin fines de lucro deben presentar resoluciones o cartas de apoyo de una entidad gubernamental estatal o local.\nPasaje 355722:p27 «more information on required documentation for indirect costs, see section D.2.e. at p. 26. vi. State/Local Government Support Letters Applicants that are a non-public entity (e.g., non-profits, private institutions of higher education) must submit one or more resolutions or letters that demonstrate that the application is supported by one or more States or political subdivisions of a State (e.g., counties or, municipalities) that encompass all»",
+        "citations": [
+          "355722:p27",
+          "exp:applicant_type:1",
+          "exp:irs_501c3:1"
+        ]
+      },
+      {
+        "detail": "Como organización sin fines de lucro, el solicitante debe obtener una carta de apoyo de una subdivisión estatal o local.\nPasaje 355722:p11 «7 • a city or other political subdivision of a State4; • an entity whose application is supported by a State or a political subdivision of a State and that is— o A nonprofit organization; o An institution of higher education; o A public-private partnership; o A science or research park; o A federal laboratory; o A venture development organization5; o An economic development organization or similar entity that is»",
+        "citations": [
+          "355722:p11",
+          "exp:summary:0",
+          "exp:applicant_type:1",
+          "exp:irs_501c3:1"
+        ]
+      },
+      {
+        "detail": "El solicitante debe elegir una ruta de financiamiento (Emerging o Growth Path) y no exceder una solicitud por programa.\nPasaje 355722:p6 «for their regions by building upon or augmenting existing regional assets and addressing regional challenges that impede technology development and scaling and/or firm growth. This B2S NOFO provides funding through two pathways. Applicants must choose one of the funding pathways for their applications based on the specific target technologies and aligned regional assets, resources, and capabilities. Applicants cannot submit more than one»",
+        "citations": [
+          "355722:p6",
+          "exp:dol_eta_funding_through_partner:1"
+        ]
+      },
+      {
+        "detail": "El programa exige una contrapartida no federal de al menos el 50% del costo total del proyecto (razón 1:1).\nPasaje 355722:p12 «that receive Federal funds under a B2S award cannot provide match or cost share for the same award. 3. What are the Cost Sharing or Matching Requirements? A minimum one-to-one (1:1) match is required for B2S awards. Applicants must demonstrate at the time of application a matching non-Federal share of at least 50 percent of the total project cost; i.e., for every dollar of Federal funds requested, applicants must»",
+        "citations": [
+          "355722:p12",
+          "exp:summary:0"
+        ]
+      },
+      {
+        "detail": "Constancias al corte. training free to learners: sí. Cumple la condición citada.\nPasaje 355722:p27 «Goods or services offered free or at less than (discounted) the usual charge can be considered an in-kind contribution and still require a signed letter of commitment.»",
+        "citations": [
+          "355722:p27",
+          "exp:training_free_to_learners:1"
+        ]
+      }
+    ],
+    "questions": [
+      "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+      "Las organizaciones sin fines de lucro deben presentar resoluciones o cartas de apoyo de una entidad gubernamental estatal o local.",
+      "El solicitante debe elegir una ruta de financiamiento (Emerging o Growth Path) y no exceder una solicitud por programa.",
+      "Acreditar el monto y la contrapartida.",
+      "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+    ],
+    "missing_documents": [
+      "Carta de apoyo de una entidad gubernamental (E16)",
+      "SF-424 (Formulario de solicitud)",
+      "Presupuesto detallado con fuentes de contrapartida",
+      "Certificación de costos indirectos (si aplica)"
+    ],
+    "tasks": [],
+    "dossier_id": "perscholas-b2s-2027",
+    "dossier_sha256": "4e4dad9ccf3dd17ba20cdf074f5a4f4a5c4f357cdd62964f86858f3e69451526",
+    "organization": "Per Scholas Inc",
+    "project_title": "Per Scholas ante Build to Scale FY2027",
+    "synthetic": false,
+    "opportunity": "EDA-B2S-2027",
+    "opportunity_title": "FY 2027 Build to Scale",
+    "as_of": "2026-11-27",
+    "notice_id": "355722",
+    "notice_version": "Inicial",
+    "deadline": "2027-02-26",
+    "deadline_time_et": "16:59",
+    "request_usd": null,
+    "match_usd": null,
+    "required_match_usd": null,
+    "category": null,
+    "ceiling_usd": null,
+    "checks": [
+      {
+        "id": "deadline",
+        "status": "cumple",
+        "detail": "Plazo vigente a la fecha de evaluación: 2027-02-26.",
+        "citations": [
+          "355722:p2"
+        ]
+      },
+      {
+        "id": "request_usd",
+        "status": "pendiente",
+        "detail": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+        "citations": [
+          "355722:p2"
+        ]
+      },
+      {
+        "id": "review_applicant",
+        "status": "pendiente",
+        "detail": "Las organizaciones sin fines de lucro deben presentar resoluciones o cartas de apoyo de una entidad gubernamental estatal o local.",
+        "citations": [
+          "355722:p27",
+          "exp:applicant_type:1",
+          "exp:irs_501c3:1",
+          "355722:p11",
+          "exp:summary:0",
+          "exp:training_free_to_learners:1"
+        ]
+      },
+      {
+        "id": "review_scope",
+        "status": "pendiente",
+        "detail": "El solicitante debe elegir una ruta de financiamiento (Emerging o Growth Path) y no exceder una solicitud por programa.",
+        "citations": [
+          "355722:p6",
+          "exp:dol_eta_funding_through_partner:1"
+        ]
+      },
+      {
+        "id": "review_budget",
+        "status": "pendiente",
+        "detail": "Acreditar el monto y la contrapartida.",
+        "citations": [
+          "355722:p12",
+          "exp:summary:0"
+        ]
+      },
+      {
+        "id": "review_documents",
+        "status": "pendiente",
+        "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+        "citations": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "355722:p2",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": "Key dates, funding amount and cost sharing",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 2,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      },
+      {
+        "id": "355722:p27",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": null,
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 27,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      },
+      {
+        "id": "exp:applicant_type:1",
+        "title": "ProPublica Nonprofit Explorer, Per Scholas Inc, EIN 04-3252955: «Designated as a 501(c)(3)» · https://projects.propublica.org/nonprofits/organizations/43252955",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": "nonprofit"
+      },
+      {
+        "id": "exp:irs_501c3:1",
+        "title": "ProPublica Nonprofit Explorer, Per Scholas Inc: «Designated as a 501(c)(3)» · https://projects.propublica.org/nonprofits/organizations/43252955",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": true
+      },
+      {
+        "id": "355722:p11",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": null,
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 11,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      },
+      {
+        "id": "exp:summary:0",
+        "title": "Descripción del proyecto",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": null
+      },
+      {
+        "id": "exp:training_free_to_learners:1",
+        "title": "«provides no-cost, accelerated career training to adults» · https://www.perscholas.org/learners/learner-faqs/",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": true
+      },
+      {
+        "id": "355722:p6",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": null,
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 6,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      },
+      {
+        "id": "exp:dol_eta_funding_through_partner:1",
+        "title": "Iniciativa con Capital IDEA Houston «leveraging funding awarded by the U.S. Department of Labor (DOL) Employment and Training Administration» · https://www.perscholas.org/about/partners-and-supporters/government-partners/",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": true
+      },
+      {
+        "id": "355722:p12",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": null,
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 12,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      }
+    ]
+  }
+}

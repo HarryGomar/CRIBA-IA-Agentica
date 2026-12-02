@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "sha256": "72dead0f3e17acf684e0ad22e4ae80aa66ea176233f543d94c2d92c1ea6283fa",
+  "report": {
+    "recommendation": "aclarar",
+    "summary": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+    "findings": [
+      {
+        "detail": "Per Scholas Inc califica como organización sin fines de lucro según el expediente.\nPasaje 355722:p3 «ii • A city or other political subdivision of a State; • An entity whose application is supported by a State or a political subdivision of a State, and that is— o A nonprofit organization; o An institution of higher education; o A public-private partnership; o A science or research park; o A Federal laboratory; o A venture development organization; o An economic development organization or similar entity that is»",
+        "citations": [
+          "355722:p3",
+          "exp:summary:0",
+          "exp:applicant_type:1",
+          "exp:irs_501c3:1"
+        ]
+      },
+      {
+        "detail": "No se ha definido el presupuesto, monto de contrapartida ni los compromisos financieros requeridos.\nPasaje 355722:p12 «that receive Federal funds under a B2S award cannot provide match or cost share for the same award. 3. What are the Cost Sharing or Matching Requirements? A minimum one-to-one (1:1) match is required for B2S awards. Applicants must demonstrate at the time of application a matching non-Federal share of at least 50 percent of the total project cost; i.e., for every dollar of Federal funds requested, applicants must»",
+        "citations": [
+          "355722:p12",
+          "exp:summary:0"
+        ]
+      },
+      {
+        "detail": "Faltan las cartas de apoyo gubernamental y el cumplimiento del proceso de revisión bajo E.O. 12372.\nPasaje 355722:p29 «the applicant’s State, EDA requires the following documentation: State does not participate No documentation required—check SF-424 box 19(c). State participates; this grant program not subject to review Documentation (e.g., a State executive order, a signed letter from the SPOC, or other written guidance from the SPOC) showing that this grant program is not subject to review—provide the documentation as an attachment and check SF-424 box 19(b).»",
+        "citations": [
+          "355722:p29",
+          "exp:summary:0"
+        ]
+      }
+    ],
+    "questions": [
+      "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+      "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+      "Acreditar el monto y la contrapartida.",
+      "Faltan las cartas de apoyo gubernamental y el cumplimiento del proceso de revisión bajo E.O. 12372.",
+      "¿Cuál es el presupuesto total solicitado y cuál es la estrategia para financiar el 50% de contrapartida requerido?",
+      "¿El proyecto cubrirá áreas en estados que requieren revisión bajo la E.O. 12372?"
+    ],
+    "missing_documents": [
+      "Cartas de apoyo de gobiernos estatales o locales",
+      "Documentación de contrapartida (compromisos financieros)",
+      "Formularios SF-424 y SF-LLL (si aplica)"
+    ],
+    "tasks": [],
+    "dossier_id": "perscholas-b2s-2027",
+    "dossier_sha256": "4e4dad9ccf3dd17ba20cdf074f5a4f4a5c4f357cdd62964f86858f3e69451526",
+    "organization": "Per Scholas Inc",
+    "project_title": "Per Scholas ante Build to Scale FY2027",
+    "synthetic": false,
+    "opportunity": "EDA-B2S-2027",
+    "opportunity_title": "FY 2027 Build to Scale",
+    "as_of": "2026-11-27",
+    "notice_id": "355722",
+    "notice_version": "Inicial",
+    "deadline": "2027-02-26",
+    "deadline_time_et": "16:59",
+    "request_usd": null,
+    "match_usd": null,
+    "required_match_usd": null,
+    "category": null,
+    "ceiling_usd": null,
+    "checks": [
+      {
+        "id": "deadline",
+        "status": "cumple",
+        "detail": "Plazo vigente a la fecha de evaluación: 2027-02-26.",
+        "citations": [
+          "355722:p2"
+        ]
+      },
+      {
+        "id": "request_usd",
+        "status": "pendiente",
+        "detail": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+        "citations": [
+          "355722:p2"
+        ]
+      },
+      {
+        "id": "review_applicant",
+        "status": "cumple",
+        "detail": "Per Scholas Inc califica como organización sin fines de lucro según el expediente.",
+        "citations": [
+          "355722:p3",
+          "exp:summary:0",
+          "exp:applicant_type:1",
+          "exp:irs_501c3:1"
+        ]
+      },
+      {
+        "id": "review_scope",
+        "status": "pendiente",
+        "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+        "citations": []
+      },
+      {
+        "id": "review_budget",
+        "status": "pendiente",
+        "detail": "Acreditar el monto y la contrapartida.",
+        "citations": [
+          "355722:p12",
+          "exp:summary:0"
+        ]
+      },
+      {
+        "id": "review_documents",
+        "status": "pendiente",
+        "detail": "Faltan las cartas de apoyo gubernamental y el cumplimiento del proceso de revisión bajo E.O. 12372.",
+        "citations": [
+          "355722:p29",
+          "exp:summary:0"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "355722:p2",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": "Key dates, funding amount and cost sharing",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 2,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      },
+      {
+        "id": "355722:p3",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": "Eligible applicants",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 3,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      },
+      {
+        "id": "exp:summary:0",
+        "title": "Descripción del proyecto",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": null
+      },
+      {
+        "id": "exp:applicant_type:1",
+        "title": "ProPublica Nonprofit Explorer, Per Scholas Inc, EIN 04-3252955: «Designated as a 501(c)(3)» · https://projects.propublica.org/nonprofits/organizations/43252955",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": "nonprofit"
+      },
+      {
+        "id": "exp:irs_501c3:1",
+        "title": "ProPublica Nonprofit Explorer, Per Scholas Inc: «Designated as a 501(c)(3)» · https://projects.propublica.org/nonprofits/organizations/43252955",
+        "available_on": "2026-11-27",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": true
+      },
+      {
+        "id": "355722:p12",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": null,
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 12,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      },
+      {
+        "id": "355722:p29",
+        "title": "FY27 B2S NOFO",
+        "available_on": "2026-11-20",
+        "section": null,
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355722",
+        "version": "Inicial",
+        "pdf_page": 29,
+        "sha256": "eb62a59835657454aa216ff3d831f1a41b06e2a1c95275d62d421fe301dad08b",
+        "retrieved_on": "2026-11-27",
+        "observed_value": null
+      }
+    ]
+  }
+}

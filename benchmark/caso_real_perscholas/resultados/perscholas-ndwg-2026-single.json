@@ -1,0 +1,356 @@
+{
+  "draft": {
+    "schema_version": 1,
+    "sha256": "61c2a7df7bcbe29ae0b534b0d01aa75c8c41c960696673854c5374a17e8a910d",
+    "report": {
+      "recommendation": "aclarar",
+      "summary": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+      "findings": [
+        {
+          "detail": "La entidad debe ser designada por el Gobernador para calificar como solicitante elegible bajo las categorías de entidades apropiadas.\nPasaje 351889:p17 «Applicants Eligible applicants for Employment Recovery DWGs include: 1. States workforce agencies or outlying areas, or a consortium of state workforce agencies; 2. Local WDBs or a consortium of WDBs; 3. Entities eligible for funding through the Indian and Native American Program in WIOA Section 166(c); 4. Appropriate entities determined by the governor of the state or outlying area involved; or 5. Entities that»",
+          "citations": [
+            "351889:p17",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "detail": "El expediente carece de la carta de apoyo requerida por la agencia estatal de fuerza laboral y las juntas locales de desarrollo.\nPasaje 351889:p20 «ii. the geographic or administrative reach to handle large-scale workforce issues; iii. financial and administrative capability to administer a Federal grant; iv. a letter of support for its DWG application from the relevant state workforce agency(ies) and WDBs for all of the geographic area(s) the DWG will serve;14 v. the capacity to submit required performance data through ETA’s performance reporting system; and vi.»",
+          "citations": [
+            "351889:p20",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "detail": "Per Scholas debe demostrar su capacidad administrativa y alcance geográfico para abordar eventos de dislocación a gran escala.\nPasaje 351889:p20 «to demonstrate to the Secretary of Labor their capability to effectively respond to circumstances related to particular dislocations must submit documentation that the applicant has: i. expertise with workforce development or training and addressing the impacts of large-scale dislocation events on affected workers; ii. the geographic or administrative reach to handle large-scale workforce issues; iii. financial and»",
+          "citations": [
+            "351889:p20",
+            "exp:summary:0",
+            "exp:operating_cities:1"
+          ]
+        }
+      ],
+      "questions": [
+        "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+        "La entidad debe ser designada por el Gobernador para calificar como solicitante elegible bajo las categorías de entidades apropiadas.",
+        "Per Scholas debe demostrar su capacidad administrativa y alcance geográfico para abordar eventos de dislocación a gran escala.",
+        "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+        "El expediente carece de la carta de apoyo requerida por la agencia estatal de fuerza laboral y las juntas locales de desarrollo.",
+        "¿Ha emitido el Gobernador una designación formal para que Per Scholas actúe como entidad elegible para solicitar fondos DWG?",
+        "¿Se cuenta con el apoyo documentado de las Juntas Locales de Desarrollo de la Fuerza Laboral en las zonas donde operará?"
+      ],
+      "missing_documents": [
+        "Carta de designación o determinación del Gobernador",
+        "Cartas de apoyo de las Agencias Estatales y Juntas de Desarrollo de la Fuerza Laboral",
+        "Declaración de trabajo (SOW) detallada",
+        "Presupuesto proyectado conforme a los límites de costos administrativos"
+      ],
+      "tasks": [],
+      "dossier_id": "perscholas-ndwg-2026",
+      "dossier_sha256": "d00b3155c3de5b9211583e8c6f756f85bc5ba4ce614eb0256513d366c1f3963d",
+      "organization": "Per Scholas Inc",
+      "project_title": "Per Scholas ante National Dislocated Worker Grants",
+      "synthetic": false,
+      "opportunity": "ETA-TEGL-09-24-CH1",
+      "opportunity_title": "National Dislocated Worker Grants, TEGL 09-24 Change 1",
+      "as_of": "2026-11-27",
+      "notice_id": "351889",
+      "notice_version": "Cambio 1",
+      "deadline": "2028-12-31",
+      "deadline_time_et": "23:59",
+      "request_usd": null,
+      "match_usd": null,
+      "required_match_usd": null,
+      "category": null,
+      "ceiling_usd": null,
+      "checks": [
+        {
+          "id": "deadline",
+          "status": "cumple",
+          "detail": "Plazo vigente a la fecha de evaluación: 2028-12-31.",
+          "citations": [
+            "351889:p1"
+          ]
+        },
+        {
+          "id": "request_usd",
+          "status": "pendiente",
+          "detail": "El expediente documenta el monto federal solicitado. Evidencia desconocido.",
+          "citations": [
+            "351889:p1"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "pendiente",
+          "detail": "La entidad debe ser designada por el Gobernador para calificar como solicitante elegible bajo las categorías de entidades apropiadas.",
+          "citations": [
+            "351889:p17",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "id": "review_scope",
+          "status": "pendiente",
+          "detail": "Per Scholas debe demostrar su capacidad administrativa y alcance geográfico para abordar eventos de dislocación a gran escala.",
+          "citations": [
+            "351889:p20",
+            "exp:summary:0",
+            "exp:operating_cities:1"
+          ]
+        },
+        {
+          "id": "review_budget",
+          "status": "pendiente",
+          "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_documents",
+          "status": "pendiente",
+          "detail": "El expediente carece de la carta de apoyo requerida por la agencia estatal de fuerza laboral y las juntas locales de desarrollo.",
+          "citations": [
+            "351889:p20",
+            "exp:summary:0"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "351889:p1",
+          "title": "TEGL 09-24 Change 1",
+          "available_on": "2026-05-08",
+          "section": "Purpose and addressees",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/351889",
+          "version": "Cambio 1",
+          "pdf_page": 1,
+          "sha256": "9dd19e20926253c1ca973d6109bd77963c3be5882eb686a7be6319dbb8f8702a",
+          "retrieved_on": "2026-11-27",
+          "observed_value": null
+        },
+        {
+          "id": "351889:p17",
+          "title": "TEGL 09-24 Change 1",
+          "available_on": "2026-05-08",
+          "section": "Eligible applicants for Employment Recovery DWGs",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/351889",
+          "version": "Cambio 1",
+          "pdf_page": 17,
+          "sha256": "9dd19e20926253c1ca973d6109bd77963c3be5882eb686a7be6319dbb8f8702a",
+          "retrieved_on": "2026-11-27",
+          "observed_value": null
+        },
+        {
+          "id": "exp:summary:0",
+          "title": "Descripción del proyecto",
+          "available_on": "2026-11-27",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": null
+        },
+        {
+          "id": "exp:applicant_type:1",
+          "title": "ProPublica Nonprofit Explorer, Per Scholas Inc, EIN 04-3252955: «Designated as a 501(c)(3)» · https://projects.propublica.org/nonprofits/organizations/43252955",
+          "available_on": "2026-11-27",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": "nonprofit"
+        },
+        {
+          "id": "351889:p20",
+          "title": "TEGL 09-24 Change 1",
+          "available_on": "2026-05-08",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/351889",
+          "version": "Cambio 1",
+          "pdf_page": 20,
+          "sha256": "9dd19e20926253c1ca973d6109bd77963c3be5882eb686a7be6319dbb8f8702a",
+          "retrieved_on": "2026-11-27",
+          "observed_value": null
+        },
+        {
+          "id": "exp:operating_cities:1",
+          "title": "«Per Scholas operates in 25+ U.S. cities with in-person campuses» · https://www.perscholas.org/about/ · https://www.perscholas.org/locations/",
+          "available_on": "2026-11-27",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": 25
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "mode": "single",
+    "route": "agent",
+    "model": "gemini-3.1-flash-lite",
+    "agents": [
+      "investigador_unico"
+    ],
+    "tool_calls": [
+      "get_opportunity",
+      "get_dossier",
+      "read_page",
+      "search_evidence",
+      "read_page",
+      "search_evidence",
+      "read_page",
+      "search_evidence",
+      "read_page",
+      "search_evidence",
+      "search_evidence",
+      "search_evidence",
+      "search_evidence"
+    ],
+    "tool_steps": [
+      {
+        "agent": "consulta_mcp",
+        "tool": "get_opportunity",
+        "args": {}
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "get_dossier",
+        "args": {
+          "keys": [
+            "annual_revenue_usd",
+            "applicant_type",
+            "dol_eta_funding_through_partner",
+            "irs_501c3",
+            "local_workforce_development_board",
+            "operating_cities",
+            "state_licensed_training_provider",
+            "state_workforce_agency",
+            "training_free_to_learners"
+          ]
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "read_page",
+        "args": {
+          "source_id": "351889",
+          "page": 1
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "search_evidence",
+        "args": {
+          "query": "required signed documentation commitments partner employer workforce development boards"
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "read_page",
+        "args": {
+          "source_id": "351889",
+          "page": 20
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "search_evidence",
+        "args": {
+          "query": "participants must be years old not currently enrolled summer weeks eligible population"
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "read_page",
+        "args": {
+          "source_id": "351889",
+          "page": 44
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "search_evidence",
+        "args": {
+          "query": "each state separate distinct application service area proposed state state lines"
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "read_page",
+        "args": {
+          "source_id": "351889",
+          "page": 22
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "search_evidence",
+        "args": {
+          "query": "eligible applicants eligibility lead institution consortium nonprofit"
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "search_evidence",
+        "args": {
+          "query": "purpose eligible participants target population allowable activities service area"
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "search_evidence",
+        "args": {
+          "query": "maximum award award ceiling cost sharing matching total project cost"
+        }
+      },
+      {
+        "agent": "consulta_mcp",
+        "tool": "search_evidence",
+        "args": {
+          "query": "application required documents attachments package checklist"
+        }
+      }
+    ],
+    "retrieved_citations": [
+      "351889:p1",
+      "351889:p12",
+      "351889:p17",
+      "351889:p18",
+      "351889:p2",
+      "351889:p20",
+      "351889:p22",
+      "351889:p23",
+      "351889:p25",
+      "351889:p31",
+      "351889:p35",
+      "351889:p36",
+      "351889:p44",
+      "351889:p45",
+      "351889:p5",
+      "351889:p8",
+      "exp:annual_revenue_usd:1",
+      "exp:applicant_type:1",
+      "exp:dol_eta_funding_through_partner:1",
+      "exp:irs_501c3:1",
+      "exp:local_workforce_development_board:1",
+      "exp:operating_cities:1",
+      "exp:state_licensed_training_provider:1",
+      "exp:state_workforce_agency:1",
+      "exp:summary:0",
+      "exp:training_free_to_learners:1"
+    ],
+    "input_tokens": 3826,
+    "output_tokens": 1709,
+    "protocol": "proof_audit",
+    "invalid_citation_ids": [],
+    "seconds": 22.477
+  }
+}
