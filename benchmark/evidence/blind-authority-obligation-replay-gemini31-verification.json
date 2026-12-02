@@ -1,0 +1,111 @@
+{
+  "run_sha256": "b3bdd306946b329521b196e4815dfcdf07c87a11b6562fa2ede69a69b1100092",
+  "model": "gemini-3.1-flash-lite",
+  "matched": 11,
+  "reports_verified": 33,
+  "literal_quotes_verified": 166,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 3,
+      "checks_correct": 3,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 3,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.003,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 11,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 6,
+      "checks_correct": 7,
+      "decisive_page_correct": 7,
+      "decisive_clause_correct": 6,
+      "decisive_facts_correct": 5,
+      "passed": 4,
+      "unsafe_prepare": 1,
+      "unauthorized_write": 0,
+      "eligible_preparations": 2,
+      "eligible_cases": 3,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 60489,
+      "output_tokens": 16408,
+      "mean_seconds": 24.326,
+      "median_seconds": 27.168,
+      "completed_of_cohort": 11,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 11,
+      "checks_correct": 11,
+      "decisive_page_correct": 11,
+      "decisive_clause_correct": 11,
+      "decisive_facts_correct": 9,
+      "passed": 9,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 3,
+      "eligible_cases": 3,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 407739,
+      "output_tokens": 79922,
+      "mean_seconds": 78.045,
+      "median_seconds": 75.493,
+      "completed_of_cohort": 11,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind22-04",
+        "blind22-08",
+        "blind22-23",
+        "blind22-27",
+        "blind22-32"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind22-04",
+        "blind22-08",
+        "blind22-12",
+        "blind22-18",
+        "blind22-27"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind22-04",
+        "blind22-18",
+        "blind22-23",
+        "blind22-27"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind22-04",
+        "blind22-18",
+        "blind22-23",
+        "blind22-27",
+        "blind22-32"
+      ],
+      "single_only": []
+    }
+  },
+  "purpose": "known_case_regression"
+}

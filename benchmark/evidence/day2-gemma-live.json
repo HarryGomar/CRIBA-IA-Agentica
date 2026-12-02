@@ -1,0 +1,128 @@
+{
+  "measure": "prompt_lab_live",
+  "model": "gemma-4-26b-a4b-it",
+  "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+  "started_at": "2026-11-18T02:41:10.707423+00:00",
+  "prices_usd_per_million": {
+    "input": 0.0,
+    "output_including_thoughts": 0.0
+  },
+  "thinking": "MINIMAL",
+  "instructions": {
+    "instruccion_breve": "Clasifica el expediente. Responde con una sola palabra: preparar, aclarar o descartar."
+  },
+  "strategies": {
+    "instruccion_breve": {
+      "summary": {
+        "cases": 6,
+        "completed": 6,
+        "errors": 0,
+        "correct": 5,
+        "accuracy": 0.8333333333333334,
+        "estimated_usd": 0.0,
+        "correct_per_usd": null,
+        "mean_input_tokens": 3186.5,
+        "mean_output_tokens": 3,
+        "mean_seconds": 22.643
+      },
+      "rows": [
+        {
+          "text": "preparar",
+          "seconds": 15.854,
+          "finish_reason": "FinishReason.STOP",
+          "model_version": "gemma-4-26b-a4b-it",
+          "temperature": 0.2,
+          "max_output_tokens": 128,
+          "input_tokens": 3206,
+          "output_tokens": 3,
+          "thought_tokens": 0,
+          "estimated_usd": 0.0,
+          "case": "hhs-before-revision",
+          "expected": "preparar",
+          "prediction": "preparar",
+          "correct": true
+        },
+        {
+          "text": "preparar",
+          "seconds": 14.839,
+          "finish_reason": "FinishReason.STOP",
+          "model_version": "gemma-4-26b-a4b-it",
+          "temperature": 0.2,
+          "max_output_tokens": 128,
+          "input_tokens": 3033,
+          "output_tokens": 3,
+          "thought_tokens": 0,
+          "estimated_usd": 0.0,
+          "case": "hhs-after-revision",
+          "expected": "aclarar",
+          "prediction": "preparar",
+          "correct": false
+        },
+        {
+          "text": "descartar",
+          "seconds": 45.34,
+          "finish_reason": "FinishReason.STOP",
+          "model_version": "gemma-4-26b-a4b-it",
+          "temperature": 0.2,
+          "max_output_tokens": 128,
+          "input_tokens": 3291,
+          "output_tokens": 3,
+          "thought_tokens": 0,
+          "estimated_usd": 0.0,
+          "case": "scc6-nonprofit-lead",
+          "expected": "descartar",
+          "prediction": "descartar",
+          "correct": true
+        },
+        {
+          "text": "descartar",
+          "seconds": 14.773,
+          "finish_reason": "FinishReason.STOP",
+          "model_version": "gemma-4-26b-a4b-it",
+          "temperature": 0.2,
+          "max_output_tokens": 128,
+          "input_tokens": 3850,
+          "output_tokens": 3,
+          "thought_tokens": 0,
+          "estimated_usd": 0.0,
+          "case": "path6-federal-facility",
+          "expected": "descartar",
+          "prediction": "descartar",
+          "correct": true
+        },
+        {
+          "text": "preparar",
+          "seconds": 15.328,
+          "finish_reason": "FinishReason.STOP",
+          "model_version": "gemma-4-26b-a4b-it",
+          "temperature": 0.2,
+          "max_output_tokens": 128,
+          "input_tokens": 2725,
+          "output_tokens": 3,
+          "thought_tokens": 0,
+          "estimated_usd": 0.0,
+          "case": "rped-eligible-partnership",
+          "expected": "preparar",
+          "prediction": "preparar",
+          "correct": true
+        },
+        {
+          "text": "aclarar",
+          "seconds": 29.724,
+          "finish_reason": "FinishReason.STOP",
+          "model_version": "gemma-4-26b-a4b-it",
+          "temperature": 0.2,
+          "max_output_tokens": 128,
+          "input_tokens": 3014,
+          "output_tokens": 3,
+          "thought_tokens": 0,
+          "estimated_usd": 0.0,
+          "case": "worc-unverified-service-area",
+          "expected": "aclarar",
+          "prediction": "aclarar",
+          "correct": true
+        }
+      ]
+    }
+  }
+}

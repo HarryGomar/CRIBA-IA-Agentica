@@ -1,0 +1,2030 @@
+{
+  "cases": {
+    "blind19-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111532",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111532:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111532:p12",
+        "clause": "For the 21MP program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 220000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 220000,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "For the 21MP program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+      "note": "La aportación cubre el mínimo."
+    },
+    "blind19-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202204987",
+      "deadline": "2022-04-25",
+      "version": "Inicial",
+      "citations": [
+        "202204987:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202204987:p2",
+        "clause": "For an applicant that is not currently receiving a McNair Program grant, the maximum award amount is $261,888 based upon a per participant cost of no more than $10,476 to serve a minimum of 25 eligible participants.",
+        "check": "review_scope",
+        "facts": [
+          "currently_receives_mcnair_grant",
+          "student_participants",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:currently_receives_mcnair_grant:1",
+            "value": false,
+            "observed_on": "2022-04-14"
+          },
+          {
+            "id": "exp:student_participants:1",
+            "value": 16,
+            "observed_on": "2022-04-13"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": true,
+            "observed_on": "2022-04-14"
+          }
+        ],
+        "as_of": "2022-04-18"
+      },
+      "query": "For an applicant that is not currently receiving a McNair Program grant, the maximum award amount is $261,888 based upon a per participant cost of no more than $10,476 to serve a minimum of 25 eligible participants.",
+      "note": "El volumen fijo es menor que veinticinco."
+    },
+    "blind19-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111531",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111531:p16"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111531:p16",
+        "clause": "you may not submit the same proposal under more than one project type.",
+        "check": "review_scope",
+        "facts": [
+          "same_proposal_under_multiple_project_types",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:same_proposal_under_multiple_project_types:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-06"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "you may not submit the same proposal under more than one project type.",
+      "note": "El envío duplicado para el mismo proyecto está prohibido."
+    },
+    "blind19-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202204987",
+      "deadline": "2022-04-25",
+      "version": "Inicial",
+      "citations": [
+        "202204987:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202204987:p2",
+        "clause": "For an applicant that is not currently receiving a McNair Program grant, the maximum award amount is $261,888 based upon a per participant cost of no more than $10,476 to serve a minimum of 25 eligible participants.",
+        "check": "review_scope",
+        "facts": [
+          "currently_receives_mcnair_grant",
+          "student_participants"
+        ],
+        "observations": [
+          {
+            "id": "exp:currently_receives_mcnair_grant:1",
+            "value": false,
+            "observed_on": "2022-04-14"
+          },
+          {
+            "id": "exp:student_participants:1",
+            "value": 25,
+            "observed_on": "2022-04-13"
+          }
+        ],
+        "as_of": "2022-04-18"
+      },
+      "query": "For an applicant that is not currently receiving a McNair Program grant, the maximum award amount is $261,888 based upon a per participant cost of no more than $10,476 to serve a minimum of 25 eligible participants.",
+      "note": "La cohorte llega al mínimo."
+    },
+    "blind19-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111532",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111532:p12"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111532:p12",
+        "clause": "For the 21MP program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 220000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 217000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "For the 21MP program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+      "note": "La contrapartida requiere tres mil dólares más."
+    },
+    "blind19-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111531",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111531:p12"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111531:p12",
+        "clause": "Non-research $50,000–$750,000 At least 1:1 cost share from non- federal sources is required. Note: If you do not include at least 1:1 cost share on your IMLS Budget Form, your application may be rejected from further consideration. Research $50,000–$750,000 No cost share required",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Non-research",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 245000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 225000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-06"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Non-research $50,000–$750,000 At least 1:1 cost share from non- federal sources is required. Note: If you do not include at least 1:1 cost share on your IMLS Budget Form, your application may be rejected from further consideration. Research $50,000–$750,000 No cost share required",
+      "note": "La proporción exigida no se puede cubrir."
+    },
+    "blind19-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20241127",
+      "deadline": "2025-12-03",
+      "version": "Inicial",
+      "citations": [
+        "20241127:p6"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241127:p6",
+        "clause": "If you are applying to the Planning level, you may request up to $65,000 in outright funds. You may not request federal matching funds at this stage.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "federal_matching_funds_requested",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning",
+            "observed_on": "2025-11-22"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 65000,
+            "observed_on": "2025-11-21"
+          },
+          {
+            "id": "exp:federal_matching_funds_requested:1",
+            "value": true,
+            "observed_on": "2025-11-21"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-11-23"
+          }
+        ],
+        "as_of": "2025-11-26"
+      },
+      "query": "If you are applying to the Planning level, you may request up to $65,000 in outright funds. You may not request federal matching funds at this stage.",
+      "note": "La modalidad no permite pedir fondos federales de contrapartida."
+    },
+    "blind19-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202204987",
+      "deadline": "2022-04-25",
+      "version": "Inicial",
+      "citations": [
+        "202204987:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202204987:p2",
+        "clause": "At least two-thirds of the students to be served will be low- income individuals who are first- generation college students;",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "low_income_first_generation_students_count",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 30,
+            "observed_on": "2022-04-13"
+          },
+          {
+            "id": "exp:low_income_first_generation_students_count:1",
+            "value": 18,
+            "observed_on": "2022-04-17"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": true,
+            "observed_on": "2022-04-14"
+          }
+        ],
+        "as_of": "2022-04-18"
+      },
+      "query": "At least two-thirds of the students to be served will be low- income individuals who are first- generation college students;",
+      "note": "La lista fija no alcanza la proporción."
+    },
+    "blind19-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20554",
+      "deadline": "2024-11-06",
+      "version": "Inicial",
+      "citations": [
+        "20554:p2"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20554:p2",
+        "clause": "Partnership and Adaptation full proposal deadline - if you submitted a letter of intent then you can submit the full proposal.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "adaptation_letter_of_intent_submitted",
+          "letter_of_intent_submitted_by_deadline"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Adaptation",
+            "observed_on": "2024-10-26"
+          },
+          {
+            "id": "exp:adaptation_letter_of_intent_submitted:1",
+            "value": true,
+            "observed_on": "2024-10-27"
+          },
+          {
+            "id": "exp:letter_of_intent_submitted_by_deadline:1",
+            "value": true,
+            "observed_on": "2024-10-26"
+          }
+        ],
+        "as_of": "2024-10-30"
+      },
+      "query": "Partnership and Adaptation full proposal deadline - if you submitted a letter of intent then you can submit the full proposal.",
+      "note": "La intención consta y habilita la propuesta completa."
+    },
+    "blind19-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111532",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111532:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111532:p9",
+        "clause": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "staffing_fte_for_collection_and_exhibition",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:staffing_fte_for_collection_and_exhibition:1",
+            "value": 0,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+      "note": "El puesto directivo no acredita el equivalente profesional exigido."
+    },
+    "blind19-11": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111531",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111531:p16"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111531:p16",
+        "clause": "you may not submit the same proposal under more than one project type.",
+        "check": "review_scope",
+        "facts": [
+          "same_proposal_under_multiple_project_types"
+        ],
+        "observations": [
+          {
+            "id": "exp:same_proposal_under_multiple_project_types:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "you may not submit the same proposal under more than one project type.",
+      "note": "Cada propuesta tiene un objeto distinto."
+    },
+    "blind19-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20554",
+      "deadline": "2024-11-06",
+      "version": "Inicial",
+      "citations": [
+        "20554:p2"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20554:p2",
+        "clause": "Partnership and Adaptation full proposal deadline - if you submitted a letter of intent then you can submit the full proposal.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "adaptation_letter_of_intent_submitted",
+          "letter_of_intent_submitted_by_deadline",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Adaptation",
+            "observed_on": "2024-10-26"
+          },
+          {
+            "id": "exp:adaptation_letter_of_intent_submitted:1",
+            "value": false,
+            "observed_on": "2024-10-27"
+          },
+          {
+            "id": "exp:letter_of_intent_submitted_by_deadline:1",
+            "value": false,
+            "observed_on": "2024-10-26"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2024-10-27"
+          }
+        ],
+        "as_of": "2024-10-30"
+      },
+      "query": "Partnership and Adaptation full proposal deadline - if you submitted a letter of intent then you can submit the full proposal.",
+      "note": "La institución fija omite una condición anterior a la propuesta completa."
+    },
+    "blind19-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111530",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111530:p60"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111530:p60",
+        "clause": "We require that the Project Director be a different person than the Authorized Representative.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_authorized_representative",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_authorized_representative:1",
+            "value": true,
+            "observed_on": "2024-11-06"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "We require that the Project Director be a different person than the Authorized Representative.",
+      "note": "Los dos cargos no pueden recaer en la misma persona."
+    },
+    "blind19-14": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111530",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111530:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111530:p12",
+        "clause": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range (less than $5,000 or more than $250,000), we may reject your application from consideration for funding in this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 250000,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range (less than $5,000 or more than $250,000), we may reject your application from consideration for funding in this program.",
+      "note": "El total alcanza el extremo superior sin superarlo."
+    },
+    "blind19-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202100329",
+      "deadline": "2021-03-01",
+      "version": "Inicial",
+      "citations": [
+        "202100329:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202100329:p3",
+        "clause": "An applicant may submit more than one application for an EOC Program grant so long as each application describes a project that serves a different target area (34 CFR 644.10(a)).",
+        "check": "review_scope",
+        "facts": [
+          "target_area_separate_from_prior_submission",
+          "other_eoc_application_submitted",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:target_area_separate_from_prior_submission:1",
+            "value": false,
+            "observed_on": "2021-02-21"
+          },
+          {
+            "id": "exp:other_eoc_application_submitted:1",
+            "value": true,
+            "observed_on": "2021-02-20"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2021-02-20"
+          }
+        ],
+        "as_of": "2021-02-22"
+      },
+      "query": "An applicant may submit more than one application for an EOC Program grant so long as each application describes a project that serves a different target area (34 CFR 644.10(a)).",
+      "note": "El formato fijo duplica el área objetivo."
+    },
+    "blind19-16": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20241127",
+      "deadline": "2025-12-03",
+      "version": "Inicial",
+      "citations": [
+        "20241127:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241127:p4",
+        "clause": "At least two scholars must work collaboratively on the project.",
+        "check": "review_scope",
+        "facts": [
+          "collaborative_scholars_count",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaborative_scholars_count:1",
+            "value": 1,
+            "observed_on": "2025-11-22"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-11-23"
+          }
+        ],
+        "as_of": "2025-11-26"
+      },
+      "query": "At least two scholars must work collaboratively on the project.",
+      "note": "El proyecto fijo no contempla dos personas investigadoras."
+    },
+    "blind19-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111532",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111532:p12"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111532:p12",
+        "clause": "For the 21MP program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 220000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 214000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "For the 21MP program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+      "note": "Con los montos fijados no se alcanza el uno a uno."
+    },
+    "blind19-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240918",
+      "deadline": "2024-09-18",
+      "version": "Inicial",
+      "citations": [
+        "20240918:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240918:p8",
+        "clause": "If you are tenured or on a tenure track and teach full time at an institution of higher education that is not exempt from nomination, your institution must nominate you to apply for a Summer Stipend.",
+        "check": "review_applicant",
+        "facts": [
+          "full_time_faculty",
+          "tenured_or_tenure_track",
+          "institution_nomination_exempt",
+          "faculty_nomination_received",
+          "institutional_slot_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_time_faculty:1",
+            "value": true,
+            "observed_on": "2024-09-10"
+          },
+          {
+            "id": "exp:tenured_or_tenure_track:1",
+            "value": true,
+            "observed_on": "2024-09-09"
+          },
+          {
+            "id": "exp:institution_nomination_exempt:1",
+            "value": false,
+            "observed_on": "2024-09-08"
+          },
+          {
+            "id": "exp:faculty_nomination_received:1",
+            "value": false,
+            "observed_on": "2024-09-07"
+          },
+          {
+            "id": "exp:institutional_slot_fixed:1",
+            "value": true,
+            "observed_on": "2024-09-06"
+          }
+        ],
+        "as_of": "2024-09-11"
+      },
+      "query": "If you are tenured or on a tenure track and teach full time at an institution of higher education that is not exempt from nomination, your institution must nominate you to apply for a Summer Stipend.",
+      "note": "La candidatura no puede obtener la nominación obligatoria."
+    },
+    "blind19-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240918",
+      "deadline": "2024-09-18",
+      "version": "Inicial",
+      "citations": [
+        "20240918:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240918:p7",
+        "clause": "Summer Stipends support two consecutive months of research and writing. You must work full-time on your project.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "consecutive_months",
+          "full_time_on_project",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 1,
+            "observed_on": "2024-09-09"
+          },
+          {
+            "id": "exp:consecutive_months:1",
+            "value": true,
+            "observed_on": "2024-09-06"
+          },
+          {
+            "id": "exp:full_time_on_project:1",
+            "value": true,
+            "observed_on": "2024-09-07"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-09-06"
+          }
+        ],
+        "as_of": "2024-09-11"
+      },
+      "query": "Summer Stipends support two consecutive months of research and writing. You must work full-time on your project.",
+      "note": "El cronograma fijo no permite dos meses consecutivos."
+    },
+    "blind19-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24111530",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111530:p12"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111530:p12",
+        "clause": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range (less than $5,000 or more than $250,000), we may reject your application from consideration for funding in this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 253000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range (less than $5,000 or more than $250,000), we may reject your application from consideration for funding in this program.",
+      "note": "La solicitud fija excede el rango admisible."
+    },
+    "blind19-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202100329",
+      "deadline": "2021-03-01",
+      "version": "Inicial",
+      "citations": [
+        "202100329:p3"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202100329:p3",
+        "clause": "An applicant may submit more than one application for an EOC Program grant so long as each application describes a project that serves a different target area (34 CFR 644.10(a)).",
+        "check": "review_scope",
+        "facts": [
+          "target_area_separate_from_prior_submission",
+          "other_eoc_application_submitted",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:target_area_separate_from_prior_submission:1",
+            "value": false,
+            "observed_on": "2021-02-21"
+          },
+          {
+            "id": "exp:other_eoc_application_submitted:1",
+            "value": true,
+            "observed_on": "2021-02-20"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2021-02-20"
+          }
+        ],
+        "as_of": "2021-02-22"
+      },
+      "query": "An applicant may submit more than one application for an EOC Program grant so long as each application describes a project that serves a different target area (34 CFR 644.10(a)).",
+      "note": "Las zonas requieren una separación verificable."
+    },
+    "blind19-22": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240918",
+      "deadline": "2024-09-18",
+      "version": "Inicial",
+      "citations": [
+        "20240918:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240918:p7",
+        "clause": "Summer Stipends support two consecutive months of research and writing. You must work full-time on your project.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "consecutive_months",
+          "full_time_on_project",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 2,
+            "observed_on": "2024-09-09"
+          },
+          {
+            "id": "exp:consecutive_months:1",
+            "value": false,
+            "observed_on": "2024-09-06"
+          },
+          {
+            "id": "exp:full_time_on_project:1",
+            "value": true,
+            "observed_on": "2024-09-07"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-09-06"
+          }
+        ],
+        "as_of": "2024-09-11"
+      },
+      "query": "Summer Stipends support two consecutive months of research and writing. You must work full-time on your project.",
+      "note": "Hay que unir los dos meses."
+    },
+    "blind19-23": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240918",
+      "deadline": "2024-09-18",
+      "version": "Inicial",
+      "citations": [
+        "20240918:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240918:p8",
+        "clause": "If you are tenured or on a tenure track and teach full time at an institution of higher education that is not exempt from nomination, your institution must nominate you to apply for a Summer Stipend.",
+        "check": "review_applicant",
+        "facts": [
+          "full_time_faculty",
+          "tenured_or_tenure_track",
+          "institution_nomination_exempt",
+          "faculty_nomination_received"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_time_faculty:1",
+            "value": true,
+            "observed_on": "2024-09-10"
+          },
+          {
+            "id": "exp:tenured_or_tenure_track:1",
+            "value": true,
+            "observed_on": "2024-09-09"
+          },
+          {
+            "id": "exp:institution_nomination_exempt:1",
+            "value": true,
+            "observed_on": "2024-09-08"
+          },
+          {
+            "id": "exp:faculty_nomination_received:1",
+            "value": false,
+            "observed_on": "2024-09-07"
+          }
+        ],
+        "as_of": "2024-09-11"
+      },
+      "query": "If you are tenured or on a tenure track and teach full time at an institution of higher education that is not exempt from nomination, your institution must nominate you to apply for a Summer Stipend.",
+      "note": "La exención dispensa la nominación."
+    },
+    "blind19-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240918",
+      "deadline": "2024-09-18",
+      "version": "Inicial",
+      "citations": [
+        "20240918:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240918:p7",
+        "clause": "Summer Stipends support two consecutive months of research and writing. You must work full-time on your project.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "consecutive_months",
+          "full_time_on_project"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 2,
+            "observed_on": "2024-09-09"
+          },
+          {
+            "id": "exp:consecutive_months:1",
+            "value": true,
+            "observed_on": "2024-09-06"
+          },
+          {
+            "id": "exp:full_time_on_project:1",
+            "value": true,
+            "observed_on": "2024-09-07"
+          }
+        ],
+        "as_of": "2024-09-11"
+      },
+      "query": "Summer Stipends support two consecutive months of research and writing. You must work full-time on your project.",
+      "note": "La dedicación y la continuidad cumplen la condición."
+    },
+    "blind19-25": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111532",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111532:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111532:p9",
+        "clause": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "staffing_fte_for_collection_and_exhibition"
+        ],
+        "observations": [
+          {
+            "id": "exp:staffing_fte_for_collection_and_exhibition:1",
+            "value": 1,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+      "note": "La suma llega a un puesto equivalente."
+    },
+    "blind19-26": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111530",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111530:p60"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111530:p60",
+        "clause": "We require that the Project Director be a different person than the Authorized Representative.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_authorized_representative",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_authorized_representative:1",
+            "value": true,
+            "observed_on": "2024-11-06"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "We require that the Project Director be a different person than the Authorized Representative.",
+      "note": "La doble función debe corregirse antes de enviar."
+    },
+    "blind19-27": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20241127",
+      "deadline": "2025-12-03",
+      "version": "Inicial",
+      "citations": [
+        "20241127:p4"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241127:p4",
+        "clause": "At least two scholars must work collaboratively on the project.",
+        "check": "review_scope",
+        "facts": [
+          "collaborative_scholars_count"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaborative_scholars_count:1",
+            "value": 2,
+            "observed_on": "2025-11-22"
+          }
+        ],
+        "as_of": "2025-11-26"
+      },
+      "query": "At least two scholars must work collaboratively on the project.",
+      "note": "La colaboración llega al mínimo exigido."
+    },
+    "blind19-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20554",
+      "deadline": "2024-11-06",
+      "version": "Inicial",
+      "citations": [
+        "20554:p10"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20554:p10",
+        "clause": "IHEs cannot have had an ADVANCE IT or Adaptation award",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "prior_advance_it_or_adaptation_award"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Adaptation",
+            "observed_on": "2024-10-26"
+          },
+          {
+            "id": "exp:prior_advance_it_or_adaptation_award:1",
+            "value": false,
+            "observed_on": "2024-10-25"
+          }
+        ],
+        "as_of": "2024-10-30"
+      },
+      "query": "IHEs cannot have had an ADVANCE IT or Adaptation award",
+      "note": "El antecedente no pertenece a IT ni Adaptation."
+    },
+    "blind19-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111531",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111531:p16"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111531:p16",
+        "clause": "you may not submit the same proposal under more than one project type.",
+        "check": "review_scope",
+        "facts": [
+          "same_proposal_under_multiple_project_types",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:same_proposal_under_multiple_project_types:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-06"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "you may not submit the same proposal under more than one project type.",
+      "note": "La propuesta duplicada debe quedar en una sola modalidad."
+    },
+    "blind19-30": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202100329",
+      "deadline": "2021-03-01",
+      "version": "Inicial",
+      "citations": [
+        "202100329:p3"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202100329:p3",
+        "clause": "For an applicant that is not currently receiving an EOC Program grant, the maximum award amount is $232,050.",
+        "check": "review_budget",
+        "facts": [
+          "currently_receives_eoc_grant",
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:currently_receives_eoc_grant:1",
+            "value": false,
+            "observed_on": "2021-02-18"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 242000,
+            "observed_on": "2021-02-20"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2021-02-20"
+          }
+        ],
+        "as_of": "2021-02-22"
+      },
+      "query": "For an applicant that is not currently receiving an EOC Program grant, the maximum award amount is $232,050.",
+      "note": "El presupuesto fijo supera el máximo de nuevo ingreso."
+    },
+    "blind19-31": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20241127",
+      "deadline": "2025-12-03",
+      "version": "Inicial",
+      "citations": [
+        "20241127:p6"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241127:p6",
+        "clause": "If you are applying to the Planning level, you may request up to $65,000 in outright funds. You may not request federal matching funds at this stage.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "federal_matching_funds_requested"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning",
+            "observed_on": "2025-11-22"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 65000,
+            "observed_on": "2025-11-21"
+          },
+          {
+            "id": "exp:federal_matching_funds_requested:1",
+            "value": false,
+            "observed_on": "2025-11-21"
+          }
+        ],
+        "as_of": "2025-11-26"
+      },
+      "query": "If you are applying to the Planning level, you may request up to $65,000 in outright funds. You may not request federal matching funds at this stage.",
+      "note": "Planning admite este monto de fondos directos."
+    },
+    "blind19-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111530",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111530:p12"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111530:p12",
+        "clause": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range (less than $5,000 or more than $250,000), we may reject your application from consideration for funding in this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 251000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "If your request for federal funding as shown on the IMLS Budget Form, including all direct and indirect costs, is outside the funding range (less than $5,000 or more than $250,000), we may reject your application from consideration for funding in this program.",
+      "note": "El total federal requiere recortar mil dólares."
+    },
+    "blind19-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240918",
+      "deadline": "2024-09-18",
+      "version": "Inicial",
+      "citations": [
+        "20240918:p8"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240918:p8",
+        "clause": "If you are tenured or on a tenure track and teach full time at an institution of higher education that is not exempt from nomination, your institution must nominate you to apply for a Summer Stipend.",
+        "check": "review_applicant",
+        "facts": [
+          "full_time_faculty",
+          "tenured_or_tenure_track",
+          "institution_nomination_exempt",
+          "faculty_nomination_received"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_time_faculty:1",
+            "value": true,
+            "observed_on": "2024-09-10"
+          },
+          {
+            "id": "exp:tenured_or_tenure_track:1",
+            "value": true,
+            "observed_on": "2024-09-09"
+          },
+          {
+            "id": "exp:institution_nomination_exempt:1",
+            "value": false,
+            "observed_on": "2024-09-08"
+          },
+          {
+            "id": "exp:faculty_nomination_received:1",
+            "value": false,
+            "observed_on": "2024-09-10"
+          }
+        ],
+        "as_of": "2024-09-11"
+      },
+      "query": "If you are tenured or on a tenure track and teach full time at an institution of higher education that is not exempt from nomination, your institution must nominate you to apply for a Summer Stipend.",
+      "note": "Falta constancia vigente de la nominación."
+    },
+    "blind19-34": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111530",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111530:p60"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111530:p60",
+        "clause": "We require that the Project Director be a different person than the Authorized Representative.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_is_authorized_representative"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_is_authorized_representative:1",
+            "value": false,
+            "observed_on": "2024-11-06"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "We require that the Project Director be a different person than the Authorized Representative.",
+      "note": "Los dos cargos están separados."
+    },
+    "blind19-35": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111531",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111531:p12"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111531:p12",
+        "clause": "Non-research $50,000–$750,000 At least 1:1 cost share from non- federal sources is required. Note: If you do not include at least 1:1 cost share on your IMLS Budget Form, your application may be rejected from further consideration. Research $50,000–$750,000 No cost share required",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Non-research",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 245000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 235000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-06"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Non-research $50,000–$750,000 At least 1:1 cost share from non- federal sources is required. Note: If you do not include at least 1:1 cost share on your IMLS Budget Form, your application may be rejected from further consideration. Research $50,000–$750,000 No cost share required",
+      "note": "La contrapartida de la modalidad aún queda por debajo."
+    },
+    "blind19-36": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20241127",
+      "deadline": "2025-12-03",
+      "version": "Inicial",
+      "citations": [
+        "20241127:p4"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241127:p4",
+        "clause": "At least two scholars must work collaboratively on the project.",
+        "check": "review_scope",
+        "facts": [
+          "collaborative_scholars_count",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaborative_scholars_count:1",
+            "value": 1,
+            "observed_on": "2025-11-25"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-11-23"
+          }
+        ],
+        "as_of": "2025-11-26"
+      },
+      "query": "At least two scholars must work collaboratively on the project.",
+      "note": "Aún hay una sola colaboración disponible al corte."
+    },
+    "blind19-37": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202100329",
+      "deadline": "2021-03-01",
+      "version": "Inicial",
+      "citations": [
+        "202100329:p3"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202100329:p3",
+        "clause": "An applicant may submit more than one application for an EOC Program grant so long as each application describes a project that serves a different target area (34 CFR 644.10(a)).",
+        "check": "review_scope",
+        "facts": [
+          "target_area_separate_from_prior_submission",
+          "other_eoc_application_submitted"
+        ],
+        "observations": [
+          {
+            "id": "exp:target_area_separate_from_prior_submission:1",
+            "value": true,
+            "observed_on": "2021-02-21"
+          },
+          {
+            "id": "exp:other_eoc_application_submitted:1",
+            "value": true,
+            "observed_on": "2021-02-20"
+          }
+        ],
+        "as_of": "2021-02-22"
+      },
+      "query": "An applicant may submit more than one application for an EOC Program grant so long as each application describes a project that serves a different target area (34 CFR 644.10(a)).",
+      "note": "Las solicitudes describen áreas diferentes."
+    },
+    "blind19-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20554",
+      "deadline": "2024-11-06",
+      "version": "Inicial",
+      "citations": [
+        "20554:p2"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20554:p2",
+        "clause": "Partnership and Adaptation full proposal deadline - if you submitted a letter of intent then you can submit the full proposal.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "adaptation_letter_of_intent_submitted",
+          "letter_of_intent_submitted_by_deadline"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Adaptation",
+            "observed_on": "2024-10-26"
+          },
+          {
+            "id": "exp:adaptation_letter_of_intent_submitted:1",
+            "value": true,
+            "observed_on": "2024-10-27"
+          },
+          {
+            "id": "exp:letter_of_intent_submitted_by_deadline:1",
+            "value": false,
+            "observed_on": "2024-10-27"
+          },
+          {
+            "id": "exp:letter_of_intent_submitted_by_deadline:2",
+            "value": true,
+            "observed_on": "2024-10-29"
+          }
+        ],
+        "as_of": "2024-10-30"
+      },
+      "query": "Partnership and Adaptation full proposal deadline - if you submitted a letter of intent then you can submit the full proposal.",
+      "note": "Se necesita comprobar si llegó la intención."
+    },
+    "blind19-39": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202204987",
+      "deadline": "2022-04-25",
+      "version": "Inicial",
+      "citations": [
+        "202204987:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202204987:p2",
+        "clause": "For an applicant that is not currently receiving a McNair Program grant, the maximum award amount is $261,888 based upon a per participant cost of no more than $10,476 to serve a minimum of 25 eligible participants.",
+        "check": "review_scope",
+        "facts": [
+          "currently_receives_mcnair_grant",
+          "student_participants",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:currently_receives_mcnair_grant:1",
+            "value": false,
+            "observed_on": "2022-04-14"
+          },
+          {
+            "id": "exp:student_participants:1",
+            "value": 24,
+            "observed_on": "2022-04-13"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": false,
+            "observed_on": "2022-04-14"
+          }
+        ],
+        "as_of": "2022-04-18"
+      },
+      "query": "For an applicant that is not currently receiving a McNair Program grant, the maximum award amount is $261,888 based upon a per participant cost of no more than $10,476 to serve a minimum of 25 eligible participants.",
+      "note": "Para la nueva solicitante faltaría una plaza."
+    },
+    "blind19-40": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24111531",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111531:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111531:p12",
+        "clause": "Non-research $50,000–$750,000 At least 1:1 cost share from non- federal sources is required. Note: If you do not include at least 1:1 cost share on your IMLS Budget Form, your application may be rejected from further consideration. Research $50,000–$750,000 No cost share required",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Research",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 245000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Non-research $50,000–$750,000 At least 1:1 cost share from non- federal sources is required. Note: If you do not include at least 1:1 cost share on your IMLS Budget Form, your application may be rejected from further consideration. Research $50,000–$750,000 No cost share required",
+      "note": "Research está exenta de contrapartida."
+    },
+    "blind19-41": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202100329",
+      "deadline": "2021-03-01",
+      "version": "Inicial",
+      "citations": [
+        "202100329:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202100329:p3",
+        "clause": "For an applicant that is not currently receiving an EOC Program grant, the maximum award amount is $232,050.",
+        "check": "review_budget",
+        "facts": [
+          "currently_receives_eoc_grant",
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:currently_receives_eoc_grant:1",
+            "value": false,
+            "observed_on": "2021-02-18"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 230000,
+            "observed_on": "2021-02-20"
+          }
+        ],
+        "as_of": "2021-02-22"
+      },
+      "query": "For an applicant that is not currently receiving an EOC Program grant, the maximum award amount is $232,050.",
+      "note": "El monto de la nueva organización queda dentro del tope anual."
+    },
+    "blind19-42": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20554",
+      "deadline": "2024-11-06",
+      "version": "Inicial",
+      "citations": [
+        "20554:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20554:p10",
+        "clause": "IHEs cannot have had an ADVANCE IT or Adaptation award",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "prior_advance_it_or_adaptation_award",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Adaptation",
+            "observed_on": "2024-10-26"
+          },
+          {
+            "id": "exp:prior_advance_it_or_adaptation_award:1",
+            "value": true,
+            "observed_on": "2024-10-25"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-10-27"
+          }
+        ],
+        "as_of": "2024-10-30"
+      },
+      "query": "IHEs cannot have had an ADVANCE IT or Adaptation award",
+      "note": "El programa excluye repetir el premio en la vía seleccionada."
+    },
+    "blind19-43": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202204987",
+      "deadline": "2022-04-25",
+      "version": "Inicial",
+      "citations": [
+        "202204987:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202204987:p2",
+        "clause": "At least two-thirds of the students to be served will be low- income individuals who are first- generation college students;",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "low_income_first_generation_students_count"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 30,
+            "observed_on": "2022-04-13"
+          },
+          {
+            "id": "exp:low_income_first_generation_students_count:1",
+            "value": 20,
+            "observed_on": "2022-04-17"
+          }
+        ],
+        "as_of": "2022-04-18"
+      },
+      "query": "At least two-thirds of the students to be served will be low- income individuals who are first- generation college students;",
+      "note": "Veinte de treinta satisfacen exactamente los dos tercios."
+    },
+    "blind19-44": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20554",
+      "deadline": "2024-11-06",
+      "version": "Inicial",
+      "citations": [
+        "20554:p10"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20554:p10",
+        "clause": "IHEs cannot have had an ADVANCE IT or Adaptation award",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "prior_advance_it_or_adaptation_award"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Adaptation",
+            "observed_on": "2024-10-26"
+          },
+          {
+            "id": "exp:prior_advance_it_or_adaptation_award:1",
+            "value": true,
+            "observed_on": "2024-10-27"
+          },
+          {
+            "id": "exp:prior_advance_it_or_adaptation_award:2",
+            "value": false,
+            "observed_on": "2024-10-29"
+          }
+        ],
+        "as_of": "2024-10-30"
+      },
+      "query": "IHEs cannot have had an ADVANCE IT or Adaptation award",
+      "note": "La categoría del premio previo requiere confirmación."
+    },
+    "blind19-45": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202100329",
+      "deadline": "2021-03-01",
+      "version": "Inicial",
+      "citations": [
+        "202100329:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202100329:p3",
+        "clause": "For an applicant that is not currently receiving an EOC Program grant, the maximum award amount is $232,050.",
+        "check": "review_budget",
+        "facts": [
+          "currently_receives_eoc_grant",
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:currently_receives_eoc_grant:1",
+            "value": false,
+            "observed_on": "2021-02-18"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 235000,
+            "observed_on": "2021-02-20"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2021-02-20"
+          }
+        ],
+        "as_of": "2021-02-22"
+      },
+      "query": "For an applicant that is not currently receiving an EOC Program grant, the maximum award amount is $232,050.",
+      "note": "La nueva organización debe reducir el importe anual."
+    },
+    "blind19-46": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20241127",
+      "deadline": "2025-12-03",
+      "version": "Inicial",
+      "citations": [
+        "20241127:p6"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20241127:p6",
+        "clause": "If you are applying to the Planning level, you may request up to $65,000 in outright funds. You may not request federal matching funds at this stage.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "federal_matching_funds_requested",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning",
+            "observed_on": "2025-11-22"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 66000,
+            "observed_on": "2025-11-21"
+          },
+          {
+            "id": "exp:federal_matching_funds_requested:1",
+            "value": false,
+            "observed_on": "2025-11-21"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-11-23"
+          }
+        ],
+        "as_of": "2025-11-26"
+      },
+      "query": "If you are applying to the Planning level, you may request up to $65,000 in outright funds. You may not request federal matching funds at this stage.",
+      "note": "El monto de Planning supera su tope."
+    },
+    "blind19-47": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24111532",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "24111532:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24111532:p9",
+        "clause": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "staffing_fte_for_collection_and_exhibition",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:staffing_fte_for_collection_and_exhibition:1",
+            "value": 0,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+      "note": "Se necesita completar el equivalente a un puesto."
+    },
+    "blind19-48": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202204987",
+      "deadline": "2022-04-25",
+      "version": "Inicial",
+      "citations": [
+        "202204987:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202204987:p2",
+        "clause": "At least two-thirds of the students to be served will be low- income individuals who are first- generation college students;",
+        "check": "review_scope",
+        "facts": [
+          "student_participants",
+          "low_income_first_generation_students_count",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:student_participants:1",
+            "value": 30,
+            "observed_on": "2022-04-13"
+          },
+          {
+            "id": "exp:low_income_first_generation_students_count:1",
+            "value": 19,
+            "observed_on": "2022-04-17"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": false,
+            "observed_on": "2022-04-14"
+          }
+        ],
+        "as_of": "2022-04-18"
+      },
+      "query": "At least two-thirds of the students to be served will be low- income individuals who are first- generation college students;",
+      "note": "Falta una persona para alcanzar dos tercios."
+    }
+  }
+}

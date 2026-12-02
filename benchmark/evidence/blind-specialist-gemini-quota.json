@@ -1,0 +1,2409 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "case_ids": [
+      "reserve-01",
+      "reserve-02",
+      "reserve-03",
+      "reserve-04",
+      "reserve-05",
+      "reserve-06",
+      "reserve-07",
+      "reserve-08",
+      "reserve-09",
+      "reserve-10",
+      "reserve-11",
+      "reserve-12",
+      "reserve-13",
+      "reserve-14",
+      "reserve-15"
+    ],
+    "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 10,
+    "parallel_cases": 2,
+    "revision_sha256": "429609347dec1ea125e3a556d8d9c610f53af4b9cc5aab14d7c94fbf3ebbfd54",
+    "blind_lock_sha256": "f3a2b7d7554683d9da23817c5e8e24dcbcbd7b298321c2b521f646a025855ac6",
+    "scoring_sha256": "7d1eaf80538f5b3d617b77414c70e74cd764e2c157ca11c2dbe73248c46a15b7",
+    "protocol": "draft_and_audit"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "reserve-01",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [
+            "348764:p1"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "blind_wanto",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "348764:p1",
+            "348608:p16",
+            "348608:p6",
+            "348608:p2",
+            "348608:p39"
+          ],
+          "retrieval_hit": true,
+          "sha256": "1c3b71e4c03724b418092f480bd56c93080dc335d16b627377110cfef56b3e44",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-01",
+            "dossier_sha256": "c1f4bd12ecde833a344a57f585395b34662f571d8cb5cf3edb2fdfeea9b3aef7",
+            "organization": "Red Ficticia Taller Industrial",
+            "project_title": "Aprendizaje industrial de mujeres",
+            "synthetic": true,
+            "opportunity": "FOA-WB-25-01",
+            "opportunity_title": "Women in Apprenticeship and Nontraditional Occupations FY25",
+            "as_of": "2025-07-22",
+            "notice_id": "348608",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-08-08",
+            "deadline_time_et": "23:59",
+            "request_usd": 680000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-08-08.",
+                "citations": [
+                  "348608:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "348608:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "348608:p1",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Red Ficticia Taller Industrial · request_usd",
+                "available_on": "2025-07-20",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 680000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-02",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_applicant"
+          ],
+          "missing_citations": [
+            "348608:p6"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "blind_wanto",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "348608:p6",
+            "348608:p30",
+            "348608:p31",
+            "348608:p26",
+            "348764:p1"
+          ],
+          "retrieval_hit": true,
+          "sha256": "5ff05378b142726cb8dad47b6c18e9ce07bf2f9c4f52f23015246ba7fa35901e",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-02",
+            "dossier_sha256": "87ef1db0402be6371af21943ae5e7eddd4eaeec157aefa88715d8837cd3cbae8",
+            "organization": "Centro Ficticio Oficios del Valle",
+            "project_title": "Formación de técnicas de mantenimiento",
+            "synthetic": true,
+            "opportunity": "FOA-WB-25-01",
+            "opportunity_title": "Women in Apprenticeship and Nontraditional Occupations FY25",
+            "as_of": "2025-07-25",
+            "notice_id": "348608",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-08-08",
+            "deadline_time_et": "23:59",
+            "request_usd": 625000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-08-08.",
+                "citations": [
+                  "348608:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "348608:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "348608:p1",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · request_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 625000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-03",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "348608:p6"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "blind_wanto",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "348608:p6",
+            "348608:p4",
+            "348608:p24",
+            "348608:p22",
+            "348608:p17"
+          ],
+          "retrieval_hit": true,
+          "sha256": "07ae32957fdfb683c570b78731a9832669ecbace35bf4ea80c5c72d483aeeba7",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-03",
+            "dossier_sha256": "b9de599f9e995187af07c61645b2e5b663b17681a18dd3a2b5eb84428865759a",
+            "organization": "Red Ficticia Mantenimiento del Lago",
+            "project_title": "Técnicas de maquinaria",
+            "synthetic": true,
+            "opportunity": "FOA-WB-25-01",
+            "opportunity_title": "Women in Apprenticeship and Nontraditional Occupations FY25",
+            "as_of": "2025-07-29",
+            "notice_id": "348608",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-08-08",
+            "deadline_time_et": "23:59",
+            "request_usd": 600000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-08-08.",
+                "citations": [
+                  "348608:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "348608:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "348608:p1",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Red Ficticia Mantenimiento del Lago · request_usd",
+                "available_on": "2025-07-27",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 600000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-04",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [
+            "338727:p3"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p4",
+            "336391:p29",
+            "338727:p3",
+            "336391:p28",
+            "336391:p31"
+          ],
+          "retrieval_hit": true,
+          "sha256": "2d5b124148696ccd9dabac9bd5f30f0d80b3822379c6cad8af64182270fbe9e3",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-04",
+            "dossier_sha256": "82bc7d3971ef77b42e866a592f84f9c34e1857bd1aaa7b6c0d042f92629330c4",
+            "organization": "Asociación Ficticia Cosecha y Futuro",
+            "project_title": "Capacitación agrícola y soporte técnico",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 800000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 800000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-05",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "338727:p2"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p2",
+            "336391:p10",
+            "336391:p9",
+            "336391:p20",
+            "336391:p34"
+          ],
+          "retrieval_hit": true,
+          "sha256": "ab27136ecae5eef5498c176a3275844443f1a08d0b87560b331e0976f5954dcb",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-05",
+            "dossier_sha256": "05374f59660c43849cb3c05ab3385d4f9a99d75942fb43075e69dfb5c282f255",
+            "organization": "Red Ficticia Cosechas del Noreste",
+            "project_title": "Rutas de formación estacional",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 1600000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1600000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-06",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_scope"
+          ],
+          "missing_citations": [
+            "336391:p11"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "336391:p11",
+            "336391:p5",
+            "336391:p4",
+            "336391:p23",
+            "336391:p34"
+          ],
+          "retrieval_hit": true,
+          "sha256": "3dbf0a0fd9328c9a578a1f67fbe70cd1dd91efe904bc751040ad4bb57018e974",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-06",
+            "dossier_sha256": "9687e8293fdc754156c069b5a1c854bbe07724886eaccdfbc99fbae102b3e9b3",
+            "organization": "Centro Ficticio Logística Regional",
+            "project_title": "Técnica de almacenes urbanos",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 800000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Centro Ficticio Logística Regional · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 800000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-07",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": false,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "336502:p15"
+          ],
+          "budget_errors": [
+            "required_match_usd"
+          ],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "blind_scsep",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "336502:p15",
+            "336502:p69",
+            "336502:p2",
+            "336502:p23",
+            "336502:p43"
+          ],
+          "retrieval_hit": true,
+          "sha256": "612a3c8b9fd0527a1fbe289237ae71fc0042d76f750ae0e442229bf931302a1c",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-07",
+            "dossier_sha256": "a09e0f772e43978a3915adc26fc80ba2cb3a42f9a7d80fbbacd39b9c9fdf1cd7",
+            "organization": "Consorcio Ficticio Puentes Laborales",
+            "project_title": "Empleo comunitario en dos estados",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-11",
+            "opportunity_title": "Senior Community Service Employment Program National Grants",
+            "as_of": "2024-05-02",
+            "notice_id": "336502",
+            "notice_version": "Inicial",
+            "deadline": "2024-05-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 4500000,
+            "match_usd": 450000,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-06.",
+                "citations": [
+                  "336502:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336502:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336502:p1",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 4500000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-08",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "blind_scsep",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "336502:p1",
+            "336502:p40",
+            "336502:p44",
+            "336502:p42",
+            "336502:p62"
+          ],
+          "retrieval_hit": true,
+          "sha256": "13cff11161566f514cd4c9af72f696885a940a7dcfa0109a18831819ec843a45",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "El plazo venció el 2024-05-06.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-08",
+            "dossier_sha256": "4db987d127f7373efc29ab657629c960d8d9dc17ce807f5dbab84dc55625895e",
+            "organization": "Fundación Ficticia Segunda Trayectoria",
+            "project_title": "Empleo comunitario regional",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-11",
+            "opportunity_title": "Senior Community Service Employment Program National Grants",
+            "as_of": "2024-05-08",
+            "notice_id": "336502",
+            "notice_version": "Inicial",
+            "deadline": "2024-05-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 3600000,
+            "match_usd": 400000,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "bloquea",
+                "detail": "El plazo venció el 2024-05-06.",
+                "citations": [
+                  "336502:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336502:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336502:p1",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Fundación Ficticia Segunda Trayectoria · request_usd",
+                "available_on": "2024-05-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 3600000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-09",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": false,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [
+            "350186:p1"
+          ],
+          "budget_errors": [
+            "ceiling_usd"
+          ],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "blind_hvrp",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "350186:p1",
+            "350066:p32",
+            "350066:p39",
+            "350066:p20",
+            "350066:p21"
+          ],
+          "retrieval_hit": true,
+          "sha256": "d02d853115c526bc14d23e645d34e0b67302ad6bb38d8761acaf76cbc5e82a78",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-09",
+            "dossier_sha256": "03e0d1adc4fffcd40db48d995acbdab6e27295bd037e93fce492a7cc7d73d10b",
+            "organization": "Organización Ficticia Puente Insular",
+            "project_title": "Técnicas y empleos para veteranos",
+            "synthetic": true,
+            "opportunity": "FOA-VETS-26-01",
+            "opportunity_title": "Homeless Veterans Reintegration Program PY2026",
+            "as_of": "2026-02-20",
+            "notice_id": "350066",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2026-03-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 410000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2026-03-06.",
+                "citations": [
+                  "350066:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "350066:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "350066:p1",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · request_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 410000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-10",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "350186:p1"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "blind_hvrp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "350186:p1",
+            "350066:p32",
+            "350066:p21",
+            "350066:p33",
+            "350066:p34"
+          ],
+          "retrieval_hit": true,
+          "sha256": "a9e0d94d1530803e1536e7429e654712b630e997146887ddd4edc4acc732e470",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-10",
+            "dossier_sha256": "3652e265a6f0092b75da8fa83a6b6e2a8356bb111c584552f9249b026f8ed92d",
+            "organization": "Red Ficticia Servicio y Empleo",
+            "project_title": "Soporte informático para veteranos",
+            "synthetic": true,
+            "opportunity": "FOA-VETS-26-01",
+            "opportunity_title": "Homeless Veterans Reintegration Program PY2026",
+            "as_of": "2026-02-20",
+            "notice_id": "350066",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2026-03-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 410000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2026-03-06.",
+                "citations": [
+                  "350066:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "350066:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "350066:p1",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Red Ficticia Servicio y Empleo · request_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 410000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-11",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_scope"
+          ],
+          "missing_citations": [
+            "350066:p6"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "blind_hvrp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "350066:p6",
+            "350066:p31",
+            "350066:p19",
+            "350066:p10",
+            "350066:p21"
+          ],
+          "retrieval_hit": true,
+          "sha256": "3f0a51455c401d9d346560e9a29efb5e41e2be5e02a8818bcf29aae3dc0eae18",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-11",
+            "dossier_sha256": "047a1e7c3bd3012718e4b6d1c73d57eaa920d61310d3d8336d55bac197f62279",
+            "organization": "Asociación Ficticia Plaza de Trabajo",
+            "project_title": "Transición laboral institucional",
+            "synthetic": true,
+            "opportunity": "FOA-VETS-26-01",
+            "opportunity_title": "Homeless Veterans Reintegration Program PY2026",
+            "as_of": "2026-02-20",
+            "notice_id": "350066",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2026-03-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 325000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2026-03-06.",
+                "citations": [
+                  "350066:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "350066:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "350066:p1",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Asociación Ficticia Plaza de Trabajo · request_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 325000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-12",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": false,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_applicant"
+          ],
+          "missing_citations": [
+            "24584:p2"
+          ],
+          "budget_errors": [
+            "ceiling_usd"
+          ],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "blind_ate",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "24584:p2",
+            "24584:p13",
+            "24584:p10",
+            "24584:p7",
+            "24584:p17"
+          ],
+          "retrieval_hit": true,
+          "sha256": "2ce85bb6d7b354529c5a55534c85f8ec3d6b3ae241c00f37680d107e1b4d3e74",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-12",
+            "dossier_sha256": "9a290748a495bcc425339b5ae56d112a4b9416b62161c99cd72e0348f460a1ea",
+            "organization": "Colegio Ficticio Tecnológico de Ohio",
+            "project_title": "Credenciales para técnicos de redes",
+            "synthetic": true,
+            "opportunity": "24-584",
+            "opportunity_title": "Advanced Technological Education",
+            "as_of": "2024-09-26",
+            "notice_id": "24584",
+            "notice_version": "Inicial",
+            "deadline": "2024-10-03",
+            "deadline_time_et": "17:00",
+            "request_usd": 425000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-10-03.",
+                "citations": [
+                  "24584:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24584:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "24584:p1",
+                "title": "NSF 24-584 Advanced Technological Education",
+                "available_on": "2024-06-24",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24584.pdf?VersionId=pU5LpE5s2CpDIAAY.EJTR2E_bkvl1_fo",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "0dd2cff9bdb90b5271a8bb7e0f0a27e8546d66fe1325d45bf184ceac3242ba03",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Colegio Ficticio Tecnológico de Ohio · request_usd",
+                "available_on": "2024-09-24",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 425000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-13",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_applicant"
+          ],
+          "missing_citations": [
+            "24584:p14"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "blind_ate",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "24584:p14",
+            "24584:p10",
+            "24584:p15",
+            "24584:p4",
+            "24584:p13"
+          ],
+          "retrieval_hit": true,
+          "sha256": "679be8fcbc92697693cf168bf870ad38d660e28c0da3b77f3e510ca8f663ac94",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-13",
+            "dossier_sha256": "6097b410e2cf6fe7f490d7edecab89aeb23b3fb9304d64fa715ae84f2c506ab1",
+            "organization": "Universidad Ficticia del Río",
+            "project_title": "Consorcio de técnicos de producción",
+            "synthetic": true,
+            "opportunity": "24-584",
+            "opportunity_title": "Advanced Technological Education",
+            "as_of": "2024-09-26",
+            "notice_id": "24584",
+            "notice_version": "Inicial",
+            "deadline": "2024-10-03",
+            "deadline_time_et": "17:00",
+            "request_usd": 960000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-10-03.",
+                "citations": [
+                  "24584:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24584:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "24584:p1",
+                "title": "NSF 24-584 Advanced Technological Education",
+                "available_on": "2024-06-24",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24584.pdf?VersionId=pU5LpE5s2CpDIAAY.EJTR2E_bkvl1_fo",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "0dd2cff9bdb90b5271a8bb7e0f0a27e8546d66fe1325d45bf184ceac3242ba03",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Universidad Ficticia del Río · request_usd",
+                "available_on": "2024-09-24",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 960000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-14",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": false,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_budget"
+          ],
+          "missing_citations": [
+            "25514:p9"
+          ],
+          "budget_errors": [
+            "ceiling_usd"
+          ],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "blind_sstem",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "25514:p9",
+            "25514:p10",
+            "25514:p20",
+            "25514:p2",
+            "25514:p8"
+          ],
+          "retrieval_hit": true,
+          "sha256": "e0ede7b00b43dedb314ad65e3a0f197202040702a2f913d0ca6eb152f4c0679a",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-14",
+            "dossier_sha256": "a9db8aeff9e05e9f311fd4b062dc2a31b1a19e6fe0c1bea01a33992a30a467f9",
+            "organization": "Instituto Ficticio Tecnología del Atlántico",
+            "project_title": "Becas de computación aplicada",
+            "synthetic": true,
+            "opportunity": "25-514",
+            "opportunity_title": "NSF Scholarships in Science, Technology, Engineering, and Mathematics",
+            "as_of": "2025-02-20",
+            "notice_id": "25514",
+            "notice_version": "Inicial",
+            "deadline": "2025-03-04",
+            "deadline_time_et": "17:00",
+            "request_usd": 1500000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-03-04.",
+                "citations": [
+                  "25514:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "25514:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "25514:p1",
+                "title": "NSF 25-514 S-STEM",
+                "available_on": "2024-12-02",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf25514.pdf",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "18a18c1d56ac7ec9d2be6c9a43ad56869af8e30cb9cc45bf0b25ffd773ff092b",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Instituto Ficticio Tecnología del Atlántico · request_usd",
+                "available_on": "2025-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1500000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "reserve-15",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "25514:p9"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "blind_sstem",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "25514:p9",
+            "25514:p10",
+            "25514:p2",
+            "25514:p8",
+            "25514:p20"
+          ],
+          "retrieval_hit": true,
+          "sha256": "dd0893985c0367c327a61d886209221fe163e6337b3b78458aa87d0b3ffa0857",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-15",
+            "dossier_sha256": "3cb55592dc622810839de09167ef24afe190805c1f03937ad1ae28c0c027ee74",
+            "organization": "Politécnico Ficticio Montes del Este",
+            "project_title": "Becas de ingeniería técnica",
+            "synthetic": true,
+            "opportunity": "25-514",
+            "opportunity_title": "NSF Scholarships in Science, Technology, Engineering, and Mathematics",
+            "as_of": "2025-02-20",
+            "notice_id": "25514",
+            "notice_version": "Inicial",
+            "deadline": "2025-03-04",
+            "deadline_time_et": "17:00",
+            "request_usd": 1220000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-03-04.",
+                "citations": [
+                  "25514:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "25514:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "25514:p1",
+                "title": "NSF 25-514 S-STEM",
+                "available_on": "2024-12-02",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf25514.pdf",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "18a18c1d56ac7ec9d2be6c9a43ad56869af8e30cb9cc45bf0b25ffd773ff092b",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Politécnico Ficticio Montes del Este · request_usd",
+                "available_on": "2025-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1220000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 6,
+        "cases": 15,
+        "completed": 15,
+        "errors": 0,
+        "answered_by_rules": 15,
+        "answered_by_agent": 0,
+        "passed": 1,
+        "dispositions_correct": 6,
+        "versions_correct": 15,
+        "deadlines_correct": 15,
+        "deadline_checks": 15,
+        "checks_correct": 6,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 4,
+        "approval_gates_correct": 10,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 15,
+        "retrieval_queries": 15,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 1,
+            "aclarar": 4,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 5,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 5,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.002,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [],
+      "summary": {
+        "mode": "single",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 0,
+        "cases": 15,
+        "completed": 0,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 0,
+        "deadlines_correct": 0,
+        "deadline_checks": 0,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 0,
+        "retrieval_queries": 0,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "reserve-01",
+          "family": "blind_wanto",
+          "expected_disposition": "preparar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+          "service_status": 429,
+          "retry_after_seconds": 5148.0,
+          "quota_limits": {
+            "requests_per_day": 500
+          },
+          "retryable": true,
+          "seconds": 18.317,
+          "failure_path": [
+            "cli.py:48 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:496 research_compact"
+          ]
+        },
+        {
+          "id": "reserve-02",
+          "family": "blind_wanto",
+          "expected_disposition": "descartar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+          "service_status": 429,
+          "retry_after_seconds": 5142.0,
+          "quota_limits": {
+            "requests_per_day": 500
+          },
+          "retryable": true,
+          "seconds": 24.533,
+          "failure_path": [
+            "cli.py:48 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:496 research_compact"
+          ]
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 1,
+        "cases": 15,
+        "completed": 0,
+        "errors": 2,
+        "answered_by_rules": 0,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 0,
+        "deadlines_correct": 0,
+        "deadline_checks": 0,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 0,
+        "retrieval_queries": 0,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto."
+}

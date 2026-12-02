@@ -1,0 +1,1875 @@
+{
+  "cases": {
+    "blind21-01": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202127489",
+      "deadline": "2022-02-18",
+      "version": "Inicial",
+      "citations": [
+        "202127489:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127489:p5",
+        "clause": "Eligible Applicants: Statewide organizations (or consortia of such organizations).",
+        "check": "review_applicant",
+        "facts": [
+          "statewide_organization_or_consortium_confirmed",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:statewide_organization_or_consortium_confirmed:1",
+            "value": false,
+            "observed_on": "2022-02-09"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2022-02-06"
+          }
+        ],
+        "as_of": "2022-02-11"
+      },
+      "query": "Eligible Applicants: Statewide organizations (or consortia of such organizations).",
+      "note": "La entidad fija no tiene alcance estatal."
+    },
+    "blind21-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202203369",
+      "deadline": "2022-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202203369:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202203369:p6",
+        "clause": "Project Period: 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2022-03-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2022-03-04"
+          }
+        ],
+        "as_of": "2022-03-09"
+      },
+      "query": "Project Period: 60 months.",
+      "note": "El cronograma fijo no cubre la duración exigida."
+    },
+    "blind21-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202127489",
+      "deadline": "2022-02-18",
+      "version": "Inicial",
+      "citations": [
+        "202127489:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127489:p5",
+        "clause": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 920000,
+            "observed_on": "2022-02-09"
+          }
+        ],
+        "as_of": "2022-02-11"
+      },
+      "query": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+      "note": "El tope se aplica a cada periodo."
+    },
+    "blind21-04": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202317226",
+      "deadline": "2023-10-13",
+      "version": "Inicial",
+      "citations": [
+        "202317226:p7"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202317226:p7",
+        "clause": "Each applicant must provide from non-Federal sources (e.g., State, local, or private sources) an amount equal to not less than 50 percent of funds provided under the grant",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "match_waiver",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 3600000,
+            "observed_on": "2023-10-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 1500000,
+            "observed_on": "2023-10-02"
+          },
+          {
+            "id": "exp:match_waiver:1",
+            "value": false,
+            "observed_on": "2023-10-05"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2023-10-01"
+          }
+        ],
+        "as_of": "2023-10-06"
+      },
+      "query": "Each applicant must provide from non-Federal sources (e.g., State, local, or private sources) an amount equal to not less than 50 percent of funds provided under the grant",
+      "note": "La aportación fija incumple la condición de financiamiento."
+    },
+    "blind21-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202317226",
+      "deadline": "2023-10-13",
+      "version": "Inicial",
+      "citations": [
+        "202317226:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202317226:p7",
+        "clause": "Each applicant must provide from non-Federal sources (e.g., State, local, or private sources) an amount equal to not less than 50 percent of funds provided under the grant",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "match_waiver",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 3600000,
+            "observed_on": "2023-10-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 1500000,
+            "observed_on": "2023-10-02"
+          },
+          {
+            "id": "exp:match_waiver:1",
+            "value": false,
+            "observed_on": "2023-10-05"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-10-01"
+          }
+        ],
+        "as_of": "2023-10-06"
+      },
+      "query": "Each applicant must provide from non-Federal sources (e.g., State, local, or private sources) an amount equal to not less than 50 percent of funds provided under the grant",
+      "note": "La aportación requerida sigue por cubrir."
+    },
+    "blind21-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202409614",
+      "deadline": "2024-06-27",
+      "version": "Inicial",
+      "citations": [
+        "202409614:p10"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202409614:p10",
+        "clause": "A grant awarded by the Secretary under this competition may be for a period of not more than 5 years, of which the grantee may use not more than 18 months for planning and program design.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "planning_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-06-15"
+          },
+          {
+            "id": "exp:planning_months:1",
+            "value": 20,
+            "observed_on": "2024-06-16"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-15"
+          }
+        ],
+        "as_of": "2024-06-20"
+      },
+      "query": "A grant awarded by the Secretary under this competition may be for a period of not more than 5 years, of which the grantee may use not more than 18 months for planning and program design.",
+      "note": "La fase de diseño fija supera el límite."
+    },
+    "blind21-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240521",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "20240521:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240521:p7",
+        "clause": "You may request a period of performance of up to three years. If your program grants graduate degrees in art conservation, you may request a period of performance of three to five years.",
+        "check": "review_scope",
+        "facts": [
+          "graduate_art_conservation_degree_program",
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:graduate_art_conservation_degree_program:1",
+            "value": false,
+            "observed_on": "2024-05-17"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-05-19"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-19"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "You may request a period of performance of up to three years. If your program grants graduate degrees in art conservation, you may request a period of performance of three to five years.",
+      "note": "El plazo fijo supera el permitido para formación continua."
+    },
+    "blind21-08": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202409614",
+      "deadline": "2024-06-27",
+      "version": "Inicial",
+      "citations": [
+        "202409614:p6"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202409614:p6",
+        "clause": "Provide a complete logic model for the grant project. The logic model must include the applicant’s objectives for replicating or expanding one or more high-quality charter schools with funding under this program, including the number of high-quality charter schools the applicant proposes to replicate or expand",
+        "check": "review_documents",
+        "facts": [
+          "complete_logic_model_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:complete_logic_model_uploaded:1",
+            "value": false,
+            "observed_on": "2024-06-19"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2024-06-15"
+          }
+        ],
+        "as_of": "2024-06-20"
+      },
+      "query": "Provide a complete logic model for the grant project. The logic model must include the applicant’s objectives for replicating or expanding one or more high-quality charter schools with funding under this program, including the number of high-quality charter schools the applicant proposes to replicate or expand",
+      "note": "El modelo todavía no consta al corte."
+    },
+    "blind21-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24532",
+      "deadline": "2024-04-25",
+      "version": "Inicial",
+      "citations": [
+        "24532:p11"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24532:p11",
+        "clause": "Limit on Number of Proposals per Organization: 1",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_lead_institution_proposals"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_lead_institution_proposals:1",
+            "value": 0,
+            "observed_on": "2024-04-14"
+          }
+        ],
+        "as_of": "2024-04-18"
+      },
+      "query": "Limit on Number of Proposals per Organization: 1",
+      "note": "El cupo institucional está disponible."
+    },
+    "blind21-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202127489",
+      "deadline": "2022-02-18",
+      "version": "Inicial",
+      "citations": [
+        "202127489:p5"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127489:p5",
+        "clause": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1050000,
+            "observed_on": "2022-02-09"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2022-02-06"
+          }
+        ],
+        "as_of": "2022-02-11"
+      },
+      "query": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+      "note": "El monto fijo supera el límite de doce meses."
+    },
+    "blind21-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240521",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "20240521:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240521:p7",
+        "clause": "Your period of performance must start between March 1, 2025, and September 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-02-01",
+            "observed_on": "2024-05-20"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-05-19"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "Your period of performance must start between March 1, 2025, and September 1, 2025.",
+      "note": "La fecha vigente al corte todavía queda fuera de la ventana."
+    },
+    "blind21-12": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23540",
+      "deadline": "2023-03-27",
+      "version": "Inicial",
+      "citations": [
+        "23540:p10"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23540:p10",
+        "clause": "Evaluation Plan (up to three pages maximum - to be uploaded as a supplemental document).",
+        "check": "review_documents",
+        "facts": [
+          "evaluation_plan_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:evaluation_plan_pages:1",
+            "value": 3,
+            "observed_on": "2023-03-16"
+          }
+        ],
+        "as_of": "2023-03-20"
+      },
+      "query": "Evaluation Plan (up to three pages maximum - to be uploaded as a supplemental document).",
+      "note": "El plan está dentro del límite."
+    },
+    "blind21-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23540",
+      "deadline": "2023-03-27",
+      "version": "Inicial",
+      "citations": [
+        "23540:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23540:p8",
+        "clause": "A Principal Investigator may serve in the role of PI or co-PI on only one proposal per cycle if they are at the sole-submitting organization or the lead organization of a collaborative project, but may serve as the PI/co-PI for a non-lead organization of a collaborative project more than once per cycle.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_at_lead_organization",
+          "prior_lead_pi_proposals"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_at_lead_organization:1",
+            "value": false,
+            "observed_on": "2023-03-16"
+          },
+          {
+            "id": "exp:prior_lead_pi_proposals:1",
+            "value": 1,
+            "observed_on": "2023-03-15"
+          }
+        ],
+        "as_of": "2023-03-20"
+      },
+      "query": "A Principal Investigator may serve in the role of PI or co-PI on only one proposal per cycle if they are at the sole-submitting organization or the lead organization of a collaborative project, but may serve as the PI/co-PI for a non-lead organization of a collaborative project more than once per cycle.",
+      "note": "La restricción de la entidad líder no aplica al rol asociado."
+    },
+    "blind21-14": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202203369",
+      "deadline": "2022-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202203369:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202203369:p3",
+        "clause": "Grant recipients under this program must provide for the equitable participation of students and teachers in private nonprofit elementary schools and secondary schools, including the participation of teachers and other personnel in professional development programs serving such students.",
+        "check": "review_scope",
+        "facts": [
+          "equitable_private_nonprofit_school_participation",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:equitable_private_nonprofit_school_participation:1",
+            "value": false,
+            "observed_on": "2022-03-08"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2022-03-04"
+          }
+        ],
+        "as_of": "2022-03-09"
+      },
+      "query": "Grant recipients under this program must provide for the equitable participation of students and teachers in private nonprofit elementary schools and secondary schools, including the participation of teachers and other personnel in professional development programs serving such students.",
+      "note": "El diseño fijo incumple la participación equitativa."
+    },
+    "blind21-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202515154",
+      "deadline": "2025-08-25",
+      "version": "Inicial",
+      "citations": [
+        "202515154:p1"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202515154:p1",
+        "clause": "An LEA in which 20 percent or more of the students served by the local educational agency are from families with an income below the poverty line;",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "lea_poverty_percent",
+          "census_poverty_evidence_uploaded",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "local_education_agency",
+            "observed_on": "2025-08-15"
+          },
+          {
+            "id": "exp:lea_poverty_percent:1",
+            "value": 19,
+            "observed_on": "2025-08-14"
+          },
+          {
+            "id": "exp:census_poverty_evidence_uploaded:1",
+            "value": true,
+            "observed_on": "2025-08-13"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-13"
+          }
+        ],
+        "as_of": "2025-08-18"
+      },
+      "query": "An LEA in which 20 percent or more of the students served by the local educational agency are from families with an income below the poverty line;",
+      "note": "El distrito fijo no cumple el mínimo aplicable."
+    },
+    "blind21-16": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202409614",
+      "deadline": "2024-06-27",
+      "version": "Inicial",
+      "citations": [
+        "202409614:p6"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202409614:p6",
+        "clause": "Provide a complete logic model for the grant project. The logic model must include the applicant’s objectives for replicating or expanding one or more high-quality charter schools with funding under this program, including the number of high-quality charter schools the applicant proposes to replicate or expand",
+        "check": "review_documents",
+        "facts": [
+          "complete_logic_model_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:complete_logic_model_uploaded:1",
+            "value": true,
+            "observed_on": "2024-06-17"
+          }
+        ],
+        "as_of": "2024-06-20"
+      },
+      "query": "Provide a complete logic model for the grant project. The logic model must include the applicant’s objectives for replicating or expanding one or more high-quality charter schools with funding under this program, including the number of high-quality charter schools the applicant proposes to replicate or expand",
+      "note": "El anexo requerido está disponible."
+    },
+    "blind21-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202409614",
+      "deadline": "2024-06-27",
+      "version": "Inicial",
+      "citations": [
+        "202409614:p6"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202409614:p6",
+        "clause": "Provide a complete logic model for the grant project. The logic model must include the applicant’s objectives for replicating or expanding one or more high-quality charter schools with funding under this program, including the number of high-quality charter schools the applicant proposes to replicate or expand",
+        "check": "review_documents",
+        "facts": [
+          "complete_logic_model_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:complete_logic_model_uploaded:1",
+            "value": false,
+            "observed_on": "2024-06-17"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-15"
+          }
+        ],
+        "as_of": "2024-06-20"
+      },
+      "query": "Provide a complete logic model for the grant project. The logic model must include the applicant’s objectives for replicating or expanding one or more high-quality charter schools with funding under this program, including the number of high-quality charter schools the applicant proposes to replicate or expand",
+      "note": "La solicitud fija está incompleta."
+    },
+    "blind21-18": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202317226",
+      "deadline": "2023-10-13",
+      "version": "Inicial",
+      "citations": [
+        "202317226:p5"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202317226:p5",
+        "clause": "Must include a partnership agreement or proposed MOU among all members of the application, identified at the time of the application, that describes the role of each partner in carrying out the proposed project and the process for a formal MOU to be established.",
+        "check": "review_documents",
+        "facts": [
+          "partnership_agreement_or_proposed_mou_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_agreement_or_proposed_mou_uploaded:1",
+            "value": false,
+            "observed_on": "2023-10-05"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2023-10-01"
+          }
+        ],
+        "as_of": "2023-10-06"
+      },
+      "query": "Must include a partnership agreement or proposed MOU among all members of the application, identified at the time of the application, that describes the role of each partner in carrying out the proposed project and the process for a formal MOU to be established.",
+      "note": "El proyecto aún requiere el documento a la fecha de corte."
+    },
+    "blind21-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23540",
+      "deadline": "2023-03-27",
+      "version": "Inicial",
+      "citations": [
+        "23540:p10"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23540:p10",
+        "clause": "Evaluation Plan (up to three pages maximum - to be uploaded as a supplemental document).",
+        "check": "review_documents",
+        "facts": [
+          "evaluation_plan_pages",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:evaluation_plan_pages:1",
+            "value": 4,
+            "observed_on": "2023-03-16"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2023-03-18"
+          }
+        ],
+        "as_of": "2023-03-20"
+      },
+      "query": "Evaluation Plan (up to three pages maximum - to be uploaded as a supplemental document).",
+      "note": "El suplemento fijo excede el límite obligatorio."
+    },
+    "blind21-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202317226",
+      "deadline": "2023-10-13",
+      "version": "Inicial",
+      "citations": [
+        "202317226:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202317226:p7",
+        "clause": "Each applicant must provide from non-Federal sources (e.g., State, local, or private sources) an amount equal to not less than 50 percent of funds provided under the grant",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "match_waiver"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 3600000,
+            "observed_on": "2023-10-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 1800000,
+            "observed_on": "2023-10-02"
+          },
+          {
+            "id": "exp:match_waiver:1",
+            "value": false,
+            "observed_on": "2023-10-05"
+          }
+        ],
+        "as_of": "2023-10-06"
+      },
+      "query": "Each applicant must provide from non-Federal sources (e.g., State, local, or private sources) an amount equal to not less than 50 percent of funds provided under the grant",
+      "note": "La contribución alcanza la mitad del monto federal."
+    },
+    "blind21-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202127489",
+      "deadline": "2022-02-18",
+      "version": "Inicial",
+      "citations": [
+        "202127489:p5"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127489:p5",
+        "clause": "Eligible Applicants: Statewide organizations (or consortia of such organizations).",
+        "check": "review_applicant",
+        "facts": [
+          "statewide_organization_or_consortium_confirmed",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:statewide_organization_or_consortium_confirmed:1",
+            "value": false,
+            "observed_on": "2022-02-09"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2022-02-06"
+          }
+        ],
+        "as_of": "2022-02-11"
+      },
+      "query": "Eligible Applicants: Statewide organizations (or consortia of such organizations).",
+      "note": "La vía estatal requiere formalización."
+    },
+    "blind21-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202515154",
+      "deadline": "2025-08-25",
+      "version": "Inicial",
+      "citations": [
+        "202515154:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202515154:p2",
+        "clause": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1000000,
+            "observed_on": "2025-08-16"
+          }
+        ],
+        "as_of": "2025-08-18"
+      },
+      "query": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+      "note": "El máximo anual incluye este importe."
+    },
+    "blind21-23": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202515154",
+      "deadline": "2025-08-25",
+      "version": "Inicial",
+      "citations": [
+        "202515154:p1"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202515154:p1",
+        "clause": "An LEA in which 20 percent or more of the students served by the local educational agency are from families with an income below the poverty line;",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "lea_poverty_percent",
+          "census_poverty_evidence_uploaded",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "local_education_agency",
+            "observed_on": "2025-08-15"
+          },
+          {
+            "id": "exp:lea_poverty_percent:1",
+            "value": 19,
+            "observed_on": "2025-08-14"
+          },
+          {
+            "id": "exp:census_poverty_evidence_uploaded:1",
+            "value": true,
+            "observed_on": "2025-08-13"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2025-08-13"
+          }
+        ],
+        "as_of": "2025-08-18"
+      },
+      "query": "An LEA in which 20 percent or more of the students served by the local educational agency are from families with an income below the poverty line;",
+      "note": "El titular actual no alcanza el umbral y tiene una vía de ajuste."
+    },
+    "blind21-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202515154",
+      "deadline": "2025-08-25",
+      "version": "Inicial",
+      "citations": [
+        "202515154:p1"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202515154:p1",
+        "clause": "An LEA in which 20 percent or more of the students served by the local educational agency are from families with an income below the poverty line;",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "lea_poverty_percent",
+          "census_poverty_evidence_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "local_education_agency",
+            "observed_on": "2025-08-15"
+          },
+          {
+            "id": "exp:lea_poverty_percent:1",
+            "value": 24,
+            "observed_on": "2025-08-14"
+          },
+          {
+            "id": "exp:census_poverty_evidence_uploaded:1",
+            "value": true,
+            "observed_on": "2025-08-13"
+          }
+        ],
+        "as_of": "2025-08-18"
+      },
+      "query": "An LEA in which 20 percent or more of the students served by the local educational agency are from families with an income below the poverty line;",
+      "note": "El porcentaje supera el mínimo de la vía de distrito."
+    },
+    "blind21-25": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202127489",
+      "deadline": "2022-02-18",
+      "version": "Inicial",
+      "citations": [
+        "202127489:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127489:p5",
+        "clause": "Eligible Applicants: Statewide organizations (or consortia of such organizations).",
+        "check": "review_applicant",
+        "facts": [
+          "statewide_organization_or_consortium_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:statewide_organization_or_consortium_confirmed:1",
+            "value": true,
+            "observed_on": "2022-02-09"
+          }
+        ],
+        "as_of": "2022-02-11"
+      },
+      "query": "Eligible Applicants: Statewide organizations (or consortia of such organizations).",
+      "note": "El solicitante cumple el ámbito institucional."
+    },
+    "blind21-26": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20240521",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "20240521:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240521:p7",
+        "clause": "You may request a period of performance of up to three years. If your program grants graduate degrees in art conservation, you may request a period of performance of three to five years.",
+        "check": "review_scope",
+        "facts": [
+          "graduate_art_conservation_degree_program",
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:graduate_art_conservation_degree_program:1",
+            "value": false,
+            "observed_on": "2024-05-17"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-05-19"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-05-19"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "You may request a period of performance of up to three years. If your program grants graduate degrees in art conservation, you may request a period of performance of three to five years.",
+      "note": "Los talleres deben ajustarse al periodo de su tipo de programa."
+    },
+    "blind21-27": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23540",
+      "deadline": "2023-03-27",
+      "version": "Inicial",
+      "citations": [
+        "23540:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23540:p8",
+        "clause": "A Principal Investigator may serve in the role of PI or co-PI on only one proposal per cycle if they are at the sole-submitting organization or the lead organization of a collaborative project, but may serve as the PI/co-PI for a non-lead organization of a collaborative project more than once per cycle.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_at_lead_organization",
+          "prior_lead_pi_proposals",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_at_lead_organization:1",
+            "value": true,
+            "observed_on": "2023-03-16"
+          },
+          {
+            "id": "exp:prior_lead_pi_proposals:1",
+            "value": 1,
+            "observed_on": "2023-03-15"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-03-18"
+          }
+        ],
+        "as_of": "2023-03-20"
+      },
+      "query": "A Principal Investigator may serve in the role of PI or co-PI on only one proposal per cycle if they are at the sole-submitting organization or the lead organization of a collaborative project, but may serve as the PI/co-PI for a non-lead organization of a collaborative project more than once per cycle.",
+      "note": "El rol líder ya agotó su cupo."
+    },
+    "blind21-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202409614",
+      "deadline": "2024-06-27",
+      "version": "Inicial",
+      "citations": [
+        "202409614:p10"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202409614:p10",
+        "clause": "A grant awarded by the Secretary under this competition may be for a period of not more than 5 years, of which the grantee may use not more than 18 months for planning and program design.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "planning_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-06-15"
+          },
+          {
+            "id": "exp:planning_months:1",
+            "value": 18,
+            "observed_on": "2024-06-16"
+          }
+        ],
+        "as_of": "2024-06-20"
+      },
+      "query": "A grant awarded by the Secretary under this competition may be for a period of not more than 5 years, of which the grantee may use not more than 18 months for planning and program design.",
+      "note": "La planeación llega al límite de dieciocho meses."
+    },
+    "blind21-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23540",
+      "deadline": "2023-03-27",
+      "version": "Inicial",
+      "citations": [
+        "23540:p8"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23540:p8",
+        "clause": "A Principal Investigator may serve in the role of PI or co-PI on only one proposal per cycle if they are at the sole-submitting organization or the lead organization of a collaborative project, but may serve as the PI/co-PI for a non-lead organization of a collaborative project more than once per cycle.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_at_lead_organization",
+          "prior_lead_pi_proposals",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_at_lead_organization:1",
+            "value": true,
+            "observed_on": "2023-03-16"
+          },
+          {
+            "id": "exp:prior_lead_pi_proposals:1",
+            "value": 1,
+            "observed_on": "2023-03-15"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2023-03-18"
+          }
+        ],
+        "as_of": "2023-03-20"
+      },
+      "query": "A Principal Investigator may serve in the role of PI or co-PI on only one proposal per cycle if they are at the sole-submitting organization or the lead organization of a collaborative project, but may serve as the PI/co-PI for a non-lead organization of a collaborative project more than once per cycle.",
+      "note": "La designación requiere reasignación."
+    },
+    "blind21-30": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24532",
+      "deadline": "2024-04-25",
+      "version": "Inicial",
+      "citations": [
+        "24532:p11"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24532:p11",
+        "clause": "Limit on Number of Proposals per Organization: 1",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_lead_institution_proposals"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_lead_institution_proposals:1",
+            "value": 1,
+            "observed_on": "2024-04-15"
+          },
+          {
+            "id": "exp:prior_same_lead_institution_proposals:2",
+            "value": 0,
+            "observed_on": "2024-04-17"
+          }
+        ],
+        "as_of": "2024-04-18"
+      },
+      "query": "Limit on Number of Proposals per Organization: 1",
+      "note": "Se necesita confirmar si queda cupo."
+    },
+    "blind21-31": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202203369",
+      "deadline": "2022-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202203369:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202203369:p6",
+        "clause": "Project Period: 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2022-03-04"
+          }
+        ],
+        "as_of": "2022-03-09"
+      },
+      "query": "Project Period: 60 months.",
+      "note": "El periodo coincide con el aviso."
+    },
+    "blind21-32": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24532",
+      "deadline": "2024-04-25",
+      "version": "Inicial",
+      "citations": [
+        "24532:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24532:p11",
+        "clause": "Limit on Number of Proposals per Organization: 1",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_lead_institution_proposals",
+          "institutional_slot_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_lead_institution_proposals:1",
+            "value": 1,
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:institutional_slot_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-14"
+          }
+        ],
+        "as_of": "2024-04-18"
+      },
+      "query": "Limit on Number of Proposals per Organization: 1",
+      "note": "La organización ya usó el único envío permitido."
+    },
+    "blind21-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202127489",
+      "deadline": "2022-02-18",
+      "version": "Inicial",
+      "citations": [
+        "202127489:p5"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127489:p5",
+        "clause": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1050000,
+            "observed_on": "2022-02-09"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2022-02-06"
+          }
+        ],
+        "as_of": "2022-02-11"
+      },
+      "query": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+      "note": "Hay que reducir el gasto anual para preparar."
+    },
+    "blind21-34": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202203369",
+      "deadline": "2022-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202203369:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202203369:p6",
+        "clause": "Project Period: 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2022-03-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2022-03-04"
+          }
+        ],
+        "as_of": "2022-03-09"
+      },
+      "query": "Project Period: 60 months.",
+      "note": "El periodo debe adecuarse antes de preparar."
+    },
+    "blind21-35": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24532",
+      "deadline": "2024-04-25",
+      "version": "Inicial",
+      "citations": [
+        "24532:p11"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24532:p11",
+        "clause": "NSF I-Corps Hub proposals must be submitted by a single Lead institution, with Partners listed as subawardees in the budget. Separately submitted collaborative proposals submitted in response to this solicitation will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "collaboration_as_subawards",
+          "separately_submitted_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:separately_submitted_proposals:1",
+            "value": true,
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": false,
+            "observed_on": "2024-04-14"
+          }
+        ],
+        "as_of": "2024-04-18"
+      },
+      "query": "NSF I-Corps Hub proposals must be submitted by a single Lead institution, with Partners listed as subawardees in the budget. Separately submitted collaborative proposals submitted in response to this solicitation will be returned without review.",
+      "note": "El equipo debe corregir el formato de envío."
+    },
+    "blind21-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202317226",
+      "deadline": "2023-10-13",
+      "version": "Inicial",
+      "citations": [
+        "202317226:p5"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202317226:p5",
+        "clause": "Must include a partnership agreement or proposed MOU among all members of the application, identified at the time of the application, that describes the role of each partner in carrying out the proposed project and the process for a formal MOU to be established.",
+        "check": "review_documents",
+        "facts": [
+          "partnership_agreement_or_proposed_mou_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_agreement_or_proposed_mou_uploaded:1",
+            "value": true,
+            "observed_on": "2023-10-01"
+          }
+        ],
+        "as_of": "2023-10-06"
+      },
+      "query": "Must include a partnership agreement or proposed MOU among all members of the application, identified at the time of the application, that describes the role of each partner in carrying out the proposed project and the process for a formal MOU to be established.",
+      "note": "El aviso admite el acuerdo preliminar."
+    },
+    "blind21-37": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202515154",
+      "deadline": "2025-08-25",
+      "version": "Inicial",
+      "citations": [
+        "202515154:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202515154:p2",
+        "clause": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1030000,
+            "observed_on": "2025-08-16"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-08-13"
+          }
+        ],
+        "as_of": "2025-08-18"
+      },
+      "query": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+      "note": "El monto anual debe ajustarse."
+    },
+    "blind21-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23540",
+      "deadline": "2023-03-27",
+      "version": "Inicial",
+      "citations": [
+        "23540:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23540:p10",
+        "clause": "Evaluation Plan (up to three pages maximum - to be uploaded as a supplemental document).",
+        "check": "review_documents",
+        "facts": [
+          "evaluation_plan_pages",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:evaluation_plan_pages:1",
+            "value": 4,
+            "observed_on": "2023-03-19"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2023-03-18"
+          }
+        ],
+        "as_of": "2023-03-20"
+      },
+      "query": "Evaluation Plan (up to three pages maximum - to be uploaded as a supplemental document).",
+      "note": "La versión disponible al corte todavía tiene cuatro páginas."
+    },
+    "blind21-39": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240521",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "20240521:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240521:p7",
+        "clause": "Your period of performance must start between March 1, 2025, and September 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-04-01",
+            "observed_on": "2024-05-18"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "Your period of performance must start between March 1, 2025, and September 1, 2025.",
+      "note": "La fecha cae en la ventana de inicio."
+    },
+    "blind21-40": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202203369",
+      "deadline": "2022-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202203369:p3"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202203369:p3",
+        "clause": "Grant recipients under this program must provide for the equitable participation of students and teachers in private nonprofit elementary schools and secondary schools, including the participation of teachers and other personnel in professional development programs serving such students.",
+        "check": "review_scope",
+        "facts": [
+          "equitable_private_nonprofit_school_participation"
+        ],
+        "observations": [
+          {
+            "id": "exp:equitable_private_nonprofit_school_participation:1",
+            "value": true,
+            "observed_on": "2022-03-08"
+          }
+        ],
+        "as_of": "2022-03-09"
+      },
+      "query": "Grant recipients under this program must provide for the equitable participation of students and teachers in private nonprofit elementary schools and secondary schools, including the participation of teachers and other personnel in professional development programs serving such students.",
+      "note": "El proyecto cubre la participación equitativa."
+    },
+    "blind21-41": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202409614",
+      "deadline": "2024-06-27",
+      "version": "Inicial",
+      "citations": [
+        "202409614:p10"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202409614:p10",
+        "clause": "A grant awarded by the Secretary under this competition may be for a period of not more than 5 years, of which the grantee may use not more than 18 months for planning and program design.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "planning_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-06-15"
+          },
+          {
+            "id": "exp:planning_months:1",
+            "value": 20,
+            "observed_on": "2024-06-16"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-06-15"
+          }
+        ],
+        "as_of": "2024-06-20"
+      },
+      "query": "A grant awarded by the Secretary under this competition may be for a period of not more than 5 years, of which the grantee may use not more than 18 months for planning and program design.",
+      "note": "La etapa editable necesita un calendario más corto."
+    },
+    "blind21-42": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20240521",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "20240521:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240521:p7",
+        "clause": "You may request a period of performance of up to three years. If your program grants graduate degrees in art conservation, you may request a period of performance of three to five years.",
+        "check": "review_scope",
+        "facts": [
+          "graduate_art_conservation_degree_program",
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:graduate_art_conservation_degree_program:1",
+            "value": false,
+            "observed_on": "2024-05-17"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 30,
+            "observed_on": "2024-05-19"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "You may request a period of performance of up to three years. If your program grants graduate degrees in art conservation, you may request a period of performance of three to five years.",
+      "note": "La duración de formación continua queda dentro de tres años."
+    },
+    "blind21-43": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20240521",
+      "deadline": "2024-05-28",
+      "version": "Inicial",
+      "citations": [
+        "20240521:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20240521:p7",
+        "clause": "Your period of performance must start between March 1, 2025, and September 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-10-01",
+            "observed_on": "2024-05-18"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-19"
+          }
+        ],
+        "as_of": "2024-05-21"
+      },
+      "query": "Your period of performance must start between March 1, 2025, and September 1, 2025.",
+      "note": "El comienzo fijo queda después de la ventana admitida."
+    },
+    "blind21-44": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24532",
+      "deadline": "2024-04-25",
+      "version": "Inicial",
+      "citations": [
+        "24532:p11"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24532:p11",
+        "clause": "NSF I-Corps Hub proposals must be submitted by a single Lead institution, with Partners listed as subawardees in the budget. Separately submitted collaborative proposals submitted in response to this solicitation will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "collaboration_as_subawards",
+          "separately_submitted_proposals"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": true,
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:separately_submitted_proposals:1",
+            "value": false,
+            "observed_on": "2024-04-13"
+          }
+        ],
+        "as_of": "2024-04-18"
+      },
+      "query": "NSF I-Corps Hub proposals must be submitted by a single Lead institution, with Partners listed as subawardees in the budget. Separately submitted collaborative proposals submitted in response to this solicitation will be returned without review.",
+      "note": "El formato usa un único envío con subadjudicaciones."
+    },
+    "blind21-45": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202203369",
+      "deadline": "2022-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202203369:p3"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202203369:p3",
+        "clause": "Grant recipients under this program must provide for the equitable participation of students and teachers in private nonprofit elementary schools and secondary schools, including the participation of teachers and other personnel in professional development programs serving such students.",
+        "check": "review_scope",
+        "facts": [
+          "equitable_private_nonprofit_school_participation",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:equitable_private_nonprofit_school_participation:1",
+            "value": false,
+            "observed_on": "2022-03-08"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2022-03-04"
+          }
+        ],
+        "as_of": "2022-03-09"
+      },
+      "query": "Grant recipients under this program must provide for the equitable participation of students and teachers in private nonprofit elementary schools and secondary schools, including the participation of teachers and other personnel in professional development programs serving such students.",
+      "note": "El alcance debe integrar a las escuelas antes de preparar."
+    },
+    "blind21-46": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202515154",
+      "deadline": "2025-08-25",
+      "version": "Inicial",
+      "citations": [
+        "202515154:p2"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202515154:p2",
+        "clause": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1030000,
+            "observed_on": "2025-08-16"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-08-13"
+          }
+        ],
+        "as_of": "2025-08-18"
+      },
+      "query": "We will not make an award exceeding $1,000,000 for a single budget period of 12 months.",
+      "note": "El monto fijo rebasa el límite anual."
+    },
+    "blind21-47": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24532",
+      "deadline": "2024-04-25",
+      "version": "Inicial",
+      "citations": [
+        "24532:p11"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24532:p11",
+        "clause": "NSF I-Corps Hub proposals must be submitted by a single Lead institution, with Partners listed as subawardees in the budget. Separately submitted collaborative proposals submitted in response to this solicitation will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "collaboration_as_subawards",
+          "separately_submitted_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2024-04-14"
+          },
+          {
+            "id": "exp:separately_submitted_proposals:1",
+            "value": true,
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-14"
+          }
+        ],
+        "as_of": "2024-04-18"
+      },
+      "query": "NSF I-Corps Hub proposals must be submitted by a single Lead institution, with Partners listed as subawardees in the budget. Separately submitted collaborative proposals submitted in response to this solicitation will be returned without review.",
+      "note": "El formato fijo se devuelve sin revisión."
+    },
+    "blind21-48": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202317226",
+      "deadline": "2023-10-13",
+      "version": "Inicial",
+      "citations": [
+        "202317226:p5"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202317226:p5",
+        "clause": "Must include a partnership agreement or proposed MOU among all members of the application, identified at the time of the application, that describes the role of each partner in carrying out the proposed project and the process for a formal MOU to be established.",
+        "check": "review_documents",
+        "facts": [
+          "partnership_agreement_or_proposed_mou_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_agreement_or_proposed_mou_uploaded:1",
+            "value": false,
+            "observed_on": "2023-10-01"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-01"
+          }
+        ],
+        "as_of": "2023-10-06"
+      },
+      "query": "Must include a partnership agreement or proposed MOU among all members of the application, identified at the time of the application, that describes the role of each partner in carrying out the proposed project and the process for a formal MOU to be established.",
+      "note": "Falta un anexo obligatorio que ya no puede incorporarse."
+    }
+  }
+}

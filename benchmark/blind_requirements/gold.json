@@ -1,0 +1,1420 @@
+{
+  "cases": {
+    "blind13-01": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24560",
+      "deadline": "2024-06-21",
+      "version": "Inicial",
+      "citations": [
+        "24560:p11"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24560:p11",
+        "clause": "Proposals must include a Supplementary document of no more than two pages, labeled \"Data Management and Sharing Plan\" and provided by the lead organization.",
+        "check": "review_documents",
+        "facts": [
+          "data_management_plan_pages",
+          "data_management_plan_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:data_management_plan_pages:1",
+            "value": 3,
+            "observed_on": "2024-06-12"
+          },
+          {
+            "id": "exp:data_management_plan_revisable:1",
+            "value": true,
+            "observed_on": "2024-06-12"
+          }
+        ],
+        "as_of": "2024-06-14"
+      },
+      "query": "Proposals must include a Supplementary document of no more than two pages, labeled \"Data Management and Sharing Plan\" and provided by the lead organization.",
+      "note": "El plan excede el máximo y se puede reducir."
+    },
+    "blind13-02": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23545",
+      "deadline": "2023-04-28",
+      "version": "Inicial",
+      "citations": [
+        "23545:p4"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23545:p4",
+        "clause": "Duration: Up to 36 months of support may be requested.",
+        "check": "review_scope",
+        "facts": [
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 36,
+            "observed_on": "2023-04-18"
+          }
+        ],
+        "as_of": "2023-04-21"
+      },
+      "query": "Duration: Up to 36 months of support may be requested.",
+      "note": "El programa ocupa la vigencia máxima admitida."
+    },
+    "blind13-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24604",
+      "deadline": "2025-01-23",
+      "version": "Inicial",
+      "citations": [
+        "24604:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24604:p4",
+        "clause": "Standard Research Projects with a total maximum budget of $400,000 and a duration of up to 3 years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Standard Research Projects",
+            "observed_on": "2025-01-15"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 400000,
+            "observed_on": "2025-01-14"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 3,
+            "observed_on": "2025-01-13"
+          }
+        ],
+        "as_of": "2025-01-16"
+      },
+      "query": "Standard Research Projects with a total maximum budget of $400,000 and a duration of up to 3 years.",
+      "note": "La propuesta estándar está en sus máximos."
+    },
+    "blind13-04": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202127235",
+      "deadline": "2022-01-31",
+      "version": "Inicial",
+      "citations": [
+        "202127235:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127235:p3",
+        "clause": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+        "check": "review_scope",
+        "facts": [
+          "planned_direct_subgrants",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_direct_subgrants:1",
+            "value": true,
+            "observed_on": "2022-01-21"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2022-01-23"
+          }
+        ],
+        "as_of": "2022-01-24"
+      },
+      "query": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+      "note": "Las subadjudicaciones para ejecución directa están prohibidas."
+    },
+    "blind13-05": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311083",
+      "deadline": "2023-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202311083:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311083:p7",
+        "clause": "Project Period: Up to 36 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 40,
+            "observed_on": "2023-06-18"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-06-19"
+          }
+        ],
+        "as_of": "2023-06-21"
+      },
+      "query": "Project Period: Up to 36 months.",
+      "note": "La duración fija supera el máximo."
+    },
+    "blind13-06": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311083",
+      "deadline": "2023-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202311083:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311083:p7",
+        "clause": "(a) An LEA, including a charter school that is an LEA, or a consortium of LEAs;",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "applicant_is_lea"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "charter_school_lea",
+            "observed_on": "2023-06-18"
+          },
+          {
+            "id": "exp:applicant_is_lea:1",
+            "value": true,
+            "observed_on": "2023-06-17"
+          }
+        ],
+        "as_of": "2023-06-21"
+      },
+      "query": "(a) An LEA, including a charter school that is an LEA, or a consortium of LEAs;",
+      "note": "Una escuela autónoma que es LEA puede presentar."
+    },
+    "blind13-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24560",
+      "deadline": "2024-06-21",
+      "version": "Inicial",
+      "citations": [
+        "24560:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24560:p4",
+        "clause": "Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "nonprofit_training_provider",
+            "observed_on": "2024-06-11"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-12"
+          }
+        ],
+        "as_of": "2024-06-14"
+      },
+      "query": "Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.",
+      "note": "La titular fija no pertenece a la clase que puede presentar."
+    },
+    "blind13-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202127235",
+      "deadline": "2022-01-31",
+      "version": "Inicial",
+      "citations": [
+        "202127235:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127235:p3",
+        "clause": "For an applicant that is not currently receiving a UB Program grant, the maximum award amount is $287,537, based upon a per-participant cost of no more than $4,792 and a minimum of 60 participants.",
+        "check": "review_budget",
+        "facts": [
+          "receives_current_ub_grant",
+          "annual_request_usd",
+          "planned_student_participants"
+        ],
+        "observations": [
+          {
+            "id": "exp:receives_current_ub_grant:1",
+            "value": false,
+            "observed_on": "2022-01-21"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 280000,
+            "observed_on": "2022-01-22"
+          },
+          {
+            "id": "exp:planned_student_participants:1",
+            "value": 60,
+            "observed_on": "2022-01-20"
+          }
+        ],
+        "as_of": "2022-01-24"
+      },
+      "query": "For an applicant that is not currently receiving a UB Program grant, the maximum award amount is $287,537, based upon a per-participant cost of no more than $4,792 and a minimum of 60 participants.",
+      "note": "La solicitud inicial respeta el monto y el tamaño de grupo."
+    },
+    "blind13-09": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24604",
+      "deadline": "2025-01-23",
+      "version": "Inicial",
+      "citations": [
+        "24604:p5"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24604:p5",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 25000,
+            "observed_on": "2025-01-12"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-01-12"
+          }
+        ],
+        "as_of": "2025-01-16"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "El compromiso voluntario debe retirarse."
+    },
+    "blind13-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202108980",
+      "deadline": "2021-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202108980:p4"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202108980:p4",
+        "clause": "must include a budget detailing the source of the matching funds and must provide an outline of the types of matching contributions for at least the first year of the grant in their grant applications.",
+        "check": "review_documents",
+        "facts": [
+          "matching_sources_outline_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:matching_sources_outline_uploaded:1",
+            "value": false,
+            "observed_on": "2021-06-20"
+          }
+        ],
+        "as_of": "2021-06-21"
+      },
+      "query": "must include a budget detailing the source of the matching funds and must provide an outline of the types of matching contributions for at least the first year of the grant in their grant applications.",
+      "note": "El anexo todavía no consta al corte."
+    },
+    "blind13-11": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24560",
+      "deadline": "2024-06-21",
+      "version": "Inicial",
+      "citations": [
+        "24560:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24560:p5",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2024-06-10"
+          }
+        ],
+        "as_of": "2024-06-14"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "La candidatura queda sin aportaciones voluntarias comprometidas."
+    },
+    "blind13-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23545",
+      "deadline": "2023-04-28",
+      "version": "Inicial",
+      "citations": [
+        "23545:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23545:p4",
+        "clause": "Duration: Up to 36 months of support may be requested.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2023-04-18"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-16"
+          }
+        ],
+        "as_of": "2023-04-21"
+      },
+      "query": "Duration: Up to 36 months of support may be requested.",
+      "note": "La vigencia fija excede el máximo."
+    },
+    "blind13-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24604",
+      "deadline": "2025-01-23",
+      "version": "Inicial",
+      "citations": [
+        "24604:p4"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24604:p4",
+        "clause": "Standard Research Projects with a total maximum budget of $400,000 and a duration of up to 3 years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Standard Research Projects",
+            "observed_on": "2025-01-15"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 420000,
+            "observed_on": "2025-01-14"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-01-12"
+          }
+        ],
+        "as_of": "2025-01-16"
+      },
+      "query": "Standard Research Projects with a total maximum budget of $400,000 and a duration of up to 3 years.",
+      "note": "El monto fijo supera el tope estándar."
+    },
+    "blind13-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23545",
+      "deadline": "2023-04-28",
+      "version": "Inicial",
+      "citations": [
+        "23545:p2"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23545:p2",
+        "clause": "PIs and co-PIs must hold full-time positions at the proposing organization in STEM, STEM education, Education, or a related discipline with a research emphasis in STEM education.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_employed_full_time",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_employed_full_time:1",
+            "value": false,
+            "observed_on": "2023-04-17"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2023-04-16"
+          }
+        ],
+        "as_of": "2023-04-21"
+      },
+      "query": "PIs and co-PIs must hold full-time positions at the proposing organization in STEM, STEM education, Education, or a related discipline with a research emphasis in STEM education.",
+      "note": "El nombramiento puede ajustarse antes del envío."
+    },
+    "blind13-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23545",
+      "deadline": "2023-04-28",
+      "version": "Inicial",
+      "citations": [
+        "23545:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23545:p2",
+        "clause": "Two-and four-year IHEs (including community colleges) accredited in, and having a campus located in the U.S., acting on behalf of their faculty members.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "accredited_us_ihe",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_training_provider",
+            "observed_on": "2023-04-18"
+          },
+          {
+            "id": "exp:accredited_us_ihe:1",
+            "value": false,
+            "observed_on": "2023-04-18"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-04-16"
+          }
+        ],
+        "as_of": "2023-04-21"
+      },
+      "query": "Two-and four-year IHEs (including community colleges) accredited in, and having a campus located in the U.S., acting on behalf of their faculty members.",
+      "note": "La institución fija no cumple la clase exigida."
+    },
+    "blind13-16": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311083",
+      "deadline": "2023-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202311083:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311083:p7",
+        "clause": "Eligible Applicants: (a) An LEA, including a charter school that is an LEA, or a consortium of LEAs; (b) A State educational agency (SEA) or other State agency designated by the Chief Executive of a State to participate; (c) The Bureau of Indian Education; or (d) A partnership consisting of— (i) One or more agencies described in paragraph (a), (b), or (c); and (ii) At least one nonprofit or for-profit entity.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "qualifying_public_agency_partner",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_education_company",
+            "observed_on": "2023-06-18"
+          },
+          {
+            "id": "exp:qualifying_public_agency_partner:1",
+            "value": false,
+            "observed_on": "2023-06-20"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-06-19"
+          }
+        ],
+        "as_of": "2023-06-21"
+      },
+      "query": "Eligible Applicants: (a) An LEA, including a charter school that is an LEA, or a consortium of LEAs; (b) A State educational agency (SEA) or other State agency designated by the Chief Executive of a State to participate; (c) The Bureau of Indian Education; or (d) A partnership consisting of— (i) One or more agencies described in paragraph (a), (b), or (c); and (ii) At least one nonprofit or for-profit entity.",
+      "note": "El operador no tiene la asociación requerida."
+    },
+    "blind13-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311083",
+      "deadline": "2023-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202311083:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311083:p7",
+        "clause": "an amount equal to 50 percent of the amount of the grant (which may be provided in cash or in kind), to carry out the activities supported by the grant.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 4500000,
+            "observed_on": "2023-06-17"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 2000000,
+            "observed_on": "2023-06-20"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-06-19"
+          }
+        ],
+        "as_of": "2023-06-21"
+      },
+      "query": "an amount equal to 50 percent of the amount of the grant (which may be provided in cash or in kind), to carry out the activities supported by the grant.",
+      "note": "El distrito puede completar la aportación."
+    },
+    "blind13-18": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311083",
+      "deadline": "2023-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202311083:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311083:p7",
+        "clause": "an amount equal to 50 percent of the amount of the grant (which may be provided in cash or in kind), to carry out the activities supported by the grant.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 4500000,
+            "observed_on": "2023-06-17"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 2250000,
+            "observed_on": "2023-06-20"
+          }
+        ],
+        "as_of": "2023-06-21"
+      },
+      "query": "an amount equal to 50 percent of the amount of the grant (which may be provided in cash or in kind), to carry out the activities supported by the grant.",
+      "note": "La aportación equivale a la mitad del importe federal."
+    },
+    "blind13-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202108980",
+      "deadline": "2021-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202108980:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202108980:p3",
+        "clause": "Eligible Applicants: States (as defined in section 103(20) of the HEA (20 U.S.C. 1003(20)), which includes the Commonwealth of Puerto Rico, the District of Columbia, Guam, American Samoa, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, and the Freely Associated States.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_us_state",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_us_state:1",
+            "value": false,
+            "observed_on": "2021-06-17"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2021-06-19"
+          }
+        ],
+        "as_of": "2021-06-21"
+      },
+      "query": "Eligible Applicants: States (as defined in section 103(20) of the HEA (20 U.S.C. 1003(20)), which includes the Commonwealth of Puerto Rico, the District of Columbia, Guam, American Samoa, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, and the Freely Associated States.",
+      "note": "La titular no es un estado elegible."
+    },
+    "blind13-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202127235",
+      "deadline": "2022-01-31",
+      "version": "Inicial",
+      "citations": [
+        "202127235:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127235:p3",
+        "clause": "Project Period: Up to 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 72,
+            "observed_on": "2022-01-19"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2022-01-23"
+          }
+        ],
+        "as_of": "2022-01-24"
+      },
+      "query": "Project Period: Up to 60 months.",
+      "note": "La duración fija rebasa los sesenta meses."
+    },
+    "blind13-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202127235",
+      "deadline": "2022-01-31",
+      "version": "Inicial",
+      "citations": [
+        "202127235:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127235:p2",
+        "clause": "not less than two-thirds of the youths participating in the project proposed to be carried out under any application be low-income individuals who are first generation college students;",
+        "check": "review_scope",
+        "facts": [
+          "planned_student_participants",
+          "low_income_first_generation_students"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_student_participants:1",
+            "value": 60,
+            "observed_on": "2022-01-20"
+          },
+          {
+            "id": "exp:low_income_first_generation_students:1",
+            "value": 40,
+            "observed_on": "2022-01-19"
+          }
+        ],
+        "as_of": "2022-01-24"
+      },
+      "query": "not less than two-thirds of the youths participating in the project proposed to be carried out under any application be low-income individuals who are first generation college students;",
+      "note": "La cohorte cumple los dos tercios."
+    },
+    "blind13-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202108980",
+      "deadline": "2021-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202108980:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202108980:p3",
+        "clause": "not less than 50 percent of the cost of the program (or one dollar of non-Federal funds for every one dollar of Federal funds awarded)",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 18000000,
+            "observed_on": "2021-06-18"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 18000000,
+            "observed_on": "2021-06-16"
+          }
+        ],
+        "as_of": "2021-06-21"
+      },
+      "query": "not less than 50 percent of the cost of the program (or one dollar of non-Federal funds for every one dollar of Federal funds awarded)",
+      "note": "El presupuesto aporta un dólar no federal por dólar federal."
+    },
+    "blind13-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24604",
+      "deadline": "2025-01-23",
+      "version": "Inicial",
+      "citations": [
+        "24604:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24604:p4",
+        "clause": "Incubation Projects with a total maximum budget of $100,000 and a duration of up to 12 months.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Incubation Projects",
+            "observed_on": "2025-01-15"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 18,
+            "observed_on": "2025-01-13"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-01-13"
+          }
+        ],
+        "as_of": "2025-01-16"
+      },
+      "query": "Incubation Projects with a total maximum budget of $100,000 and a duration of up to 12 months.",
+      "note": "La incubación elegida permite hasta doce meses."
+    },
+    "blind13-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24560",
+      "deadline": "2024-06-21",
+      "version": "Inicial",
+      "citations": [
+        "24560:p11"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24560:p11",
+        "clause": "Proposals must include a Supplementary document of no more than two pages, labeled \"Data Management and Sharing Plan\" and provided by the lead organization.",
+        "check": "review_documents",
+        "facts": [
+          "data_management_plan_uploaded",
+          "data_management_plan_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:data_management_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2024-06-13"
+          },
+          {
+            "id": "exp:data_management_plan_pages:1",
+            "value": 2,
+            "observed_on": "2024-06-12"
+          }
+        ],
+        "as_of": "2024-06-14"
+      },
+      "query": "Proposals must include a Supplementary document of no more than two pages, labeled \"Data Management and Sharing Plan\" and provided by the lead organization.",
+      "note": "El plan consta y respeta las dos páginas."
+    },
+    "blind13-25": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24604",
+      "deadline": "2025-01-23",
+      "version": "Inicial",
+      "citations": [
+        "24604:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24604:p4",
+        "clause": "Standard Research Projects with a total maximum budget of $400,000 and a duration of up to 3 years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Standard Research Projects",
+            "observed_on": "2025-01-15"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 420000,
+            "observed_on": "2025-01-14"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-01-12"
+          }
+        ],
+        "as_of": "2025-01-16"
+      },
+      "query": "Standard Research Projects with a total maximum budget of $400,000 and a duration of up to 3 years.",
+      "note": "La propuesta debe reducir el importe de la modalidad estándar."
+    },
+    "blind13-26": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202108980",
+      "deadline": "2021-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202108980:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202108980:p3",
+        "clause": "We will not make an award for a State grant exceeding $5,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 5150000,
+            "observed_on": "2021-06-17"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2021-06-19"
+          }
+        ],
+        "as_of": "2021-06-21"
+      },
+      "query": "We will not make an award for a State grant exceeding $5,000,000 for a single budget period of 12 months.",
+      "note": "La anualidad excede el tope publicado."
+    },
+    "blind13-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23545",
+      "deadline": "2023-04-28",
+      "version": "Inicial",
+      "citations": [
+        "23545:p5"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23545:p5",
+        "clause": "the Project Description must include a separate section labeled \"Broader Impacts\".",
+        "check": "review_documents",
+        "facts": [
+          "broader_impacts_section_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:broader_impacts_section_uploaded:1",
+            "value": false,
+            "observed_on": "2023-04-20"
+          }
+        ],
+        "as_of": "2023-04-21"
+      },
+      "query": "the Project Description must include a separate section labeled \"Broader Impacts\".",
+      "note": "Falta la sección específica al corte."
+    },
+    "blind13-28": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202108980",
+      "deadline": "2021-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202108980:p3"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202108980:p3",
+        "clause": "Additionally, no funding will be awarded for increases in years two through seven.",
+        "check": "review_budget",
+        "facts": [
+          "year1_request_usd",
+          "year2_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:year1_request_usd:1",
+            "value": 3000000,
+            "observed_on": "2021-06-20"
+          },
+          {
+            "id": "exp:year2_request_usd:1",
+            "value": 3100000,
+            "observed_on": "2021-06-19"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2021-06-19"
+          }
+        ],
+        "as_of": "2021-06-21"
+      },
+      "query": "Additionally, no funding will be awarded for increases in years two through seven.",
+      "note": "El incremento fijo no se puede financiar."
+    },
+    "blind13-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202127235",
+      "deadline": "2022-01-31",
+      "version": "Inicial",
+      "citations": [
+        "202127235:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127235:p2",
+        "clause": "not less than two-thirds of the youths participating in the project proposed to be carried out under any application be low-income individuals who are first generation college students;",
+        "check": "review_scope",
+        "facts": [
+          "planned_student_participants",
+          "low_income_first_generation_students",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_student_participants:1",
+            "value": 60,
+            "observed_on": "2022-01-20"
+          },
+          {
+            "id": "exp:low_income_first_generation_students:1",
+            "value": 39,
+            "observed_on": "2022-01-19"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": false,
+            "observed_on": "2022-01-23"
+          }
+        ],
+        "as_of": "2022-01-24"
+      },
+      "query": "not less than two-thirds of the youths participating in the project proposed to be carried out under any application be low-income individuals who are first generation college students;",
+      "note": "Falta una persona para cumplir dos tercios."
+    },
+    "blind13-30": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24560",
+      "deadline": "2024-06-21",
+      "version": "Inicial",
+      "citations": [
+        "24560:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24560:p4",
+        "clause": "An individual may participate in only one proposal as Principal Investigator, co-Principal Investigator, or Senior Personnel in any project.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_proposals_as_senior_personnel",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_proposals_as_senior_personnel:1",
+            "value": 1,
+            "observed_on": "2024-06-11"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-12"
+          }
+        ],
+        "as_of": "2024-06-14"
+      },
+      "query": "An individual may participate in only one proposal as Principal Investigator, co-Principal Investigator, or Senior Personnel in any project.",
+      "note": "La candidatura excedería el máximo personal."
+    },
+    "blind13-31": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24560",
+      "deadline": "2024-06-21",
+      "version": "Inicial",
+      "citations": [
+        "24560:p11"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24560:p11",
+        "clause": "Proposals must include a Supplementary document of no more than two pages, labeled \"Data Management and Sharing Plan\" and provided by the lead organization.",
+        "check": "review_documents",
+        "facts": [
+          "data_management_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:data_management_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2024-06-13"
+          }
+        ],
+        "as_of": "2024-06-14"
+      },
+      "query": "Proposals must include a Supplementary document of no more than two pages, labeled \"Data Management and Sharing Plan\" and provided by the lead organization.",
+      "note": "Al corte todavía no consta el plan."
+    },
+    "blind13-32": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24604",
+      "deadline": "2025-01-23",
+      "version": "Inicial",
+      "citations": [
+        "24604:p8"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24604:p8",
+        "clause": "an ER2 Partnership for Transformational Project can request a total budget of up to $700,000 and a maximum duration of 4 years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Partnership for Transformational Project",
+            "observed_on": "2025-01-15"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 700000,
+            "observed_on": "2025-01-14"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 4,
+            "observed_on": "2025-01-13"
+          }
+        ],
+        "as_of": "2025-01-16"
+      },
+      "query": "an ER2 Partnership for Transformational Project can request a total budget of up to $700,000 and a maximum duration of 4 years.",
+      "note": "El presupuesto y la vigencia encajan en la modalidad de alianza."
+    },
+    "blind13-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311083",
+      "deadline": "2023-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202311083:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311083:p7",
+        "clause": "Project Period: Up to 36 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 40,
+            "observed_on": "2023-06-18"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-06-19"
+          }
+        ],
+        "as_of": "2023-06-21"
+      },
+      "query": "Project Period: Up to 36 months.",
+      "note": "La duración se puede reducir."
+    },
+    "blind13-34": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23545",
+      "deadline": "2023-04-28",
+      "version": "Inicial",
+      "citations": [
+        "23545:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23545:p2",
+        "clause": "PIs and co-PIs must hold full-time positions at the proposing organization in STEM, STEM education, Education, or a related discipline with a research emphasis in STEM education.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_employed_full_time",
+          "pi_discipline",
+          "affiliated_to_applicant"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_employed_full_time:1",
+            "value": true,
+            "observed_on": "2023-04-17"
+          },
+          {
+            "id": "exp:pi_discipline:1",
+            "value": "STEM education",
+            "observed_on": "2023-04-16"
+          },
+          {
+            "id": "exp:affiliated_to_applicant:1",
+            "value": true,
+            "observed_on": "2023-04-20"
+          }
+        ],
+        "as_of": "2023-04-21"
+      },
+      "query": "PIs and co-PIs must hold full-time positions at the proposing organization in STEM, STEM education, Education, or a related discipline with a research emphasis in STEM education.",
+      "note": "El puesto, la adscripción y el área de la responsable encajan."
+    },
+    "blind13-35": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202127235",
+      "deadline": "2022-01-31",
+      "version": "Inicial",
+      "citations": [
+        "202127235:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202127235:p3",
+        "clause": "For an applicant that is not currently receiving a UB Program grant, the maximum award amount is $287,537, based upon a per-participant cost of no more than $4,792 and a minimum of 60 participants.",
+        "check": "review_budget",
+        "facts": [
+          "receives_current_ub_grant",
+          "annual_request_usd",
+          "planned_student_participants",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:receives_current_ub_grant:1",
+            "value": false,
+            "observed_on": "2022-01-21"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 290000,
+            "observed_on": "2022-01-22"
+          },
+          {
+            "id": "exp:planned_student_participants:1",
+            "value": 60,
+            "observed_on": "2022-01-20"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2022-01-23"
+          }
+        ],
+        "as_of": "2022-01-24"
+      },
+      "query": "For an applicant that is not currently receiving a UB Program grant, the maximum award amount is $287,537, based upon a per-participant cost of no more than $4,792 and a minimum of 60 participants.",
+      "note": "El importe de la primera anualidad debe reducirse."
+    },
+    "blind13-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202108980",
+      "deadline": "2021-06-28",
+      "version": "Inicial",
+      "citations": [
+        "202108980:p3"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202108980:p3",
+        "clause": "Project Period: Either 72 months or 84 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 72,
+            "observed_on": "2021-06-19"
+          }
+        ],
+        "as_of": "2021-06-21"
+      },
+      "query": "Project Period: Either 72 months or 84 months.",
+      "note": "Seis años es una de las dos duraciones publicadas."
+    }
+  }
+}

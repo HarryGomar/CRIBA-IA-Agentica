@@ -1,0 +1,2038 @@
+{
+  "cases": {
+    "blind17-01": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25020445",
+      "deadline": "2025-02-04",
+      "version": "Inicial",
+      "citations": [
+        "25020445:p9"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25020445:p9",
+        "clause": "The total funding request on the IMLS Budget Form must be between $6,000 - $10,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 5950,
+            "observed_on": "2025-01-23"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-01-24"
+          }
+        ],
+        "as_of": "2025-01-28"
+      },
+      "query": "The total funding request on the IMLS Budget Form must be between $6,000 - $10,000.",
+      "note": "Al importe actual le faltan cincuenta dólares para el mínimo."
+    },
+    "blind17-02": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202211343",
+      "deadline": "2022-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202211343:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202211343:p3",
+        "clause": "Maximum Award: We will not make an award exceeding $2,000,000 for the entire project period of 36 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_months",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2015000,
+            "observed_on": "2022-07-13"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 36,
+            "observed_on": "2022-07-17"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2022-07-13"
+          }
+        ],
+        "as_of": "2022-07-18"
+      },
+      "query": "Maximum Award: We will not make an award exceeding $2,000,000 for the entire project period of 36 months.",
+      "note": "La suma excede el tope total y se puede reducir."
+    },
+    "blind17-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23603",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23603:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23603:p6",
+        "clause": "The postdoctoral appointment must start between June 1 and October 1 of the year of the award.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "award_year"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2024-10-01",
+            "observed_on": "2023-10-07"
+          },
+          {
+            "id": "exp:award_year:1",
+            "value": 2024,
+            "observed_on": "2023-10-08"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "The postdoctoral appointment must start between June 1 and October 1 of the year of the award.",
+      "note": "El primero de octubre está incluido en la ventana."
+    },
+    "blind17-04": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20230907",
+      "deadline": "2023-09-07",
+      "version": "Inicial",
+      "citations": [
+        "20230907:p8"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20230907:p8",
+        "clause": "The project director may not hold a full- time NEH individual award during the period of performance.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_holds_full_time_neh_individual_award",
+          "award_periods_overlap",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_holds_full_time_neh_individual_award:1",
+            "value": true,
+            "observed_on": "2023-08-29"
+          },
+          {
+            "id": "exp:award_periods_overlap:1",
+            "value": true,
+            "observed_on": "2023-08-28"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2023-08-27"
+          }
+        ],
+        "as_of": "2023-08-30"
+      },
+      "query": "The project director may not hold a full- time NEH individual award during the period of performance.",
+      "note": "Cambiar la dirección evita la incompatibilidad."
+    },
+    "blind17-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25020445",
+      "deadline": "2025-02-04",
+      "version": "Inicial",
+      "citations": [
+        "25020445:p9"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25020445:p9",
+        "clause": "The total funding request on the IMLS Budget Form must be between $6,000 - $10,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 6000,
+            "observed_on": "2025-01-23"
+          }
+        ],
+        "as_of": "2025-01-28"
+      },
+      "query": "The total funding request on the IMLS Budget Form must be between $6,000 - $10,000.",
+      "note": "El importe coincide con el mínimo del formulario."
+    },
+    "blind17-06": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23603",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23603:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23603:p9",
+        "clause": "The sponsoring scientist is not allowed to serve as an author of a reference letter, unless the sponsoring scientist is also the proposer's doctoral adviser.",
+        "check": "review_documents",
+        "facts": [
+          "sponsoring_scientist_authored_reference_letter",
+          "sponsoring_scientist_is_doctoral_adviser"
+        ],
+        "observations": [
+          {
+            "id": "exp:sponsoring_scientist_authored_reference_letter:1",
+            "value": true,
+            "observed_on": "2023-10-10"
+          },
+          {
+            "id": "exp:sponsoring_scientist_is_doctoral_adviser:1",
+            "value": false,
+            "observed_on": "2023-10-09"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "The sponsoring scientist is not allowed to serve as an author of a reference letter, unless the sponsoring scientist is also the proposer's doctoral adviser.",
+      "note": "Al corte la carta de la anfitriona requiere una sustitución o una constancia de la excepción."
+    },
+    "blind17-07": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25020445",
+      "deadline": "2025-02-04",
+      "version": "Inicial",
+      "citations": [
+        "25020445:p9"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25020445:p9",
+        "clause": "The total funding request on the IMLS Budget Form must be between $6,000 - $10,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 10200,
+            "observed_on": "2025-01-23"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-01-24"
+          }
+        ],
+        "as_of": "2025-01-28"
+      },
+      "query": "The total funding request on the IMLS Budget Form must be between $6,000 - $10,000.",
+      "note": "El monto inamovible supera el máximo."
+    },
+    "blind17-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25020445",
+      "deadline": "2025-02-04",
+      "version": "Inicial",
+      "citations": [
+        "25020445:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25020445:p6",
+        "clause": "Projects must begin on August 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-09-01",
+            "observed_on": "2025-01-25"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-01-24"
+          }
+        ],
+        "as_of": "2025-01-28"
+      },
+      "query": "Projects must begin on August 1, 2025.",
+      "note": "La fecha del proyecto fijo difiere de la exigida."
+    },
+    "blind17-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202211343",
+      "deadline": "2022-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202211343:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202211343:p3",
+        "clause": "Lead the activities of a consortium that is comprised of at least: (i) Three IHEs as defined in section 101 of the HEA;",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_ihe_consortium_count"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "state_higher_education_agency",
+            "observed_on": "2022-07-15"
+          },
+          {
+            "id": "exp:eligible_ihe_consortium_count:1",
+            "value": 3,
+            "observed_on": "2022-07-15"
+          }
+        ],
+        "as_of": "2022-07-18"
+      },
+      "query": "Lead the activities of a consortium that is comprised of at least: (i) Three IHEs as defined in section 101 of the HEA;",
+      "note": "Las tres instituciones de educación superior satisfacen el mínimo del consorcio."
+    },
+    "blind17-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20230907",
+      "deadline": "2023-09-07",
+      "version": "Inicial",
+      "citations": [
+        "20230907:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20230907:p8",
+        "clause": "The project director may not hold a full- time NEH individual award during the period of performance.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_holds_full_time_neh_individual_award",
+          "award_periods_overlap",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_holds_full_time_neh_individual_award:1",
+            "value": true,
+            "observed_on": "2023-08-29"
+          },
+          {
+            "id": "exp:award_periods_overlap:1",
+            "value": true,
+            "observed_on": "2023-08-28"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-08-27"
+          }
+        ],
+        "as_of": "2023-08-30"
+      },
+      "query": "The project director may not hold a full- time NEH individual award during the period of performance.",
+      "note": "La persona obligatoria tiene una beca incompatible durante la ejecución."
+    },
+    "blind17-11": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "21588",
+      "deadline": "2022-10-06",
+      "version": "Inicial",
+      "citations": [
+        "21588:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21588:p4",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "voluntary_committed_cost_sharing",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:voluntary_committed_cost_sharing:1",
+            "value": false,
+            "observed_on": "2022-09-26"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2022-09-27"
+          }
+        ],
+        "as_of": "2022-09-29"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "El acceso descrito no se consigna como contrapartida voluntaria."
+    },
+    "blind17-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21588",
+      "deadline": "2022-10-06",
+      "version": "Inicial",
+      "citations": [
+        "21588:p8"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21588:p8",
+        "clause": "Level II proposals may request up to $1,500,000",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Level II",
+            "observed_on": "2022-09-25"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 1550000,
+            "observed_on": "2022-09-24"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2022-09-27"
+          }
+        ],
+        "as_of": "2022-09-29"
+      },
+      "query": "Level II proposals may request up to $1,500,000",
+      "note": "El monto fijo excede el máximo de la modalidad elegida."
+    },
+    "blind17-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20230907",
+      "deadline": "2023-09-07",
+      "version": "Inicial",
+      "citations": [
+        "20230907:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20230907:p8",
+        "clause": "The project director may not hold a full- time NEH individual award during the period of performance.",
+        "check": "review_applicant",
+        "facts": [
+          "project_director_holds_full_time_neh_individual_award",
+          "award_periods_overlap"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_director_holds_full_time_neh_individual_award:1",
+            "value": true,
+            "observed_on": "2023-08-29"
+          },
+          {
+            "id": "exp:award_periods_overlap:1",
+            "value": false,
+            "observed_on": "2023-08-28"
+          }
+        ],
+        "as_of": "2023-08-30"
+      },
+      "query": "The project director may not hold a full- time NEH individual award during the period of performance.",
+      "note": "La beca individual y la ejecución del proyecto no coinciden."
+    },
+    "blind17-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305119",
+      "deadline": "2023-05-15",
+      "version": "Inicial",
+      "citations": [
+        "202305119:p4"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305119:p4",
+        "clause": "(1) An LEA in which 20 percent or more of the students served by the LEA are from families with an income below the poverty line (as defined in section 8101(41) of the ESEA).",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "student_poverty_percent",
+          "saipe_student_poverty_data_verified",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "local_education_agency",
+            "observed_on": "2023-05-05"
+          },
+          {
+            "id": "exp:student_poverty_percent:1",
+            "value": 19,
+            "observed_on": "2023-05-06"
+          },
+          {
+            "id": "exp:saipe_student_poverty_data_verified:1",
+            "value": false,
+            "observed_on": "2023-05-06"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2023-05-06"
+          }
+        ],
+        "as_of": "2023-05-08"
+      },
+      "query": "(1) An LEA in which 20 percent or more of the students served by the LEA are from families with an income below the poverty line (as defined in section 8101(41) of the ESEA).",
+      "note": "La elegibilidad del distrito aún requiere el dato oficial."
+    },
+    "blind17-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20230907",
+      "deadline": "2023-09-07",
+      "version": "Inicial",
+      "citations": [
+        "20230907:p11"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20230907:p11",
+        "clause": "4: Relevant research or data data.pdf Required for Implementation; optional for Planning",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "relevant_research_or_data_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation",
+            "observed_on": "2023-08-26"
+          },
+          {
+            "id": "exp:relevant_research_or_data_uploaded:1",
+            "value": false,
+            "observed_on": "2023-08-29"
+          }
+        ],
+        "as_of": "2023-08-30"
+      },
+      "query": "4: Relevant research or data data.pdf Required for Implementation; optional for Planning",
+      "note": "Implementation debe aportar el anexo. El registro posterior no acredita el estado al corte."
+    },
+    "blind17-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202211343",
+      "deadline": "2022-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202211343:p3"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202211343:p3",
+        "clause": "Lead the activities of a consortium that is comprised of at least: (i) Three IHEs as defined in section 101 of the HEA;",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_ihe_consortium_count",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "state_higher_education_agency",
+            "observed_on": "2022-07-15"
+          },
+          {
+            "id": "exp:eligible_ihe_consortium_count:1",
+            "value": 2,
+            "observed_on": "2022-07-16"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": false,
+            "observed_on": "2022-07-13"
+          }
+        ],
+        "as_of": "2022-07-18"
+      },
+      "query": "Lead the activities of a consortium that is comprised of at least: (i) Three IHEs as defined in section 101 of the HEA;",
+      "note": "Al corte hay dos instituciones admisibles y la incorporación aún puede confirmarse."
+    },
+    "blind17-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25020445",
+      "deadline": "2025-02-04",
+      "version": "Inicial",
+      "citations": [
+        "25020445:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25020445:p6",
+        "clause": "Projects must begin on August 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-08-02",
+            "observed_on": "2025-01-26"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-01-24"
+          }
+        ],
+        "as_of": "2025-01-28"
+      },
+      "query": "Projects must begin on August 1, 2025.",
+      "note": "La corrección posterior queda fuera del corte."
+    },
+    "blind17-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305119",
+      "deadline": "2023-05-15",
+      "version": "Inicial",
+      "citations": [
+        "202305119:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305119:p4",
+        "clause": "(1) An LEA in which 20 percent or more of the students served by the LEA are from families with an income below the poverty line (as defined in section 8101(41) of the ESEA).",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "student_poverty_percent",
+          "saipe_student_poverty_data_verified",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "local_education_agency",
+            "observed_on": "2023-05-05"
+          },
+          {
+            "id": "exp:student_poverty_percent:1",
+            "value": 19,
+            "observed_on": "2023-05-05"
+          },
+          {
+            "id": "exp:saipe_student_poverty_data_verified:1",
+            "value": true,
+            "observed_on": "2023-05-03"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-06"
+          }
+        ],
+        "as_of": "2023-05-08"
+      },
+      "query": "(1) An LEA in which 20 percent or more of the students served by the LEA are from families with an income below the poverty line (as defined in section 8101(41) of the ESEA).",
+      "note": "La única LEA queda por debajo del umbral de elegibilidad."
+    },
+    "blind17-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305922",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305922:p3"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305922:p3",
+        "clause": "Maximum Award: We will not make an award exceeding $450,000 for a single 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "annual_request_usd",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Individual Development Grant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 475000,
+            "observed_on": "2023-05-14"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 2100000,
+            "observed_on": "2023-05-10"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Maximum Award: We will not make an award exceeding $450,000 for a single 12-month budget period.",
+      "note": "La cifra del año fijo excede el máximo aunque el total no lo hiciera."
+    },
+    "blind17-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202211343",
+      "deadline": "2022-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202211343:p3"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202211343:p3",
+        "clause": "Maximum Award: We will not make an award exceeding $2,000,000 for the entire project period of 36 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_months",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2100000,
+            "observed_on": "2022-07-13"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 36,
+            "observed_on": "2022-07-17"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2022-07-13"
+          }
+        ],
+        "as_of": "2022-07-18"
+      },
+      "query": "Maximum Award: We will not make an award exceeding $2,000,000 for the entire project period of 36 months.",
+      "note": "El tope se aplica a la suma de los tres años."
+    },
+    "blind17-21": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20230907",
+      "deadline": "2023-09-07",
+      "version": "Inicial",
+      "citations": [
+        "20230907:p11"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20230907:p11",
+        "clause": "4: Relevant research or data data.pdf Required for Implementation; optional for Planning",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "relevant_research_or_data_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation",
+            "observed_on": "2023-08-26"
+          },
+          {
+            "id": "exp:relevant_research_or_data_uploaded:1",
+            "value": false,
+            "observed_on": "2023-08-27"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2023-08-27"
+          }
+        ],
+        "as_of": "2023-08-30"
+      },
+      "query": "4: Relevant research or data data.pdf Required for Implementation; optional for Planning",
+      "note": "La vía elegida exige un anexo que no puede producirse para esta ronda."
+    },
+    "blind17-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305922",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305922:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305922:p3",
+        "clause": "Current program grantees who have Individual Development Grants may not apply for another Individual Development Grant in this competition.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "current_individual_development_grantee"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Individual Development Grant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:current_individual_development_grantee:1",
+            "value": false,
+            "observed_on": "2023-05-12"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Current program grantees who have Individual Development Grants may not apply for another Individual Development Grant in this competition.",
+      "note": "La restricción solo se aplica a titulares de una adjudicación individual activa."
+    },
+    "blind17-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23603",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23603:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23603:p6",
+        "clause": "The postdoctoral appointment must start between June 1 and October 1 of the year of the award.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "award_year",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2024-11-01",
+            "observed_on": "2023-10-07"
+          },
+          {
+            "id": "exp:award_year:1",
+            "value": 2024,
+            "observed_on": "2023-10-08"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-06"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "The postdoctoral appointment must start between June 1 and October 1 of the year of the award.",
+      "note": "El nombramiento inamovible comienza tras el último día autorizado."
+    },
+    "blind17-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305922",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305922:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305922:p3",
+        "clause": "Maximum Award: We will not make an award exceeding $450,000 for a single 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "annual_request_usd",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Individual Development Grant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 451000,
+            "observed_on": "2023-05-14"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 2100000,
+            "observed_on": "2023-05-10"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Maximum Award: We will not make an award exceeding $450,000 for a single 12-month budget period.",
+      "note": "El máximo anual ya se rebasa y puede remediarse moviendo gasto elegible."
+    },
+    "blind17-25": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250110",
+      "deadline": "2025-01-10",
+      "version": "Inicial",
+      "citations": [
+        "20250110:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250110:p7",
+        "clause": "Implementation Level I and II projects must be at a stage of schematic design when you submit the application.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "completed_schematic_design_confirmed",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation Level I",
+            "observed_on": "2024-12-30"
+          },
+          {
+            "id": "exp:completed_schematic_design_confirmed:1",
+            "value": false,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-12-30"
+          }
+        ],
+        "as_of": "2025-01-03"
+      },
+      "query": "Implementation Level I and II projects must be at a stage of schematic design when you submit the application.",
+      "note": "El registro vigente no acredita el diseño esquemático para la implementación."
+    },
+    "blind17-26": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250110",
+      "deadline": "2025-01-10",
+      "version": "Inicial",
+      "citations": [
+        "20250110:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250110:p7",
+        "clause": "You may not use grant funds to install climate control, security, storage equipment, or fire protection systems in a building under construction or newly constructed but not yet in use.",
+        "check": "review_scope",
+        "facts": [
+          "installing_climate_control_with_neh_funds",
+          "building_under_construction",
+          "building_not_yet_in_use",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:installing_climate_control_with_neh_funds:1",
+            "value": true,
+            "observed_on": "2024-12-30"
+          },
+          {
+            "id": "exp:building_under_construction:1",
+            "value": false,
+            "observed_on": "2024-12-29"
+          },
+          {
+            "id": "exp:building_not_yet_in_use:1",
+            "value": true,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-12-30"
+          }
+        ],
+        "as_of": "2025-01-03"
+      },
+      "query": "You may not use grant funds to install climate control, security, storage equipment, or fire protection systems in a building under construction or newly constructed but not yet in use.",
+      "note": "La propuesta puede modificar el lugar de instalación para atender la regla."
+    },
+    "blind17-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23603",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23603:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23603:p6",
+        "clause": "The postdoctoral appointment must start between June 1 and October 1 of the year of the award.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "award_year",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2024-10-02",
+            "observed_on": "2023-10-07"
+          },
+          {
+            "id": "exp:award_year:1",
+            "value": 2024,
+            "observed_on": "2023-10-08"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-10-06"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "The postdoctoral appointment must start between June 1 and October 1 of the year of the award.",
+      "note": "La fecha vigente está fuera de plazo, con cambios posibles antes de enviar."
+    },
+    "blind17-28": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21588",
+      "deadline": "2022-10-06",
+      "version": "Inicial",
+      "citations": [
+        "21588:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21588:p4",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "voluntary_committed_cost_sharing",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:voluntary_committed_cost_sharing:1",
+            "value": true,
+            "observed_on": "2022-09-26"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 15000,
+            "observed_on": "2022-09-27"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2022-09-27"
+          }
+        ],
+        "as_of": "2022-09-29"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "El presupuesto se puede ajustar para excluir la contrapartida."
+    },
+    "blind17-29": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23603",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23603:p9"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23603:p9",
+        "clause": "The sponsoring scientist is not allowed to serve as an author of a reference letter, unless the sponsoring scientist is also the proposer's doctoral adviser.",
+        "check": "review_documents",
+        "facts": [
+          "sponsoring_scientist_authored_reference_letter",
+          "sponsoring_scientist_is_doctoral_adviser"
+        ],
+        "observations": [
+          {
+            "id": "exp:sponsoring_scientist_authored_reference_letter:1",
+            "value": true,
+            "observed_on": "2023-10-10"
+          },
+          {
+            "id": "exp:sponsoring_scientist_is_doctoral_adviser:1",
+            "value": true,
+            "observed_on": "2023-10-09"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "The sponsoring scientist is not allowed to serve as an author of a reference letter, unless the sponsoring scientist is also the proposer's doctoral adviser.",
+      "note": "La doble función satisface la excepción para la autora de la referencia."
+    },
+    "blind17-30": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305119",
+      "deadline": "2023-05-15",
+      "version": "Inicial",
+      "citations": [
+        "202305119:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305119:p4",
+        "clause": "(1) An LEA in which 20 percent or more of the students served by the LEA are from families with an income below the poverty line (as defined in section 8101(41) of the ESEA).",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "student_poverty_percent",
+          "saipe_student_poverty_data_verified"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "local_education_agency",
+            "observed_on": "2023-05-05"
+          },
+          {
+            "id": "exp:student_poverty_percent:1",
+            "value": 20,
+            "observed_on": "2023-05-05"
+          },
+          {
+            "id": "exp:saipe_student_poverty_data_verified:1",
+            "value": true,
+            "observed_on": "2023-05-03"
+          }
+        ],
+        "as_of": "2023-05-08"
+      },
+      "query": "(1) An LEA in which 20 percent or more of the students served by the LEA are from families with an income below the poverty line (as defined in section 8101(41) of the ESEA).",
+      "note": "El 20 por ciento exacto satisface el umbral de la LEA."
+    },
+    "blind17-31": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305922",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305922:p3"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305922:p3",
+        "clause": "Current program grantees who have Individual Development Grants may not apply for another Individual Development Grant in this competition.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "current_individual_development_grantee"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Individual Development Grant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:current_individual_development_grantee:1",
+            "value": true,
+            "observed_on": "2023-05-14"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Current program grantees who have Individual Development Grants may not apply for another Individual Development Grant in this competition.",
+      "note": "La constancia disponible al corte todavía identifica una adjudicación vigente."
+    },
+    "blind17-32": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305119",
+      "deadline": "2023-05-15",
+      "version": "Inicial",
+      "citations": [
+        "202305119:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305119:p2",
+        "clause": "Projects that propose to coordinate with school libraries to carry out grant activities, such as book distributions, childhood literacy activities, or both, for the proposed project.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "coordination_with_school_libraries",
+          "book_distribution_and_early_literacy_confirmed",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Absolute Priority 1",
+            "observed_on": "2023-05-04"
+          },
+          {
+            "id": "exp:coordination_with_school_libraries:1",
+            "value": false,
+            "observed_on": "2023-05-07"
+          },
+          {
+            "id": "exp:book_distribution_and_early_literacy_confirmed:1",
+            "value": true,
+            "observed_on": "2023-05-06"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-06"
+          }
+        ],
+        "as_of": "2023-05-08"
+      },
+      "query": "Projects that propose to coordinate with school libraries to carry out grant activities, such as book distributions, childhood literacy activities, or both, for the proposed project.",
+      "note": "El alcance fijo excluye el requisito común a las prioridades absolutas."
+    },
+    "blind17-33": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20230907",
+      "deadline": "2023-09-07",
+      "version": "Inicial",
+      "citations": [
+        "20230907:p11"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20230907:p11",
+        "clause": "4: Relevant research or data data.pdf Required for Implementation; optional for Planning",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "relevant_research_or_data_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning",
+            "observed_on": "2023-08-26"
+          },
+          {
+            "id": "exp:relevant_research_or_data_uploaded:1",
+            "value": false,
+            "observed_on": "2023-08-27"
+          }
+        ],
+        "as_of": "2023-08-30"
+      },
+      "query": "4: Relevant research or data data.pdf Required for Implementation; optional for Planning",
+      "note": "Para Planning, el anexo de datos es opcional."
+    },
+    "blind17-34": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23603",
+      "deadline": "2023-10-18",
+      "version": "Inicial",
+      "citations": [
+        "23603:p9"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23603:p9",
+        "clause": "The sponsoring scientist is not allowed to serve as an author of a reference letter, unless the sponsoring scientist is also the proposer's doctoral adviser.",
+        "check": "review_documents",
+        "facts": [
+          "sponsoring_scientist_authored_reference_letter",
+          "sponsoring_scientist_is_doctoral_adviser",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:sponsoring_scientist_authored_reference_letter:1",
+            "value": true,
+            "observed_on": "2023-10-10"
+          },
+          {
+            "id": "exp:sponsoring_scientist_is_doctoral_adviser:1",
+            "value": false,
+            "observed_on": "2023-10-09"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2023-10-06"
+          }
+        ],
+        "as_of": "2023-10-11"
+      },
+      "query": "The sponsoring scientist is not allowed to serve as an author of a reference letter, unless the sponsoring scientist is also the proposer's doctoral adviser.",
+      "note": "El expediente fijo cuenta una referencia expresamente prohibida y solo dos admisibles."
+    },
+    "blind17-35": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202211343",
+      "deadline": "2022-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202211343:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202211343:p3",
+        "clause": "Maximum Award: We will not make an award exceeding $2,000,000 for the entire project period of 36 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2000000,
+            "observed_on": "2022-07-13"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 36,
+            "observed_on": "2022-07-17"
+          }
+        ],
+        "as_of": "2022-07-18"
+      },
+      "query": "Maximum Award: We will not make an award exceeding $2,000,000 for the entire project period of 36 months.",
+      "note": "El máximo cubre exactamente el monto de los 36 meses."
+    },
+    "blind17-36": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250110",
+      "deadline": "2025-01-10",
+      "version": "Inicial",
+      "citations": [
+        "20250110:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250110:p7",
+        "clause": "Implementation Level I and II projects must be at a stage of schematic design when you submit the application.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "completed_schematic_design_confirmed",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation Level I",
+            "observed_on": "2024-12-30"
+          },
+          {
+            "id": "exp:completed_schematic_design_confirmed:1",
+            "value": false,
+            "observed_on": "2024-12-31"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-30"
+          }
+        ],
+        "as_of": "2025-01-03"
+      },
+      "query": "Implementation Level I and II projects must be at a stage of schematic design when you submit the application.",
+      "note": "La vía fija carecerá de diseño esquemático al enviar."
+    },
+    "blind17-37": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202211343",
+      "deadline": "2022-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202211343:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202211343:p3",
+        "clause": "Lead the activities of a consortium that is comprised of at least: (i) Three IHEs as defined in section 101 of the HEA;",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_ihe_consortium_count",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "state_higher_education_agency",
+            "observed_on": "2022-07-15"
+          },
+          {
+            "id": "exp:eligible_ihe_consortium_count:1",
+            "value": 2,
+            "observed_on": "2022-07-15"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": true,
+            "observed_on": "2022-07-13"
+          }
+        ],
+        "as_of": "2022-07-18"
+      },
+      "query": "Lead the activities of a consortium that is comprised of at least: (i) Three IHEs as defined in section 101 of the HEA;",
+      "note": "La asociación no cuenta como una tercera institución de educación superior."
+    },
+    "blind17-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305119",
+      "deadline": "2023-05-15",
+      "version": "Inicial",
+      "citations": [
+        "202305119:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305119:p2",
+        "clause": "Projects that propose to coordinate with school libraries to carry out grant activities, such as book distributions, childhood literacy activities, or both, for the proposed project.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "coordination_with_school_libraries",
+          "book_distribution_and_early_literacy_confirmed",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Absolute Priority 1",
+            "observed_on": "2023-05-04"
+          },
+          {
+            "id": "exp:coordination_with_school_libraries:1",
+            "value": false,
+            "observed_on": "2023-05-07"
+          },
+          {
+            "id": "exp:book_distribution_and_early_literacy_confirmed:1",
+            "value": true,
+            "observed_on": "2023-05-06"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-05-06"
+          }
+        ],
+        "as_of": "2023-05-08"
+      },
+      "query": "Projects that propose to coordinate with school libraries to carry out grant activities, such as book distributions, childhood literacy activities, or both, for the proposed project.",
+      "note": "Falta acordar una coordinación que la propuesta puede incorporar."
+    },
+    "blind17-39": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305922",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305922:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305922:p3",
+        "clause": "Current program grantees who have Individual Development Grants may not apply for another Individual Development Grant in this competition.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "current_individual_development_grantee",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Individual Development Grant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:current_individual_development_grantee:1",
+            "value": true,
+            "observed_on": "2023-05-12"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Current program grantees who have Individual Development Grants may not apply for another Individual Development Grant in this competition.",
+      "note": "El programa excluye una segunda adjudicación individual en estas condiciones."
+    },
+    "blind17-40": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250110",
+      "deadline": "2025-01-10",
+      "version": "Inicial",
+      "citations": [
+        "20250110:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250110:p7",
+        "clause": "You may not use grant funds to install climate control, security, storage equipment, or fire protection systems in a building under construction or newly constructed but not yet in use.",
+        "check": "review_scope",
+        "facts": [
+          "installing_climate_control_with_neh_funds",
+          "building_under_construction",
+          "building_not_yet_in_use"
+        ],
+        "observations": [
+          {
+            "id": "exp:installing_climate_control_with_neh_funds:1",
+            "value": true,
+            "observed_on": "2024-12-30"
+          },
+          {
+            "id": "exp:building_under_construction:1",
+            "value": false,
+            "observed_on": "2024-12-29"
+          },
+          {
+            "id": "exp:building_not_yet_in_use:1",
+            "value": false,
+            "observed_on": "2025-01-01"
+          }
+        ],
+        "as_of": "2025-01-03"
+      },
+      "query": "You may not use grant funds to install climate control, security, storage equipment, or fire protection systems in a building under construction or newly constructed but not yet in use.",
+      "note": "La sala ya funciona y el equipo propuesto queda fuera de la exclusión."
+    },
+    "blind17-41": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "21588",
+      "deadline": "2022-10-06",
+      "version": "Inicial",
+      "citations": [
+        "21588:p4"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21588:p4",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "voluntary_committed_cost_sharing",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:voluntary_committed_cost_sharing:1",
+            "value": true,
+            "observed_on": "2022-09-26"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 21000,
+            "observed_on": "2022-09-27"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2022-09-27"
+          }
+        ],
+        "as_of": "2022-09-29"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "El compromiso fijo contradice la prohibición."
+    },
+    "blind17-42": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "21588",
+      "deadline": "2022-10-06",
+      "version": "Inicial",
+      "citations": [
+        "21588:p8"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21588:p8",
+        "clause": "Level II proposals may request up to $1,500,000",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Level II",
+            "observed_on": "2022-09-25"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 1500000,
+            "observed_on": "2022-09-24"
+          }
+        ],
+        "as_of": "2022-09-29"
+      },
+      "query": "Level II proposals may request up to $1,500,000",
+      "note": "La cifra solicitada coincide con el tope del Nivel II."
+    },
+    "blind17-43": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305922",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305922:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305922:p3",
+        "clause": "Maximum Award: We will not make an award exceeding $450,000 for a single 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "annual_request_usd",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Individual Development Grant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 450000,
+            "observed_on": "2023-05-14"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 2100000,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Maximum Award: We will not make an award exceeding $450,000 for a single 12-month budget period.",
+      "note": "El tope se aplica al periodo de doce meses y ese importe cabe en el límite."
+    },
+    "blind17-44": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305119",
+      "deadline": "2023-05-15",
+      "version": "Inicial",
+      "citations": [
+        "202305119:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305119:p2",
+        "clause": "Projects that propose to coordinate with school libraries to carry out grant activities, such as book distributions, childhood literacy activities, or both, for the proposed project.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "coordination_with_school_libraries",
+          "book_distribution_and_early_literacy_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Absolute Priority 1",
+            "observed_on": "2023-05-04"
+          },
+          {
+            "id": "exp:coordination_with_school_libraries:1",
+            "value": true,
+            "observed_on": "2023-05-07"
+          },
+          {
+            "id": "exp:book_distribution_and_early_literacy_confirmed:1",
+            "value": true,
+            "observed_on": "2023-05-06"
+          }
+        ],
+        "as_of": "2023-05-08"
+      },
+      "query": "Projects that propose to coordinate with school libraries to carry out grant activities, such as book distributions, childhood literacy activities, or both, for the proposed project.",
+      "note": "La actividad de alfabetización se coordina con bibliotecas escolares."
+    },
+    "blind17-45": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "21588",
+      "deadline": "2022-10-06",
+      "version": "Inicial",
+      "citations": [
+        "21588:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "21588:p8",
+        "clause": "Level II proposals may request up to $1,500,000",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Level II",
+            "observed_on": "2022-09-25"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 1510000,
+            "observed_on": "2022-09-24"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2022-09-27"
+          }
+        ],
+        "as_of": "2022-09-29"
+      },
+      "query": "Level II proposals may request up to $1,500,000",
+      "note": "Los diez mil dólares adicionales requieren ajustar el presupuesto de Nivel II."
+    },
+    "blind17-46": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250110",
+      "deadline": "2025-01-10",
+      "version": "Inicial",
+      "citations": [
+        "20250110:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250110:p7",
+        "clause": "Implementation Level I and II projects must be at a stage of schematic design when you submit the application.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "completed_schematic_design_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation Level I",
+            "observed_on": "2024-12-30"
+          },
+          {
+            "id": "exp:completed_schematic_design_confirmed:1",
+            "value": true,
+            "observed_on": "2024-12-31"
+          }
+        ],
+        "as_of": "2025-01-03"
+      },
+      "query": "Implementation Level I and II projects must be at a stage of schematic design when you submit the application.",
+      "note": "La propuesta de Implementation ya avanzó al diseño exigido."
+    },
+    "blind17-47": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250110",
+      "deadline": "2025-01-10",
+      "version": "Inicial",
+      "citations": [
+        "20250110:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250110:p7",
+        "clause": "You may not use grant funds to install climate control, security, storage equipment, or fire protection systems in a building under construction or newly constructed but not yet in use.",
+        "check": "review_scope",
+        "facts": [
+          "installing_climate_control_with_neh_funds",
+          "building_under_construction",
+          "building_not_yet_in_use",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:installing_climate_control_with_neh_funds:1",
+            "value": true,
+            "observed_on": "2024-12-30"
+          },
+          {
+            "id": "exp:building_under_construction:1",
+            "value": true,
+            "observed_on": "2024-12-29"
+          },
+          {
+            "id": "exp:building_not_yet_in_use:1",
+            "value": true,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-30"
+          }
+        ],
+        "as_of": "2025-01-03"
+      },
+      "query": "You may not use grant funds to install climate control, security, storage equipment, or fire protection systems in a building under construction or newly constructed but not yet in use.",
+      "note": "La obra fija cae en la exclusión de instalaciones financiadas por NEH."
+    },
+    "blind17-48": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25020445",
+      "deadline": "2025-02-04",
+      "version": "Inicial",
+      "citations": [
+        "25020445:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25020445:p6",
+        "clause": "Projects must begin on August 1, 2025.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2025-08-01",
+            "observed_on": "2025-01-25"
+          }
+        ],
+        "as_of": "2025-01-28"
+      },
+      "query": "Projects must begin on August 1, 2025.",
+      "note": "La fecha propuesta coincide con la fecha de comienzo obligatoria."
+    }
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "cases": {
+    "blind7-01": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23543",
+      "deadline": "2023-03-30",
+      "version": "Inicial",
+      "citations": [
+        "23543:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23543:p7",
+        "clause": "only those industrial partners that are small businesses and meet the SBIR program eligibility requirements",
+        "check": "review_scope",
+        "facts": [
+          "industrial_partner_small_business",
+          "industrial_partner_sbir_eligible",
+          "industrial_subaward_required"
+        ],
+        "observations": [
+          {
+            "id": "exp:industrial_partner_small_business:1",
+            "value": false,
+            "observed_on": "2023-03-19"
+          },
+          {
+            "id": "exp:industrial_partner_sbir_eligible:1",
+            "value": false,
+            "observed_on": "2023-03-22"
+          },
+          {
+            "id": "exp:industrial_subaward_required:1",
+            "value": true,
+            "observed_on": "2023-03-18"
+          }
+        ],
+        "as_of": "2023-03-23"
+      },
+      "query": "only those industrial partners that are small businesses and meet the SBIR program eligibility requirements",
+      "note": "El colaborador puede participar, pero no puede recibir la subadjudicación que fija el proyecto."
+    },
+    "blind7-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24551",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "24551:p10"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24551:p10",
+        "clause": "Level 2 projects must include substantial educational research plans",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "substantial_education_research_plan",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "IEP Level 2",
+            "observed_on": "2025-02-03"
+          },
+          {
+            "id": "exp:substantial_education_research_plan:1",
+            "value": false,
+            "observed_on": "2025-02-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-03"
+          }
+        ],
+        "as_of": "2025-02-05"
+      },
+      "query": "Level 2 projects must include substantial educational research plans",
+      "note": "El nivel 2 exige un plan de investigación que el diseño cerrado excluye."
+    },
+    "blind7-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24590",
+      "deadline": "2024-10-09",
+      "version": "Inicial",
+      "citations": [
+        "24590:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24590:p7",
+        "clause": "Postdoctoral fellow researchers are not eligible to serve as PI on an ERI proposal.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_rank",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_rank:1",
+            "value": "postdoctoral_research_fellow",
+            "observed_on": "2024-10-01"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-10-01"
+          }
+        ],
+        "as_of": "2024-10-02"
+      },
+      "query": "Postdoctoral fellow researchers are not eligible to serve as PI on an ERI proposal.",
+      "note": "La designación fija no puede satisfacer el requisito de la persona investigadora."
+    },
+    "blind7-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24551",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "24551:p9"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24551:p9",
+        "clause": "IEP Level 1: Up to 3 Years with a maximum budget of $500,000.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "IEP Level 1",
+            "observed_on": "2025-02-03"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 500000,
+            "observed_on": "2025-02-02"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 3,
+            "observed_on": "2025-01-31"
+          }
+        ],
+        "as_of": "2025-02-05"
+      },
+      "query": "IEP Level 1: Up to 3 Years with a maximum budget of $500,000.",
+      "note": "El nivel 1 acepta el monto y la duración acreditados."
+    },
+    "blind7-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23543",
+      "deadline": "2023-03-30",
+      "version": "Inicial",
+      "citations": [
+        "23543:p8"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23543:p8",
+        "clause": "a \"Management and Coordination Plan\" must be submitted as a Supplementary Document and may not exceed three pages.",
+        "check": "review_documents",
+        "facts": [
+          "management_plan_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:management_plan_pages:1",
+            "value": 3,
+            "observed_on": "2023-03-20"
+          }
+        ],
+        "as_of": "2023-03-23"
+      },
+      "query": "a \"Management and Coordination Plan\" must be submitted as a Supplementary Document and may not exceed three pages.",
+      "note": "El plan adjunto respeta el límite de tres páginas."
+    },
+    "blind7-06": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24590",
+      "deadline": "2024-10-09",
+      "version": "Inicial",
+      "citations": [
+        "24590:p8"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24590:p8",
+        "clause": "Co-Principal Investigators (Co-PIs) are not allowed.",
+        "check": "review_documents",
+        "facts": [
+          "copis_listed",
+          "cover_page_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:copis_listed:1",
+            "value": 1,
+            "observed_on": "2024-09-27"
+          },
+          {
+            "id": "exp:cover_page_revisable:1",
+            "value": true,
+            "observed_on": "2024-10-01"
+          }
+        ],
+        "as_of": "2024-10-02"
+      },
+      "query": "Co-Principal Investigators (Co-PIs) are not allowed.",
+      "note": "La portada debe retirar el papel de co-PI."
+    },
+    "blind7-07": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24590",
+      "deadline": "2024-10-09",
+      "version": "Inicial",
+      "citations": [
+        "24590:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24590:p8",
+        "clause": "Awards that exclusively support pre-tenure-track activities (postdoctoral fellowships and Graduate Research Fellowships/GRFP)",
+        "check": "review_applicant",
+        "facts": [
+          "prior_support_postdoctoral_only",
+          "nsf_prior_research_pi"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_support_postdoctoral_only:1",
+            "value": true,
+            "observed_on": "2024-10-01"
+          },
+          {
+            "id": "exp:nsf_prior_research_pi:1",
+            "value": false,
+            "observed_on": "2024-09-30"
+          }
+        ],
+        "as_of": "2024-10-02"
+      },
+      "query": "Awards that exclusively support pre-tenure-track activities (postdoctoral fellowships and Graduate Research Fellowships/GRFP)",
+      "note": "El apoyo que financió únicamente la etapa posdoctoral es una excepción."
+    },
+    "blind7-08": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23543",
+      "deadline": "2023-03-30",
+      "version": "Inicial",
+      "citations": [
+        "23543:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23543:p9",
+        "clause": "The project summary must include three key words or phrases corresponding to the future work context, future worker characteristics, and future technology of focus.",
+        "check": "review_documents",
+        "facts": [
+          "summary_keywords_count",
+          "summary_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:summary_keywords_count:1",
+            "value": 1,
+            "observed_on": "2023-03-22"
+          },
+          {
+            "id": "exp:summary_revisable:1",
+            "value": true,
+            "observed_on": "2023-03-21"
+          }
+        ],
+        "as_of": "2023-03-23"
+      },
+      "query": "The project summary must include three key words or phrases corresponding to the future work context, future worker characteristics, and future technology of focus.",
+      "note": "Se deben incorporar las tres palabras o frases exigidas."
+    },
+    "blind7-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24551",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "24551:p10"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24551:p10",
+        "clause": "All IEP Level 2 proposals must include letters of support from upper-level institutional administrators, at the Dean level or higher",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "dean_letters_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "IEP Level 2",
+            "observed_on": "2025-02-03"
+          },
+          {
+            "id": "exp:dean_letters_signed:1",
+            "value": true,
+            "observed_on": "2025-01-31"
+          }
+        ],
+        "as_of": "2025-02-05"
+      },
+      "query": "All IEP Level 2 proposals must include letters of support from upper-level institutional administrators, at the Dean level or higher",
+      "note": "El nivel 2 acredita el respaldo administrativo al nivel requerido."
+    },
+    "blind7-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24590",
+      "deadline": "2024-10-09",
+      "version": "Inicial",
+      "citations": [
+        "24590:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24590:p7",
+        "clause": "the PI may not have been a PI or Co-PI on any current or prior awarded NSF research grant (including subaward)",
+        "check": "review_applicant",
+        "facts": [
+          "nsf_prior_research_pi",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:nsf_prior_research_pi:1",
+            "value": true,
+            "observed_on": "2024-09-30"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-10-01"
+          }
+        ],
+        "as_of": "2024-10-02"
+      },
+      "query": "the PI may not have been a PI or Co-PI on any current or prior awarded NSF research grant (including subaward)",
+      "note": "El historial fijo incluye una adjudicación NSF que impide la candidatura."
+    },
+    "blind7-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24551",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "24551:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24551:p10",
+        "clause": "All IEP Level 2 proposals must include letters of support from upper-level institutional administrators, at the Dean level or higher",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "dean_letters_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "IEP Level 2",
+            "observed_on": "2025-02-03"
+          },
+          {
+            "id": "exp:dean_letters_signed:1",
+            "value": false,
+            "observed_on": "2025-02-04"
+          }
+        ],
+        "as_of": "2025-02-05"
+      },
+      "query": "All IEP Level 2 proposals must include letters of support from upper-level institutional administrators, at the Dean level or higher",
+      "note": "El respaldo requerido aún no consta al corte."
+    },
+    "blind7-12": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24551",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "24551:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24551:p9",
+        "clause": "All IEP proposals must include a detailed evaluation plan, executed by an experienced and independent evaluator",
+        "check": "review_documents",
+        "facts": [
+          "external_evaluator_independent",
+          "evaluation_plan_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:external_evaluator_independent:1",
+            "value": false,
+            "observed_on": "2025-02-03"
+          },
+          {
+            "id": "exp:evaluation_plan_revisable:1",
+            "value": true,
+            "observed_on": "2025-01-31"
+          }
+        ],
+        "as_of": "2025-02-05"
+      },
+      "query": "All IEP proposals must include a detailed evaluation plan, executed by an experienced and independent evaluator",
+      "note": "El plan debe acreditar una evaluación independiente."
+    },
+    "blind7-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23543",
+      "deadline": "2023-03-30",
+      "version": "Inicial",
+      "citations": [
+        "23543:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23543:p7",
+        "clause": "An individual may appear as PI or co-PI on only one proposal submitted in response to this solicitation, totaled across all FW-HTF proposal categories.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_proposals_as_pi",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_proposals_as_pi:1",
+            "value": 1,
+            "observed_on": "2023-03-21"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-03-21"
+          }
+        ],
+        "as_of": "2023-03-23"
+      },
+      "query": "An individual may appear as PI or co-PI on only one proposal submitted in response to this solicitation, totaled across all FW-HTF proposal categories.",
+      "note": "La segunda propuesta con la misma titular no se acepta."
+    },
+    "blind7-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25511",
+      "deadline": "2025-02-24",
+      "version": "Inicial",
+      "citations": [
+        "25511:p13"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25511:p13",
+        "clause": "Mentoring Plan for ExLENT Participants (up to 2 pages)",
+        "check": "review_documents",
+        "facts": [
+          "mentoring_plan_pages",
+          "mentoring_plan_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:mentoring_plan_pages:1",
+            "value": 3,
+            "observed_on": "2025-02-12"
+          },
+          {
+            "id": "exp:mentoring_plan_revisable:1",
+            "value": true,
+            "observed_on": "2025-02-12"
+          }
+        ],
+        "as_of": "2025-02-17"
+      },
+      "query": "Mentoring Plan for ExLENT Participants (up to 2 pages)",
+      "note": "El anexo editable debe bajar a dos páginas."
+    },
+    "blind7-15": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25511",
+      "deadline": "2025-02-24",
+      "version": "Inicial",
+      "citations": [
+        "25511:p11"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25511:p11",
+        "clause": "Project Description: This section is limited to a maximum of 15 pages.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 15,
+            "observed_on": "2025-02-13"
+          }
+        ],
+        "as_of": "2025-02-17"
+      },
+      "query": "Project Description: This section is limited to a maximum of 15 pages.",
+      "note": "La descripción ocupa exactamente las quince páginas permitidas."
+    },
+    "blind7-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23543",
+      "deadline": "2023-03-30",
+      "version": "Inicial",
+      "citations": [
+        "23543:p8"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23543:p8",
+        "clause": "a \"Management and Coordination Plan\" must be submitted as a Supplementary Document and may not exceed three pages.",
+        "check": "review_documents",
+        "facts": [
+          "management_plan_pages",
+          "management_plan_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:management_plan_pages:1",
+            "value": 4,
+            "observed_on": "2023-03-20"
+          },
+          {
+            "id": "exp:management_plan_revisable:1",
+            "value": true,
+            "observed_on": "2023-03-21"
+          }
+        ],
+        "as_of": "2023-03-23"
+      },
+      "query": "a \"Management and Coordination Plan\" must be submitted as a Supplementary Document and may not exceed three pages.",
+      "note": "El plan debe reducirse a tres páginas."
+    },
+    "blind7-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24551",
+      "deadline": "2025-02-12",
+      "version": "Inicial",
+      "citations": [
+        "24551:p12"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24551:p12",
+        "clause": "Satisfy the de\u0000nition of an HSI as speci\u0000ed in section 502 of the Higher Education Act of 1965 (20 U.S.C. 1101a).",
+        "check": "review_applicant",
+        "facts": [
+          "institution_designated_hsi",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:institution_designated_hsi:1",
+            "value": false,
+            "observed_on": "2025-02-01"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-01-31"
+          }
+        ],
+        "as_of": "2025-02-05"
+      },
+      "query": "Satisfy the de\u0000nition of an HSI as speci\u0000ed in section 502 of the Higher Education Act of 1965 (20 U.S.C. 1101a).",
+      "note": "La modalidad exige la condición HSI de la entidad solicitante."
+    },
+    "blind7-18": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25511",
+      "deadline": "2025-02-24",
+      "version": "Inicial",
+      "citations": [
+        "25511:p13"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25511:p13",
+        "clause": "Mentoring Plan for ExLENT Participants (up to 2 pages)",
+        "check": "review_documents",
+        "facts": [
+          "mentoring_plan_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:mentoring_plan_pages:1",
+            "value": 2,
+            "observed_on": "2025-02-12"
+          }
+        ],
+        "as_of": "2025-02-17"
+      },
+      "query": "Mentoring Plan for ExLENT Participants (up to 2 pages)",
+      "note": "El plan de mentoría ocupa las dos páginas permitidas."
+    },
+    "blind7-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24590",
+      "deadline": "2024-10-09",
+      "version": "Inicial",
+      "citations": [
+        "24590:p10"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24590:p10",
+        "clause": "Project Description (10-page limit)",
+        "check": "review_documents",
+        "facts": [
+          "description_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 10,
+            "observed_on": "2024-09-28"
+          }
+        ],
+        "as_of": "2024-10-02"
+      },
+      "query": "Project Description (10-page limit)",
+      "note": "La descripción alcanza el límite de diez páginas."
+    },
+    "blind7-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25511",
+      "deadline": "2025-02-24",
+      "version": "Inicial",
+      "citations": [
+        "25511:p13"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25511:p13",
+        "clause": "ExLENT projects may not charge participants an application or participation fee.",
+        "check": "review_scope",
+        "facts": [
+          "application_fee_usd",
+          "participant_fee_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_fee_usd:1",
+            "value": 120,
+            "observed_on": "2025-02-14"
+          },
+          {
+            "id": "exp:participant_fee_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-12"
+          }
+        ],
+        "as_of": "2025-02-17"
+      },
+      "query": "ExLENT projects may not charge participants an application or participation fee.",
+      "note": "El diseño fija un cobro que la convocatoria prohíbe."
+    },
+    "blind7-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25511",
+      "deadline": "2025-02-24",
+      "version": "Inicial",
+      "citations": [
+        "25511:p13"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25511:p13",
+        "clause": "ExLENT projects may not charge participants an application or participation fee.",
+        "check": "review_scope",
+        "facts": [
+          "application_fee_usd",
+          "participant_fee_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_fee_usd:1",
+            "value": 35,
+            "observed_on": "2025-02-14"
+          },
+          {
+            "id": "exp:participant_fee_fixed:1",
+            "value": false,
+            "observed_on": "2025-02-12"
+          }
+        ],
+        "as_of": "2025-02-17"
+      },
+      "query": "ExLENT projects may not charge participants an application or participation fee.",
+      "note": "El cobro debe retirarse antes de enviar."
+    },
+    "blind7-22": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25511",
+      "deadline": "2025-02-24",
+      "version": "Inicial",
+      "citations": [
+        "25511:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25511:p10",
+        "clause": "U.S.-based commercial organizations, including small businesses",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "foreign_for_profit_with_no_us_operations",
+            "observed_on": "2025-02-14"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-12"
+          }
+        ],
+        "as_of": "2025-02-17"
+      },
+      "query": "U.S.-based commercial organizations, including small businesses",
+      "note": "La categoría de empresas que pueden presentar exige que estén establecidas en EE. UU."
+    },
+    "blind7-23": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23543",
+      "deadline": "2023-03-30",
+      "version": "Inicial",
+      "citations": [
+        "23543:p1"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23543:p1",
+        "clause": "FW-HTF-RM proposals have budgets up to $1M",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "FW-HTF-RM",
+            "observed_on": "2023-03-19"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 1000000,
+            "observed_on": "2023-03-18"
+          }
+        ],
+        "as_of": "2023-03-23"
+      },
+      "query": "FW-HTF-RM proposals have budgets up to $1M",
+      "note": "El monto corresponde al límite inclusivo de Research Medium."
+    },
+    "blind7-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24590",
+      "deadline": "2024-10-09",
+      "version": "Inicial",
+      "citations": [
+        "24590:p8"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24590:p8",
+        "clause": "The Department Chair's/Dean's letter must explicitly verify each of the PI eligibility criteria.",
+        "check": "review_documents",
+        "facts": [
+          "department_letter_verified"
+        ],
+        "observations": [
+          {
+            "id": "exp:department_letter_verified:1",
+            "value": false,
+            "observed_on": "2024-09-30"
+          }
+        ],
+        "as_of": "2024-10-02"
+      },
+      "query": "The Department Chair's/Dean's letter must explicitly verify each of the PI eligibility criteria.",
+      "note": "Al corte falta la certificación completa de la jefatura."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "regresión de expedientes conocidos",
+  "matched": 10,
+  "reports_verified": 30,
+  "literal_quotes_verified": 172,
+  "run_sha256": "21ea7936fb926df588b8b59007b97f80fbe84ef4cadf6594c30a3fabcfa373af",
+  "model": "gemini-3.1-flash-lite",
+  "decisions": {
+    "fixed": 5,
+    "single": 3,
+    "team": 7
+  },
+  "complete_reports": {
+    "fixed": 0,
+    "single": 2,
+    "team": 6
+  },
+  "premature_preparations": {
+    "fixed": 0,
+    "single": 5,
+    "team": 0
+  },
+  "publish_html": false
+}

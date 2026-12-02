@@ -1,0 +1,381 @@
+{
+  "draft": {
+    "schema_version": 1,
+    "sha256": "b31d3a1e6ce17ed0745eac6bba57ef3717e3f3fc277392aaa3c88bf8085915b8",
+    "report": {
+      "recommendation": "aclarar",
+      "summary": "La propuesta para la convocatoria FOA-ETA-24-04 cumple con el plazo, el rango presupuestario y la elegibilidad general. Sin embargo, el expediente indica una negativa de apoyo por parte de la State Apprenticeship Agency (SAA) —socia requerida— y un borrador pendiente de firma por el representante autorizado. Conforme a las bases, la omisión de la carta de la SAA descalifica la solicitud, por lo que se recomienda aclarar esta situación antes de proceder.",
+      "findings": [
+        {
+          "detail": "El proyecto cuenta con la participación de la agencia de aprendizaje (SAA) como socia requerida según el ámbito geográfico, cumpliendo con la elegibilidad institucional y de socios.\nPasaje 335898:p20 «For projects with a local or state-wide geographic scope, the State Apprenticeship Agency (for states with a federally recognized SAA).»",
+          "citations": [
+            "335898:p20",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "detail": "El alcance prevé la inclusión de la carta de la SAA, pero se encuentra pendiente de firma por el representante autorizado y el expediente indica que la SAA emitió una negativa previa.\nPasaje 335898:p42 «a letter of commitment from the Head of the State Apprenticeship Agency For programs with a local or state-wide geographic scope where the State Apprenticeship Agency is a required partner, a letter of support from the SAA State Director must be submitted as an attachment and clearly labeled as “SAA Letter.”»",
+          "citations": [
+            "335898:p42",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "detail": "El monto solicitado de $2,311,000 se encuentra dentro del rango de $1,000,000 a $8,000,000 establecido por la convocatoria y no requiere contrapartida.\nPasaje 335898:p22 «This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing or match will not receive additional consideration during the review process.»",
+          "citations": [
+            "335898:p3",
+            "335898:p22",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "detail": "Se requiere adjuntar la carta de la SAA y la firma del representante autorizado en la solicitud (SF-424). El expediente señala que la SAA negó el apoyo y falta la firma definitiva.\nPasaje 335898:p42 «If the applicant does not submit the letter when the State Apprenticeship Agency is a required partner, the application will be considered incomplete and non-responsive, and it will not move forward through the merit review process.»",
+          "citations": [
+            "335898:p26",
+            "335898:p42",
+            "exp:summary:0"
+          ]
+        }
+      ],
+      "questions": [
+        "El alcance prevé la inclusión de la carta de la SAA, pero se encuentra pendiente de firma por el representante autorizado y el expediente indica que la SAA emitió una negativa prev",
+        "Se requiere adjuntar la carta de la SAA y la firma del representante autorizado en la solicitud (SF-424). El expediente señala que la SAA negó el apoyo y falta la firma definitiva.",
+        "¿Cómo se planea gestionar la negativa de apoyo de la SAA requerida para la propuesta?",
+        "¿Cuándo se obtendrá la firma del representante autorizado en los documentos de postulación?"
+      ],
+      "missing_documents": [
+        "Carta de compromiso o apoyo de la SAA (SAA Letter)"
+      ],
+      "tasks": [],
+      "dossier_id": "aba2-unsigned-explanation",
+      "dossier_sha256": "328a8d1a1f85e70b4114c6c629c5571af2018cb4332d64ddf19da3d45a713752",
+      "organization": "Red Ficticia Formación Estatal",
+      "project_title": "Aprendizaje TI registrado",
+      "synthetic": true,
+      "opportunity": "FOA-ETA-24-04",
+      "opportunity_title": "Apprenticeship Building America, Round 2",
+      "as_of": "2024-04-12",
+      "notice_id": "335898",
+      "notice_version": "Inicial + Enmienda 1",
+      "deadline": "2024-04-15",
+      "deadline_time_et": "23:59",
+      "request_usd": 2311000,
+      "match_usd": null,
+      "required_match_usd": 0,
+      "category": null,
+      "ceiling_usd": 8000000,
+      "checks": [
+        {
+          "id": "deadline",
+          "status": "cumple",
+          "detail": "Plazo vigente a la fecha de evaluación: 2024-04-15.",
+          "citations": [
+            "335898:p1"
+          ]
+        },
+        {
+          "id": "request_usd",
+          "status": "cumple",
+          "detail": "El expediente documenta el monto federal solicitado",
+          "citations": [
+            "335898:p1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "cumple",
+          "detail": "El proyecto cuenta con la participación de la agencia de aprendizaje (SAA) como socia requerida según el ámbito geográfico, cumpliendo con la elegibilidad institucional y de socios.",
+          "citations": [
+            "335898:p20",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "id": "review_scope",
+          "status": "pendiente",
+          "detail": "El alcance prevé la inclusión de la carta de la SAA, pero se encuentra pendiente de firma por el representante autorizado y el expediente indica que la SAA emitió una negativa previa.",
+          "citations": [
+            "335898:p42",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "id": "review_budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $2,311,000 se encuentra dentro del rango de $1,000,000 a $8,000,000 establecido por la convocatoria y no requiere contrapartida.",
+          "citations": [
+            "335898:p3",
+            "335898:p22",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "id": "review_documents",
+          "status": "pendiente",
+          "detail": "Se requiere adjuntar la carta de la SAA y la firma del representante autorizado en la solicitud (SF-424). El expediente señala que la SAA negó el apoyo y falta la firma definitiva.",
+          "citations": [
+            "335898:p26",
+            "335898:p42",
+            "exp:summary:0"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "335898:p1",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": "Submission deadline",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 1,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "exp:request_usd:1",
+          "title": "Expediente ficticio aba2-unsigned-explanation · request_usd",
+          "available_on": "2024-04-09",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": 2311000
+        },
+        {
+          "id": "335898:p20",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 20,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "exp:summary:0",
+          "title": "Descripción del proyecto",
+          "available_on": "2024-04-12",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": null
+        },
+        {
+          "id": "335898:p42",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 42,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "335898:p3",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 3,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "335898:p22",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 22,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "335898:p26",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 26,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "mode": "single",
+    "seconds": 45.703,
+    "input_tokens": 31439,
+    "output_tokens": 1127,
+    "tool_steps": [
+      {
+        "agent": "investigador_unico",
+        "tool": "get_opportunity",
+        "args": {}
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "get_dossier",
+        "args": {}
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "verify_conditions",
+        "args": {}
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "search_evidence",
+        "args": {
+          "query": "State Apprenticeship Agency",
+          "source_id": "335898"
+        }
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "search_evidence",
+        "args": {
+          "query": "match",
+          "source_id": "335898"
+        }
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "search_evidence",
+        "args": {
+          "source_id": "335898",
+          "query": "funding opportunity amount"
+        }
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "search_evidence",
+        "args": {
+          "source_id": "335898",
+          "query": "unsigned"
+        }
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "verify_budget",
+        "args": {
+          "ceiling_usd": 8000000,
+          "minimum_usd": 1000000,
+          "match_basis": "federal",
+          "match_basis_points": 0
+        }
+      },
+      {
+        "agent": "investigador_unico",
+        "tool": "set_model_response",
+        "args": {
+          "questions": [
+            "¿Cómo se planea gestionar la negativa de apoyo de la SAA requerida para la propuesta?",
+            "¿Cuándo se obtendrá la firma del representante autorizado en los documentos de postulación?"
+          ],
+          "findings": [
+            {
+              "status": "cumple",
+              "budget": null,
+              "citations": [
+                "335898:p20",
+                "exp:summary:0"
+              ],
+              "topic": "applicant",
+              "quote": {
+                "citation": "335898:p20",
+                "text": "For projects with a local or state-wide geographic scope, the State Apprenticeship Agency (for states with a federally recognized SAA)."
+              },
+              "detail": "El proyecto cuenta con la participación de la agencia de aprendizaje (SAA) como socia requerida según el ámbito geográfico, cumpliendo con la elegibilidad institucional y de socios."
+            },
+            {
+              "citations": [
+                "335898:p42",
+                "exp:summary:0"
+              ],
+              "status": "pendiente",
+              "quote": {
+                "citation": "335898:p42",
+                "text": "a letter of commitment from the Head of the State Apprenticeship Agency For programs with a local or state-wide geographic scope where the State Apprenticeship Agency is a required partner, a letter of support from the SAA State Director must be submitted as an attachment and clearly labeled as “SAA Letter.”"
+              },
+              "topic": "scope",
+              "budget": null,
+              "detail": "El alcance prevé la inclusión de la carta de la SAA, pero se encuentra pendiente de firma por el representante autorizado y el expediente indica que la SAA emitió una negativa previa."
+            },
+            {
+              "detail": "El monto solicitado de $2,311,000 se encuentra dentro del rango de $1,000,000 a $8,000,000 establecido por la convocatoria y no requiere contrapartida.",
+              "budget": {
+                "match_basis_points": 0,
+                "minimum_usd": 1000000,
+                "ceiling_usd": 8000000,
+                "match_basis": "federal"
+              },
+              "citations": [
+                "335898:p3",
+                "335898:p22",
+                "exp:request_usd:1"
+              ],
+              "quote": {
+                "text": "This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing or match will not receive additional consideration during the review process.",
+                "citation": "335898:p22"
+              },
+              "topic": "budget",
+              "status": "cumple"
+            },
+            {
+              "citations": [
+                "335898:p26",
+                "335898:p42",
+                "exp:summary:0"
+              ],
+              "quote": {
+                "citation": "335898:p42",
+                "text": "If the applicant does not submit the letter when the State Apprenticeship Agency is a required partner, the application will be considered incomplete and non-responsive, and it will not move forward through the merit review process."
+              },
+              "topic": "documents",
+              "status": "pendiente",
+              "detail": "Se requiere adjuntar la carta de la SAA y la firma del representante autorizado en la solicitud (SF-424). El expediente señala que la SAA negó el apoyo y falta la firma definitiva.",
+              "budget": null
+            }
+          ],
+          "tasks": [
+            {
+              "title": "Gestionar la carta de compromiso con la SAA y resolver la negativa previa",
+              "owner": "Programa"
+            },
+            {
+              "title": "Obtener la firma del representante autorizado en los formatos de postulación",
+              "owner": "Desarrollo"
+            }
+          ],
+          "recommendation": "aclarar",
+          "missing_documents": [
+            "Carta de compromiso o apoyo de la SAA (SAA Letter)"
+          ],
+          "summary": "La propuesta para la convocatoria FOA-ETA-24-04 cumple con el plazo, el rango presupuestario y la elegibilidad general. Sin embargo, el expediente indica una negativa de apoyo por parte de la State Apprenticeship Agency (SAA) —socia requerida— y un borrador pendiente de firma por el representante autorizado. Conforme a las bases, la omisión de la carta de la SAA descalifica la solicitud, por lo que se recomienda aclarar esta situación antes de proceder."
+        }
+      }
+    ],
+    "invalid_citation_ids": [],
+    "model": "gemini-3.5-flash-lite"
+  }
+}

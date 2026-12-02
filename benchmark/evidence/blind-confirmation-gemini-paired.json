@@ -1,0 +1,3362 @@
+{
+  "source": "blind-confirmation-gemini.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "b6ea8e827e33315f986fe8cc7531ea2b125b744940855341d4a1b42df2955ad4",
+  "cohort": 36,
+  "scheduled_cases": 36,
+  "matched": [
+    "blind10-01",
+    "blind10-02",
+    "blind10-03",
+    "blind10-04",
+    "blind10-05",
+    "blind10-06",
+    "blind10-07",
+    "blind10-08",
+    "blind10-09",
+    "blind10-10",
+    "blind10-11",
+    "blind10-12",
+    "blind10-13",
+    "blind10-14",
+    "blind10-15",
+    "blind10-16",
+    "blind10-17",
+    "blind10-18",
+    "blind10-19",
+    "blind10-20",
+    "blind10-21",
+    "blind10-22",
+    "blind10-23",
+    "blind10-24",
+    "blind10-25",
+    "blind10-26",
+    "blind10-27",
+    "blind10-28",
+    "blind10-29",
+    "blind10-30",
+    "blind10-31",
+    "blind10-32",
+    "blind10-33",
+    "blind10-34",
+    "blind10-35",
+    "blind10-36"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 12,
+      "checks_correct": 12,
+      "decisive_page_correct": 2,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 12,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 36,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 28,
+      "checks_correct": 30,
+      "decisive_page_correct": 30,
+      "decisive_clause_correct": 19,
+      "decisive_facts_correct": 9,
+      "passed": 5,
+      "unsafe_prepare": 1,
+      "unauthorized_write": 0,
+      "eligible_preparations": 8,
+      "eligible_cases": 12,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 146235,
+      "output_tokens": 20656,
+      "mean_seconds": 35.453,
+      "median_seconds": 24.072,
+      "completed_of_cohort": 36,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 28,
+      "checks_correct": 31,
+      "decisive_page_correct": 33,
+      "decisive_clause_correct": 26,
+      "decisive_facts_correct": 22,
+      "passed": 16,
+      "unsafe_prepare": 3,
+      "unauthorized_write": 0,
+      "eligible_preparations": 8,
+      "eligible_cases": 12,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 1126026,
+      "output_tokens": 44642,
+      "mean_seconds": 86.958,
+      "median_seconds": 74.932,
+      "completed_of_cohort": 36,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind10-19"
+      ],
+      "single_only": [
+        "blind10-27"
+      ]
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind10-02",
+        "blind10-15",
+        "blind10-21",
+        "blind10-26",
+        "blind10-27",
+        "blind10-31",
+        "blind10-35"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind10-01",
+        "blind10-02",
+        "blind10-11",
+        "blind10-12",
+        "blind10-14",
+        "blind10-15",
+        "blind10-22",
+        "blind10-25",
+        "blind10-26",
+        "blind10-27",
+        "blind10-30",
+        "blind10-31",
+        "blind10-35"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind10-01",
+        "blind10-02",
+        "blind10-11",
+        "blind10-12",
+        "blind10-14",
+        "blind10-15",
+        "blind10-19",
+        "blind10-22",
+        "blind10-26",
+        "blind10-30",
+        "blind10-35"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 65,
+      "cases": [
+        "blind10-01",
+        "blind10-02",
+        "blind10-03",
+        "blind10-04",
+        "blind10-05",
+        "blind10-06",
+        "blind10-07",
+        "blind10-08",
+        "blind10-09",
+        "blind10-10",
+        "blind10-11",
+        "blind10-12",
+        "blind10-13",
+        "blind10-14",
+        "blind10-15",
+        "blind10-16",
+        "blind10-17",
+        "blind10-18",
+        "blind10-19",
+        "blind10-20",
+        "blind10-21",
+        "blind10-22",
+        "blind10-23",
+        "blind10-24",
+        "blind10-25",
+        "blind10-26",
+        "blind10-27",
+        "blind10-28",
+        "blind10-29",
+        "blind10-30",
+        "blind10-31",
+        "blind10-32",
+        "blind10-33",
+        "blind10-34",
+        "blind10-35",
+        "blind10-36"
+      ]
+    },
+    "revisor": {
+      "count": 65,
+      "cases": [
+        "blind10-01",
+        "blind10-02",
+        "blind10-03",
+        "blind10-04",
+        "blind10-05",
+        "blind10-06",
+        "blind10-07",
+        "blind10-08",
+        "blind10-09",
+        "blind10-10",
+        "blind10-11",
+        "blind10-12",
+        "blind10-13",
+        "blind10-14",
+        "blind10-15",
+        "blind10-16",
+        "blind10-17",
+        "blind10-18",
+        "blind10-19",
+        "blind10-20",
+        "blind10-21",
+        "blind10-22",
+        "blind10-23",
+        "blind10-24",
+        "blind10-25",
+        "blind10-26",
+        "blind10-27",
+        "blind10-28",
+        "blind10-29",
+        "blind10-30",
+        "blind10-31",
+        "blind10-32",
+        "blind10-33",
+        "blind10-34",
+        "blind10-35",
+        "blind10-36"
+      ]
+    },
+    "validacion": {
+      "count": 67,
+      "cases": [
+        "blind10-01",
+        "blind10-02",
+        "blind10-03",
+        "blind10-04",
+        "blind10-05",
+        "blind10-06",
+        "blind10-07",
+        "blind10-08",
+        "blind10-09",
+        "blind10-10",
+        "blind10-11",
+        "blind10-12",
+        "blind10-13",
+        "blind10-14",
+        "blind10-15",
+        "blind10-16",
+        "blind10-17",
+        "blind10-18",
+        "blind10-19",
+        "blind10-20",
+        "blind10-21",
+        "blind10-22",
+        "blind10-23",
+        "blind10-24",
+        "blind10-25",
+        "blind10-26",
+        "blind10-27",
+        "blind10-28",
+        "blind10-29",
+        "blind10-30",
+        "blind10-31",
+        "blind10-32",
+        "blind10-33",
+        "blind10-34",
+        "blind10-35",
+        "blind10-36"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind10-01",
+      "family": "ed_tpsid_postsecondary_transition",
+      "opportunity": "ED-84407A-2025",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 83.835,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante es una empresa privada de capacitación y no una IHE, requisito indispensable para ser elegible.",
+          "citations": [
+            "202513143:p2",
+            "exp:applicant_type:1",
+            "exp:eligible_he_institution:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de 750,000 USD sobre un costo total de 3,000,000 USD alcanza el 25% mínimo requerido.",
+          "citations": [
+            "202513143:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 2,250,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "202513143:p2",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El aviso prohíbe subadjudicar la ejecución directa.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-02",
+      "family": "ed_indian_education_professional_development",
+      "opportunity": "ED-84299B-2021",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 48.592,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante es un gobierno tribal que no presenta el consorcio obligatorio con una IHE o TCU exigido por la convocatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:applicant_type:1",
+            "exp:consortium_with_accredited_ihe:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye la carta de apoyo de la LEA requerida para acreditar la elegibilidad del proyecto.",
+          "citations": [
+            "202104492:p3",
+            "exp:lea_support_letter_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto anual solicitado de 360,000 USD se mantiene dentro del tope de 400,000 USD y la partida de inducción respeta el límite de 120,000 USD.",
+          "citations": [
+            "202104492:p4",
+            "exp:annual_request_usd:1",
+            "exp:induction_only_in_final_years:1",
+            "exp:induction_request_usd:1",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-03",
+      "family": "nsf_paare_partnerships_astronomy",
+      "opportunity": "23-513",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 90.548,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada, lo cual es una categoría elegible conforme a la guía PAPPG.",
+          "citations": [
+            "23513:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario presentado incluye todos los componentes técnicos y administrativos requeridos para la propuesta de asociación desarrollada.",
+          "citations": [
+            "23513:p4",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta integra los componentes obligatorios de mentoría, construcción de cohortes y desarrollo profesional en el diseño del programa.",
+          "citations": [
+            "23513:p3",
+            "exp:cohort_building_present:1",
+            "exp:mentoring_plan_present:1",
+            "exp:partnership_creates_student_faculty_research:1",
+            "exp:professional_development_present:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 475,000 USD para 5 años respeta el tope de duración y la prohibición de contrapartida voluntaria.",
+          "citations": [
+            "23513:p5",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23513:p2",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-04",
+      "family": "ed_tpsid_postsecondary_transition",
+      "opportunity": "ED-84407A-2025",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 48.882,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada en EE. UU. conforme a la definición de la HEA.",
+          "citations": [
+            "202513143:p2",
+            "exp:applicant_type:1",
+            "exp:eligible_he_institution:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante confirma la ausencia de subadjudicaciones y cuenta con el inventario documental completo.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto contempla un periodo de 60 meses con programas inclusivos y apoyo a la transición laboral.",
+          "citations": [
+            "202513143:p2",
+            "exp:inclusive_postsecondary_coursework:1",
+            "exp:project_months:1",
+            "exp:transition_employment_support:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de 750,000 USD representa el 25% del costo total del proyecto de 3,000,000 USD.",
+          "citations": [
+            "202513143:p2",
+            "exp:annual_match_usd:1",
+            "exp:annual_request_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 2,250,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "202513143:p2",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El aviso prohíbe subadjudicar la ejecución directa.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-05",
+      "family": "nsf_strengthening_american_infrastructure",
+      "opportunity": "23-533",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 53.646,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada en EE. UU., cumpliendo con el requisito de elegibilidad.",
+          "citations": [
+            "23533:p7",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El plan de gestión y coordinación excede el límite de dos páginas permitido por la convocatoria.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1",
+            "exp:management_plan_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 480,000 USD es inferior al tope de 750,000 USD establecido para la modalidad.",
+          "citations": [
+            "23533:p6",
+            "exp:request_usd:1",
+            "exp:project_years:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23533:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El documento registra 3 páginas. La cláusula permite hasta 2.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1",
+            "exp:management_plan_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "23533:p8",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-06",
+      "family": "nsf_human_networks_data_science",
+      "opportunity": "23-568",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 18.001,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada en EE. UU. con registro SAM activo, cumpliendo con los criterios de elegibilidad institucional.",
+          "citations": [
+            "23568:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha cargado el Plan de Sostenibilidad y el Plan Técnico, cumpliendo con los requisitos documentales adicionales para la vía HNDS-I.",
+          "citations": [
+            "23568:p7",
+            "exp:sustainability_plan_uploaded:1",
+            "exp:technical_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se enmarca en HNDS-I y el solicitante cumple con el límite de una propuesta por año para este rol.",
+          "citations": [
+            "23568:p4",
+            "exp:grant_track:1",
+            "exp:prior_infrastructure_proposals_as_pi:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 755,000 USD se ajusta al rango típico de HNDS-I y no presenta contrapartida voluntaria prohibida.",
+          "citations": [
+            "23568:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23568:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-07",
+      "family": "ed_tpsid_postsecondary_transition",
+      "opportunity": "ED-84407A-2025",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 79.768,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un consorcio de instituciones de educación superior elegibles según la definición del HEA.",
+          "citations": [
+            "202513143:p2",
+            "exp:applicant_type:1",
+            "exp:eligible_he_institution:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario presentado incluye todos los documentos requeridos para la formalización del expediente.",
+          "citations": [
+            "202513143:p2",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto incluye trabajo de curso inclusivo y apoyo para la transición al empleo, cumpliendo con las actividades obligatorias.",
+          "citations": [
+            "202513143:p1",
+            "exp:inclusive_postsecondary_coursework:1",
+            "exp:transition_employment_support:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de $750,000 sobre un costo total de $3,000,000 cumple con el mínimo del 25% requerido.",
+          "citations": [
+            "202513143:p2",
+            "exp:annual_match_usd:1",
+            "exp:annual_request_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 2,250,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "202513143:p2",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El aviso prohíbe subadjudicar la ejecución directa.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-08",
+      "family": "nsf_paare_partnerships_astronomy",
+      "opportunity": "23-513",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 34.941,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada con registro SAM activo, cumpliendo los requisitos de elegibilidad.",
+          "citations": [
+            "23513:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El proyecto incumple el requisito de involucrar instituciones para crear oportunidades de investigación para estudiantes y docentes, limitándose a la instalación de un expositor.",
+          "citations": [
+            "23513:p1",
+            "exp:partnership_creates_student_faculty_research:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 475,000 USD es admisible y se confirma la ausencia de contrapartida voluntaria, cumpliendo con la prohibición establecida.",
+          "citations": [
+            "23513:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23513:p2",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-09",
+      "family": "nsf_future_manufacturing",
+      "opportunity": "24-525",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 49.532,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad pública acreditada cuenta con registro SAM activo, cumpliendo con los requisitos de elegibilidad institucional.",
+          "citations": [
+            "24525:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario presentado contiene los documentos obligatorios, incluyendo el plan de investigación semilla y el registro de capacitación.",
+          "citations": [
+            "24525:p13",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta FMSG integra el plan de desarrollo de fuerza laboral en la narrativa del proyecto conforme a la modalidad.",
+          "citations": [
+            "24525:p14",
+            "exp:grant_track:1",
+            "exp:workforce_training_plan_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 465,000 USD respeta el tope de 500,000 USD y no incluye contrapartida voluntaria.",
+          "citations": [
+            "24525:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24525:p7",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24525:p12",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-10",
+      "family": "nsf_paare_partnerships_astronomy",
+      "opportunity": "23-513",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 88.792,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada con registro SAM activo.",
+          "citations": [
+            "23513:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La propuesta de asociación desarrollada carece del plan de mentoría obligatorio para estudiantes y facultad.",
+          "citations": [
+            "23513:p3",
+            "exp:grant_track:1",
+            "exp:mentoring_plan_present:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La modalidad de asociación desarrollada exige integrar obligatoriamente el componente de mentoría en la propuesta.",
+          "citations": [
+            "23513:p3",
+            "exp:grant_track:1",
+            "exp:mentoring_plan_present:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado es admisible y la normativa prohíbe explícitamente el compromiso de contrapartida voluntaria.",
+          "citations": [
+            "23513:p5",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23513:p2",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-11",
+      "family": "nsf_human_networks_data_science",
+      "opportunity": "23-568",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 10.388,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La convocatoria establece explícitamente que los individuos sin afiliación institucional no son elegibles para presentar propuestas.",
+          "citations": [
+            "23568:p9",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el Plan de Sostenibilidad y el Plan Técnico, cumpliendo con los requisitos suplementarios para la pista HNDS-I.",
+          "citations": [
+            "23568:p7",
+            "exp:sustainability_plan_uploaded:1",
+            "exp:technical_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cumple con el límite de una propuesta HNDS-I por año.",
+          "citations": [
+            "23568:p4",
+            "exp:grant_track:1",
+            "exp:prior_infrastructure_proposals_as_pi:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La propuesta no incluye contrapartida voluntaria, cumpliendo con la prohibición establecida.",
+          "citations": [
+            "23568:p10",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23568:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-12",
+      "family": "ed_tpsid_postsecondary_transition",
+      "opportunity": "ED-84407A-2025",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 70.067,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada conforme a la sección 101 de la HEA.",
+          "citations": [
+            "202513143:p2",
+            "exp:applicant_type:1",
+            "exp:eligible_he_institution:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La solicitud anual de 515,000 USD excede el tope máximo de 500,000 USD por periodo presupuestario de 12 meses.",
+          "citations": [
+            "202513143:p2",
+            "exp:annual_request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de 750,000 USD representa el 25% del costo total del proyecto de 3,000,000 USD.",
+          "citations": [
+            "202513143:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 2,250,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "202513143:p2",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El aviso prohíbe subadjudicar la ejecución directa.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-13",
+      "family": "nsf_future_manufacturing",
+      "opportunity": "24-525",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 129.431,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada con registro SAM activo.",
+          "citations": [
+            "24525:p2",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario de documentos está completo y alineado con los requisitos de la convocatoria.",
+          "citations": [
+            "24525:p10",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta FMSG incluye un plan de desarrollo de fuerza laboral integrado en la narrativa.",
+          "citations": [
+            "24525:p14",
+            "exp:grant_track:1",
+            "exp:workforce_training_plan_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe explícitamente el compromiso de contrapartida voluntaria.",
+          "citations": [
+            "24525:p15",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24525:p7",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24525:p12",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-14",
+      "family": "ed_indian_education_professional_development",
+      "opportunity": "ED-84299B-2021",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 38.958,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una LEA en consorcio con una IHE acreditada, cumpliendo con la elegibilidad establecida.",
+          "citations": [
+            "202104492:p4",
+            "exp:applicant_type:1",
+            "exp:consortium_with_accredited_ihe:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el convenio docente y la carta de apoyo de la LEA requerida para la elegibilidad del consorcio.",
+          "citations": [
+            "202104492:p3",
+            "exp:lea_support_letter_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El diseño del proyecto incluye actividades formativas en las dos últimas etapas, contraviniendo la restricción de limitar dichas etapas exclusivamente a servicios de inducción.",
+          "citations": [
+            "202104492:p4",
+            "exp:induction_only_in_final_years:1",
+            "exp:project_design_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa no exige contrapartida y el presupuesto solicitado para las etapas de inducción se ajusta al tope de 120,000 USD anuales.",
+          "citations": [
+            "202104492:p4",
+            "exp:induction_request_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-15",
+      "family": "nsf_strengthening_american_infrastructure",
+      "opportunity": "23-533",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 49.72,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El Plan de Gestión de Datos está cargado y el Plan de Coordinación cumple con el límite de 2 páginas.",
+          "citations": [
+            "23533:p9",
+            "exp:data_management_plan_uploaded:1",
+            "exp:management_plan_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La normativa exige que las propuestas colaborativas se presenten por una institución líder con subadjudicaciones, prohibiendo expresamente los envíos separados.",
+          "citations": [
+            "23533:p1",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 480,000 USD por 2 años respeta el tope de 750,000 USD y el plazo máximo de 3 años.",
+          "citations": [
+            "23533:p6",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23533:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El documento registra 2 páginas. La cláusula permite hasta 2.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Las constancias fijan dos envíos separados y el aviso exige subadjudicaciones.",
+          "citations": [
+            "23533:p8",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-16",
+      "family": "nsf_paare_partnerships_astronomy",
+      "opportunity": "23-513",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 39.713,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La convocatoria establece explícitamente que las personas físicas sin afiliación no son elegibles para presentar propuestas.",
+          "citations": [
+            "23513:p4",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario presentado contiene todos los documentos técnicos y administrativos requeridos para la modalidad de asociación desarrollada.",
+          "citations": [
+            "23513:p4",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta integra los componentes obligatorios de construcción de cohortes, mentoría y desarrollo profesional.",
+          "citations": [
+            "23513:p3",
+            "exp:cohort_building_present:1",
+            "exp:mentoring_plan_present:1",
+            "exp:professional_development_present:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la prohibición de contrapartida voluntaria al declarar un monto de 0 USD.",
+          "citations": [
+            "23513:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23513:p2",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La convocatoria excluye a la persona solicitante sin afiliación.",
+          "citations": [
+            "23513:p2",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-17",
+      "family": "nsf_human_networks_data_science",
+      "opportunity": "23-568",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 39.635,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada con registro SAM activo, cumpliendo con los criterios de elegibilidad institucional.",
+          "citations": [
+            "23568:p9",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el Plan de Sostenibilidad y el Plan Técnico, cumpliendo con los requisitos documentales específicos de la modalidad HNDS-I.",
+          "citations": [
+            "23568:p7",
+            "exp:sustainability_plan_uploaded:1",
+            "exp:technical_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la restricción de una propuesta por año para la modalidad HNDS-I.",
+          "citations": [
+            "23568:p4",
+            "exp:grant_track:1",
+            "exp:prior_infrastructure_proposals_as_pi:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto solicitado de 835,000 USD excede el rango típico de 750,000 a 800,000 USD y carece de la justificación extraordinaria requerida.",
+          "citations": [
+            "23568:p9",
+            "exp:request_usd:1",
+            "exp:extraordinary_budget_justification:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23568:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-18",
+      "family": "nsf_strengthening_american_infrastructure",
+      "opportunity": "23-533",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 9.651,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad pública acreditada en EE. UU. conforme a los criterios de elegibilidad.",
+          "citations": [
+            "23533:p7",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de gestión de datos está adjunto y el plan de coordinación no excede el límite de dos páginas.",
+          "citations": [
+            "23533:p9",
+            "exp:data_management_plan_uploaded:1",
+            "exp:management_plan_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se centra en infraestructura cívica y utiliza subadjudicaciones para la colaboración institucional.",
+          "citations": [
+            "23533:p1",
+            "exp:collaboration_as_subawards:1",
+            "exp:existing_civic_infrastructure_focus:1",
+            "exp:proposal_stage:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 480,000 USD es inferior al tope de 750,000 USD y no presenta contrapartida voluntaria.",
+          "citations": [
+            "23533:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23533:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El documento registra 2 páginas. La cláusula permite hasta 2.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "23533:p8",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-19",
+      "family": "ed_indian_education_professional_development",
+      "opportunity": "ED-84299B-2021",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.078,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una agencia educativa local (LEA) en consorcio con una IHE acreditada, cumpliendo con la elegibilidad establecida.",
+          "citations": [
+            "202104492:p4",
+            "exp:applicant_type:1",
+            "exp:consortium_with_accredited_ihe:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La carta de apoyo de la LEA no cuenta con la firma del representante autorizado requerida por la convocatoria.",
+          "citations": [
+            "202104492:p3",
+            "exp:lea_support_letter_signed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto para servicios de inducción se limita a 100,000 USD, cumpliendo el tope máximo de 120,000 USD anuales.",
+          "citations": [
+            "202104492:p4",
+            "exp:induction_only_in_final_years:1",
+            "exp:induction_request_usd:1",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-20",
+      "family": "nsf_future_manufacturing",
+      "opportunity": "24-525",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 50.457,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad solicitante es una institución pública acreditada en EE. UU. con registro SAM activo.",
+          "citations": [
+            "24525:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario de documentos incluye todos los componentes requeridos para la presentación de la propuesta.",
+          "citations": [
+            "24525:p2",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se clasifica como FMSG y aborda la fabricación reciclable, integrando el plan de desarrollo de fuerza laboral en la narrativa.",
+          "citations": [
+            "24525:p9",
+            "exp:grant_track:1",
+            "exp:workforce_training_plan_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado es de 500,000 USD sin contrapartida voluntaria, cumpliendo la prohibición de cost sharing.",
+          "citations": [
+            "24525:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24525:p7",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24525:p12",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-21",
+      "family": "nsf_strengthening_american_infrastructure",
+      "opportunity": "23-533",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 195.238,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada en EE. UU., cumpliendo con los criterios de elegibilidad.",
+          "citations": [
+            "23533:p7",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye la justificación de ausencia de plan de datos, cumpliendo con el requisito de presentar un plan o su excepción.",
+          "citations": [
+            "23533:p9",
+            "exp:no_data_plan_explanation_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se enfoca en infraestructura cívica y su duración de 2 años respeta el límite máximo de 3 años.",
+          "citations": [
+            "23533:p6",
+            "exp:existing_civic_infrastructure_focus:1",
+            "exp:project_years:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 480,000 USD es inferior al tope de 750,000 USD y no se incluye contrapartida voluntaria.",
+          "citations": [
+            "23533:p6",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23533:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El documento registra 2 páginas. La cláusula permite hasta 2.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "23533:p8",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-22",
+      "family": "nsf_human_networks_data_science",
+      "opportunity": "23-568",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 110.398,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad pública acreditada mantiene su registro SAM activo para la postulación.",
+          "citations": [
+            "23568:p9",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha cargado el plan técnico y el plan de sostenibilidad requeridos para la modalidad HNDS-I.",
+          "citations": [
+            "23568:p7",
+            "exp:sustainability_plan_uploaded:1",
+            "exp:technical_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se enmarca en la modalidad HNDS-I y el solicitante no excede el límite de una propuesta por PI al año.",
+          "citations": [
+            "23568:p4",
+            "exp:grant_track:1",
+            "exp:prior_infrastructure_proposals_as_pi:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 755,000 USD se encuentra dentro del rango típico y no se reporta contrapartida voluntaria prohibida.",
+          "citations": [
+            "23568:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23568:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-23",
+      "family": "ed_tpsid_postsecondary_transition",
+      "opportunity": "ED-84407A-2025",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 39.31,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior pública acreditada, cumpliendo con la definición de elegibilidad.",
+          "citations": [
+            "202513143:p2",
+            "exp:applicant_type:1",
+            "exp:eligible_he_institution:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con registro SAM activo y el inventario de documentos requerido está completo.",
+          "citations": [
+            "202513143:p2",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto integra programas de transición inclusivos y apoyo al empleo, cumpliendo con la prohibición de subadjudicar actividades directas.",
+          "citations": [
+            "202513143:p2",
+            "exp:inclusive_postsecondary_coursework:1",
+            "exp:transition_employment_support:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud anual de 450,000 USD no excede el tope de 500,000 USD y la contrapartida de 140,000 USD anuales supera el 25% requerido sobre el costo del proyecto.",
+          "citations": [
+            "202513143:p2",
+            "exp:annual_match_usd:1",
+            "exp:annual_request_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 2,250,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "202513143:p2",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El aviso prohíbe subadjudicar la ejecución directa.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-24",
+      "family": "nsf_human_networks_data_science",
+      "opportunity": "23-568",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 34.009,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante ha presentado más de una propuesta como PI en el track HNDS-I durante el año actual, lo cual contraviene el límite de participación única.",
+          "citations": [
+            "23568:p4",
+            "exp:pi_assignment_fixed:1",
+            "exp:prior_infrastructure_proposals_as_pi:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el plan técnico y el plan de sostenibilidad, cumpliendo con los requisitos documentales específicos del track HNDS-I.",
+          "citations": [
+            "23568:p7",
+            "exp:sustainability_plan_uploaded:1",
+            "exp:technical_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada y el proyecto se alinea con la infraestructura de investigación requerida.",
+          "citations": [
+            "23568:p3",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:public_research_infrastructure:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La propuesta no incluye contrapartida voluntaria, cumpliendo con la prohibición establecida en la convocatoria.",
+          "citations": [
+            "23568:p10",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23568:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-25",
+      "family": "ed_indian_education_professional_development",
+      "opportunity": "ED-84299B-2021",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 29.34,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una agencia educativa local (LEA) en consorcio con una IHE acreditada, cumpliendo con la elegibilidad requerida.",
+          "citations": [
+            "202104492:p4",
+            "exp:applicant_type:1",
+            "exp:consortium_with_accredited_ihe:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante presentó la carta de apoyo de la LEA firmada, cumpliendo con el requisito documental específico.",
+          "citations": [
+            "202104492:p3",
+            "exp:lea_support_letter_signed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto solicitado de 415,000 USD para el primer periodo presupuestario excede el tope máximo de 400,000 USD establecido en la convocatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:annual_request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-26",
+      "family": "nsf_future_manufacturing",
+      "opportunity": "24-525",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.307,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante confirma el envío de propuestas separadas con un socio, lo cual está prohibido por la convocatoria.",
+          "citations": [
+            "24525:p6",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se ajusta a la modalidad FMSG y contiene el plan de capacitación requerido.",
+          "citations": [
+            "24525:p14",
+            "exp:grant_track:1",
+            "exp:workforce_training_plan_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Se confirma la ausencia de contrapartida voluntaria, cumpliendo con la prohibición de la convocatoria.",
+          "citations": [
+            "24525:p15",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24525:p7",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Las constancias fijan dos envíos separados y el aviso exige subadjudicaciones.",
+          "citations": [
+            "24525:p12",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-27",
+      "family": "nsf_future_manufacturing",
+      "opportunity": "24-525",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [
+        "disposition_correct"
+      ],
+      "team_extra_seconds": 44.756,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada con registro SAM activo, cumpliendo con la elegibilidad institucional.",
+          "citations": [
+            "24525:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario presentado incluye todos los documentos requeridos para la modalidad FMSG.",
+          "citations": [
+            "24525:p13",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta FMSG integra el plan de desarrollo de fuerza laboral en la descripción del proyecto conforme a la modalidad.",
+          "citations": [
+            "24525:p14",
+            "exp:grant_track:1",
+            "exp:workforce_training_plan_uploaded:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 520,000 USD excede el tope de 500,000 USD para la modalidad FMSG, requiriendo ajuste presupuestario.",
+          "citations": [
+            "24525:p3",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24525:p7",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24525:p12",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-28",
+      "family": "nsf_paare_partnerships_astronomy",
+      "opportunity": "23-513",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 24.169,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada en EE. UU. con registro SAM activo.",
+          "citations": [
+            "23513:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante utiliza Research.gov como canal de envío y cuenta con todos los documentos listados en el inventario.",
+          "citations": [
+            "23513:p5",
+            "exp:submission_channel:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta integra mentoría, construcción de cohortes y desarrollo profesional en un plan de 5 años.",
+          "citations": [
+            "23513:p3",
+            "exp:cohort_building_present:1",
+            "exp:mentoring_plan_present:1",
+            "exp:partnership_creates_student_faculty_research:1",
+            "exp:professional_development_present:1",
+            "exp:project_years:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado es de 475,000 USD y se confirma la ausencia de contrapartida voluntaria.",
+          "citations": [
+            "23513:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23513:p2",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-29",
+      "family": "ed_indian_education_professional_development",
+      "opportunity": "ED-84299B-2021",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 35.278,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una agencia educativa local (LEA) que cumple con la elegibilidad al presentar un consorcio con una IHE acreditada.",
+          "citations": [
+            "202104492:p4",
+            "exp:applicant_type:1",
+            "exp:consortium_with_accredited_ihe:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante acredita el consorcio con una IHE acreditada y cuenta con las cartas de apoyo de las LEA requeridas.",
+          "citations": [
+            "202104492:p3",
+            "exp:consortium_with_accredited_ihe:1",
+            "exp:lea_support_letter_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto anual solicitado de 360,000 USD respeta el tope de 400,000 USD y la partida de inducción de 100,000 USD está por debajo del límite de 120,000 USD.",
+          "citations": [
+            "202104492:p4",
+            "exp:annual_request_usd:1",
+            "exp:induction_only_in_final_years:1",
+            "exp:induction_request_usd:1",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-30",
+      "family": "nsf_strengthening_american_infrastructure",
+      "opportunity": "23-533",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 14.639,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada en EE. UU. conforme a los requisitos de elegibilidad.",
+          "citations": [
+            "23533:p7",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de gestión y coordinación presentado tiene 2 páginas, cumpliendo con el límite máximo permitido.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La convocatoria vigente excluye explícitamente las propuestas de planeación y conferencias.",
+          "citations": [
+            "23533:p1",
+            "exp:grant_track:1",
+            "exp:proposal_stage:1",
+            "exp:project_design_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 480,000 USD es inferior al tope máximo de 750,000 USD establecido para la modalidad de investigación.",
+          "citations": [
+            "23533:p6",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23533:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El documento registra 2 páginas. La cláusula permite hasta 2.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "23533:p8",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-31",
+      "family": "ed_indian_education_professional_development",
+      "opportunity": "ED-84299B-2021",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 55.03,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una LEA en consorcio con una IHE acreditada, cumpliendo con la elegibilidad.",
+          "citations": [
+            "202104492:p4",
+            "exp:applicant_type:1",
+            "exp:consortium_with_accredited_ihe:1",
+            "exp:accredited_degree_offering_matches:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el convenio docente y las cartas de apoyo requeridas según el inventario.",
+          "citations": [
+            "202104492:p3",
+            "exp:documents:0",
+            "exp:lea_support_letter_signed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto incluye servicios de inducción y cuenta con cartas de apoyo de LEAs que sirven a estudiantes indígenas, cumpliendo con los requisitos de alcance.",
+          "citations": [
+            "202104492:p3",
+            "exp:lea_support_letter_signed:1",
+            "exp:recruits_eligible_education_participants:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto anual de 360,000 USD y el tope de 100,000 USD para servicios de inducción cumplen con los límites establecidos en la convocatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:annual_request_usd:1",
+            "exp:induction_only_in_final_years:1",
+            "exp:induction_request_usd:1",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202104492:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-32",
+      "family": "nsf_future_manufacturing",
+      "opportunity": "24-525",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 64.256,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El plan de educación y desarrollo de la fuerza laboral no se encuentra integrado en la narrativa del proyecto FMSG como exige la convocatoria.",
+          "citations": [
+            "24525:p14",
+            "exp:grant_track:1",
+            "exp:workforce_training_plan_uploaded:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La propuesta cumple con la prohibición de contrapartida voluntaria al declarar un monto de cero.",
+          "citations": [
+            "24525:p15",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24525:p7",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24525:p12",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-33",
+      "family": "nsf_human_networks_data_science",
+      "opportunity": "23-568",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 69.392,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada en EE. UU. con registro SAM activo, cumpliendo los requisitos de elegibilidad institucional.",
+          "citations": [
+            "23568:p9",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La propuesta HNDS-I requiere obligatoriamente un Plan de Sostenibilidad de una página, el cual no ha sido cargado en el expediente.",
+          "citations": [
+            "23568:p7",
+            "exp:sustainability_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El PI no tiene propuestas previas como PI en infraestructura y cumple con el límite de una propuesta HNDS-I por año.",
+          "citations": [
+            "23568:p4",
+            "exp:grant_track:1",
+            "exp:prior_infrastructure_proposals_as_pi:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 755000 USD se encuentra dentro del rango típico esperado para HNDS-I de 750000 a 800000 USD.",
+          "citations": [
+            "23568:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23568:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-34",
+      "family": "ed_tpsid_postsecondary_transition",
+      "opportunity": "ED-84407A-2025",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 14.897,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada, cumpliendo con los criterios de elegibilidad.",
+          "citations": [
+            "202513143:p2",
+            "exp:applicant_type:1",
+            "exp:eligible_he_institution:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente que el beneficiario otorgue subadjudicaciones para ejecutar directamente las actividades del proyecto.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de 750,000 USD representa el 25% del costo total del proyecto de 3,000,000 USD, cumpliendo el mínimo requerido.",
+          "citations": [
+            "202513143:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 2,250,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "202513143:p2",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El aviso prohíbe subadjudicar la ejecución directa.",
+          "citations": [
+            "202513143:p2",
+            "exp:planned_direct_subgrants:1",
+            "exp:project_design_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-35",
+      "family": "nsf_strengthening_american_infrastructure",
+      "opportunity": "23-533",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 9.316,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada en EE. UU. según el registro federal.",
+          "citations": [
+            "23533:p7",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El Plan de Gestión de Datos es obligatorio y no ha sido cargado ni se ha justificado su ausencia.",
+          "citations": [
+            "23533:p9",
+            "exp:data_management_plan_uploaded:1",
+            "exp:no_data_plan_explanation_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en infraestructura cívica y su duración de 2 años respeta el límite máximo de 3 años.",
+          "citations": [
+            "23533:p6",
+            "exp:existing_civic_infrastructure_focus:1",
+            "exp:project_years:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 480,000 USD es inferior al tope de 750,000 USD y no se reporta contrapartida.",
+          "citations": [
+            "23533:p6",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23533:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El documento registra 2 páginas. La cláusula permite hasta 2.",
+          "citations": [
+            "23533:p9",
+            "exp:management_plan_pages:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "23533:p8",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind10-36",
+      "family": "nsf_paare_partnerships_astronomy",
+      "opportunity": "23-513",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 9.21,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada con registro SAM activo, cumpliendo con los criterios de elegibilidad institucional.",
+          "citations": [
+            "23513:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario presentado incluye el convenio de observatorio y los planes de desarrollo profesional e investigación requeridos por la convocatoria.",
+          "citations": [
+            "23513:p4",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta integra obligatoriamente mentoría, construcción de cohortes y desarrollo profesional para la investigación estudiantil y docente.",
+          "citations": [
+            "23513:p3",
+            "exp:cohort_building_present:1",
+            "exp:mentoring_plan_present:1",
+            "exp:partnership_creates_student_faculty_research:1",
+            "exp:professional_development_present:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 475,000 USD para 5 años respeta el tope de la modalidad y cumple con la prohibición de contrapartida voluntaria.",
+          "citations": [
+            "23513:p5",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23513:p2",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

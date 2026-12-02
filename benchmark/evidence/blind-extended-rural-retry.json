@@ -1,0 +1,1233 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "case_ids": [
+      "blind2-06"
+    ],
+    "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 6,
+    "parallel_cases": 1,
+    "revision_sha256": "28bc3307ca6dccc0c9e4bf4dc2821f2c8c9bca8c79f3afb6456436e8828f6dc2",
+    "blind_lock_sha256": "cbffab729290639733478325ecc91ef8691fc9456ec4ec7b33668da4e279a28d",
+    "scoring_sha256": "f5b4d2ab4e736f0939b7c9ad5c8f94f9e93255d6491a7f08b27ae7ae315cf139",
+    "blind_case_count": 36,
+    "blind_dataset": "benchmark/blind_extended",
+    "protocol": "draft_and_audit"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "blind2-06",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "301362:p17"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "rural_healthcare_training",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "301362:p17",
+            "301847:p2",
+            "301362:p78",
+            "301362:p38",
+            "301362:p30"
+          ],
+          "retrieval_hit": true,
+          "sha256": "3653aa5bd03584c0f7b816db7d4eda6ef345572a498f1cfd185b65f130e187cf",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind2-06",
+            "dossier_sha256": "e6c9638a868e3bdf50fded3244f7975a1a01362383476c6998b649258dc976d9",
+            "organization": "Clínica Ficticia Sierra del Este",
+            "project_title": "Segundo empleador sin firma",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-20-12",
+            "opportunity_title": "H-1B Rural Healthcare Grant Program",
+            "as_of": "2020-11-09",
+            "notice_id": "301362",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2020-11-13",
+            "deadline_time_et": "16:00",
+            "request_usd": 900000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2020-11-13.",
+                "citations": [
+                  "301847:p3"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "301362:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "301847:p3",
+                "title": "H-1B Rural Healthcare Amendment One",
+                "available_on": "2020-10-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301847",
+                "version": "Enmienda 1",
+                "pdf_page": 3,
+                "sha256": "7d20a24b705e30782607d4b6b30d7d8ba12b4987a16c226a8c6b26d609e58711",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "301362:p1",
+                "title": "H-1B Rural Healthcare",
+                "available_on": "2020-09-14",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301362",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "6b22a369af42e05820b014cdc645ab3f88d8520516fdc8be98cdd942e3644956",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 900000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.007
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 1,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.007,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "blind2-06",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "301362:p17"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "rural_healthcare_training",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "301362:p17",
+            "301847:p2",
+            "301362:p78",
+            "301362:p38",
+            "301362:p30"
+          ],
+          "retrieval_hit": true,
+          "sha256": "26ea324257d0584fdca009960145864a77f257077f41eb5dd905fc2db1a39266",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "El solicitante requiere completar la documentación de compromiso de los socios empleadores antes del cierre de la convocatoria.",
+            "findings": [
+              {
+                "detail": "La carta del segundo hospital es un borrador y debe presentarse firmada para cumplir con el requisito de compromiso de socios.\nPasaje 301847:p3 «showing representation from at least one senior-level representative from each of the required entities, as described in Section III.A. H-1B Rural Healthcare Grant Partnership. This may include signed and dated Letters of Commitment or Memoranda of Understanding between the applicant and all required and»",
+                "citations": [
+                  "301847:p3",
+                  "exp:summary:0",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "El programa no requiere contrapartida financiera.\nPasaje 301362:p18 «associations, industry groups, and academic institutions that can support employment and training activities through the grant and provide quality assurance. B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening»",
+                "citations": [
+                  "301362:p18",
+                  "exp:match_usd:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "La carta del segundo hospital es un borrador y debe presentarse firmada para cumplir con el requisito de compromiso de socios.",
+              "¿Puede el solicitante presentar la carta firmada del segundo hospital antes del 13 de noviembre de 2020?"
+            ],
+            "missing_documents": [
+              "Carta de compromiso firmada por el segundo hospital"
+            ],
+            "tasks": [],
+            "dossier_id": "blind2-06",
+            "dossier_sha256": "e6c9638a868e3bdf50fded3244f7975a1a01362383476c6998b649258dc976d9",
+            "organization": "Clínica Ficticia Sierra del Este",
+            "project_title": "Segundo empleador sin firma",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-20-12",
+            "opportunity_title": "H-1B Rural Healthcare Grant Program",
+            "as_of": "2020-11-09",
+            "notice_id": "301362",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2020-11-13",
+            "deadline_time_et": "16:00",
+            "request_usd": 900000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2020-11-13.",
+                "citations": [
+                  "301847:p3"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "301362:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "El programa no requiere contrapartida financiera.",
+                "citations": [
+                  "301362:p18",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "La carta del segundo hospital es un borrador y debe presentarse firmada para cumplir con el requisito de compromiso de socios.",
+                "citations": [
+                  "301847:p3",
+                  "exp:summary:0",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "301847:p3",
+                "title": "H-1B Rural Healthcare Amendment One",
+                "available_on": "2020-10-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301847",
+                "version": "Enmienda 1",
+                "pdf_page": 3,
+                "sha256": "7d20a24b705e30782607d4b6b30d7d8ba12b4987a16c226a8c6b26d609e58711",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "301362:p1",
+                "title": "H-1B Rural Healthcare",
+                "available_on": "2020-09-14",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301362",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "6b22a369af42e05820b014cdc645ab3f88d8520516fdc8be98cdd942e3644956",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 900000
+              },
+              {
+                "id": "301362:p18",
+                "title": "H-1B Rural Healthcare",
+                "available_on": "2020-09-14",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301362",
+                "version": "Inicial",
+                "pdf_page": 18,
+                "sha256": "6b22a369af42e05820b014cdc645ab3f88d8520516fdc8be98cdd942e3644956",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2020-11-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2020-11-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              }
+            ]
+          },
+          "model": "gemini-3.1-flash-lite",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "education_partner_signed",
+                  "employer_association_represents_two",
+                  "enrolled_in_secondary_school",
+                  "hiring_employer_signatures",
+                  "match_usd",
+                  "proposes_rap",
+                  "request_usd",
+                  "rural_hrsa_eligible",
+                  "sam_active",
+                  "wioa_partner_signed",
+                  "youngest_age"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301847",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301847",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301847",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301362",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301362",
+                "page": 23
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "301362:p1",
+            "301362:p15",
+            "301362:p16",
+            "301362:p18",
+            "301362:p19",
+            "301362:p2",
+            "301362:p23",
+            "301362:p28",
+            "301362:p31",
+            "301362:p37",
+            "301362:p48",
+            "301362:p58",
+            "301847:p1",
+            "301847:p2",
+            "301847:p3",
+            "301847:p4",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:education_partner_signed:1",
+            "exp:employer_association_represents_two:1",
+            "exp:enrolled_in_secondary_school:1",
+            "exp:hiring_employer_signatures:1",
+            "exp:match_usd:1",
+            "exp:proposes_rap:1",
+            "exp:request_usd:1",
+            "exp:rural_hrsa_eligible:1",
+            "exp:sam_active:1",
+            "exp:summary:0",
+            "exp:wioa_partner_signed:1",
+            "exp:youngest_age:1"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 10.7,
+          "input_tokens": 3485,
+          "output_tokens": 442,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 12,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 10.7,
+        "input_tokens": 3485,
+        "output_tokens": 442,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "blind2-06",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 2,
+          "expected_disposition": "aclarar",
+          "family": "rural_healthcare_training",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "301362:p17",
+            "301847:p2",
+            "301362:p78",
+            "301362:p38",
+            "301362:p30"
+          ],
+          "retrieval_hit": true,
+          "sha256": "90c2cbd961412e5c12ad3f93a131a1cf68184036b831acb67cc1744da3732421",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "El solicitante requiere completar la documentación de compromiso de los socios empleadores antes del cierre de la convocatoria.",
+            "findings": [
+              {
+                "detail": "La carta del segundo hospital es un borrador y debe presentarse firmada para cumplir con el requisito de compromiso de socios.\nPasaje 301847:p3 «showing representation from at least one senior-level representative from each of the required entities, as described in Section III.A. H-1B Rural Healthcare Grant Partnership. This may include signed and dated Letters of Commitment or Memoranda of Understanding between the applicant and all required and»",
+                "citations": [
+                  "301847:p3",
+                  "exp:summary:0",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "El programa no requiere contrapartida financiera.\nPasaje 301362:p18 «associations, industry groups, and academic institutions that can support employment and training activities through the grant and provide quality assurance. B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening»",
+                "citations": [
+                  "301362:p18",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "El solicitante es una entidad elegible (nonprofit healthcare affiliated hospital) conforme a la definición de asociación de salud rural.\nPasaje 301847:p2 «within one state. A statewide approach must encompass and emphasize services to rural areas. SECTION III. ELIGIBILITY INFORMATION Section III.A. ELIGIBLE APPLICANTS Amended Text (new language in bold) H-1B Rural Healthcare Grant Partnership Grants under this program will be awarded to partnerships of public and private sector entities.»",
+                "citations": [
+                  "301847:p2",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "El solicitante cumple con la estructura de asociación requerida al contar con un centro educativo y una junta WIOA, aunque debe finalizar la documentación de los empleadores.\nPasaje 301847:p2 «of the required partners necessary to meet grant goals. Additionally, applicants should consider including additional optional partners that support the goals of the Rural Healthcare Partnership. a) Required Partners To demonstrate the active involvement of the required Rural Healthcare Partnership entities,»",
+                "citations": [
+                  "301847:p2",
+                  "exp:education_partner_signed:1",
+                  "exp:wioa_partner_signed:1",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "La documentación de compromiso de los socios empleadores está incompleta; el segundo hospital solo ha presentado un borrador, contraviniendo el requisito de acuerdos firmados.\nPasaje 301847:p2 «Partners To demonstrate the active involvement of the required Rural Healthcare Partnership entities, applicants must provide signed documentation of commitments—such as signed memoranda of understanding, a partnership agreement, or other types of signed agreements (an email or other form of written»",
+                "citations": [
+                  "301847:p2",
+                  "exp:summary:0",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "questions": [
+              "La carta del segundo hospital es un borrador y debe presentarse firmada para cumplir con el requisito de compromiso de socios.",
+              "¿Puede el solicitante presentar la carta firmada del segundo hospital antes del 13 de noviembre de 2020?"
+            ],
+            "missing_documents": [
+              "Carta de compromiso firmada por el segundo hospital"
+            ],
+            "tasks": [],
+            "dossier_id": "blind2-06",
+            "dossier_sha256": "e6c9638a868e3bdf50fded3244f7975a1a01362383476c6998b649258dc976d9",
+            "organization": "Clínica Ficticia Sierra del Este",
+            "project_title": "Segundo empleador sin firma",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-20-12",
+            "opportunity_title": "H-1B Rural Healthcare Grant Program",
+            "as_of": "2020-11-09",
+            "notice_id": "301362",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2020-11-13",
+            "deadline_time_et": "16:00",
+            "request_usd": 900000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2020-11-13.",
+                "citations": [
+                  "301847:p3"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "301362:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es una entidad elegible (nonprofit healthcare affiliated hospital) conforme a la definición de asociación de salud rural.",
+                "citations": [
+                  "301847:p2",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "El solicitante cumple con la estructura de asociación requerida al contar con un centro educativo y una junta WIOA, aunque debe finalizar la documentación de los empleadores.",
+                "citations": [
+                  "301847:p2",
+                  "exp:education_partner_signed:1",
+                  "exp:wioa_partner_signed:1",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "El programa no requiere contrapartida financiera.",
+                "citations": [
+                  "301362:p18",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "La carta del segundo hospital es un borrador y debe presentarse firmada para cumplir con el requisito de compromiso de socios.",
+                "citations": [
+                  "301847:p3",
+                  "exp:summary:0",
+                  "exp:documents:0",
+                  "301847:p2"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "301847:p3",
+                "title": "H-1B Rural Healthcare Amendment One",
+                "available_on": "2020-10-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301847",
+                "version": "Enmienda 1",
+                "pdf_page": 3,
+                "sha256": "7d20a24b705e30782607d4b6b30d7d8ba12b4987a16c226a8c6b26d609e58711",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "301362:p1",
+                "title": "H-1B Rural Healthcare",
+                "available_on": "2020-09-14",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301362",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "6b22a369af42e05820b014cdc645ab3f88d8520516fdc8be98cdd942e3644956",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 900000
+              },
+              {
+                "id": "301847:p2",
+                "title": "H-1B Rural Healthcare Amendment One",
+                "available_on": "2020-10-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301847",
+                "version": "Enmienda 1",
+                "pdf_page": 2,
+                "sha256": "7d20a24b705e30782607d4b6b30d7d8ba12b4987a16c226a8c6b26d609e58711",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "nonprofit_healthcare_affiliated_hospital"
+              },
+              {
+                "id": "exp:education_partner_signed:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:wioa_partner_signed:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2020-11-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "301362:p18",
+                "title": "H-1B Rural Healthcare",
+                "available_on": "2020-09-14",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/301362",
+                "version": "Inicial",
+                "pdf_page": 18,
+                "sha256": "6b22a369af42e05820b014cdc645ab3f88d8520516fdc8be98cdd942e3644956",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Clínica Ficticia Sierra del Este",
+                "available_on": "2020-11-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2020-11-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-3.1-flash-lite",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "education_partner_signed",
+                  "employer_association_represents_two",
+                  "enrolled_in_secondary_school",
+                  "hiring_employer_signatures",
+                  "match_usd",
+                  "proposes_rap",
+                  "request_usd",
+                  "rural_hrsa_eligible",
+                  "sam_active",
+                  "wioa_partner_signed",
+                  "youngest_age"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301847",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301847",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301847",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301362",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "301362",
+                "page": 23
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "301362:p1",
+            "301362:p15",
+            "301362:p16",
+            "301362:p18",
+            "301362:p19",
+            "301362:p2",
+            "301362:p23",
+            "301362:p28",
+            "301362:p31",
+            "301362:p37",
+            "301362:p48",
+            "301362:p58",
+            "301847:p1",
+            "301847:p2",
+            "301847:p3",
+            "301847:p4",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:education_partner_signed:1",
+            "exp:employer_association_represents_two:1",
+            "exp:enrolled_in_secondary_school:1",
+            "exp:hiring_employer_signatures:1",
+            "exp:match_usd:1",
+            "exp:proposes_rap:1",
+            "exp:request_usd:1",
+            "exp:rural_hrsa_eligible:1",
+            "exp:sam_active:1",
+            "exp:summary:0",
+            "exp:wioa_partner_signed:1",
+            "exp:youngest_age:1"
+          ],
+          "input_tokens": 8229,
+          "output_tokens": 1024,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante es una entidad elegible (nonprofit healthcare affiliated hospital) conforme a la definición de asociación de salud rural.\",\n      \"citations\": [\n        \"F1\"\n      ],\n      \"clause\": \"E5\",\n      \"topic\": \"applicant\"\n    },\n    {\n      \"status\": \"pendiente\",\n      \"detail\": \"Se requiere la firma formal del segundo hospital para completar la documentación de la asociación (Partnership) según lo estipulado en la cláusula E15.\",\n      \"citations\": [\n        \"F0\",\n        \"F13\"\n      ],\n      \"clause\": \"E15\",\n      \"topic\": \"documents\"\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"La solicitud requiere evidencia de compromiso de todos los socios requeridos. Actualmente, la carta del segundo hospital es un borrador, lo cual es insuficiente para demostrar la representación senior exigida.\",\n      \"citations\": [\n        \"F0\",\n        \"F13\"\n      ],\n      \"clause\": \"E15\"\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante cumple con la estructura de asociación requerida al contar con un centro educativo y una junta WIOA, aunque debe finalizar la documentación de los empleadores.\",\n      \"citations\": [\n        \"F2\",\n        \"F11\",\n        \"F13\"\n      ],\n      \"clause\": \"E14\",\n      \"topic\": \"scope\"\n    },\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El programa no requiere fondos de contrapartida, por lo que el monto de 0 USD reportado es conforme a las reglas del financiador.\",\n      \"citations\": [\n        \"F6\"\n      ],\n      \"clause\": \"E20\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"topic\": \"budget\"\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"La documentación de compromiso de los socios empleadores está incompleta; el segundo hospital solo ha presentado un borrador, contraviniendo el requisito de acuerdos firmados.\",\n      \"citations\": [\n        \"F0\",\n        \"F13\"\n      ],\n      \"clause\": \"E17\"\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [
+            {
+              "agent": "oportunidades",
+              "topic": "applicant",
+              "status": "cumple",
+              "detail": "El solicitante es una entidad elegible (nonprofit healthcare affiliated hospital) conforme a la definición de asociación de salud rural.",
+              "citations": [
+                "301847:p2",
+                "exp:applicant_type:1"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "scope",
+              "status": "cumple",
+              "detail": "El solicitante cumple con la estructura de asociación requerida al contar con un centro educativo y una junta WIOA, aunque debe finalizar la documentación de los empleadores.",
+              "citations": [
+                "301847:p2",
+                "exp:education_partner_signed:1",
+                "exp:wioa_partner_signed:1",
+                "exp:documents:0"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "documents",
+              "status": "pendiente",
+              "detail": "La documentación de compromiso de los socios empleadores está incompleta; el segundo hospital solo ha presentado un borrador, contraviniendo el requisito de acuerdos firmados.",
+              "citations": [
+                "301847:p2",
+                "exp:summary:0",
+                "exp:documents:0"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 29.299
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 12,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 29.299,
+        "input_tokens": 8229,
+        "output_tokens": 1024,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": null
+}

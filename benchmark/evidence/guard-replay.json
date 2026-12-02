@@ -1,0 +1,101 @@
+{
+  "measurement": "revalidation_of_captured_model_responses",
+  "fresh_model_calls": 0,
+  "source": "triage-live-evidence-gate.json",
+  "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+  "cases": [
+    {
+      "case": "worc-rural-consortium",
+      "before": "preparar",
+      "after": "preparar",
+      "before_sha256": "8b3eaa0e0bca0c64fad0597e8fa8afb02265d9b73190ac15a87d469c6516b1fe",
+      "after_sha256": "48c7c58f4dbce72a5781857eb394533da79b4f124c4bf36ff2ae39acc342b405",
+      "request_usd": 2607000,
+      "ceiling_usd": 8000000,
+      "review_checks": [
+        {
+          "id": "review_budget",
+          "status": "cumple",
+          "detail": "El monto está dentro del rango y el anuncio no exige contrapartida.",
+          "citations": [
+            "352898:p12",
+            "352898:p6",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un proveedor de formación sin fines de lucro, tipo elegible según la convocatoria. ID de evidencia: exp:applicant_type:1.",
+          "citations": [
+            "352898:p4",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "id": "review_scope",
+          "status": "cumple",
+          "detail": "El proyecto aborda formación en soporte TI y colocación laboral en la región rural, alineado a los objetivos de la FOA. ID: exp:summary:0.",
+          "citations": [
+            "352898:p20",
+            "352898:p11",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "id": "review_documents",
+          "status": "cumple",
+          "detail": "La documentación de compromiso de socios (Letters of Commitment) es un requisito. El expediente confirma socios firmados. ID: exp:signed_sector_partners:1.",
+          "citations": [
+            "352898:p24",
+            "exp:signed_sector_partners:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "rped-eligible-partnership",
+      "before": "preparar",
+      "after": "aclarar",
+      "before_sha256": "6c512a284e422dc304bbb609eef5e70ca5f67dc2f2019ed71695d69f46fbe075",
+      "after_sha256": "75d31553700df26b7ee24d8da332bc0010912e34692d42496c880c7a4e118cf6",
+      "request_usd": 1905000,
+      "ceiling_usd": 2227500,
+      "review_checks": [
+        {
+          "id": "review_budget",
+          "status": "cumple",
+          "detail": "El expediente cubre los límites y recursos del anuncio.",
+          "citations": [
+            "327445:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "cumple",
+          "detail": "La organización sin fines de lucro debe acreditar una asociación con una IHE.",
+          "citations": [
+            "327445:p4",
+            "exp:applicant_type:1",
+            "exp:ihe_signed_partner:1"
+          ]
+        },
+        {
+          "id": "review_scope",
+          "status": "pendiente",
+          "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_documents",
+          "status": "cumple",
+          "detail": "Se dispone de la documentación básica, aunque se requiere verificar el paquete completo conforme al checklist del anexo.",
+          "citations": [
+            "327446:p5"
+          ]
+        }
+      ]
+    }
+  ]
+}

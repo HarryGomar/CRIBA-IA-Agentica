@@ -1,0 +1,533 @@
+{
+  "source": "blind-audit-gemini4-quota.json",
+  "model": "gemini-4-hydrogen",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "fd4f82a66b78b151e3f3091566dff9065ab55f442c722a097b7049771dc506f8",
+  "cohort": 36,
+  "scheduled_cases": 36,
+  "matched": [
+    "blind4-02",
+    "blind4-03",
+    "blind4-04"
+  ],
+  "completed_full_comparison": false,
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 1,
+      "checks_correct": 1,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 36,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 2,
+      "checks_correct": 1,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 18620,
+      "output_tokens": 6467,
+      "mean_seconds": 26.871,
+      "median_seconds": 28.186,
+      "completed_of_cohort": 3,
+      "unreturned": [
+        "blind4-01",
+        "blind4-05",
+        "blind4-06",
+        "blind4-07",
+        "blind4-08",
+        "blind4-09",
+        "blind4-10",
+        "blind4-11",
+        "blind4-12",
+        "blind4-13",
+        "blind4-14",
+        "blind4-15",
+        "blind4-16",
+        "blind4-17",
+        "blind4-18",
+        "blind4-19",
+        "blind4-20",
+        "blind4-21",
+        "blind4-22",
+        "blind4-23",
+        "blind4-24",
+        "blind4-25",
+        "blind4-26",
+        "blind4-27",
+        "blind4-28",
+        "blind4-29",
+        "blind4-30",
+        "blind4-31",
+        "blind4-32",
+        "blind4-33",
+        "blind4-34",
+        "blind4-35",
+        "blind4-36"
+      ]
+    },
+    "team": {
+      "disposition_correct": 3,
+      "checks_correct": 3,
+      "decisive_page_correct": 3,
+      "decisive_clause_correct": 3,
+      "decisive_facts_correct": 3,
+      "passed": 3,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 125787,
+      "output_tokens": 16410,
+      "mean_seconds": 117.8,
+      "median_seconds": 134.781,
+      "completed_of_cohort": 3,
+      "unreturned": [
+        "blind4-01",
+        "blind4-05",
+        "blind4-06",
+        "blind4-07",
+        "blind4-08",
+        "blind4-09",
+        "blind4-10",
+        "blind4-11",
+        "blind4-12",
+        "blind4-13",
+        "blind4-14",
+        "blind4-15",
+        "blind4-16",
+        "blind4-17",
+        "blind4-18",
+        "blind4-19",
+        "blind4-20",
+        "blind4-21",
+        "blind4-22",
+        "blind4-23",
+        "blind4-24",
+        "blind4-25",
+        "blind4-26",
+        "blind4-27",
+        "blind4-28",
+        "blind4-29",
+        "blind4-30",
+        "blind4-31",
+        "blind4-32",
+        "blind4-33",
+        "blind4-34",
+        "blind4-35",
+        "blind4-36"
+      ]
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind4-03"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind4-02",
+        "blind4-04"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind4-02",
+        "blind4-04"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind4-02",
+        "blind4-03",
+        "blind4-04"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 6,
+      "cases": [
+        "blind4-02",
+        "blind4-03",
+        "blind4-04"
+      ]
+    },
+    "revisor": {
+      "count": 10,
+      "cases": [
+        "blind4-02",
+        "blind4-03",
+        "blind4-04"
+      ]
+    },
+    "validacion": {
+      "count": 5,
+      "cases": [
+        "blind4-02",
+        "blind4-03",
+        "blind4-04"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind4-02",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 43.31,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un consorcio liderado por un distrito escolar (LEA) con socios comunitarios firmados y registro SAM activo, cumpliendo con la definición de entidad elegible.",
+          "citations": [
+            "329319:p11",
+            "exp:applicant_type:1",
+            "exp:community_partners_signed:1",
+            "exp:sam_active:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Para la Prioridad Absoluta 3 se exige un memorando de entendimiento (MOU) preliminar entre todas las entidades socias del consorcio; el expediente acredita su cumplimiento mediante el convenio de consorcio en el inventario y la firma de los socios comunitarios.",
+          "citations": [
+            "329319:p4",
+            "exp:absolute_priority:1",
+            "exp:community_partners_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "Cada escuela de servicio completo debe contar con un coordinador de servicios a tiempo completo; actualmente solo la escuela Valle tiene uno y la escuela Jardín cuenta con 20 horas semanales, pendiente de autorización distrital.",
+          "citations": [
+            "329319:p4",
+            "exp:coordinator_roster_revisable:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de $2,200,000 para 5 años bajo la Prioridad Absoluta 3 no excede el tope total de $2,500,000 y supera el mínimo de $75,000 por período presupuestario anual.",
+          "citations": [
+            "329319:p11",
+            "exp:absolute_priority:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El solicitante acredita $260,000 de contrapartida no federal en especie documentada, cumpliendo el requisito de aportar fondos de contrapartida no federales sin un porcentaje mínimo fijado en la convocatoria.",
+          "citations": [
+            "329319:p12",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:absolute_priority:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 2,200,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind4-03",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 113.616,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un consorcio liderado por un distrito escolar (LEA) con socios comunitarios firmados y registro SAM activo, lo que cumple con la definición de entidad elegible.",
+          "citations": [
+            "329319:p11",
+            "exp:applicant_type:1",
+            "exp:community_partners_signed:1",
+            "exp:sam_active:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Para AP3 se exige un memorando de entendimiento preliminar (MOU) entre todas las entidades socias del consorcio; en el inventario consta el Convenio de consorcio junto con la firma de los socios comunitarios.",
+          "citations": [
+            "329319:p4",
+            "exp:absolute_priority:1",
+            "exp:community_partners_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto a 5 años (dentro del máximo de 60 meses) incluye 2 escuelas elegibles para programa escolar amplio y 2 coordinadores de tiempo completo, cumpliendo con el alcance de AP3.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:project_years:1",
+            "exp:schoolwide_eligible_schools:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La solicitud bajo Prioridad Absoluta 3 por USD 3,100,000 irrevocables (presupuesto no revisable) supera el tope máximo de USD 2,500,000 para todo el período del proyecto.",
+          "citations": [
+            "329319:p11",
+            "exp:absolute_priority:1",
+            "exp:budget_revisable:1",
+            "exp:request_usd:1",
+            "exp:project_years:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El expediente documenta USD 260,000 de contrapartida no federal en especie, cumpliendo con el requisito de aporte sin porcentaje mínimo fijado.",
+          "citations": [
+            "329319:p7",
+            "exp:match_usd:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:absolute_priority:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 3,100,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind4-04",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 115.861,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "Las organizaciones con fines de lucro son expresamente inelegibles para recibir la subvención según la Sección III (A) de la convocatoria, y la mesa confirmó mantener a la empresa como única solicitante y responsable fiscal.",
+          "citations": [
+            "283153:p14",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La solicitante cuenta con registro activo en SAM.gov (D10) antes del cierre de la convocatoria y presenta en su inventario (D12) el formulario SF-424A, plan pedagógico y convenios de organizaciones locales.",
+          "citations": [
+            "283153:p17",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Las actividades del proyecto se ubican en Rhode Island (Región 1, Nueva Inglaterra) y abordan la prioridad educativa de alfabetización ambiental comunitaria.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1",
+            "exp:region:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos federales a la EPA es de $90,000, dentro del rango obligatorio de entre $50,000 y $100,000.",
+          "citations": [
+            "283153:p16",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida no federal propuesta de $30,000 equivale exactamente al mínimo exigido del 25% sobre el costo total del proyecto de $120,000 ($90,000 EPA + $30,000 contrapartida).",
+          "citations": [
+            "283153:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Los subawards propuestos suman $22,500 (exactamente el 25% de los $90,000 solicitados a la EPA), con un máximo individual de $4,500 (no supera el tope de $5,000) y destinados a subreceptores elegibles.",
+          "citations": [
+            "283153:p14",
+            "exp:qualified_subrecipients:1",
+            "exp:qualifying_subawards_usd:1",
+            "exp:request_usd:1",
+            "exp:subaward_max_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 30,000. El expediente acredita USD 30,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 90,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 90,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "source": "blind-proven-team.json",
+  "model": "gemma-4-e4b-it-qat-q4_0",
+  "connection": "llama_cpp_local",
+  "protocol": "draft_and_audit",
+  "revision_sha256": "bd7bd0326d6dff145b7d0b4027347a826a5e93035154c49194d85e5ec9dd3962",
+  "cohort": 15,
+  "matched": [
+    "reserve-01",
+    "reserve-02",
+    "reserve-03",
+    "reserve-04",
+    "reserve-05",
+    "reserve-06",
+    "reserve-07",
+    "reserve-08",
+    "reserve-09",
+    "reserve-10",
+    "reserve-11",
+    "reserve-12",
+    "reserve-13",
+    "reserve-14",
+    "reserve-15"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 6,
+      "checks_correct": 6,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 9,
+      "checks_correct": 9,
+      "decisive_page_correct": 14,
+      "decisive_clause_correct": 14,
+      "decisive_facts_correct": 8,
+      "passed": 5,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 55849,
+      "output_tokens": 11296,
+      "mean_seconds": 53.674,
+      "median_seconds": 51.478,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 9,
+      "checks_correct": 9,
+      "decisive_page_correct": 14,
+      "decisive_clause_correct": 14,
+      "decisive_facts_correct": 8,
+      "passed": 5,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 117474,
+      "output_tokens": 18758,
+      "mean_seconds": 90.851,
+      "median_seconds": 88.338,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [],
+      "single_only": []
+    }
+  },
+  "case_differences": [
+    {
+      "case": "reserve-01",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 35.573,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-02",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 58.909,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-03",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 70.335,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto solicitado es de USD 600,000. El borrador menciona que se debe verificar el límite del 15% para servicios de apoyo. La regla E24 establece que 'Each grant award may allow no more than 15 percent of funds to be used for supportive services'. El expediente F5 indica que se presupuestaron USD 105,000 para 'supportive services'. Se debe verificar si USD 105,000 representa no más del 15% de USD 600,000.",
+          "citations": [
+            "348608:p4",
+            "exp:supportive_services_usd:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto solicitado es de USD 600,000. El límite máximo para servicios de apoyo es el 15% del monto total de la subvención (E24, E22). Con USD 105,000 solicitados para servicios de apoyo (F5), se debe verificar si este monto excede el 15% de USD 600,000.",
+          "citations": [
+            "348608:p4",
+            "exp:request_usd:1",
+            "exp:supportive_services_usd:1",
+            "exp:match_usd:1",
+            "exp:wanto_award_fy2024:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-04",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 45.506,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos no requiere cost sharing o matching funds, ya que el programa no lo exige.",
+          "citations": [
+            "336391:p9",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La propuesta se centra en tres condados de California, lo cual requiere verificar si el número de condados cumple con la regla de una aplicación por estado.",
+          "citations": [
+            "336391:p9",
+            "exp:area_state_count:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Se solicitan USD 800,000 para el primer año, y la regla E43 establece que este programa no requiere cost sharing o matching funds.",
+          "citations": [
+            "336391:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-05",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 39.754,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La organización debe presentar una solicitud distinta para cada estado. El expediente indica que se han preparado paquetes separados (F6: separate_application_packages = 1) y que el área jurídica puede presentar dos solicitudes si se reorganizan los formularios antes del cierre. La regla E32 establece: \"Applicants must submit a distinct application for each proposed state (see section III.D.2).\"",
+          "citations": [
+            "336391:p9",
+            "exp:separate_application_packages:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El SF-424 debe incluir los nombres de los condados en el Campo 14 para cada estado. El expediente confirma que el SF-424 de ambos estados lista un condado en cada uno (F3: field_14_states = Connecticut, Rhode Island). La regla E13 establece: \"In Field 14 of the SF-424, applicants must include the names of the counties in the proposed project service area within one state. (If there is a discrepancy in the service areas listed on the applicant’s SF-424 and what is discussed in the rest of the application, the Department will use the areas listed)\".",
+          "citations": [
+            "338727:p2",
+            "exp:field_14_states:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La organización debe confirmar si presentará una solicitud distinta para cada estado, ya que la convocatoria exige una solicitud separada por estado.",
+          "citations": [
+            "336391:p9",
+            "exp:separate_application_packages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-06",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 29.873,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-07",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 19.712,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Se debe adjuntar la copia del recibo de correo certificado enviado a los Gobernadores de Kentucky y Tennessee, como lo exige la convocatoria.",
+          "citations": [
+            "336502:p38",
+            "exp:national_service_state_count:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-08",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "descartar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 24.704,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-09",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 41.841,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-10",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 41.409,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "El plan de categoría 1 atiende a veteranos en riesgo de quedarse sin hogar dentro de 34 millas continuas de conducción. El FOA requiere que el área de servicio esté dentro de un radio de 50 millas continuas de la ciudad/ciudades en el formulario PY26 VETS-704 (Anexo A, pestaña 1) (E19).",
+          "citations": [
+            "350066:p32",
+            "exp:largest_continuous_driving_miles:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-11",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 24.49,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El plan se enfoca en la categoría 3 (IVTP), pero los veteranos programados para egresar están entre 23 y 28 meses después de la inscripción, excediendo el límite de 18 meses establecido para la categoría.",
+          "citations": [
+            "350066:p6",
+            "exp:months_until_release_latest:1",
+            "exp:months_until_release_soonest:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-12",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 28.441,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-13",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 27.58,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-14",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 47.123,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Se debe confirmar que el soporte para todos los costos no beca (non-scholarship costs) esté incluido en la porción restante del presupuesto, tal como lo requiere la regla para Track 2.",
+          "citations": [
+            "25514:p8",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Para Track 2, al menos el 60% de los fondos deben ser becas puras (Stipends - Line F1). El monto total solicitado es de $1,500,000 (F7). El monto asignado únicamente a becas es de $930,000 (F8). El porcentaje de becas es de (930,000 / 1,500,000) * 100 = 62%. Esto cumple con el requisito mínimo del 60% establecido en E4 [25514:p9].",
+          "citations": [
+            "25514:p9",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-15",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 22.402,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Para Track 2, al menos el 60% de todos los fondos debe ser proporcionado como becas puras (Stipends - Line F1). El monto solicitado es USD 1,220,000, y las becas puras son USD 720,000, lo que representa un 59.02% del total, incumpliendo el mínimo del 60% (E4).",
+          "citations": [
+            "25514:p9",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

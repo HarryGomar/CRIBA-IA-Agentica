@@ -1,0 +1,593 @@
+{
+  "source": "blind-gemma-audit-final.json",
+  "model": "gemma-4-e4b-it-qat-q4_0",
+  "connection": "llama_cpp_local",
+  "protocol": "draft_and_audit",
+  "revision_sha256": "caf1213763cb7482b47382ccf1efe2aed2c2e126c62bf65ba201b2d2af419325",
+  "cohort": 15,
+  "matched": [
+    "reserve-01",
+    "reserve-02",
+    "reserve-03",
+    "reserve-04",
+    "reserve-05",
+    "reserve-06",
+    "reserve-07",
+    "reserve-08",
+    "reserve-09",
+    "reserve-10",
+    "reserve-11",
+    "reserve-12",
+    "reserve-13",
+    "reserve-14",
+    "reserve-15"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 6,
+      "checks_correct": 6,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 7,
+      "checks_correct": 8,
+      "decisive_page_correct": 14,
+      "decisive_clause_correct": 10,
+      "decisive_facts_correct": 6,
+      "passed": 3,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 55834,
+      "output_tokens": 11261,
+      "mean_seconds": 55.445,
+      "median_seconds": 50.673,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 7,
+      "checks_correct": 8,
+      "decisive_page_correct": 14,
+      "decisive_clause_correct": 12,
+      "decisive_facts_correct": 8,
+      "passed": 5,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 116991,
+      "output_tokens": 19100,
+      "mean_seconds": 92.139,
+      "median_seconds": 83.477,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "reserve-02",
+        "reserve-09"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "reserve-05",
+        "reserve-06"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "reserve-02",
+        "reserve-06"
+      ],
+      "single_only": []
+    }
+  },
+  "case_differences": [
+    {
+      "case": "reserve-01",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 45.319,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-02",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 39.691,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo ineligibiliza para aplicar a la convocatoria FY2025, según las reglas vigentes.",
+          "citations": [
+            "348608:p6",
+            "exp:wanto_award_fy2024:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-03",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 41.841,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Se requiere el acuerdo con el patrocinador y la confirmación del registro SAM activo para completar la documentación.",
+          "citations": [
+            "348608:p6",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El presupuesto solicitado es de USD 600,000, lo cual está dentro del rango permitido de $350,000 a $750,000.",
+          "citations": [
+            "348608:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Se ha asignado USD 105,000 a apoyos a participantes, sin reclasificar dicho rubro.",
+          "citations": [
+            "348608:p4",
+            "exp:supportive_services_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante tiene experiencia relevante en el apoyo a mujeres en capacitación (F7) y se confirma que no recibió fondos WANTO en FY2024 (F6), lo que lo hace elegible para aplicar.",
+          "citations": [
+            "348608:p6",
+            "exp:wanto_award_fy2024:1",
+            "exp:women_apprenticeship_experience:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-04",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 30.938,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-05",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 27.862,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta por cada estado propuesto.",
+          "citations": [
+            "338727:p2",
+            "exp:field_14_states:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta por cada estado propuesto.",
+          "citations": [
+            "336391:p9",
+            "exp:field_14_states:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-06",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 38.539,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Ninguno de los beneficiarios del plan ha realizado trabajo agrícola y ninguno es dependiente de un trabajador agrícola migrante o estacional.",
+          "citations": [
+            "336391:p65",
+            "exp:summary:0",
+            "exp:supports_eligible_farmworkers_or_dependents:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-07",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 19.563,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El borrador requiere verificar que el solicitante haya adjuntado la documentación necesaria, incluyendo el recibo de correo certificado a los Gobernadores de los estados propuestos.",
+          "citations": [
+            "336502:p38",
+            "exp:national_service_state_count:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-08",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "descartar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 27.697,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-09",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 22.896,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "El borrador indica que el expediente no incluye el PDF de StatsAmerica, lo cual es un requisito para la validación de la ubicación, a pesar de que el solicitante es de un Territorio/Posesión.",
+          "citations": [
+            "350186:p1",
+            "exp:statsamerica_pdf:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-10",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 22.686,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-11",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 55.175,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El plan identifica la categoría 3 (IVTP), lo cual es consistente con la información del expediente.",
+          "citations": [
+            "350221:p1",
+            "exp:category:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El plan prevé enrolar inmediatamente y destinar el 100% a una cohorte fija de veteranos todavía encarcelados.",
+          "citations": [
+            "350221:p1",
+            "exp:fixed_participant_population:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "informa",
+          "detail": "El borrador afirma que 'El programa no requiere contrapartida ni fondos de emparejamiento, y el solicitante no está utilizando fondos federales para apoyar actividades de subvención.' Esto es consistente con la regla E26, que establece que 'The HVRP grant program does not require cost sharing or matching funds.' Sin embargo, el borrador no cita explícitamente la constancia F4 (match_usd = 0) ni la regla E26 para demostrar este cumplimiento.",
+          "citations": [
+            "350066:p18",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-12",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 43.119,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-13",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 30.584,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La solicitud es de USD 960,000. Dado que el expediente indica que hay dos community colleges participantes como subbeneficiarios (F7), se debe verificar si este monto está dentro del límite máximo permitido para un consorcio de dos IHEs de dos años, que es de USD 1,200,000 (E18).",
+          "citations": [
+            "24584:p13",
+            "exp:request_usd:1",
+            "exp:two_year_subawardees:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-14",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 41.869,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El borrador requiere clarificar el cumplimiento del requisito de becas puras para Track 2, asegurando que al menos el 60% del presupuesto solicitado ($1,500,000) sea asignado exclusivamente como becas de asistencia (Participant Support – Stipends).",
+          "citations": [
+            "25514:p9",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-15",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 62.632,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El borrador indica que el presupuesto solicita USD 1,220,000 y que el renglón F1 tiene USD 720,000 de becas puras. La Regla E4 establece que para Track 2, al menos el 60% de todos los fondos deben ser proporcionados exclusivamente como becas puras (Participant Support – Stipends (Line F1)). El 60% de USD 1,220,000 es USD 732,000. Dado que solo se reportan USD 720,000 en F1 (F8), el requisito de becas puras no se cumple.",
+          "citations": [
+            "25514:p9",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

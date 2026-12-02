@@ -1,0 +1,66 @@
+{
+  "source_checkpoint_sha256": "2e755ba071f0323224a6ae26200e25311c497a217782f32896883a7900e5ef26",
+  "missing_reports": [
+    {
+      "id": "blind12-11",
+      "family": "nsf_engineering_research_centers",
+      "expected_disposition": "aclarar",
+      "report": null,
+      "passed": false,
+      "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+      "service_status": 503,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": true,
+      "seconds": 114.214,
+      "failure_path": [
+        "cli.py:51 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "compact_agents.py:748 research_compact"
+      ]
+    },
+    {
+      "id": "blind12-28",
+      "family": "ed_business_international_education",
+      "expected_disposition": "descartar",
+      "report": null,
+      "passed": false,
+      "error": "ADK terminó en grants_proof_audit (ValueError).",
+      "service_status": null,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": false,
+      "seconds": 114.096,
+      "failure_path": [
+        "cli.py:51 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "compact_agents.py:750 research_compact"
+      ]
+    },
+    {
+      "id": "blind12-36",
+      "family": "ed_civics_national_activities",
+      "expected_disposition": "preparar",
+      "report": null,
+      "passed": false,
+      "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+      "service_status": 503,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": true,
+      "seconds": 70.62,
+      "failure_path": [
+        "cli.py:51 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "compact_agents.py:748 research_compact"
+      ]
+    }
+  ],
+  "reason": "Se conservan los 33 pares entregados. Se repiten dos fallos HTTP 503 y un JSON rechazado por un entero excesivo."
+}

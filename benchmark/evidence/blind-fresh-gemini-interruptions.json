@@ -1,0 +1,294 @@
+{
+  "attempts": [
+    {
+      "recorded_at_utc": "2026-11-18T20:15:56+00:00",
+      "blocker": null,
+      "errors": [
+        {
+          "id": "blind3-02",
+          "family": "recompete_pilot",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+          "service_status": 503,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": true,
+          "seconds": 109.801,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:638 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-06",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+          "service_status": 503,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": true,
+          "seconds": 115.817,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:638 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-10",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 37.568,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-12",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "descartar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 160.777,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-21",
+          "family": "nsf_lsamp_alliances",
+          "expected_disposition": "preparar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en revisor (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 274.78,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-38",
+          "family": "recompete_pilot",
+          "expected_disposition": "preparar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+          "service_status": 503,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": true,
+          "seconds": 149.229,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:638 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-55",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "preparar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 19.519,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_at_utc": "2026-11-18T20:18:27+00:00",
+      "blocker": null,
+      "errors": [
+        {
+          "id": "blind3-10",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 105.719,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-12",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "descartar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 75.646,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_at_utc": "2026-11-18T20:20:11+00:00",
+      "blocker": null,
+      "errors": [
+        {
+          "id": "blind3-10",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 20.509,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        },
+        {
+          "id": "blind3-12",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "descartar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 36.594,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_at_utc": "2026-11-18T20:21:34+00:00",
+      "blocker": null,
+      "errors": [
+        {
+          "id": "blind3-10",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 28.226,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        }
+      ]
+    },
+    {
+      "recorded_at_utc": "2026-11-18T20:23:15+00:00",
+      "blocker": null,
+      "errors": [
+        {
+          "id": "blind3-10",
+          "family": "nsf_graduate_education_innovation",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "ADK terminó en oportunidades (RECITATION).",
+          "service_status": null,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": false,
+          "seconds": 13.021,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:640 research_compact"
+          ]
+        }
+      ]
+    }
+  ]
+}

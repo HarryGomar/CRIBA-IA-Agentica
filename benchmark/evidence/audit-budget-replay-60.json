@@ -1,0 +1,627 @@
+{
+  "method": "Source retrieval and deterministic arithmetic on the development cohort. No generated reports.",
+  "fresh_model_calls": 0,
+  "source": "blind-fresh-gemini.json",
+  "cases_with_budget_checks": 21,
+  "annotated_calculations": 10,
+  "correct_before": 6,
+  "correct_after": 10,
+  "locked_violations_confirmed": [
+    "blind3-11"
+  ],
+  "rows": [
+    {
+      "case": "blind3-01",
+      "expected_amounts": {
+        "required_match_usd": 2000000
+      },
+      "captured_amounts": {
+        "required_match_usd": null
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 2000000
+      },
+      "budget_correct_before": false,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "pendiente",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 20% sobre el costo total. La contrapartida requerida es USD 2,000,000. El expediente acredita USD 1,800,000.",
+          "citations": [
+            "335859:p14",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-08",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "cumple",
+      "arithmetic_status": "pendiente",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 160,000 y el máximo aplicable es USD 160,000.",
+          "citations": [
+            "287183:p5",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-10",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "pendiente",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 1,080,000 y el máximo aplicable es USD 1,000,000.",
+          "citations": [
+            "24529:p11",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-11",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "bloquea",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "bloquea",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 6,450,000 y el máximo aplicable es USD 6,000,000.",
+          "citations": [
+            "338912:p7",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_phase:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 10% sobre el monto federal. La contrapartida requerida es USD 645,000. El expediente acredita USD 645,000.",
+          "citations": [
+            "338912:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_phase:1",
+            "exp:match_waiver:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-14",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 30,000.",
+          "citations": [
+            "339447:p24",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 410,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "339447:p22",
+            "exp:request_usd:1",
+            "exp:project_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-19",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "339241:p10",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:stage:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-20",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "cumple",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "339447:p24",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 500,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "339447:p22",
+            "exp:request_usd:1",
+            "exp:project_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-22",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": null,
+      "verified_calculations": []
+    },
+    {
+      "case": "blind3-23",
+      "expected_amounts": {
+        "required_match_usd": 2000000
+      },
+      "captured_amounts": {
+        "required_match_usd": 2000000
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 2000000
+      },
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "cumple",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 20% sobre el costo total. La contrapartida requerida es USD 2,000,000. El expediente acredita USD 2,000,000.",
+          "citations": [
+            "335859:p14",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-29",
+      "expected_amounts": {
+        "required_match_usd": 520000
+      },
+      "captured_amounts": {
+        "required_match_usd": 577778
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 520000
+      },
+      "budget_correct_before": false,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "pendiente",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 5,200,000 y el máximo aplicable es USD 6,000,000.",
+          "citations": [
+            "338912:p7",
+            "exp:request_usd:1",
+            "exp:grant_phase:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 10% sobre el monto federal. La contrapartida requerida es USD 520,000. El expediente acredita USD 450,000.",
+          "citations": [
+            "338912:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_phase:1",
+            "exp:match_waiver:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-30",
+      "expected_amounts": {
+        "required_match_usd": 7000000
+      },
+      "captured_amounts": {
+        "required_match_usd": 7000000
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 7000000
+      },
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "pendiente",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 7,000,000. El expediente acredita USD 6,000,000.",
+          "citations": [
+            "337781:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto anual es USD 1,400,000 y el máximo aplicable es USD 2,000,000.",
+          "citations": [
+            "337781:p15",
+            "exp:annual_request_usd:1",
+            "exp:grant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-31",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "bloquea",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": null,
+      "verified_calculations": []
+    },
+    {
+      "case": "blind3-33",
+      "expected_amounts": {
+        "required_match_usd": 400000
+      },
+      "captured_amounts": {
+        "required_match_usd": 400000
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 400000
+      },
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "pendiente",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 1,600,000 y el máximo aplicable es USD 2,000,000.",
+          "citations": [
+            "341152:p7",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-35",
+      "expected_amounts": {
+        "required_match_usd": 0
+      },
+      "captured_amounts": {
+        "required_match_usd": 0
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 0
+      },
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "cumple",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "339241:p10",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:stage:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-37",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "cumple",
+      "arithmetic_status": null,
+      "verified_calculations": []
+    },
+    {
+      "case": "blind3-41",
+      "expected_amounts": {
+        "required_match_usd": 7000000
+      },
+      "captured_amounts": {
+        "required_match_usd": null
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 7000000
+      },
+      "budget_correct_before": false,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 7,000,000. El expediente acredita USD 7,000,000.",
+          "citations": [
+            "337781:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto anual es USD 1,400,000 y el máximo aplicable es USD 2,000,000.",
+          "citations": [
+            "337781:p15",
+            "exp:annual_request_usd:1",
+            "exp:grant_type:1",
+            "exp:grants_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-43",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": null,
+      "verified_calculations": []
+    },
+    {
+      "case": "blind3-47",
+      "expected_amounts": {
+        "required_match_usd": 0
+      },
+      "captured_amounts": {
+        "required_match_usd": 0
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 0
+      },
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "cumple",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "330133:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-48",
+      "expected_amounts": {},
+      "captured_amounts": {},
+      "rechecked_amounts": {},
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "pendiente",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": null,
+      "verified_calculations": []
+    },
+    {
+      "case": "blind3-56",
+      "expected_amounts": {
+        "required_match_usd": 0
+      },
+      "captured_amounts": {
+        "required_match_usd": 0
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 0
+      },
+      "budget_correct_before": true,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "cumple",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "339447:p24",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 400,000 y el máximo aplicable es USD 500,000.",
+          "citations": [
+            "339447:p22",
+            "exp:request_usd:1",
+            "exp:project_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-59",
+      "expected_amounts": {
+        "required_match_usd": 600000
+      },
+      "captured_amounts": {
+        "required_match_usd": 666667
+      },
+      "rechecked_amounts": {
+        "required_match_usd": 600000
+      },
+      "budget_correct_before": false,
+      "budget_correct_after": true,
+      "expected_budget_status": "cumple",
+      "captured_budget_status": "pendiente",
+      "arithmetic_status": "cumple",
+      "verified_calculations": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 6,000,000 y el máximo aplicable es USD 6,000,000.",
+          "citations": [
+            "338912:p7",
+            "exp:request_usd:1",
+            "exp:grant_phase:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 10% sobre el monto federal. La contrapartida requerida es USD 600,000. El expediente acredita USD 600,000.",
+          "citations": [
+            "338912:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_phase:1",
+            "exp:match_waiver:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

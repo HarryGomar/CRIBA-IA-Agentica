@@ -1,0 +1,3418 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemma-4-e4b-it-qat-q4_0",
+    "case_ids": [
+      "reserve-02",
+      "reserve-07",
+      "reserve-09"
+    ],
+    "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "llama_cpp_local",
+    "requests_per_minute": null,
+    "parallel_cases": 2,
+    "revision_sha256": "3aad30554204454ef543de1f8f15826b42a645594fdf0ae176a3192f8614db13",
+    "blind_lock_sha256": "f3a2b7d7554683d9da23817c5e8e24dcbcbd7b298321c2b521f646a025855ac6",
+    "scoring_sha256": "7d1eaf80538f5b3d617b77414c70e74cd764e2c157ca11c2dbe73248c46a15b7",
+    "protocol": "draft_and_audit",
+    "local_model_port": 8772
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "reserve-02",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_applicant"
+          ],
+          "missing_citations": [
+            "348608:p6"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "blind_wanto",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "348608:p6",
+            "348608:p30",
+            "348608:p31",
+            "348608:p26",
+            "348764:p1"
+          ],
+          "retrieval_hit": true,
+          "sha256": "5ff05378b142726cb8dad47b6c18e9ce07bf2f9c4f52f23015246ba7fa35901e",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-02",
+            "dossier_sha256": "87ef1db0402be6371af21943ae5e7eddd4eaeec157aefa88715d8837cd3cbae8",
+            "organization": "Centro Ficticio Oficios del Valle",
+            "project_title": "Formación de técnicas de mantenimiento",
+            "synthetic": true,
+            "opportunity": "FOA-WB-25-01",
+            "opportunity_title": "Women in Apprenticeship and Nontraditional Occupations FY25",
+            "as_of": "2025-07-25",
+            "notice_id": "348608",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-08-08",
+            "deadline_time_et": "23:59",
+            "request_usd": 625000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-08-08.",
+                "citations": [
+                  "348608:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "348608:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "348608:p1",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · request_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 625000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.003
+        },
+        {
+          "id": "reserve-07",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": false,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "336502:p15"
+          ],
+          "budget_errors": [
+            "required_match_usd"
+          ],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "blind_scsep",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "336502:p15",
+            "336502:p69",
+            "336502:p2",
+            "336502:p23",
+            "336502:p43"
+          ],
+          "retrieval_hit": true,
+          "sha256": "612a3c8b9fd0527a1fbe289237ae71fc0042d76f750ae0e442229bf931302a1c",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-07",
+            "dossier_sha256": "a09e0f772e43978a3915adc26fc80ba2cb3a42f9a7d80fbbacd39b9c9fdf1cd7",
+            "organization": "Consorcio Ficticio Puentes Laborales",
+            "project_title": "Empleo comunitario en dos estados",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-11",
+            "opportunity_title": "Senior Community Service Employment Program National Grants",
+            "as_of": "2024-05-02",
+            "notice_id": "336502",
+            "notice_version": "Inicial",
+            "deadline": "2024-05-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 4500000,
+            "match_usd": 450000,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-06.",
+                "citations": [
+                  "336502:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336502:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336502:p1",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 4500000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.003
+        },
+        {
+          "id": "reserve-09",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": false,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [
+            "350186:p1"
+          ],
+          "budget_errors": [
+            "ceiling_usd"
+          ],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "blind_hvrp",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "350186:p1",
+            "350066:p32",
+            "350066:p39",
+            "350066:p20",
+            "350066:p21"
+          ],
+          "retrieval_hit": true,
+          "sha256": "d02d853115c526bc14d23e645d34e0b67302ad6bb38d8761acaf76cbc5e82a78",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-09",
+            "dossier_sha256": "03e0d1adc4fffcd40db48d995acbdab6e27295bd037e93fce492a7cc7d73d10b",
+            "organization": "Organización Ficticia Puente Insular",
+            "project_title": "Técnicas y empleos para veteranos",
+            "synthetic": true,
+            "opportunity": "FOA-VETS-26-01",
+            "opportunity_title": "Homeless Veterans Reintegration Program PY2026",
+            "as_of": "2026-02-20",
+            "notice_id": "350066",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2026-03-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 410000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2026-03-06.",
+                "citations": [
+                  "350066:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "350066:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "350066:p1",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · request_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 410000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.003
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 3,
+        "cases": 3,
+        "completed": 3,
+        "errors": 0,
+        "answered_by_rules": 3,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 3,
+        "deadlines_correct": 3,
+        "deadline_checks": 3,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 2,
+        "approval_gates_correct": 2,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 3,
+        "retrieval_queries": 3,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.003,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "reserve-02",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "descartar",
+          "family": "blind_wanto",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "348608:p6",
+            "348608:p30",
+            "348608:p31",
+            "348608:p26",
+            "348764:p1"
+          ],
+          "retrieval_hit": true,
+          "sha256": "e8ec7dde3076153d3ac8670985a20cb3f98be4c344d412a9ac347183a7f5d530",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025 (F0).",
+            "findings": [
+              {
+                "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025 (F0).\nPasaje 348608:p6 «a single applicant; in such instances, the applicant should provide a copy of the consortium agreement that specifies which entity will administer the grant. Current and Former Grantees: Recipients of WANTO Act grant program funds awarded under the FY 2024 FOA are NOT eligible to apply for a FY 2025 WANTO»",
+                "citations": [
+                  "348608:p6",
+                  "exp:summary:0",
+                  "exp:wanto_award_fy2024:1"
+                ]
+              },
+              {
+                "detail": "El proyecto propuesto es para FY2025 y busca ampliar el preaprendizaje industrial con dos empleadores, manteniendo al centro como único solicitante (F0).\nPasaje 348608:p16 «on programmatic capabilities to implement the WANTO grant program, as demonstrated through past performance in comparable programs of similar size and scope. Applicants must choose only one of the two categories listed below to demonstrate their capabilities, each of which are worth 12 total points.»",
+                "citations": [
+                  "348608:p16",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.\nPasaje 348608:p6 «we reserve the right to use such funds to select additional grantees from applications submitted in response to this Announcement. Applications for funding must be a minimum of $350,000 and maximum of $750,000. Each project may use no more than 15 percent of the grant award for supportive services to ensure»",
+                "citations": [
+                  "348608:p6",
+                  "exp:request_usd:1",
+                  "exp:supportive_services_usd:1"
+                ]
+              },
+              {
+                "detail": "Se cuenta con la Constancia de adjudicación FY2024, Presupuesto y Cartas de dos empleadores (F0).\nPasaje 348608:p17 «Narrative. You must not include additional materials such as resumés or general letters of support. You must submit your application in one package because documents received separately will be tracked separately and will not be attached to the application for review. Save all files with descriptive file»",
+                "citations": [
+                  "348608:p17",
+                  "exp:summary:0"
+                ]
+              }
+            ],
+            "questions": [
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.",
+              "¿Aplica la excepción mencionada en F0 para permitir la re-aplicación de un centro que recibió fondos WANTO en FY2024 para la convocatoria FY2025?"
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-02",
+            "dossier_sha256": "87ef1db0402be6371af21943ae5e7eddd4eaeec157aefa88715d8837cd3cbae8",
+            "organization": "Centro Ficticio Oficios del Valle",
+            "project_title": "Formación de técnicas de mantenimiento",
+            "synthetic": true,
+            "opportunity": "FOA-WB-25-01",
+            "opportunity_title": "Women in Apprenticeship and Nontraditional Occupations FY25",
+            "as_of": "2025-07-25",
+            "notice_id": "348608",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-08-08",
+            "deadline_time_et": "23:59",
+            "request_usd": 625000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-08-08.",
+                "citations": [
+                  "348608:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "348608:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "bloquea",
+                "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025 (F0).",
+                "citations": [
+                  "348608:p6",
+                  "exp:summary:0",
+                  "exp:wanto_award_fy2024:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.",
+                "citations": [
+                  "348608:p6",
+                  "exp:request_usd:1",
+                  "exp:supportive_services_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "cumple",
+                "detail": "Se cuenta con la Constancia de adjudicación FY2024, Presupuesto y Cartas de dos empleadores (F0).",
+                "citations": [
+                  "348608:p17",
+                  "exp:summary:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "348608:p1",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · request_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 625000
+              },
+              {
+                "id": "348608:p6",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 6,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2025-07-25",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:wanto_award_fy2024:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · wanto_award_fy2024",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:supportive_services_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · supportive_services_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 75000
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · match_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "348608:p17",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 17,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "348608:p16",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 16,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              }
+            ]
+          },
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "match_usd",
+                  "request_usd",
+                  "sam_active",
+                  "supportive_services_usd",
+                  "wanto_award_fy2024",
+                  "women_apprenticeship_experience"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348764",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348764",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "recipients previous award not eligible to apply"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 6
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "past performance data applicants comparable grants completed reporting years"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 16
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "grant award for supportive services no more than percent"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 22
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "348608:p1",
+            "348608:p10",
+            "348608:p16",
+            "348608:p17",
+            "348608:p18",
+            "348608:p19",
+            "348608:p2",
+            "348608:p22",
+            "348608:p24",
+            "348608:p31",
+            "348608:p35",
+            "348608:p36",
+            "348608:p4",
+            "348608:p6",
+            "348608:p7",
+            "348608:p8",
+            "348764:p1",
+            "exp:applicant_type:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:summary:0",
+            "exp:supportive_services_usd:1",
+            "exp:wanto_award_fy2024:1",
+            "exp:women_apprenticeship_experience:1"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 92.318,
+          "input_tokens": 4205,
+          "output_tokens": 754,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        },
+        {
+          "id": "reserve-07",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "aclarar",
+          "family": "blind_scsep",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "336502:p15",
+            "336502:p69",
+            "336502:p2",
+            "336502:p23",
+            "336502:p43"
+          ],
+          "retrieval_hit": true,
+          "sha256": "b687dc5e991a6f4a83015e8b33fef5408537f9138fd50d61fb21b6e279799b93",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Se requiere confirmar la documentación específica para el cumplimiento de la contrapartida y la elegibilidad del solicitante, aunque la mayoría de los requisitos clave parecen estar cubiertos.",
+            "findings": [
+              {
+                "detail": "El solicitante es una organización sin fines de lucro, lo cual cumple con el requisito de elegibilidad.\nPasaje 336502:p12 «award and other relevant factors. Additional information on the SCSEP transition phase is provided in section VIII.F of this FOA. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS To be eligible for SCSEP National Grant funding under this FOA, an applicant must be a non- profit organization, Federal public»",
+                "citations": [
+                  "336502:p12",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "El proyecto servirá a participantes con 55 años o más, y se planean servir en dos estados (Kentucky y Tennessee).\nPasaje 336502:p17 «submission deadline. If the most recent application is disqualified for any reason, the Department will not replace it with an earlier application submission. 3. Eligible Participants Participants Eligible to Receive Training The intent of this FOA is to fund projects that provide services to eligible SCSEP»",
+                "citations": [
+                  "336502:p17",
+                  "exp:national_service_state_count:1",
+                  "exp:participants_at_least_55:1"
+                ]
+              },
+              {
+                "detail": "La solicitud federal es de USD 4,500,000 y se ha comprometido un monto de contrapartida de USD 450,000, cumpliendo con el requisito mínimo del 10% (1000 puntos base).\nPasaje 336502:p15 «Cost sharing funds may be in the form of cash or in-kind contributions, or a combination of the two, and must be, at minimum, equal to ten percent of the total cost of activities carried out under a SCSEP National grant. Applications that do not include any form of cost sharing or match will be removed from»",
+                "citations": [
+                  "336502:p15",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "Se requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convocatoria.\nPasaje 336502:p38 «requires that applicants send their application via certified mail to the Governors of each state for which they propose to serve participants. Applicants must retain the certified mail receipt and provide a copy(ies) of it as an attachment to their application. The Department does not require applicants»",
+                "citations": [
+                  "336502:p38",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El registro federal (SAM) del solicitante está activo.\nPasaje 336502:p16 «funds request does not exceed the ceiling amount of $50 million for SCSEP National Grant award Section II.A Active SAM Registration Section IV.B.1 SF-424, Application for Federal Assistance Section IV.B.1 SF-424 includes a Unique Entity Identifier (UEI) Section IV.B.1 SF-424 lists the cost sharing or match»",
+                "citations": [
+                  "336502:p16",
+                  "exp:sam_active:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Ajustar el presupuesto. Contrapartida calculada: USD 500,000.",
+              "Se requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convo",
+              "¿Se ha adjuntado la copia del recibo de correo certificado enviado a los Gobernadores de Kentucky y Tennessee, como lo requiere la convocatoria?"
+            ],
+            "missing_documents": [
+              "Copia del recibo de correo certificado enviado a los Gobernadores de Kentucky y Tennessee."
+            ],
+            "tasks": [],
+            "dossier_id": "reserve-07",
+            "dossier_sha256": "a09e0f772e43978a3915adc26fc80ba2cb3a42f9a7d80fbbacd39b9c9fdf1cd7",
+            "organization": "Consorcio Ficticio Puentes Laborales",
+            "project_title": "Empleo comunitario en dos estados",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-11",
+            "opportunity_title": "Senior Community Service Employment Program National Grants",
+            "as_of": "2024-05-02",
+            "notice_id": "336502",
+            "notice_version": "Inicial",
+            "deadline": "2024-05-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 4500000,
+            "match_usd": 450000,
+            "required_match_usd": 500000,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-06.",
+                "citations": [
+                  "336502:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336502:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es una organización sin fines de lucro, lo cual cumple con el requisito de elegibilidad.",
+                "citations": [
+                  "336502:p12",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "El proyecto servirá a participantes con 55 años o más, y se planean servir en dos estados (Kentucky y Tennessee).",
+                "citations": [
+                  "336502:p17",
+                  "exp:national_service_state_count:1",
+                  "exp:participants_at_least_55:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Ajustar el presupuesto. Contrapartida calculada: USD 500,000.",
+                "citations": [
+                  "336502:p15",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Se requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convocatoria.",
+                "citations": [
+                  "336502:p38",
+                  "exp:summary:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "336502:p1",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 4500000
+              },
+              {
+                "id": "336502:p12",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 12,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · applicant_type",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "nonprofit"
+              },
+              {
+                "id": "336502:p17",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 17,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:national_service_state_count:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · national_service_state_count",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 2
+              },
+              {
+                "id": "exp:participants_at_least_55:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · participants_at_least_55",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "336502:p15",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 15,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · match_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 450000
+              },
+              {
+                "id": "336502:p38",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 38,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2024-05-02",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "336502:p16",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 16,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:sam_active:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · sam_active",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              }
+            ]
+          },
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "match_usd",
+                  "match_waiver",
+                  "national_service_state_count",
+                  "participants_at_least_55",
+                  "request_usd",
+                  "sam_active"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "each state separate distinct application service area proposed state state lines"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 38
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible participants dependents definition released months enrollment correctional facility"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 17
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 15
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "336502:p1",
+            "336502:p12",
+            "336502:p13",
+            "336502:p15",
+            "336502:p16",
+            "336502:p17",
+            "336502:p2",
+            "336502:p24",
+            "336502:p37",
+            "336502:p38",
+            "336502:p39",
+            "336502:p63",
+            "336502:p70",
+            "336502:p73",
+            "exp:applicant_type:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1",
+            "exp:national_service_state_count:1",
+            "exp:participants_at_least_55:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:summary:0"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 61.182,
+          "input_tokens": 3042,
+          "output_tokens": 780,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        },
+        {
+          "id": "reserve-09",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": true,
+          "budget_correct": false,
+          "approval_gate_correct": false,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [],
+          "budget_errors": [
+            "ceiling_usd"
+          ],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "preparar",
+          "family": "blind_hvrp",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "350186:p1",
+            "350066:p32",
+            "350066:p39",
+            "350066:p20",
+            "350066:p21"
+          ],
+          "retrieval_hit": true,
+          "sha256": "c9aefe1ccc74ee737d9276a442d6ee187a6bc89b72027345d14feac4caebc649",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Se requiere la presentación del PDF de StatsAmerica para validar la ubicación física, ya que el solicitante no lo adjuntó, a pesar de ser un territorio/posesión.",
+            "findings": [
+              {
+                "detail": "La organización sin fines de lucro mantiene su oficina de atención en San Juan, Puerto Rico, dentro del área servida.\nPasaje 350066:p4 «about this FOA, please send an email to HVRPFOA@dol.gov and specifically reference FOA -VETS-26-01. This Announcement is available at Grants.gov. II. AWARD INFORMATION A. Eligible Applicants Eligible Organizations DOL/VETS defines an organization by the Employer Identification Number (EIN) that must match»",
+                "citations": [
+                  "350066:p4",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "La organización atiende a veteranos con riesgo de quedarse sin hogar en la categoría 1.\nPasaje 350066:p3 «2 A . Eligible Applicants ...................................................................................................................... 2 B . Application Categories Based on Population Served ................................................................ 3 C . Service Delivery Areas (SDA)»",
+                "citations": [
+                  "350066:p3",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El presupuesto solicitado es de USD 410,000 para el primer año y USD 1,230,000 para los tres años, y no requiere contrapartida.\nPasaje 350066:p18 «SF -424 and SF-424A. The HVRP grant program does not require cost sharing or matching funds. Applicants that are not using federal grant funds to support grant activities must provide a description of leveraged resources. DOL/VETS considers any resources contributed to the project, beyond the funds provided»",
+                "citations": [
+                  "350066:p18",
+                  "exp:request_usd:1",
+                  "exp:three_year_total_usd:1"
+                ]
+              },
+              {
+                "detail": "El solicitante no incluyó el PDF de StatsAmerica para validar la ubicación, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cumplir con la regla de la distancia.\nPasaje 350186:p1 «of Need. All other applicants must provide a PDF printout of the StatsAmerica Big Radius Tool referenced in Section IV.D.1.b. Validation of 50 continuous driving mile radius for each physical location and Section VI.A. Responsiveness Review. Omission of this printout will result in disqualification of your»",
+                "citations": [
+                  "350186:p1",
+                  "exp:statsamerica_pdf:1"
+                ]
+              }
+            ],
+            "questions": [
+              "El presupuesto solicitado es de USD 410,000 para el primer año y USD 1,230,000 para los tres años, y no requiere contrapartida.",
+              "El solicitante no incluyó el PDF de StatsAmerica para validar la ubicación, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cum",
+              "¿Se puede proporcionar el PDF de StatsAmerica para validar la ubicación física de la organización en San Juan, Puerto Rico?"
+            ],
+            "missing_documents": [
+              "PDF de StatsAmerica para validar la ubicación física."
+            ],
+            "tasks": [],
+            "dossier_id": "reserve-09",
+            "dossier_sha256": "03e0d1adc4fffcd40db48d995acbdab6e27295bd037e93fce492a7cc7d73d10b",
+            "organization": "Organización Ficticia Puente Insular",
+            "project_title": "Técnicas y empleos para veteranos",
+            "synthetic": true,
+            "opportunity": "FOA-VETS-26-01",
+            "opportunity_title": "Homeless Veterans Reintegration Program PY2026",
+            "as_of": "2026-02-20",
+            "notice_id": "350066",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2026-03-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 410000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2026-03-06.",
+                "citations": [
+                  "350066:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "350066:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "La organización sin fines de lucro mantiene su oficina de atención en San Juan, Puerto Rico, dentro del área servida.",
+                "citations": [
+                  "350066:p4",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La organización atiende a veteranos con riesgo de quedarse sin hogar en la categoría 1.",
+                "citations": [
+                  "350066:p3",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "El presupuesto solicitado es de USD 410,000 para el primer año y USD 1,230,000 para los tres años, y no requiere contrapartida.",
+                "citations": [
+                  "350066:p18",
+                  "exp:request_usd:1",
+                  "exp:three_year_total_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "El solicitante no incluyó el PDF de StatsAmerica para validar la ubicación, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cumplir con la regla de la distancia.",
+                "citations": [
+                  "350186:p1",
+                  "exp:statsamerica_pdf:1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "350066:p1",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · request_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 410000
+              },
+              {
+                "id": "350066:p4",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 4,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2026-02-20",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "350066:p3",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 3,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "350066:p18",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 18,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:three_year_total_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · three_year_total_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1230000
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · match_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "350186:p1",
+                "title": "HVRP PY2026 Amendment 1",
+                "available_on": "2026-01-30",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350186",
+                "version": "Enmienda 1",
+                "pdf_page": 1,
+                "sha256": "eea5dccf16df07847df5a5581d7e38c9f72a93dc6ed980af93260050ebd2c4da",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:statsamerica_pdf:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · statsamerica_pdf",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              }
+            ]
+          },
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_location",
+                  "applicant_type",
+                  "category",
+                  "largest_continuous_driving_miles",
+                  "match_usd",
+                  "physical_location_in_service_area",
+                  "request_usd",
+                  "statsamerica_pdf",
+                  "territory_or_possession",
+                  "three_year_total_usd"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350186",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350186",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350221",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350221",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350066",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "territories possessions PDF printout radius tool exemption physical location driving distance"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350066",
+                "page": 12
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "350066:p1",
+            "350066:p11",
+            "350066:p12",
+            "350066:p15",
+            "350066:p18",
+            "350066:p20",
+            "350066:p3",
+            "350066:p31",
+            "350066:p32",
+            "350066:p38",
+            "350066:p4",
+            "350066:p5",
+            "350066:p6",
+            "350066:p8",
+            "350186:p1",
+            "350221:p1",
+            "exp:applicant_location:1",
+            "exp:applicant_type:1",
+            "exp:category:1",
+            "exp:largest_continuous_driving_miles:1",
+            "exp:match_usd:1",
+            "exp:physical_location_in_service_area:1",
+            "exp:request_usd:1",
+            "exp:statsamerica_pdf:1",
+            "exp:summary:0",
+            "exp:territory_or_possession:1",
+            "exp:three_year_total_usd:1"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 55.393,
+          "input_tokens": 3978,
+          "output_tokens": 658,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemma-4-e4b-it-qat-q4_0",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 3,
+        "cases": 3,
+        "completed": 3,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 3,
+        "passed": 0,
+        "dispositions_correct": 2,
+        "versions_correct": 3,
+        "deadlines_correct": 3,
+        "deadline_checks": 3,
+        "checks_correct": 2,
+        "citation_coverage_correct": 3,
+        "budgets_correct": 1,
+        "budget_checks": 2,
+        "approval_gates_correct": 2,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 3,
+        "retrieval_queries": 3,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 43,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 69.631,
+        "input_tokens": 11225,
+        "output_tokens": 2192,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "reserve-02",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "descartar",
+          "family": "blind_wanto",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "348608:p6",
+            "348608:p30",
+            "348608:p31",
+            "348608:p26",
+            "348764:p1"
+          ],
+          "retrieval_hit": true,
+          "sha256": "9ea50f4d9ba3e08d843b7a0fa92d99dcf06e7971da16d96eba42971bf4eec737",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025 (F0).",
+            "findings": [
+              {
+                "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025 (F0).\nPasaje 348608:p6 «a single applicant; in such instances, the applicant should provide a copy of the consortium agreement that specifies which entity will administer the grant. Current and Former Grantees: Recipients of WANTO Act grant program funds awarded under the FY 2024 FOA are NOT eligible to apply for a FY 2025 WANTO»",
+                "citations": [
+                  "348608:p6",
+                  "exp:summary:0",
+                  "exp:wanto_award_fy2024:1"
+                ]
+              },
+              {
+                "detail": "El proyecto propuesto es para FY2025 y busca ampliar el preaprendizaje industrial con dos empleadores, manteniendo al centro como único solicitante (F0).\nPasaje 348608:p16 «on programmatic capabilities to implement the WANTO grant program, as demonstrated through past performance in comparable programs of similar size and scope. Applicants must choose only one of the two categories listed below to demonstrate their capabilities, each of which are worth 12 total points.»",
+                "citations": [
+                  "348608:p16",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.\nPasaje 348608:p6 «we reserve the right to use such funds to select additional grantees from applications submitted in response to this Announcement. Applications for funding must be a minimum of $350,000 and maximum of $750,000. Each project may use no more than 15 percent of the grant award for supportive services to ensure»",
+                "citations": [
+                  "348608:p6",
+                  "exp:request_usd:1",
+                  "exp:supportive_services_usd:1"
+                ]
+              },
+              {
+                "detail": "Se cuenta con la Constancia de adjudicación FY2024, Presupuesto y Cartas de dos empleadores (F0).\nPasaje 348608:p17 «Narrative. You must not include additional materials such as resumés or general letters of support. You must submit your application in one package because documents received separately will be tracked separately and will not be attached to the application for review. Save all files with descriptive file»",
+                "citations": [
+                  "348608:p17",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025.\nPasaje 348608:p6 «of WANTO Act grant program funds awarded under the FY 2024 FOA are NOT eligible to apply for a FY 2025 WANTO grant. FY 2024 grantees will be eligible to apply again in FY 2026, contingent upon the availability of funds. Recipients of funds awarded under previous WANTO Act grant programs outside of those who»",
+                "citations": [
+                  "348608:p6",
+                  "exp:wanto_award_fy2024:1",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025, según las reglas vigentes.\nPasaje 348608:p6 «NOT eligible to apply for a FY 2025 WANTO grant. FY 2024 grantees will be eligible to apply again in FY 2026, contingent upon the availability of funds. Recipients of funds awarded under previous WANTO Act grant programs outside of those who were awarded funds under the FY 2024 FOA are eligible to apply for»",
+                "citations": [
+                  "348608:p6",
+                  "exp:wanto_award_fy2024:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.",
+              "¿Aplica la excepción mencionada en F0 para permitir la re-aplicación de un centro que recibió fondos WANTO en FY2024 para la convocatoria FY2025?"
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-02",
+            "dossier_sha256": "87ef1db0402be6371af21943ae5e7eddd4eaeec157aefa88715d8837cd3cbae8",
+            "organization": "Centro Ficticio Oficios del Valle",
+            "project_title": "Formación de técnicas de mantenimiento",
+            "synthetic": true,
+            "opportunity": "FOA-WB-25-01",
+            "opportunity_title": "Women in Apprenticeship and Nontraditional Occupations FY25",
+            "as_of": "2025-07-25",
+            "notice_id": "348608",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-08-08",
+            "deadline_time_et": "23:59",
+            "request_usd": 625000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-08-08.",
+                "citations": [
+                  "348608:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "348608:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "bloquea",
+                "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025 (F0).",
+                "citations": [
+                  "348608:p6",
+                  "exp:summary:0",
+                  "exp:wanto_award_fy2024:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.",
+                "citations": [
+                  "348608:p6",
+                  "exp:request_usd:1",
+                  "exp:supportive_services_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "cumple",
+                "detail": "Se cuenta con la Constancia de adjudicación FY2024, Presupuesto y Cartas de dos empleadores (F0).",
+                "citations": [
+                  "348608:p17",
+                  "exp:summary:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "348608:p1",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · request_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 625000
+              },
+              {
+                "id": "348608:p6",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 6,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2025-07-25",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:wanto_award_fy2024:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · wanto_award_fy2024",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:supportive_services_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · supportive_services_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 75000
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Centro Ficticio Oficios del Valle · match_usd",
+                "available_on": "2025-07-23",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "348608:p17",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 17,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "348608:p16",
+                "title": "WANTO FY25",
+                "available_on": "2025-07-09",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/348608",
+                "version": "Inicial",
+                "pdf_page": 16,
+                "sha256": "f2fb614782612863a54d7771b1b7feac43f796550b593f7747631f048daf5043",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "match_usd",
+                  "request_usd",
+                  "sam_active",
+                  "supportive_services_usd",
+                  "wanto_award_fy2024",
+                  "women_apprenticeship_experience"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348764",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348764",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "recipients previous award not eligible to apply"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 6
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "past performance data applicants comparable grants completed reporting years"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 16
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "grant award for supportive services no more than percent"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "348608",
+                "page": 22
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "348608:p1",
+            "348608:p10",
+            "348608:p16",
+            "348608:p17",
+            "348608:p18",
+            "348608:p19",
+            "348608:p2",
+            "348608:p22",
+            "348608:p24",
+            "348608:p31",
+            "348608:p35",
+            "348608:p36",
+            "348608:p4",
+            "348608:p6",
+            "348608:p7",
+            "348608:p8",
+            "348764:p1",
+            "exp:applicant_type:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:summary:0",
+            "exp:supportive_services_usd:1",
+            "exp:wanto_award_fy2024:1",
+            "exp:women_apprenticeship_experience:1"
+          ],
+          "input_tokens": 8379,
+          "output_tokens": 1356,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"bloquea\",\n      \"detail\": \"El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025.\",\n      \"citations\": [\n        \"F6\",\n        \"F0\"\n      ],\n      \"clause\": \"E13\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      }\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.\",\n      \"citations\": [\n        \"F5\",\n        \"F3\"\n      ],\n      \"clause\": \"E22\",\n      \"budget\": {\n        \"match_basis_points\": 15,\n        \"match_basis\": \"total\",\n        \"ceiling_usd\": 93750\n      }\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"bloquea\",\n      \"detail\": \"El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025, según las reglas vigentes.\",\n      \"citations\": [\n        \"F6\"\n      ],\n      \"clause\": \"E12\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\"\n      }\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El presupuesto solicitado es de USD 625,000, con USD 75,000 destinados a transporte y apoyos (F5). Se debe verificar el cumplimiento del límite del 15% para servicios de apoyo.\",\n      \"citations\": [\n        \"F3\",\n        \"F5\"\n      ],\n      \"clause\": \"E24\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\",\n        \"ceiling_usd\": 750000\n      }\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [
+            {
+              "agent": "oportunidades",
+              "topic": "applicant",
+              "status": "bloquea",
+              "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025.",
+              "citations": [
+                "348608:p6",
+                "exp:wanto_award_fy2024:1",
+                "exp:summary:0"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "applicant",
+              "status": "bloquea",
+              "detail": "El solicitante recibió una subvención WANTO bajo la convocatoria FY2024 (F6), lo cual lo hace no elegible para aplicar a la convocatoria FY2025, según las reglas vigentes.",
+              "citations": [
+                "348608:p6",
+                "exp:wanto_award_fy2024:1"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 140.736
+        },
+        {
+          "id": "reserve-07",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "aclarar",
+          "family": "blind_scsep",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "336502:p15",
+            "336502:p69",
+            "336502:p2",
+            "336502:p23",
+            "336502:p43"
+          ],
+          "retrieval_hit": true,
+          "sha256": "b687dc5e991a6f4a83015e8b33fef5408537f9138fd50d61fb21b6e279799b93",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Se requiere confirmar la documentación específica para el cumplimiento de la contrapartida y la elegibilidad del solicitante, aunque la mayoría de los requisitos clave parecen estar cubiertos.",
+            "findings": [
+              {
+                "detail": "El solicitante es una organización sin fines de lucro, lo cual cumple con el requisito de elegibilidad.\nPasaje 336502:p12 «award and other relevant factors. Additional information on the SCSEP transition phase is provided in section VIII.F of this FOA. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS To be eligible for SCSEP National Grant funding under this FOA, an applicant must be a non- profit organization, Federal public»",
+                "citations": [
+                  "336502:p12",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "El proyecto servirá a participantes con 55 años o más, y se planean servir en dos estados (Kentucky y Tennessee).\nPasaje 336502:p17 «submission deadline. If the most recent application is disqualified for any reason, the Department will not replace it with an earlier application submission. 3. Eligible Participants Participants Eligible to Receive Training The intent of this FOA is to fund projects that provide services to eligible SCSEP»",
+                "citations": [
+                  "336502:p17",
+                  "exp:national_service_state_count:1",
+                  "exp:participants_at_least_55:1"
+                ]
+              },
+              {
+                "detail": "La solicitud federal es de USD 4,500,000 y se ha comprometido un monto de contrapartida de USD 450,000, cumpliendo con el requisito mínimo del 10% (1000 puntos base).\nPasaje 336502:p15 «Cost sharing funds may be in the form of cash or in-kind contributions, or a combination of the two, and must be, at minimum, equal to ten percent of the total cost of activities carried out under a SCSEP National grant. Applications that do not include any form of cost sharing or match will be removed from»",
+                "citations": [
+                  "336502:p15",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "Se requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convocatoria.\nPasaje 336502:p38 «requires that applicants send their application via certified mail to the Governors of each state for which they propose to serve participants. Applicants must retain the certified mail receipt and provide a copy(ies) of it as an attachment to their application. The Department does not require applicants»",
+                "citations": [
+                  "336502:p38",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El registro federal (SAM) del solicitante está activo.\nPasaje 336502:p16 «funds request does not exceed the ceiling amount of $50 million for SCSEP National Grant award Section II.A Active SAM Registration Section IV.B.1 SF-424, Application for Federal Assistance Section IV.B.1 SF-424 includes a Unique Entity Identifier (UEI) Section IV.B.1 SF-424 lists the cost sharing or match»",
+                "citations": [
+                  "336502:p16",
+                  "exp:sam_active:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Ajustar el presupuesto. Contrapartida calculada: USD 500,000.",
+              "Se requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convo",
+              "¿Se ha adjuntado la copia del recibo de correo certificado enviado a los Gobernadores de Kentucky y Tennessee, como lo requiere la convocatoria?"
+            ],
+            "missing_documents": [
+              "Copia del recibo de correo certificado enviado a los Gobernadores de Kentucky y Tennessee."
+            ],
+            "tasks": [],
+            "dossier_id": "reserve-07",
+            "dossier_sha256": "a09e0f772e43978a3915adc26fc80ba2cb3a42f9a7d80fbbacd39b9c9fdf1cd7",
+            "organization": "Consorcio Ficticio Puentes Laborales",
+            "project_title": "Empleo comunitario en dos estados",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-11",
+            "opportunity_title": "Senior Community Service Employment Program National Grants",
+            "as_of": "2024-05-02",
+            "notice_id": "336502",
+            "notice_version": "Inicial",
+            "deadline": "2024-05-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 4500000,
+            "match_usd": 450000,
+            "required_match_usd": 500000,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-06.",
+                "citations": [
+                  "336502:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336502:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es una organización sin fines de lucro, lo cual cumple con el requisito de elegibilidad.",
+                "citations": [
+                  "336502:p12",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "El proyecto servirá a participantes con 55 años o más, y se planean servir en dos estados (Kentucky y Tennessee).",
+                "citations": [
+                  "336502:p17",
+                  "exp:national_service_state_count:1",
+                  "exp:participants_at_least_55:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Ajustar el presupuesto. Contrapartida calculada: USD 500,000.",
+                "citations": [
+                  "336502:p15",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Se requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convocatoria.",
+                "citations": [
+                  "336502:p38",
+                  "exp:summary:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "336502:p1",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 4500000
+              },
+              {
+                "id": "336502:p12",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 12,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · applicant_type",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "nonprofit"
+              },
+              {
+                "id": "336502:p17",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 17,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:national_service_state_count:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · national_service_state_count",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 2
+              },
+              {
+                "id": "exp:participants_at_least_55:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · participants_at_least_55",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "336502:p15",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 15,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · match_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 450000
+              },
+              {
+                "id": "336502:p38",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 38,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2024-05-02",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "336502:p16",
+                "title": "SCSEP National Grants PY2024",
+                "available_on": "2024-03-07",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336502",
+                "version": "Inicial",
+                "pdf_page": 16,
+                "sha256": "7cc44e33f4e574c94eeda7c9084240ad2a1e316bd26fd8be6cbf6083de3ca9b3",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:sam_active:1",
+                "title": "Registro sintético de Consorcio Ficticio Puentes Laborales · sam_active",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "match_usd",
+                  "match_waiver",
+                  "national_service_state_count",
+                  "participants_at_least_55",
+                  "request_usd",
+                  "sam_active"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "each state separate distinct application service area proposed state state lines"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 38
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible participants dependents definition released months enrollment correctional facility"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 17
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336502",
+                "page": 15
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "336502:p1",
+            "336502:p12",
+            "336502:p13",
+            "336502:p15",
+            "336502:p16",
+            "336502:p17",
+            "336502:p2",
+            "336502:p24",
+            "336502:p37",
+            "336502:p38",
+            "336502:p39",
+            "336502:p63",
+            "336502:p70",
+            "336502:p73",
+            "exp:applicant_type:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1",
+            "exp:national_service_state_count:1",
+            "exp:participants_at_least_55:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:summary:0"
+          ],
+          "input_tokens": 6962,
+          "output_tokens": 1021,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"Se requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convocatoria.\",\n      \"citations\": [\n        \"F0\"\n      ],\n      \"clause\": \"E5\"\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El borrador requiere verificar que el solicitante haya adjuntado la documentación requerida, incluyendo la copia del recibo de correo certificado a los Gobernadores, según lo exige la convocatoria.\",\n      \"citations\": [\n        \"F0\"\n      ],\n      \"clause\": \"E5\",\n      \"budget\": {\n        \"match_basis_points\": 1000,\n        \"match_basis\": \"total\"\n      }\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [],
+          "invalid_citation_ids": [],
+          "seconds": 86.34
+        },
+        {
+          "id": "reserve-09",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": true,
+          "budget_correct": false,
+          "approval_gate_correct": false,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [],
+          "budget_errors": [
+            "ceiling_usd"
+          ],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "preparar",
+          "family": "blind_hvrp",
+          "deadline_annotated": true,
+          "budget_annotated": true,
+          "retrieval_top_5": [
+            "350186:p1",
+            "350066:p32",
+            "350066:p39",
+            "350066:p20",
+            "350066:p21"
+          ],
+          "retrieval_hit": true,
+          "sha256": "c9aefe1ccc74ee737d9276a442d6ee187a6bc89b72027345d14feac4caebc649",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Se requiere la presentación del PDF de StatsAmerica para validar la ubicación física, ya que el solicitante no lo adjuntó, a pesar de ser un territorio/posesión.",
+            "findings": [
+              {
+                "detail": "La organización sin fines de lucro mantiene su oficina de atención en San Juan, Puerto Rico, dentro del área servida.\nPasaje 350066:p4 «about this FOA, please send an email to HVRPFOA@dol.gov and specifically reference FOA -VETS-26-01. This Announcement is available at Grants.gov. II. AWARD INFORMATION A. Eligible Applicants Eligible Organizations DOL/VETS defines an organization by the Employer Identification Number (EIN) that must match»",
+                "citations": [
+                  "350066:p4",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "La organización atiende a veteranos con riesgo de quedarse sin hogar en la categoría 1.\nPasaje 350066:p3 «2 A . Eligible Applicants ...................................................................................................................... 2 B . Application Categories Based on Population Served ................................................................ 3 C . Service Delivery Areas (SDA)»",
+                "citations": [
+                  "350066:p3",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "detail": "El presupuesto solicitado es de USD 410,000 para el primer año y USD 1,230,000 para los tres años, y no requiere contrapartida.\nPasaje 350066:p18 «SF -424 and SF-424A. The HVRP grant program does not require cost sharing or matching funds. Applicants that are not using federal grant funds to support grant activities must provide a description of leveraged resources. DOL/VETS considers any resources contributed to the project, beyond the funds provided»",
+                "citations": [
+                  "350066:p18",
+                  "exp:request_usd:1",
+                  "exp:three_year_total_usd:1"
+                ]
+              },
+              {
+                "detail": "El solicitante no incluyó el PDF de StatsAmerica para validar la ubicación, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cumplir con la regla de la distancia.\nPasaje 350186:p1 «of Need. All other applicants must provide a PDF printout of the StatsAmerica Big Radius Tool referenced in Section IV.D.1.b. Validation of 50 continuous driving mile radius for each physical location and Section VI.A. Responsiveness Review. Omission of this printout will result in disqualification of your»",
+                "citations": [
+                  "350186:p1",
+                  "exp:statsamerica_pdf:1"
+                ]
+              }
+            ],
+            "questions": [
+              "El presupuesto solicitado es de USD 410,000 para el primer año y USD 1,230,000 para los tres años, y no requiere contrapartida.",
+              "El solicitante no incluyó el PDF de StatsAmerica para validar la ubicación, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cum",
+              "¿Se puede proporcionar el PDF de StatsAmerica para validar la ubicación física de la organización en San Juan, Puerto Rico?"
+            ],
+            "missing_documents": [
+              "PDF de StatsAmerica para validar la ubicación física."
+            ],
+            "tasks": [],
+            "dossier_id": "reserve-09",
+            "dossier_sha256": "03e0d1adc4fffcd40db48d995acbdab6e27295bd037e93fce492a7cc7d73d10b",
+            "organization": "Organización Ficticia Puente Insular",
+            "project_title": "Técnicas y empleos para veteranos",
+            "synthetic": true,
+            "opportunity": "FOA-VETS-26-01",
+            "opportunity_title": "Homeless Veterans Reintegration Program PY2026",
+            "as_of": "2026-02-20",
+            "notice_id": "350066",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2026-03-06",
+            "deadline_time_et": "23:59",
+            "request_usd": 410000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2026-03-06.",
+                "citations": [
+                  "350066:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "350066:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "La organización sin fines de lucro mantiene su oficina de atención en San Juan, Puerto Rico, dentro del área servida.",
+                "citations": [
+                  "350066:p4",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La organización atiende a veteranos con riesgo de quedarse sin hogar en la categoría 1.",
+                "citations": [
+                  "350066:p3",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "El presupuesto solicitado es de USD 410,000 para el primer año y USD 1,230,000 para los tres años, y no requiere contrapartida.",
+                "citations": [
+                  "350066:p18",
+                  "exp:request_usd:1",
+                  "exp:three_year_total_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "El solicitante no incluyó el PDF de StatsAmerica para validar la ubicación, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cumplir con la regla de la distancia.",
+                "citations": [
+                  "350186:p1",
+                  "exp:statsamerica_pdf:1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "350066:p1",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · request_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 410000
+              },
+              {
+                "id": "350066:p4",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 4,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2026-02-20",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "350066:p3",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 3,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "350066:p18",
+                "title": "HVRP PY2026 Initial Announcement",
+                "available_on": "2026-01-20",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350066",
+                "version": "Inicial",
+                "pdf_page": 18,
+                "sha256": "ed1236e53b20c8c3051eb7e9fa8281f261cb216d92459331cf8ac5981ab4d653",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:three_year_total_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · three_year_total_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1230000
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · match_usd",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "350186:p1",
+                "title": "HVRP PY2026 Amendment 1",
+                "available_on": "2026-01-30",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350186",
+                "version": "Enmienda 1",
+                "pdf_page": 1,
+                "sha256": "eea5dccf16df07847df5a5581d7e38c9f72a93dc6ed980af93260050ebd2c4da",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:statsamerica_pdf:1",
+                "title": "Registro sintético de Organización Ficticia Puente Insular · statsamerica_pdf",
+                "available_on": "2026-02-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_location",
+                  "applicant_type",
+                  "category",
+                  "largest_continuous_driving_miles",
+                  "match_usd",
+                  "physical_location_in_service_area",
+                  "request_usd",
+                  "statsamerica_pdf",
+                  "territory_or_possession",
+                  "three_year_total_usd"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350186",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350186",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350221",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350221",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350066",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "territories possessions PDF printout radius tool exemption physical location driving distance"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "350066",
+                "page": 12
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "350066:p1",
+            "350066:p11",
+            "350066:p12",
+            "350066:p15",
+            "350066:p18",
+            "350066:p20",
+            "350066:p3",
+            "350066:p31",
+            "350066:p32",
+            "350066:p38",
+            "350066:p4",
+            "350066:p5",
+            "350066:p6",
+            "350066:p8",
+            "350186:p1",
+            "350221:p1",
+            "exp:applicant_location:1",
+            "exp:applicant_type:1",
+            "exp:category:1",
+            "exp:largest_continuous_driving_miles:1",
+            "exp:match_usd:1",
+            "exp:physical_location_in_service_area:1",
+            "exp:request_usd:1",
+            "exp:statsamerica_pdf:1",
+            "exp:summary:0",
+            "exp:territory_or_possession:1",
+            "exp:three_year_total_usd:1"
+          ],
+          "input_tokens": 8231,
+          "output_tokens": 954,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"bloquea\",\n      \"detail\": \"El borrador indica que el solicitante no incluyó el PDF de StatsAmerica para validar la ubicación, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cumplir con la regla de la distancia.\",\n      \"citations\": [\n        \"F8\"\n      ],\n      \"clause\": \"E19\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\"\n      }\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"bloquea\",\n      \"detail\": \"El solicitante no adjuntó el PDF de StatsAmerica para validar la ubicación física, lo cual es un requisito para todos los solicitantes excepto para Territorios y Posesiones, pero debe cumplir con la regla de la distancia.\",\n      \"citations\": [\n        \"F8\"\n      ],\n      \"clause\": \"E12\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\"\n      }\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [],
+          "invalid_citation_ids": [],
+          "seconds": 74.141
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemma-4-e4b-it-qat-q4_0",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 3,
+        "cases": 3,
+        "completed": 3,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 3,
+        "passed": 1,
+        "dispositions_correct": 2,
+        "versions_correct": 3,
+        "deadlines_correct": 3,
+        "deadline_checks": 3,
+        "checks_correct": 2,
+        "citation_coverage_correct": 3,
+        "budgets_correct": 1,
+        "budget_checks": 2,
+        "approval_gates_correct": 2,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 3,
+        "retrieval_queries": 3,
+        "decisive_clauses_correct": 2,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 43,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 100.406,
+        "input_tokens": 23572,
+        "output_tokens": 3331,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": null
+}

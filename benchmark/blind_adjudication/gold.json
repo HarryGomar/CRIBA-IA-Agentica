@@ -1,0 +1,1408 @@
+{
+  "cases": {
+    "blind12-01": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24576",
+      "deadline": "2025-07-09",
+      "version": "Inicial",
+      "citations": [
+        "24576:p18"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24576:p18",
+        "clause": "Separately submitted collaborative proposals from each partner will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2025-06-29"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2025-06-25"
+          }
+        ],
+        "as_of": "2025-06-30"
+      },
+      "query": "Separately submitted collaborative proposals from each partner will not be accepted.",
+      "note": "El arreglo fijo de múltiples envíos incumple el formato."
+    },
+    "blind12-02": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24594",
+      "deadline": "2025-06-02",
+      "version": "Inicial",
+      "citations": [
+        "24594:p4"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24594:p4",
+        "clause": "Full proposals are to be submitted only when invited by NSF.",
+        "check": "review_documents",
+        "facts": [
+          "nsf_invitation_verified"
+        ],
+        "observations": [
+          {
+            "id": "exp:nsf_invitation_verified:1",
+            "value": true,
+            "observed_on": "2025-05-11"
+          }
+        ],
+        "as_of": "2025-05-12"
+      },
+      "query": "Full proposals are to be submitted only when invited by NSF.",
+      "note": "Consta la invitación que habilita el envío completo."
+    },
+    "blind12-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22574",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22574:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22574:p3",
+        "clause": "Unaffiliated individuals are not eligible to submit proposals in response to this solicitation.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "unaffiliated_individual",
+            "observed_on": "2023-01-09"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-01-07"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "Unaffiliated individuals are not eligible to submit proposals in response to this solicitation.",
+      "note": "La clase de solicitante está excluida."
+    },
+    "blind12-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24576",
+      "deadline": "2025-07-09",
+      "version": "Inicial",
+      "citations": [
+        "24576:p4"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24576:p4",
+        "clause": "Full Proposals may be submitted only by invitation and only by the lead institution designated in the preliminary proposal.",
+        "check": "review_documents",
+        "facts": [
+          "nsf_invitation_verified",
+          "lead_institution_named_in_preliminary"
+        ],
+        "observations": [
+          {
+            "id": "exp:nsf_invitation_verified:1",
+            "value": true,
+            "observed_on": "2025-06-27"
+          },
+          {
+            "id": "exp:lead_institution_named_in_preliminary:1",
+            "value": true,
+            "observed_on": "2025-06-26"
+          }
+        ],
+        "as_of": "2025-06-30"
+      },
+      "query": "Full Proposals may be submitted only by invitation and only by the lead institution designated in the preliminary proposal.",
+      "note": "La invitación consta y la entidad titular continúa."
+    },
+    "blind12-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202113250",
+      "deadline": "2021-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202113250:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113250:p2",
+        "clause": "Institutions of higher education (IHEs) that have entered into agreements with business enterprises, trade organizations, or associations that are engaged in international economic activity—or a consortium of these enterprises, organizations, or associations—for the purposes of pursuing the activities authorized under this program.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "international_business_agreement_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "university_business_consortium",
+            "observed_on": "2021-08-03"
+          },
+          {
+            "id": "exp:international_business_agreement_signed:1",
+            "value": true,
+            "observed_on": "2021-08-02"
+          }
+        ],
+        "as_of": "2021-08-06"
+      },
+      "query": "Institutions of higher education (IHEs) that have entered into agreements with business enterprises, trade organizations, or associations that are engaged in international economic activity—or a consortium of these enterprises, organizations, or associations—for the purposes of pursuing the activities authorized under this program.",
+      "note": "El convenio encaja con las clases reconocidas."
+    },
+    "blind12-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24594",
+      "deadline": "2025-06-02",
+      "version": "Inicial",
+      "citations": [
+        "24594:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24594:p5",
+        "clause": "A PI or co-PI on one proposal in this competition may not be a participant in another STC proposal under review in the same competition.",
+        "check": "review_applicant",
+        "facts": [
+          "other_proposal_under_review",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:other_proposal_under_review:1",
+            "value": true,
+            "observed_on": "2025-05-08"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2025-05-10"
+          }
+        ],
+        "as_of": "2025-05-12"
+      },
+      "query": "A PI or co-PI on one proposal in this competition may not be a participant in another STC proposal under review in the same competition.",
+      "note": "La persona fija mantiene una función en otra propuesta de la misma ronda."
+    },
+    "blind12-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202113250",
+      "deadline": "2021-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202113250:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113250:p2",
+        "clause": "no less than 50 percent of the total cost of the project in each fiscal year.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "annual_match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 85000,
+            "observed_on": "2021-08-02"
+          },
+          {
+            "id": "exp:annual_match_usd:1",
+            "value": 75000,
+            "observed_on": "2021-08-01"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2021-08-01"
+          }
+        ],
+        "as_of": "2021-08-06"
+      },
+      "query": "no less than 50 percent of the total cost of the project in each fiscal year.",
+      "note": "Cada ejercicio necesita USD 10,000 más."
+    },
+    "blind12-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202308915",
+      "deadline": "2023-07-12",
+      "version": "Inicial",
+      "citations": [
+        "202308915:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202308915:p2",
+        "clause": "Show potential to improve the quality of teaching of and student achievement in American history, civics and government, or geography, in elementary schools and secondary schools;",
+        "check": "review_scope",
+        "facts": [
+          "improves_eligible_subject_instruction",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:improves_eligible_subject_instruction:1",
+            "value": false,
+            "observed_on": "2023-06-30"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-04"
+          }
+        ],
+        "as_of": "2023-07-05"
+      },
+      "query": "Show potential to improve the quality of teaching of and student achievement in American history, civics and government, or geography, in elementary schools and secondary schools;",
+      "note": "El diseño fijo no puede mejorar la enseñanza de las materias que exige la prioridad absoluta."
+    },
+    "blind12-09": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202308915",
+      "deadline": "2023-07-12",
+      "version": "Inicial",
+      "citations": [
+        "202308915:p5"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202308915:p5",
+        "clause": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+        "check": "review_scope",
+        "facts": [
+          "planned_direct_subgrants",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_direct_subgrants:1",
+            "value": true,
+            "observed_on": "2023-07-01"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-07-04"
+          }
+        ],
+        "as_of": "2023-07-05"
+      },
+      "query": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+      "note": "Se puede corregir el arreglo de subadjudicación directa."
+    },
+    "blind12-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24594",
+      "deadline": "2025-06-02",
+      "version": "Inicial",
+      "citations": [
+        "24594:p5"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24594:p5",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "voluntary_cost_share_committed",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 125000,
+            "observed_on": "2025-05-11"
+          },
+          {
+            "id": "exp:voluntary_cost_share_committed:1",
+            "value": true,
+            "observed_on": "2025-05-10"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-05-10"
+          }
+        ],
+        "as_of": "2025-05-12"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "El compromiso voluntario debe retirarse."
+    },
+    "blind12-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24576",
+      "deadline": "2025-07-09",
+      "version": "Inicial",
+      "citations": [
+        "24576:p4"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24576:p4",
+        "clause": "Full Proposals may be submitted only by invitation and only by the lead institution designated in the preliminary proposal.",
+        "check": "review_documents",
+        "facts": [
+          "nsf_invitation_verified",
+          "lead_institution_named_in_preliminary"
+        ],
+        "observations": [
+          {
+            "id": "exp:nsf_invitation_verified:1",
+            "value": false,
+            "observed_on": "2025-06-29"
+          },
+          {
+            "id": "exp:lead_institution_named_in_preliminary:1",
+            "value": true,
+            "observed_on": "2025-06-26"
+          }
+        ],
+        "as_of": "2025-06-30"
+      },
+      "query": "Full Proposals may be submitted only by invitation and only by the lead institution designated in the preliminary proposal.",
+      "note": "La invitación no consta al corte."
+    },
+    "blind12-12": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24576",
+      "deadline": "2025-07-09",
+      "version": "Inicial",
+      "citations": [
+        "24576:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24576:p12",
+        "clause": "Year Allowable Maximum Budget 1 $3,500,000 2 $4,500,000 3 $6,000,000 4 $6,000,000 5 $6,000,000",
+        "check": "review_budget",
+        "facts": [
+          "year1_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:year1_request_usd:1",
+            "value": 3500000,
+            "observed_on": "2025-06-25"
+          }
+        ],
+        "as_of": "2025-06-30"
+      },
+      "query": "Year Allowable Maximum Budget 1 $3,500,000 2 $4,500,000 3 $6,000,000 4 $6,000,000 5 $6,000,000",
+      "note": "La primera anualidad alcanza el máximo permitido."
+    },
+    "blind12-13": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22574",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22574:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22574:p3",
+        "clause": "those proposals of interest to one or more domain divisions must include at least one PI/co-PI with expertise relevant to the targeted research discipline.",
+        "check": "review_applicant",
+        "facts": [
+          "targets_specific_research_discipline",
+          "discipline_expert_pi_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:targets_specific_research_discipline:1",
+            "value": true,
+            "observed_on": "2023-01-09"
+          },
+          {
+            "id": "exp:discipline_expert_pi_confirmed:1",
+            "value": true,
+            "observed_on": "2023-01-08"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "those proposals of interest to one or more domain divisions must include at least one PI/co-PI with expertise relevant to the targeted research discipline.",
+      "note": "Se acredita la experiencia de la disciplina a la que se dirige."
+    },
+    "blind12-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202308915",
+      "deadline": "2023-07-12",
+      "version": "Inicial",
+      "citations": [
+        "202308915:p5"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202308915:p5",
+        "clause": "We will not make an award exceeding $1,000,000 to any applicant per 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1050000,
+            "observed_on": "2023-07-02"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-07-04"
+          }
+        ],
+        "as_of": "2023-07-05"
+      },
+      "query": "We will not make an award exceeding $1,000,000 to any applicant per 12-month budget period.",
+      "note": "La primera anualidad debe reducirse."
+    },
+    "blind12-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202401413",
+      "deadline": "2024-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202401413:p5"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202401413:p5",
+        "clause": "We will not make an award exceeding $750,000 per project for a project period of 60 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_months",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 770000,
+            "observed_on": "2024-03-25"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2024-03-26"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-03-27"
+          }
+        ],
+        "as_of": "2024-03-28"
+      },
+      "query": "We will not make an award exceeding $750,000 per project for a project period of 60 months.",
+      "note": "El monto total se puede reducir al techo."
+    },
+    "blind12-16": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202308915",
+      "deadline": "2023-07-12",
+      "version": "Inicial",
+      "citations": [
+        "202308915:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202308915:p5",
+        "clause": "Eligible Applicants: An institution of higher education or other nonprofit or for-profit organization with demonstrated expertise in the development of evidence-based approaches with the potential to improve the quality of American history, civics and government, or geography learning and teaching.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "evidence_based_civic_teaching_expertise",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_event_provider",
+            "observed_on": "2023-07-02"
+          },
+          {
+            "id": "exp:evidence_based_civic_teaching_expertise:1",
+            "value": false,
+            "observed_on": "2023-07-01"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-04"
+          }
+        ],
+        "as_of": "2023-07-05"
+      },
+      "query": "Eligible Applicants: An institution of higher education or other nonprofit or for-profit organization with demonstrated expertise in the development of evidence-based approaches with the potential to improve the quality of American history, civics and government, or geography learning and teaching.",
+      "note": "El titular fijo no acredita la experiencia exigida."
+    },
+    "blind12-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22574",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22574:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22574:p3",
+        "clause": "An individual may serve as PI, co-PI, or other senior personnel on only one Pilot or Implementation proposal submitted to the CyberTraining program per competition.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_pilot_or_implementation_submissions",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_pilot_or_implementation_submissions:1",
+            "value": 1,
+            "observed_on": "2023-01-11"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-01-07"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "An individual may serve as PI, co-PI, or other senior personnel on only one Pilot or Implementation proposal submitted to the CyberTraining program per competition.",
+      "note": "El segundo envío supera el máximo personal."
+    },
+    "blind12-18": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202401413",
+      "deadline": "2024-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202401413:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202401413:p5",
+        "clause": "We will not make an award exceeding $750,000 per project for a project period of 60 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 750000,
+            "observed_on": "2024-03-25"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2024-03-26"
+          }
+        ],
+        "as_of": "2024-03-28"
+      },
+      "query": "We will not make an award exceeding $750,000 per project for a project period of 60 months.",
+      "note": "El importe total coincide con el máximo publicado."
+    },
+    "blind12-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22574",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22574:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22574:p2",
+        "clause": "Pilot Projects: up to $300,000 total budget with durations up to two years;",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Pilot Projects",
+            "observed_on": "2023-01-08"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 300000,
+            "observed_on": "2023-01-07"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 2,
+            "observed_on": "2023-01-10"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "Pilot Projects: up to $300,000 total budget with durations up to two years;",
+      "note": "El plazo y el monto están dentro de la modalidad."
+    },
+    "blind12-20": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22574",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22574:p3"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22574:p3",
+        "clause": "All proposals shall include at least one PI/co-PI with expertise relevant to OAC.",
+        "check": "review_applicant",
+        "facts": [
+          "oac_expert_pi_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:oac_expert_pi_confirmed:1",
+            "value": false,
+            "observed_on": "2023-01-10"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "All proposals shall include at least one PI/co-PI with expertise relevant to OAC.",
+      "note": "Al corte todavía no consta una persona con experiencia OAC."
+    },
+    "blind12-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24594",
+      "deadline": "2025-06-02",
+      "version": "Inicial",
+      "citations": [
+        "24594:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24594:p5",
+        "clause": "If a proposal is declined at any stage of the review process, a PI or co-PI on the declined proposal may then participate in another STC proposal.",
+        "check": "review_applicant",
+        "facts": [
+          "previous_proposal_declined",
+          "other_proposal_under_review"
+        ],
+        "observations": [
+          {
+            "id": "exp:previous_proposal_declined:1",
+            "value": true,
+            "observed_on": "2025-05-07"
+          },
+          {
+            "id": "exp:other_proposal_under_review:1",
+            "value": false,
+            "observed_on": "2025-05-08"
+          }
+        ],
+        "as_of": "2025-05-12"
+      },
+      "query": "If a proposal is declined at any stage of the review process, a PI or co-PI on the declined proposal may then participate in another STC proposal.",
+      "note": "El otro expediente ya fue rechazado."
+    },
+    "blind12-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202113250",
+      "deadline": "2021-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202113250:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113250:p2",
+        "clause": "no less than 50 percent of the total cost of the project in each fiscal year.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "annual_match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 85000,
+            "observed_on": "2021-08-02"
+          },
+          {
+            "id": "exp:annual_match_usd:1",
+            "value": 85000,
+            "observed_on": "2021-08-01"
+          }
+        ],
+        "as_of": "2021-08-06"
+      },
+      "query": "no less than 50 percent of the total cost of the project in each fiscal year.",
+      "note": "El aporte iguala el monto federal y cubre la mitad del costo en cada año."
+    },
+    "blind12-23": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202401413",
+      "deadline": "2024-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202401413:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202401413:p5",
+        "clause": "Eligible Applicants: HBCUs, TCCUs, MSIs, and private nonprofit organizations that have legal authority to enter into grants and cooperative agreements with the federal government on behalf of an HBCU, TCCU, or MSI.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_serving_institution"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "minority_serving_institution",
+            "observed_on": "2024-03-25"
+          },
+          {
+            "id": "exp:eligible_serving_institution:1",
+            "value": true,
+            "observed_on": "2024-03-24"
+          }
+        ],
+        "as_of": "2024-03-28"
+      },
+      "query": "Eligible Applicants: HBCUs, TCCUs, MSIs, and private nonprofit organizations that have legal authority to enter into grants and cooperative agreements with the federal government on behalf of an HBCU, TCCU, or MSI.",
+      "note": "La titular pertenece a una categoría habilitada."
+    },
+    "blind12-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202113250",
+      "deadline": "2021-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202113250:p2"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113250:p2",
+        "clause": "Each application must include an assurance that, where applicable, the activities funded by this grant will reflect diverse perspectives and a wide range of views on world regions and international affairs.",
+        "check": "review_documents",
+        "facts": [
+          "diverse_perspectives_assurance_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:diverse_perspectives_assurance_uploaded:1",
+            "value": false,
+            "observed_on": "2021-08-05"
+          }
+        ],
+        "as_of": "2021-08-06"
+      },
+      "query": "Each application must include an assurance that, where applicable, the activities funded by this grant will reflect diverse perspectives and a wide range of views on world regions and international affairs.",
+      "note": "Falta incorporar la declaración a la fecha de corte."
+    },
+    "blind12-25": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202401413",
+      "deadline": "2024-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202401413:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202401413:p5",
+        "clause": "Eligible Applicants: HBCUs, TCCUs, MSIs, and private nonprofit organizations that have legal authority to enter into grants and cooperative agreements with the federal government on behalf of an HBCU, TCCU, or MSI.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "nonprofit_authority_for_supported_ihe",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2024-03-25"
+          },
+          {
+            "id": "exp:nonprofit_authority_for_supported_ihe:1",
+            "value": false,
+            "observed_on": "2024-03-23"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-03-27"
+          }
+        ],
+        "as_of": "2024-03-28"
+      },
+      "query": "Eligible Applicants: HBCUs, TCCUs, MSIs, and private nonprofit organizations that have legal authority to enter into grants and cooperative agreements with the federal government on behalf of an HBCU, TCCU, or MSI.",
+      "note": "La organización fija carece de la representación obligatoria."
+    },
+    "blind12-26": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202308915",
+      "deadline": "2023-07-12",
+      "version": "Inicial",
+      "citations": [
+        "202308915:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202308915:p5",
+        "clause": "Eligible Applicants: An institution of higher education or other nonprofit or for-profit organization with demonstrated expertise in the development of evidence-based approaches with the potential to improve the quality of American history, civics and government, or geography learning and teaching.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "evidence_based_civic_teaching_expertise"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_education_provider",
+            "observed_on": "2023-07-02"
+          },
+          {
+            "id": "exp:evidence_based_civic_teaching_expertise:1",
+            "value": true,
+            "observed_on": "2023-07-01"
+          }
+        ],
+        "as_of": "2023-07-05"
+      },
+      "query": "Eligible Applicants: An institution of higher education or other nonprofit or for-profit organization with demonstrated expertise in the development of evidence-based approaches with the potential to improve the quality of American history, civics and government, or geography learning and teaching.",
+      "note": "La experiencia y el tipo de entidad están acreditados."
+    },
+    "blind12-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22574",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22574:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22574:p2",
+        "clause": "Pilot Projects: up to $300,000 total budget with durations up to two years;",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Pilot Projects",
+            "observed_on": "2023-01-08"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 324000,
+            "observed_on": "2023-01-07"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 2,
+            "observed_on": "2023-01-10"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-01-07"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "Pilot Projects: up to $300,000 total budget with durations up to two years;",
+      "note": "Se requiere ajustar el importe al tope piloto."
+    },
+    "blind12-28": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202113250",
+      "deadline": "2021-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202113250:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113250:p2",
+        "clause": "Project Period: Up to 24 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 30,
+            "observed_on": "2021-08-05"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2021-08-01"
+          }
+        ],
+        "as_of": "2021-08-06"
+      },
+      "query": "Project Period: Up to 24 months.",
+      "note": "La duración fija excede los 24 meses."
+    },
+    "blind12-29": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202113250",
+      "deadline": "2021-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202113250:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113250:p2",
+        "clause": "Institutions of higher education (IHEs) that have entered into agreements with business enterprises, trade organizations, or associations that are engaged in international economic activity—or a consortium of these enterprises, organizations, or associations—for the purposes of pursuing the activities authorized under this program.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "international_business_agreement_signed",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "accredited_us_public_university",
+            "observed_on": "2021-08-03"
+          },
+          {
+            "id": "exp:international_business_agreement_signed:1",
+            "value": false,
+            "observed_on": "2021-08-02"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": true,
+            "observed_on": "2021-08-01"
+          }
+        ],
+        "as_of": "2021-08-06"
+      },
+      "query": "Institutions of higher education (IHEs) that have entered into agreements with business enterprises, trade organizations, or associations that are engaged in international economic activity—or a consortium of these enterprises, organizations, or associations—for the purposes of pursuing the activities authorized under this program.",
+      "note": "La universidad fija no puede presentar el acuerdo exigido."
+    },
+    "blind12-30": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24594",
+      "deadline": "2025-06-02",
+      "version": "Inicial",
+      "citations": [
+        "24594:p4"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24594:p4",
+        "clause": "Full proposals are to be submitted only when invited by NSF.",
+        "check": "review_documents",
+        "facts": [
+          "nsf_invitation_verified"
+        ],
+        "observations": [
+          {
+            "id": "exp:nsf_invitation_verified:1",
+            "value": false,
+            "observed_on": "2025-05-11"
+          }
+        ],
+        "as_of": "2025-05-12"
+      },
+      "query": "Full proposals are to be submitted only when invited by NSF.",
+      "note": "La confirmación aún no consta en la fecha de corte."
+    },
+    "blind12-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24576",
+      "deadline": "2025-07-09",
+      "version": "Inicial",
+      "citations": [
+        "24576:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24576:p4",
+        "clause": "Only U.S. Institutions of Higher Education (IHEs), also referred to in this solicitation as universities and academic institutions, accredited in, and having a campus located in the US, that grant engineering degrees at the undergraduate, masters, and doctoral engineering level may submit proposals as the lead university.",
+        "check": "review_applicant",
+        "facts": [
+          "engineering_undergraduate_degree",
+          "engineering_masters_degree",
+          "engineering_doctoral_degree",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:engineering_undergraduate_degree:1",
+            "value": true,
+            "observed_on": "2025-06-26"
+          },
+          {
+            "id": "exp:engineering_masters_degree:1",
+            "value": true,
+            "observed_on": "2025-06-25"
+          },
+          {
+            "id": "exp:engineering_doctoral_degree:1",
+            "value": false,
+            "observed_on": "2025-06-29"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-06-25"
+          }
+        ],
+        "as_of": "2025-06-30"
+      },
+      "query": "Only U.S. Institutions of Higher Education (IHEs), also referred to in this solicitation as universities and academic institutions, accredited in, and having a campus located in the US, that grant engineering degrees at the undergraduate, masters, and doctoral engineering level may submit proposals as the lead university.",
+      "note": "La titular fija carece del doctorado en ingeniería."
+    },
+    "blind12-32": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202401413",
+      "deadline": "2024-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202401413:p5"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202401413:p5",
+        "clause": "We will not make an award exceeding $750,000 per project for a project period of 60 months.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_months",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 785000,
+            "observed_on": "2024-03-25"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2024-03-26"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-03-27"
+          }
+        ],
+        "as_of": "2024-03-28"
+      },
+      "query": "We will not make an award exceeding $750,000 per project for a project period of 60 months.",
+      "note": "El presupuesto inamovible excede el máximo total."
+    },
+    "blind12-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202401413",
+      "deadline": "2024-04-04",
+      "version": "Inicial",
+      "citations": [
+        "202401413:p4"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202401413:p4",
+        "clause": "The applicant must include a letter of commitment from the dean or designee of the school or college where the program will be administratively located affirming support for the proposal.",
+        "check": "review_documents",
+        "facts": [
+          "dean_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:dean_letter_signed:1",
+            "value": false,
+            "observed_on": "2024-03-26"
+          }
+        ],
+        "as_of": "2024-03-28"
+      },
+      "query": "The applicant must include a letter of commitment from the dean or designee of the school or college where the program will be administratively located affirming support for the proposal.",
+      "note": "Falta la carta firmada al corte de revisión."
+    },
+    "blind12-34": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24576",
+      "deadline": "2025-07-09",
+      "version": "Inicial",
+      "citations": [
+        "24576:p12"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24576:p12",
+        "clause": "Year Allowable Maximum Budget 1 $3,500,000 2 $4,500,000 3 $6,000,000 4 $6,000,000 5 $6,000,000",
+        "check": "review_budget",
+        "facts": [
+          "year1_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:year1_request_usd:1",
+            "value": 3700000,
+            "observed_on": "2025-06-25"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-06-25"
+          }
+        ],
+        "as_of": "2025-06-30"
+      },
+      "query": "Year Allowable Maximum Budget 1 $3,500,000 2 $4,500,000 3 $6,000,000 4 $6,000,000 5 $6,000,000",
+      "note": "El presupuesto debe ajustarse por anualidad."
+    },
+    "blind12-35": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24594",
+      "deadline": "2025-06-02",
+      "version": "Inicial",
+      "citations": [
+        "24594:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24594:p4",
+        "clause": "Preliminary proposals and invited full proposals may only be submitted by institutions of higher education that are located in the United States, its territories or possessions, and have doctoral degree-granting research and education programs in any area of research supported by NSF.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "graduate_research_program",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "accredited_us_public_university",
+            "observed_on": "2025-05-09"
+          },
+          {
+            "id": "exp:graduate_research_program:1",
+            "value": false,
+            "observed_on": "2025-05-08"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-05-10"
+          }
+        ],
+        "as_of": "2025-05-12"
+      },
+      "query": "Preliminary proposals and invited full proposals may only be submitted by institutions of higher education that are located in the United States, its territories or possessions, and have doctoral degree-granting research and education programs in any area of research supported by NSF.",
+      "note": "La titular fija carece de un programa de doctorado de investigación."
+    },
+    "blind12-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202308915",
+      "deadline": "2023-07-12",
+      "version": "Inicial",
+      "citations": [
+        "202308915:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202308915:p5",
+        "clause": "We will not make an award exceeding $1,000,000 to any applicant per 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1000000,
+            "observed_on": "2023-07-02"
+          }
+        ],
+        "as_of": "2023-07-05"
+      },
+      "query": "We will not make an award exceeding $1,000,000 to any applicant per 12-month budget period.",
+      "note": "La mayor anualidad alcanza el límite inclusivo."
+    }
+  }
+}

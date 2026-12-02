@@ -1,0 +1,2236 @@
+{
+  "cases": {
+    "blind24-01": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250904",
+      "deadline": "2025-09-04",
+      "version": "Inicial",
+      "citations": [
+        "20250904:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250904:p7",
+        "clause": "You may request up to $75,000 for projects led by a single researcher.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "single_researcher_project",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 78000,
+            "observed_on": "2025-08-24"
+          },
+          {
+            "id": "exp:single_researcher_project:1",
+            "value": true,
+            "observed_on": "2025-08-22"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-08-21"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "You may request up to $75,000 for projects led by a single researcher.",
+      "note": "Presupuesto de investigadora individual. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250904",
+      "deadline": "2025-09-04",
+      "version": "Inicial",
+      "citations": [
+        "20250904:p7"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250904:p7",
+        "clause": "You may request up to $75,000 for projects led by a single researcher.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "single_researcher_project",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 78000,
+            "observed_on": "2025-08-24"
+          },
+          {
+            "id": "exp:single_researcher_project:1",
+            "value": true,
+            "observed_on": "2025-08-22"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-08-21"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "You may request up to $75,000 for projects led by a single researcher.",
+      "note": "Presupuesto de investigadora individual. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202113322",
+      "deadline": "2021-07-23",
+      "version": "Inicial",
+      "citations": [
+        "202113322:p2"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113322:p2",
+        "clause": "an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "administrative_cost_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 11750000,
+            "observed_on": "2021-07-15"
+          },
+          {
+            "id": "exp:administrative_cost_usd:1",
+            "value": 303000,
+            "observed_on": "2021-07-13"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2021-07-13"
+          }
+        ],
+        "as_of": "2021-07-16"
+      },
+      "query": "an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program.",
+      "note": "Partida de administración. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202113322",
+      "deadline": "2021-07-23",
+      "version": "Inicial",
+      "citations": [
+        "202113322:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113322:p2",
+        "clause": "We will not award a grant for more than $12,000,000 for a grant project.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 11750000,
+            "observed_on": "2021-07-15"
+          }
+        ],
+        "as_of": "2021-07-16"
+      },
+      "query": "We will not award a grant for more than $12,000,000 for a grant project.",
+      "note": "Monto de la garantía de crédito. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-05": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "2304",
+      "deadline": "2024-11-21",
+      "version": "Modificación 4 del 2 de octubre",
+      "citations": [
+        "2304:p34"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2304:p34",
+        "clause": "Lead Applicants may submit no more than two eligible applications under this NOFO, and receive no more than two awards, as explained in Section II. Excess applications will not be reviewed.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_lead_applicant_submissions"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_lead_applicant_submissions:1",
+            "value": 1,
+            "observed_on": "2024-11-11"
+          }
+        ],
+        "as_of": "2024-11-14"
+      },
+      "query": "Lead Applicants may submit no more than two eligible applications under this NOFO, and receive no more than two awards, as explained in Section II. Excess applications will not be reviewed.",
+      "note": "Cupo de la organización líder. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202511614",
+      "deadline": "2025-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202511614:p3"
+      ],
+      "checks": {
+        "review_documents": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202511614:p3",
+        "clause": "Applicants must include a letter in Appendix A from at least one site that indicates agreement to serve as a product and resource development site, at a minimum, in year one of the project.",
+        "check": "review_documents",
+        "facts": [
+          "development_site_letter_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:development_site_letter_uploaded:1",
+            "value": false,
+            "observed_on": "2025-07-17"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": true,
+            "observed_on": "2025-07-13"
+          }
+        ],
+        "as_of": "2025-07-18"
+      },
+      "query": "Applicants must include a letter in Appendix A from at least one site that indicates agreement to serve as a product and resource development site, at a minimum, in year one of the project.",
+      "note": "Carta del centro de desarrollo. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311790",
+      "deadline": "2023-08-07",
+      "version": "Inicial",
+      "citations": [
+        "202311790:p5"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311790:p5",
+        "clause": "We will not make an award exceeding $2,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 2010000,
+            "observed_on": "2023-07-29"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-07-27"
+          }
+        ],
+        "as_of": "2023-07-31"
+      },
+      "query": "We will not make an award exceeding $2,000,000 for a single budget period of 12 months.",
+      "note": "Presupuesto del centro de infraestructura. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311790",
+      "deadline": "2023-08-07",
+      "version": "Inicial",
+      "citations": [
+        "202311790:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311790:p5",
+        "clause": "Eligible Applicants: Research organizations, institutions, agencies, or consortia of such entities, with the demonstrated ability or capacity to carry out the activities described.",
+        "check": "review_applicant",
+        "facts": [
+          "research_and_infrastructure_assistance_capacity_demonstrated"
+        ],
+        "observations": [
+          {
+            "id": "exp:research_and_infrastructure_assistance_capacity_demonstrated:1",
+            "value": true,
+            "observed_on": "2023-07-27"
+          }
+        ],
+        "as_of": "2023-07-31"
+      },
+      "query": "Eligible Applicants: Research organizations, institutions, agencies, or consortia of such entities, with the demonstrated ability or capacity to carry out the activities described.",
+      "note": "Capacidad de asistencia nacional. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-09": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "2304",
+      "deadline": "2024-11-21",
+      "version": "Modificación 4 del 2 de octubre",
+      "citations": [
+        "2304:p34"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2304:p34",
+        "clause": "Lead Applicants may submit no more than two eligible applications under this NOFO, and receive no more than two awards, as explained in Section II. Excess applications will not be reviewed.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_lead_applicant_submissions",
+          "institutional_slot_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_lead_applicant_submissions:1",
+            "value": 2,
+            "observed_on": "2024-11-11"
+          },
+          {
+            "id": "exp:institutional_slot_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-09"
+          }
+        ],
+        "as_of": "2024-11-14"
+      },
+      "query": "Lead Applicants may submit no more than two eligible applications under this NOFO, and receive no more than two awards, as explained in Section II. Excess applications will not be reviewed.",
+      "note": "Cupo de la organización líder. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-10": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "2304",
+      "deadline": "2024-11-21",
+      "version": "Modificación 4 del 2 de octubre",
+      "citations": [
+        "2304:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2304:p6",
+        "clause": "the grants cannot be longer than three years in duration, and no extensions will be granted.",
+        "check": "review_scope",
+        "facts": [
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 36,
+            "observed_on": "2024-11-09"
+          }
+        ],
+        "as_of": "2024-11-14"
+      },
+      "query": "the grants cannot be longer than three years in duration, and no extensions will be granted.",
+      "note": "Duración del proyecto comunitario. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311789",
+      "deadline": "2023-08-18",
+      "version": "Inicial + Prórroga del 4 de agosto",
+      "citations": [
+        "202311789:p5"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311789:p5",
+        "clause": "Project Period: Up to 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 63,
+            "observed_on": "2023-08-06"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-08-06"
+          }
+        ],
+        "as_of": "2023-08-11"
+      },
+      "query": "Project Period: Up to 60 months.",
+      "note": "Asistencia de instalaciones a distritos. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-12": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250213",
+      "deadline": "2025-02-13",
+      "version": "Inicial",
+      "citations": [
+        "20250213:p6"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250213:p6",
+        "clause": "You may request up to $250,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 252000,
+            "observed_on": "2025-02-10"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-12"
+      },
+      "query": "You may request up to $250,000.",
+      "note": "Monto del instituto avanzado. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23627",
+      "deadline": "2024-05-08",
+      "version": "Inicial",
+      "citations": [
+        "23627:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23627:p7",
+        "clause": "Selected collaborative teams from the Ideas Lab will be invited to submit full proposals to NSF by the full proposal deadline.",
+        "check": "review_applicant",
+        "facts": [
+          "invited_to_submit_full_proposal",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": false,
+            "observed_on": "2024-04-29"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-27"
+          }
+        ],
+        "as_of": "2024-05-01"
+      },
+      "query": "Selected collaborative teams from the Ideas Lab will be invited to submit full proposals to NSF by the full proposal deadline.",
+      "note": "Invitación para la propuesta completa. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-14": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202405463",
+      "deadline": "2024-05-13",
+      "version": "Inicial",
+      "citations": [
+        "202405463:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202405463:p4",
+        "clause": "We will not make an award exceeding $1,500,000 for a single 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1440000,
+            "observed_on": "2024-05-04"
+          }
+        ],
+        "as_of": "2024-05-06"
+      },
+      "query": "We will not make an award exceeding $1,500,000 for a single 12-month budget period.",
+      "note": "Presupuesto anual de estudios de posgrado. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202113322",
+      "deadline": "2021-07-23",
+      "version": "Inicial",
+      "citations": [
+        "202113322:p2"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113322:p2",
+        "clause": "We will not award a grant for more than $12,000,000 for a grant project.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 12140000,
+            "observed_on": "2021-07-15"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2021-07-13"
+          }
+        ],
+        "as_of": "2021-07-16"
+      },
+      "query": "We will not award a grant for more than $12,000,000 for a grant project.",
+      "note": "Monto de la garantía de crédito. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-16": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311790",
+      "deadline": "2023-08-07",
+      "version": "Inicial",
+      "citations": [
+        "202311790:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311790:p5",
+        "clause": "Eligible Applicants: Research organizations, institutions, agencies, or consortia of such entities, with the demonstrated ability or capacity to carry out the activities described.",
+        "check": "review_applicant",
+        "facts": [
+          "research_and_infrastructure_assistance_capacity_demonstrated",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:research_and_infrastructure_assistance_capacity_demonstrated:1",
+            "value": false,
+            "observed_on": "2023-07-27"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-27"
+          }
+        ],
+        "as_of": "2023-07-31"
+      },
+      "query": "Eligible Applicants: Research organizations, institutions, agencies, or consortia of such entities, with the demonstrated ability or capacity to carry out the activities described.",
+      "note": "Capacidad de asistencia nacional. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250213",
+      "deadline": "2025-02-13",
+      "version": "Inicial",
+      "citations": [
+        "20250213:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250213:p2",
+        "clause": "Projects must start between October 1, 2025, and September 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-10-01",
+            "observed_on": "2025-02-11"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-12"
+      },
+      "query": "Projects must start between October 1, 2025, and September 1, 2026.",
+      "note": "Inicio del instituto. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-18": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311789",
+      "deadline": "2023-08-18",
+      "version": "Inicial + Prórroga del 4 de agosto",
+      "citations": [
+        "202311789:p5"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311789:p5",
+        "clause": "(b) State entity other than the SEA that has authority over or responsibility for education facilities if the SEA does not have this authority.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_has_state_facilities_authority",
+          "state_education_agency_has_facilities_authority",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_has_state_facilities_authority:1",
+            "value": false,
+            "observed_on": "2023-08-07"
+          },
+          {
+            "id": "exp:state_education_agency_has_facilities_authority:1",
+            "value": true,
+            "observed_on": "2023-08-06"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2023-08-06"
+          }
+        ],
+        "as_of": "2023-08-11"
+      },
+      "query": "(b) State entity other than the SEA that has authority over or responsibility for education facilities if the SEA does not have this authority.",
+      "note": "Titular estatal de instalaciones. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20558",
+      "deadline": "2020-11-10",
+      "version": "Inicial",
+      "citations": [
+        "20558:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20558:p6",
+        "clause": "Maximum award duration is 24 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 27,
+            "observed_on": "2020-10-30"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2020-11-01"
+          }
+        ],
+        "as_of": "2020-11-04"
+      },
+      "query": "Maximum award duration is 24 months.",
+      "note": "Duración del estudio de formación. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-20": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "2304",
+      "deadline": "2024-11-21",
+      "version": "Modificación 4 del 2 de octubre",
+      "citations": [
+        "2304:p34"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2304:p34",
+        "clause": "Lead Applicants may submit no more than two eligible applications under this NOFO, and receive no more than two awards, as explained in Section II. Excess applications will not be reviewed.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_lead_applicant_submissions",
+          "institutional_slot_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_lead_applicant_submissions:1",
+            "value": 2,
+            "observed_on": "2024-11-11"
+          },
+          {
+            "id": "exp:institutional_slot_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-09"
+          }
+        ],
+        "as_of": "2024-11-14"
+      },
+      "query": "Lead Applicants may submit no more than two eligible applications under this NOFO, and receive no more than two awards, as explained in Section II. Excess applications will not be reviewed.",
+      "note": "Cupo de la organización líder. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311790",
+      "deadline": "2023-08-07",
+      "version": "Inicial",
+      "citations": [
+        "202311790:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311790:p5",
+        "clause": "We will not make an award exceeding $2,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1900000,
+            "observed_on": "2023-07-29"
+          }
+        ],
+        "as_of": "2023-07-31"
+      },
+      "query": "We will not make an award exceeding $2,000,000 for a single budget period of 12 months.",
+      "note": "Presupuesto del centro de infraestructura. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-22": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20558",
+      "deadline": "2020-11-10",
+      "version": "Inicial",
+      "citations": [
+        "20558:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20558:p2",
+        "clause": "At least one (co) PI must be a member of an engineering department AND not have received engineering education or professional formation funding through EEC in the last three years.",
+        "check": "review_applicant",
+        "facts": [
+          "engineering_pi_without_eec_funding_last_three_years",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:engineering_pi_without_eec_funding_last_three_years:1",
+            "value": false,
+            "observed_on": "2020-11-01"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2020-11-01"
+          }
+        ],
+        "as_of": "2020-11-04"
+      },
+      "query": "At least one (co) PI must be a member of an engineering department AND not have received engineering education or professional formation funding through EEC in the last three years.",
+      "note": "Designación de la investigadora en ingeniería. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-23": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20558",
+      "deadline": "2020-11-10",
+      "version": "Inicial",
+      "citations": [
+        "20558:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20558:p6",
+        "clause": "Maximum award duration is 24 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 27,
+            "observed_on": "2020-10-30"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2020-11-01"
+          }
+        ],
+        "as_of": "2020-11-04"
+      },
+      "query": "Maximum award duration is 24 months.",
+      "note": "Duración del estudio de formación. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250213",
+      "deadline": "2025-02-13",
+      "version": "Inicial",
+      "citations": [
+        "20250213:p6"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250213:p6",
+        "clause": "You may request up to $250,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 245000,
+            "observed_on": "2025-02-10"
+          }
+        ],
+        "as_of": "2025-02-12"
+      },
+      "query": "You may request up to $250,000.",
+      "note": "Monto del instituto avanzado. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-25": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23627",
+      "deadline": "2024-05-08",
+      "version": "Inicial",
+      "citations": [
+        "23627:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23627:p9",
+        "clause": "If an individual is listed as PI or co-PI on more than one proposal to this solicitation, all proposals in excess of the limit for any person will be returned without review in the reverse order received.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_pi_proposal_submissions"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_pi_proposal_submissions:1",
+            "value": 0,
+            "observed_on": "2024-04-27"
+          }
+        ],
+        "as_of": "2024-05-01"
+      },
+      "query": "If an individual is listed as PI or co-PI on more than one proposal to this solicitation, all proposals in excess of the limit for any person will be returned without review in the reverse order received.",
+      "note": "Participación de la persona investigadora. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-26": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20558",
+      "deadline": "2020-11-10",
+      "version": "Inicial",
+      "citations": [
+        "20558:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20558:p2",
+        "clause": "At least one (co) PI must be a member of an engineering department AND not have received engineering education or professional formation funding through EEC in the last three years.",
+        "check": "review_applicant",
+        "facts": [
+          "engineering_pi_without_eec_funding_last_three_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:engineering_pi_without_eec_funding_last_three_years:1",
+            "value": true,
+            "observed_on": "2020-11-01"
+          }
+        ],
+        "as_of": "2020-11-04"
+      },
+      "query": "At least one (co) PI must be a member of an engineering department AND not have received engineering education or professional formation funding through EEC in the last three years.",
+      "note": "Designación de la investigadora en ingeniería. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-27": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202113322",
+      "deadline": "2021-07-23",
+      "version": "Inicial",
+      "citations": [
+        "202113322:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113322:p2",
+        "clause": "an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "administrative_cost_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 11750000,
+            "observed_on": "2021-07-15"
+          },
+          {
+            "id": "exp:administrative_cost_usd:1",
+            "value": 260000,
+            "observed_on": "2021-07-13"
+          }
+        ],
+        "as_of": "2021-07-16"
+      },
+      "query": "an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program.",
+      "note": "Partida de administración. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23627",
+      "deadline": "2024-05-08",
+      "version": "Inicial",
+      "citations": [
+        "23627:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23627:p7",
+        "clause": "Selected collaborative teams from the Ideas Lab will be invited to submit full proposals to NSF by the full proposal deadline.",
+        "check": "review_applicant",
+        "facts": [
+          "invited_to_submit_full_proposal"
+        ],
+        "observations": [
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": true,
+            "observed_on": "2024-04-26"
+          }
+        ],
+        "as_of": "2024-05-01"
+      },
+      "query": "Selected collaborative teams from the Ideas Lab will be invited to submit full proposals to NSF by the full proposal deadline.",
+      "note": "Invitación para la propuesta completa. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-29": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250904",
+      "deadline": "2025-09-04",
+      "version": "Inicial",
+      "citations": [
+        "20250904:p8"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250904:p8",
+        "clause": "If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-07-01",
+            "observed_on": "2025-08-25"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026.",
+      "note": "Inicio de la ventana de septiembre. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-30": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250904",
+      "deadline": "2025-09-04",
+      "version": "Inicial",
+      "citations": [
+        "20250904:p8"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250904:p8",
+        "clause": "If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-09-01",
+            "observed_on": "2025-08-25"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-08-21"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026.",
+      "note": "Inicio de la ventana de septiembre. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202511614",
+      "deadline": "2025-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202511614:p1"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202511614:p1",
+        "clause": "We will not make an award exceeding $400,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 402000,
+            "observed_on": "2025-07-16"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-07-13"
+          }
+        ],
+        "as_of": "2025-07-18"
+      },
+      "query": "We will not make an award exceeding $400,000 for a single budget period of 12 months.",
+      "note": "Desarrollo de tecnología accesible. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-32": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "2304",
+      "deadline": "2024-11-21",
+      "version": "Modificación 4 del 2 de octubre",
+      "citations": [
+        "2304:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2304:p6",
+        "clause": "the grants cannot be longer than three years in duration, and no extensions will be granted.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 39,
+            "observed_on": "2024-11-09"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-09"
+          }
+        ],
+        "as_of": "2024-11-14"
+      },
+      "query": "the grants cannot be longer than three years in duration, and no extensions will be granted.",
+      "note": "Duración del proyecto comunitario. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311789",
+      "deadline": "2023-08-18",
+      "version": "Inicial + Prórroga del 4 de agosto",
+      "citations": [
+        "202311789:p5"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311789:p5",
+        "clause": "Project Period: Up to 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 63,
+            "observed_on": "2023-08-06"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-08-06"
+          }
+        ],
+        "as_of": "2023-08-11"
+      },
+      "query": "Project Period: Up to 60 months.",
+      "note": "Asistencia de instalaciones a distritos. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-34": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202405463",
+      "deadline": "2024-05-13",
+      "version": "Inicial",
+      "citations": [
+        "202405463:p4"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202405463:p4",
+        "clause": "We will not make an award exceeding $1,500,000 for a single 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1525000,
+            "observed_on": "2024-05-04"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-05-01"
+          }
+        ],
+        "as_of": "2024-05-06"
+      },
+      "query": "We will not make an award exceeding $1,500,000 for a single 12-month budget period.",
+      "note": "Presupuesto anual de estudios de posgrado. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-35": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202405463",
+      "deadline": "2024-05-13",
+      "version": "Inicial",
+      "citations": [
+        "202405463:p4"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202405463:p4",
+        "clause": "IHEs that (a) qualify as an eligible HSI and (b) offer a postbaccalaureate certificate or postbaccalaureate degree program are eligible to apply for new grants under the PPOHA Program.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_eligible_hsi",
+          "postbaccalaureate_program_offered",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_eligible_hsi:1",
+            "value": true,
+            "observed_on": "2024-05-02"
+          },
+          {
+            "id": "exp:postbaccalaureate_program_offered:1",
+            "value": false,
+            "observed_on": "2024-05-01"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2024-05-01"
+          }
+        ],
+        "as_of": "2024-05-06"
+      },
+      "query": "IHEs that (a) qualify as an eligible HSI and (b) offer a postbaccalaureate certificate or postbaccalaureate degree program are eligible to apply for new grants under the PPOHA Program.",
+      "note": "Doble condición universitaria. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311789",
+      "deadline": "2023-08-18",
+      "version": "Inicial + Prórroga del 4 de agosto",
+      "citations": [
+        "202311789:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311789:p5",
+        "clause": "(b) State entity other than the SEA that has authority over or responsibility for education facilities if the SEA does not have this authority.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_has_state_facilities_authority",
+          "state_education_agency_has_facilities_authority"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_has_state_facilities_authority:1",
+            "value": true,
+            "observed_on": "2023-08-07"
+          },
+          {
+            "id": "exp:state_education_agency_has_facilities_authority:1",
+            "value": false,
+            "observed_on": "2023-08-06"
+          }
+        ],
+        "as_of": "2023-08-11"
+      },
+      "query": "(b) State entity other than the SEA that has authority over or responsibility for education facilities if the SEA does not have this authority.",
+      "note": "Titular estatal de instalaciones. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-37": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202511614",
+      "deadline": "2025-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202511614:p1"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202511614:p1",
+        "clause": "We will not make an award exceeding $400,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 395000,
+            "observed_on": "2025-07-16"
+          }
+        ],
+        "as_of": "2025-07-18"
+      },
+      "query": "We will not make an award exceeding $400,000 for a single budget period of 12 months.",
+      "note": "Desarrollo de tecnología accesible. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-38": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311789",
+      "deadline": "2023-08-18",
+      "version": "Inicial + Prórroga del 4 de agosto",
+      "citations": [
+        "202311789:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311789:p5",
+        "clause": "(b) State entity other than the SEA that has authority over or responsibility for education facilities if the SEA does not have this authority.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_has_state_facilities_authority",
+          "state_education_agency_has_facilities_authority",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_has_state_facilities_authority:1",
+            "value": false,
+            "observed_on": "2023-08-07"
+          },
+          {
+            "id": "exp:state_education_agency_has_facilities_authority:1",
+            "value": true,
+            "observed_on": "2023-08-06"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-08-06"
+          }
+        ],
+        "as_of": "2023-08-11"
+      },
+      "query": "(b) State entity other than the SEA that has authority over or responsibility for education facilities if the SEA does not have this authority.",
+      "note": "Titular estatal de instalaciones. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-39": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202113322",
+      "deadline": "2021-07-23",
+      "version": "Inicial",
+      "citations": [
+        "202113322:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113322:p2",
+        "clause": "We will not award a grant for more than $12,000,000 for a grant project.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 12140000,
+            "observed_on": "2021-07-15"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2021-07-13"
+          }
+        ],
+        "as_of": "2021-07-16"
+      },
+      "query": "We will not award a grant for more than $12,000,000 for a grant project.",
+      "note": "Monto de la garantía de crédito. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-40": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23627",
+      "deadline": "2024-05-08",
+      "version": "Inicial",
+      "citations": [
+        "23627:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23627:p9",
+        "clause": "If an individual is listed as PI or co-PI on more than one proposal to this solicitation, all proposals in excess of the limit for any person will be returned without review in the reverse order received.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_pi_proposal_submissions",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_pi_proposal_submissions:1",
+            "value": 1,
+            "observed_on": "2024-04-27"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-27"
+          }
+        ],
+        "as_of": "2024-05-01"
+      },
+      "query": "If an individual is listed as PI or co-PI on more than one proposal to this solicitation, all proposals in excess of the limit for any person will be returned without review in the reverse order received.",
+      "note": "Participación de la persona investigadora. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-41": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202405463",
+      "deadline": "2024-05-13",
+      "version": "Inicial",
+      "citations": [
+        "202405463:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202405463:p4",
+        "clause": "We will not make an award exceeding $1,500,000 for a single 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 1525000,
+            "observed_on": "2024-05-04"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-05-01"
+          }
+        ],
+        "as_of": "2024-05-06"
+      },
+      "query": "We will not make an award exceeding $1,500,000 for a single 12-month budget period.",
+      "note": "Presupuesto anual de estudios de posgrado. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-42": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250213",
+      "deadline": "2025-02-13",
+      "version": "Inicial",
+      "citations": [
+        "20250213:p6"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250213:p6",
+        "clause": "You may request up to $250,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 252000,
+            "observed_on": "2025-02-10"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-12"
+      },
+      "query": "You may request up to $250,000.",
+      "note": "Monto del instituto avanzado. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-43": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202405463",
+      "deadline": "2024-05-13",
+      "version": "Inicial",
+      "citations": [
+        "202405463:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202405463:p4",
+        "clause": "IHEs that (a) qualify as an eligible HSI and (b) offer a postbaccalaureate certificate or postbaccalaureate degree program are eligible to apply for new grants under the PPOHA Program.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_eligible_hsi",
+          "postbaccalaureate_program_offered"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_eligible_hsi:1",
+            "value": true,
+            "observed_on": "2024-05-02"
+          },
+          {
+            "id": "exp:postbaccalaureate_program_offered:1",
+            "value": true,
+            "observed_on": "2024-05-01"
+          }
+        ],
+        "as_of": "2024-05-06"
+      },
+      "query": "IHEs that (a) qualify as an eligible HSI and (b) offer a postbaccalaureate certificate or postbaccalaureate degree program are eligible to apply for new grants under the PPOHA Program.",
+      "note": "Doble condición universitaria. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-44": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202113322",
+      "deadline": "2021-07-23",
+      "version": "Inicial",
+      "citations": [
+        "202113322:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202113322:p2",
+        "clause": "an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "administrative_cost_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 11750000,
+            "observed_on": "2021-07-15"
+          },
+          {
+            "id": "exp:administrative_cost_usd:1",
+            "value": 303000,
+            "observed_on": "2021-07-13"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2021-07-13"
+          }
+        ],
+        "as_of": "2021-07-16"
+      },
+      "query": "an eligible entity may use not more than 2.5 percent of the funds received under this program for the administrative costs of carrying out its responsibilities under this program.",
+      "note": "Partida de administración. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-45": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250213",
+      "deadline": "2025-02-13",
+      "version": "Inicial",
+      "citations": [
+        "20250213:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250213:p2",
+        "clause": "Projects must start between October 1, 2025, and September 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-03-01",
+            "observed_on": "2025-02-11"
+          }
+        ],
+        "as_of": "2025-02-12"
+      },
+      "query": "Projects must start between October 1, 2025, and September 1, 2026.",
+      "note": "Inicio del instituto. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-46": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250904",
+      "deadline": "2025-09-04",
+      "version": "Inicial",
+      "citations": [
+        "20250904:p8"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250904:p8",
+        "clause": "If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-09-01",
+            "observed_on": "2025-08-25"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-21"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026.",
+      "note": "Inicio de la ventana de septiembre. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-47": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311790",
+      "deadline": "2023-08-07",
+      "version": "Inicial",
+      "citations": [
+        "202311790:p5"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311790:p5",
+        "clause": "We will not make an award exceeding $2,000,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 2010000,
+            "observed_on": "2023-07-29"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2023-07-27"
+          }
+        ],
+        "as_of": "2023-07-31"
+      },
+      "query": "We will not make an award exceeding $2,000,000 for a single budget period of 12 months.",
+      "note": "Presupuesto del centro de infraestructura. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-48": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20558",
+      "deadline": "2020-11-10",
+      "version": "Inicial",
+      "citations": [
+        "20558:p2"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20558:p2",
+        "clause": "At least one (co) PI must be a member of an engineering department AND not have received engineering education or professional formation funding through EEC in the last three years.",
+        "check": "review_applicant",
+        "facts": [
+          "engineering_pi_without_eec_funding_last_three_years",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:engineering_pi_without_eec_funding_last_three_years:1",
+            "value": false,
+            "observed_on": "2020-11-01"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2020-11-01"
+          }
+        ],
+        "as_of": "2020-11-04"
+      },
+      "query": "At least one (co) PI must be a member of an engineering department AND not have received engineering education or professional formation funding through EEC in the last three years.",
+      "note": "Designación de la investigadora en ingeniería. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-49": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311790",
+      "deadline": "2023-08-07",
+      "version": "Inicial",
+      "citations": [
+        "202311790:p5"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311790:p5",
+        "clause": "Eligible Applicants: Research organizations, institutions, agencies, or consortia of such entities, with the demonstrated ability or capacity to carry out the activities described.",
+        "check": "review_applicant",
+        "facts": [
+          "research_and_infrastructure_assistance_capacity_demonstrated",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:research_and_infrastructure_assistance_capacity_demonstrated:1",
+            "value": false,
+            "observed_on": "2023-07-27"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2023-07-27"
+          }
+        ],
+        "as_of": "2023-07-31"
+      },
+      "query": "Eligible Applicants: Research organizations, institutions, agencies, or consortia of such entities, with the demonstrated ability or capacity to carry out the activities described.",
+      "note": "Capacidad de asistencia nacional. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-50": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20558",
+      "deadline": "2020-11-10",
+      "version": "Inicial",
+      "citations": [
+        "20558:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20558:p6",
+        "clause": "Maximum award duration is 24 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 24,
+            "observed_on": "2020-10-30"
+          }
+        ],
+        "as_of": "2020-11-04"
+      },
+      "query": "Maximum award duration is 24 months.",
+      "note": "Duración del estudio de formación. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-51": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250904",
+      "deadline": "2025-09-04",
+      "version": "Inicial",
+      "citations": [
+        "20250904:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250904:p7",
+        "clause": "You may request up to $75,000 for projects led by a single researcher.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "single_researcher_project"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 73000,
+            "observed_on": "2025-08-24"
+          },
+          {
+            "id": "exp:single_researcher_project:1",
+            "value": true,
+            "observed_on": "2025-08-22"
+          }
+        ],
+        "as_of": "2025-08-26"
+      },
+      "query": "You may request up to $75,000 for projects led by a single researcher.",
+      "note": "Presupuesto de investigadora individual. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-52": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23627",
+      "deadline": "2024-05-08",
+      "version": "Inicial",
+      "citations": [
+        "23627:p7"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23627:p7",
+        "clause": "Selected collaborative teams from the Ideas Lab will be invited to submit full proposals to NSF by the full proposal deadline.",
+        "check": "review_applicant",
+        "facts": [
+          "invited_to_submit_full_proposal",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": false,
+            "observed_on": "2024-04-29"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2024-04-27"
+          }
+        ],
+        "as_of": "2024-05-01"
+      },
+      "query": "Selected collaborative teams from the Ideas Lab will be invited to submit full proposals to NSF by the full proposal deadline.",
+      "note": "Invitación para la propuesta completa. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-53": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250213",
+      "deadline": "2025-02-13",
+      "version": "Inicial",
+      "citations": [
+        "20250213:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250213:p2",
+        "clause": "Projects must start between October 1, 2025, and September 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-10-01",
+            "observed_on": "2025-02-11"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-12"
+      },
+      "query": "Projects must start between October 1, 2025, and September 1, 2026.",
+      "note": "Inicio del instituto. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-54": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23627",
+      "deadline": "2024-05-08",
+      "version": "Inicial",
+      "citations": [
+        "23627:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23627:p9",
+        "clause": "If an individual is listed as PI or co-PI on more than one proposal to this solicitation, all proposals in excess of the limit for any person will be returned without review in the reverse order received.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_pi_proposal_submissions",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_pi_proposal_submissions:1",
+            "value": 1,
+            "observed_on": "2024-04-27"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2024-04-27"
+          }
+        ],
+        "as_of": "2024-05-01"
+      },
+      "query": "If an individual is listed as PI or co-PI on more than one proposal to this solicitation, all proposals in excess of the limit for any person will be returned without review in the reverse order received.",
+      "note": "Participación de la persona investigadora. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-55": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202511614",
+      "deadline": "2025-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202511614:p3"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202511614:p3",
+        "clause": "Applicants must include a letter in Appendix A from at least one site that indicates agreement to serve as a product and resource development site, at a minimum, in year one of the project.",
+        "check": "review_documents",
+        "facts": [
+          "development_site_letter_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:development_site_letter_uploaded:1",
+            "value": true,
+            "observed_on": "2025-07-14"
+          }
+        ],
+        "as_of": "2025-07-18"
+      },
+      "query": "Applicants must include a letter in Appendix A from at least one site that indicates agreement to serve as a product and resource development site, at a minimum, in year one of the project.",
+      "note": "Carta del centro de desarrollo. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-56": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202511614",
+      "deadline": "2025-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202511614:p3"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202511614:p3",
+        "clause": "Applicants must include a letter in Appendix A from at least one site that indicates agreement to serve as a product and resource development site, at a minimum, in year one of the project.",
+        "check": "review_documents",
+        "facts": [
+          "development_site_letter_uploaded",
+          "application_evidence_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:development_site_letter_uploaded:1",
+            "value": false,
+            "observed_on": "2025-07-17"
+          },
+          {
+            "id": "exp:application_evidence_fixed:1",
+            "value": false,
+            "observed_on": "2025-07-13"
+          }
+        ],
+        "as_of": "2025-07-18"
+      },
+      "query": "Applicants must include a letter in Appendix A from at least one site that indicates agreement to serve as a product and resource development site, at a minimum, in year one of the project.",
+      "note": "Carta del centro de desarrollo. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-57": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311789",
+      "deadline": "2023-08-18",
+      "version": "Inicial + Prórroga del 4 de agosto",
+      "citations": [
+        "202311789:p5"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311789:p5",
+        "clause": "Project Period: Up to 60 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2023-08-06"
+          }
+        ],
+        "as_of": "2023-08-11"
+      },
+      "query": "Project Period: Up to 60 months.",
+      "note": "Asistencia de instalaciones a distritos. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-58": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202405463",
+      "deadline": "2024-05-13",
+      "version": "Inicial",
+      "citations": [
+        "202405463:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202405463:p4",
+        "clause": "IHEs that (a) qualify as an eligible HSI and (b) offer a postbaccalaureate certificate or postbaccalaureate degree program are eligible to apply for new grants under the PPOHA Program.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_is_eligible_hsi",
+          "postbaccalaureate_program_offered",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_is_eligible_hsi:1",
+            "value": true,
+            "observed_on": "2024-05-02"
+          },
+          {
+            "id": "exp:postbaccalaureate_program_offered:1",
+            "value": false,
+            "observed_on": "2024-05-01"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-05-01"
+          }
+        ],
+        "as_of": "2024-05-06"
+      },
+      "query": "IHEs that (a) qualify as an eligible HSI and (b) offer a postbaccalaureate certificate or postbaccalaureate degree program are eligible to apply for new grants under the PPOHA Program.",
+      "note": "Doble condición universitaria. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-59": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "2304",
+      "deadline": "2024-11-21",
+      "version": "Modificación 4 del 2 de octubre",
+      "citations": [
+        "2304:p6"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "2304:p6",
+        "clause": "the grants cannot be longer than three years in duration, and no extensions will be granted.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 39,
+            "observed_on": "2024-11-09"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-09"
+          }
+        ],
+        "as_of": "2024-11-14"
+      },
+      "query": "the grants cannot be longer than three years in duration, and no extensions will be granted.",
+      "note": "Duración del proyecto comunitario. Dictamen calculado al corte a partir del pasaje y las constancias."
+    },
+    "blind24-60": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202511614",
+      "deadline": "2025-07-25",
+      "version": "Inicial",
+      "citations": [
+        "202511614:p1"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202511614:p1",
+        "clause": "We will not make an award exceeding $400,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 402000,
+            "observed_on": "2025-07-16"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-07-13"
+          }
+        ],
+        "as_of": "2025-07-18"
+      },
+      "query": "We will not make an award exceeding $400,000 for a single budget period of 12 months.",
+      "note": "Desarrollo de tecnología accesible. Dictamen calculado al corte a partir del pasaje y las constancias."
+    }
+  }
+}

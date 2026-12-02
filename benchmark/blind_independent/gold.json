@@ -1,0 +1,1713 @@
+{
+  "cases": {
+    "blind11-01": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23544",
+      "deadline": "2023-12-05",
+      "version": "Inicial",
+      "citations": [
+        "23544:p2"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23544:p2",
+        "clause": "PIs who choose to carry out the postdoctoral fellowship at the organization where they received their PhD or their current organization at the time of submission must present a strong justification and clearly explain the benefits of this choice to their research and educational goals.",
+        "check": "review_documents",
+        "facts": [
+          "host_same_as_doctoral_institution",
+          "host_justification_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:host_same_as_doctoral_institution:1",
+            "value": true,
+            "observed_on": "2023-11-26"
+          },
+          {
+            "id": "exp:host_justification_uploaded:1",
+            "value": false,
+            "observed_on": "2023-11-27"
+          }
+        ],
+        "as_of": "2023-11-28"
+      },
+      "query": "PIs who choose to carry out the postdoctoral fellowship at the organization where they received their PhD or their current organization at the time of submission must present a strong justification and clearly explain the benefits of this choice to their research and educational goals.",
+      "note": "Puede incorporar la justificación exigida para la sede elegida."
+    },
+    "blind11-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23544",
+      "deadline": "2023-12-05",
+      "version": "Inicial",
+      "citations": [
+        "23544:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23544:p2",
+        "clause": "Individuals may submit only one proposal per year.",
+        "check": "review_applicant",
+        "facts": [
+          "proposals_this_year",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:proposals_this_year:1",
+            "value": 1,
+            "observed_on": "2023-11-23"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-11-27"
+          }
+        ],
+        "as_of": "2023-11-28"
+      },
+      "query": "Individuals may submit only one proposal per year.",
+      "note": "La nueva postulación excedería el máximo personal."
+    },
+    "blind11-03": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23544",
+      "deadline": "2023-12-05",
+      "version": "Inicial",
+      "citations": [
+        "23544:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23544:p2",
+        "clause": "Be a U.S. citizen, national, or permanent resident at the time the proposal is submitted;",
+        "check": "review_applicant",
+        "facts": [
+          "citizenship"
+        ],
+        "observations": [
+          {
+            "id": "exp:citizenship:1",
+            "value": "us_permanent_resident",
+            "observed_on": "2023-11-24"
+          }
+        ],
+        "as_of": "2023-11-28"
+      },
+      "query": "Be a U.S. citizen, national, or permanent resident at the time the proposal is submitted;",
+      "note": "La residencia permanente está incluida entre las condiciones aceptadas."
+    },
+    "blind11-04": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311469",
+      "deadline": "2023-07-31",
+      "version": "Inicial",
+      "citations": [
+        "202311469:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311469:p3",
+        "clause": "Project Period: Up to 48 months.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 60,
+            "observed_on": "2023-07-19"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-22"
+          }
+        ],
+        "as_of": "2023-07-24"
+      },
+      "query": "Project Period: Up to 48 months.",
+      "note": "La duración fija supera 48 meses."
+    },
+    "blind11-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24530",
+      "deadline": "2024-04-24",
+      "version": "Inicial",
+      "citations": [
+        "24530:p8"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24530:p8",
+        "clause": "Full equipment quotes are required for Areas (1), (2), and (4) and must be provided in the Supplementary Document section.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "itemized_vendor_quote_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Area (2) Computing Campus",
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:itemized_vendor_quote_uploaded:1",
+            "value": false,
+            "observed_on": "2024-04-16"
+          }
+        ],
+        "as_of": "2024-04-17"
+      },
+      "query": "Full equipment quotes are required for Areas (1), (2), and (4) and must be provided in the Supplementary Document section.",
+      "note": "A la fecha de corte todavía no consta la cotización requerida."
+    },
+    "blind11-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23519",
+      "deadline": "2023-11-15",
+      "version": "Inicial",
+      "citations": [
+        "23519:p9"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23519:p9",
+        "clause": "nor does MRI support requests for multiple independent instruments.",
+        "check": "review_scope",
+        "facts": [
+          "independent_instruments_requested",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:independent_instruments_requested:1",
+            "value": 2,
+            "observed_on": "2023-11-05"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-11-05"
+          }
+        ],
+        "as_of": "2023-11-08"
+      },
+      "query": "nor does MRI support requests for multiple independent instruments.",
+      "note": "La configuración fija solicita más de un instrumento independiente."
+    },
+    "blind11-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202400151",
+      "deadline": "2024-03-18",
+      "version": "Inicial",
+      "citations": [
+        "202400151:p3"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202400151:p3",
+        "clause": "GPA short-term projects: Up to 18 months. GPA long-term projects: Up to 24 months.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "GPA Long-term (84.021B)",
+            "observed_on": "2024-03-07"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 26,
+            "observed_on": "2024-03-10"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-03-10"
+          }
+        ],
+        "as_of": "2024-03-11"
+      },
+      "query": "GPA short-term projects: Up to 18 months. GPA long-term projects: Up to 24 months.",
+      "note": "La vigencia supera 24 meses y se puede ajustar."
+    },
+    "blind11-08": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24530",
+      "deadline": "2024-04-24",
+      "version": "Inicial",
+      "citations": [
+        "24530:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24530:p8",
+        "clause": "Software license fees are not allowed.",
+        "check": "review_budget",
+        "facts": [
+          "software_license_fees_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:software_license_fees_usd:1",
+            "value": 14000,
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-04-16"
+          }
+        ],
+        "as_of": "2024-04-17"
+      },
+      "query": "Software license fees are not allowed.",
+      "note": "La partida no es admisible y puede retirarse."
+    },
+    "blind11-09": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23519",
+      "deadline": "2023-11-15",
+      "version": "Inicial",
+      "citations": [
+        "23519:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23519:p2",
+        "clause": "a maximum of three proposals in Tracks 1 and 2, with no more than two (2) submissions in Track 1 and no more than one (1) submission in Track 2.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "prior_track1_submissions",
+          "prior_track2_submissions",
+          "institutional_slot_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Track 1",
+            "observed_on": "2023-11-04"
+          },
+          {
+            "id": "exp:prior_track1_submissions:1",
+            "value": 2,
+            "observed_on": "2023-11-07"
+          },
+          {
+            "id": "exp:prior_track2_submissions:1",
+            "value": 1,
+            "observed_on": "2023-11-06"
+          },
+          {
+            "id": "exp:institutional_slot_fixed:1",
+            "value": true,
+            "observed_on": "2023-11-04"
+          }
+        ],
+        "as_of": "2023-11-08"
+      },
+      "query": "a maximum of three proposals in Tracks 1 and 2, with no more than two (2) submissions in Track 1 and no more than one (1) submission in Track 2.",
+      "note": "La solicitud sería la tercera de la vía y la cuarta entre las dos vías."
+    },
+    "blind11-10": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24530",
+      "deadline": "2024-04-24",
+      "version": "Inicial",
+      "citations": [
+        "24530:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24530:p3",
+        "clause": "Area (2) Computing and the Computing Continuum for the Campus awards will be supported at up to $700,000 total for up to 2 years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Area (2) Computing Campus",
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 700000,
+            "observed_on": "2024-04-12"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 2,
+            "observed_on": "2024-04-15"
+          }
+        ],
+        "as_of": "2024-04-17"
+      },
+      "query": "Area (2) Computing and the Computing Continuum for the Campus awards will be supported at up to $700,000 total for up to 2 years.",
+      "note": "La vía de campus admite ese monto durante dos años."
+    },
+    "blind11-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311469",
+      "deadline": "2023-07-31",
+      "version": "Inicial",
+      "citations": [
+        "202311469:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311469:p3",
+        "clause": "The maximum annual amount an applicant may receive under this program for a 12- month budget period is $500,000 or the amount equivalent to the product of $100 multiplied by the institution’s total number of Pell Grant recipients in FY 2022, whichever amount is greater.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "fy2022_pell_recipient_count",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 640000,
+            "observed_on": "2023-07-21"
+          },
+          {
+            "id": "exp:fy2022_pell_recipient_count:1",
+            "value": 6200,
+            "observed_on": "2023-07-23"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-07-22"
+          }
+        ],
+        "as_of": "2023-07-24"
+      },
+      "query": "The maximum annual amount an applicant may receive under this program for a 12- month budget period is $500,000 or the amount equivalent to the product of $100 multiplied by the institution’s total number of Pell Grant recipients in FY 2022, whichever amount is greater.",
+      "note": "Puede reducir la anualidad de USD 640,000 al techo de USD 620,000."
+    },
+    "blind11-12": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202400151",
+      "deadline": "2024-03-18",
+      "version": "Inicial",
+      "citations": [
+        "202400151:p3"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202400151:p3",
+        "clause": "GPA short-term projects: Up to 18 months. GPA long-term projects: Up to 24 months.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "GPA Long-term (84.021B)",
+            "observed_on": "2024-03-07"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 24,
+            "observed_on": "2024-03-10"
+          }
+        ],
+        "as_of": "2024-03-11"
+      },
+      "query": "GPA short-term projects: Up to 18 months. GPA long-term projects: Up to 24 months.",
+      "note": "La modalidad larga contempla una vigencia máxima de 24 meses."
+    },
+    "blind11-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23544",
+      "deadline": "2023-12-05",
+      "version": "Inicial",
+      "citations": [
+        "23544:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23544:p2",
+        "clause": "Must not hold a tenure-track position",
+        "check": "review_applicant",
+        "facts": [
+          "tenure_track_position",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:tenure_track_position:1",
+            "value": true,
+            "observed_on": "2023-11-26"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-11-27"
+          }
+        ],
+        "as_of": "2023-11-28"
+      },
+      "query": "Must not hold a tenure-track position",
+      "note": "La candidata no cumple la restricción del nombramiento."
+    },
+    "blind11-14": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24527",
+      "deadline": "2024-04-12",
+      "version": "Inicial",
+      "citations": [
+        "24527:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24527:p3",
+        "clause": "A PI or a co-PI may participate in only one GCR project at a time. This includes currently funded projects and those currently under review.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_currently_funded_gcr_projects",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_currently_funded_gcr_projects:1",
+            "value": 1,
+            "observed_on": "2024-04-02"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-04"
+          }
+        ],
+        "as_of": "2024-04-05"
+      },
+      "query": "A PI or a co-PI may participate in only one GCR project at a time. This includes currently funded projects and those currently under review.",
+      "note": "La persona designada ya participa en un proyecto activo."
+    },
+    "blind11-15": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202408328",
+      "deadline": "2024-07-15",
+      "version": "Inicial",
+      "citations": [
+        "202408328:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408328:p3",
+        "clause": "This matching requirement does not apply to a grant recipient that is an IHE eligible to receive funds under part A or part B of title III or under title V of the HEA.",
+        "check": "review_budget",
+        "facts": [
+          "title_iii_or_v_eligible",
+          "annual_grant_aid_usd",
+          "annual_nonfederal_cash_for_grant_aid_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:title_iii_or_v_eligible:1",
+            "value": true,
+            "observed_on": "2024-07-05"
+          },
+          {
+            "id": "exp:annual_grant_aid_usd:1",
+            "value": 60000,
+            "observed_on": "2024-07-04"
+          },
+          {
+            "id": "exp:annual_nonfederal_cash_for_grant_aid_usd:1",
+            "value": 0,
+            "observed_on": "2024-07-03"
+          }
+        ],
+        "as_of": "2024-07-08"
+      },
+      "query": "This matching requirement does not apply to a grant recipient that is an IHE eligible to receive funds under part A or part B of title III or under title V of the HEA.",
+      "note": "La elegibilidad acreditada dispensa la contrapartida de ayuda."
+    },
+    "blind11-16": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24527",
+      "deadline": "2024-04-12",
+      "version": "Inicial",
+      "citations": [
+        "24527:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24527:p2",
+        "clause": "The total budget for Phase I may not exceed $1,200,000, and the total for Phase II may not exceed $2,400,000.",
+        "check": "review_budget",
+        "facts": [
+          "phase_one_request_usd",
+          "phase_two_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:phase_one_request_usd:1",
+            "value": 1260000,
+            "observed_on": "2024-03-31"
+          },
+          {
+            "id": "exp:phase_two_request_usd:1",
+            "value": 2200000,
+            "observed_on": "2024-04-04"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-04-04"
+          }
+        ],
+        "as_of": "2024-04-05"
+      },
+      "query": "The total budget for Phase I may not exceed $1,200,000, and the total for Phase II may not exceed $2,400,000.",
+      "note": "El total bajo el máximo combinado no subsana el tope de la primera fase."
+    },
+    "blind11-17": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202400151",
+      "deadline": "2024-03-18",
+      "version": "Inicial",
+      "citations": [
+        "202400151:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202400151:p3",
+        "clause": "Eligible Applicants: (1) IHEs, (2) SEAs, (3) private nonprofit educational organizations, and (4) consortia of these entities.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "for_profit_tour_operator",
+            "observed_on": "2024-03-08"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-03-10"
+          }
+        ],
+        "as_of": "2024-03-11"
+      },
+      "query": "Eligible Applicants: (1) IHEs, (2) SEAs, (3) private nonprofit educational organizations, and (4) consortia of these entities.",
+      "note": "La sociedad mercantil no pertenece a las clases elegibles."
+    },
+    "blind11-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24527",
+      "deadline": "2024-04-12",
+      "version": "Inicial",
+      "citations": [
+        "24527:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24527:p3",
+        "clause": "No PI or co-PI may participate in any role, such as researcher, consultant, co-PI or PI in any other GCR proposal currently under review.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_gcr_proposals_under_review",
+          "other_gcr_role",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_gcr_proposals_under_review:1",
+            "value": 1,
+            "observed_on": "2024-04-01"
+          },
+          {
+            "id": "exp:other_gcr_role:1",
+            "value": "consultant",
+            "observed_on": "2024-04-04"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-03"
+          }
+        ],
+        "as_of": "2024-04-05"
+      },
+      "query": "No PI or co-PI may participate in any role, such as researcher, consultant, co-PI or PI in any other GCR proposal currently under review.",
+      "note": "La restricción abarca también el papel de asesor en otra propuesta."
+    },
+    "blind11-19": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24530",
+      "deadline": "2024-04-24",
+      "version": "Inicial",
+      "citations": [
+        "24530:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24530:p3",
+        "clause": "Area (2) Computing and the Computing Continuum for the Campus awards will be supported at up to $700,000 total for up to 2 years.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_years",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Area (2) Computing Campus",
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 3,
+            "observed_on": "2024-04-15"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-16"
+          }
+        ],
+        "as_of": "2024-04-17"
+      },
+      "query": "Area (2) Computing and the Computing Continuum for the Campus awards will be supported at up to $700,000 total for up to 2 years.",
+      "note": "La duración fija supera el límite para la vía elegida."
+    },
+    "blind11-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23519",
+      "deadline": "2023-11-15",
+      "version": "Inicial",
+      "citations": [
+        "23519:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23519:p4",
+        "clause": "Track 1 proposals requesting funds from NSF less than $100,000 will be accepted only from: a) eligible performing organizations requesting instrumentation supporting research in the disciplines of mathematics or social, behavioral and economic sciences; or b) non-Ph.D.-granting institutions of higher education requesting instrumentation supporting research in any NSF-supported disciplines.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "instrument_discipline",
+          "phd_granting_institution",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Track 1",
+            "observed_on": "2023-11-04"
+          },
+          {
+            "id": "exp:instrument_discipline:1",
+            "value": "social_behavioral_economic_sciences",
+            "observed_on": "2023-11-07"
+          },
+          {
+            "id": "exp:phd_granting_institution:1",
+            "value": true,
+            "observed_on": "2023-11-03"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 94000,
+            "observed_on": "2023-11-06"
+          }
+        ],
+        "as_of": "2023-11-08"
+      },
+      "query": "Track 1 proposals requesting funds from NSF less than $100,000 will be accepted only from: a) eligible performing organizations requesting instrumentation supporting research in the disciplines of mathematics or social, behavioral and economic sciences; or b) non-Ph.D.-granting institutions of higher education requesting instrumentation supporting research in any NSF-supported disciplines.",
+      "note": "La excepción de disciplina permite el monto inferior al umbral."
+    },
+    "blind11-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23544",
+      "deadline": "2023-12-05",
+      "version": "Inicial",
+      "citations": [
+        "23544:p2"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23544:p2",
+        "clause": "Have earned a doctoral degree, or expect to have earned the doctoral degree in a field of Science, Technology, Engineering, or Mathematics (STEM), STEM Education, Education, or a related discipline earned no more than 24 months before the proposal deadline or will earn such a degree within 10 months after the proposal deadline;",
+        "check": "review_applicant",
+        "facts": [
+          "doctoral_degree_date",
+          "doctorate_discipline"
+        ],
+        "observations": [
+          {
+            "id": "exp:doctoral_degree_date:1",
+            "value": "2021-12-04",
+            "observed_on": "2023-11-27"
+          },
+          {
+            "id": "exp:doctoral_degree_date:2",
+            "value": "2021-12-06",
+            "observed_on": "2023-11-27"
+          },
+          {
+            "id": "exp:doctorate_discipline:1",
+            "value": "stem_education",
+            "observed_on": "2023-11-27"
+          }
+        ],
+        "as_of": "2023-11-28"
+      },
+      "query": "Have earned a doctoral degree, or expect to have earned the doctoral degree in a field of Science, Technology, Engineering, or Mathematics (STEM), STEM Education, Education, or a related discipline earned no more than 24 months before the proposal deadline or will earn such a degree within 10 months after the proposal deadline;",
+      "note": "Las dos fechas vigentes caen a lados distintos del límite."
+    },
+    "blind11-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23519",
+      "deadline": "2023-11-15",
+      "version": "Inicial",
+      "citations": [
+        "23519:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23519:p4",
+        "clause": "Cost sharing requirements for new awards in the MRI Program are waived for a period of 5 years beginning with the FY 2023 MRI competition.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2023-11-05"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 233000,
+            "observed_on": "2023-11-06"
+          }
+        ],
+        "as_of": "2023-11-08"
+      },
+      "query": "Cost sharing requirements for new awards in the MRI Program are waived for a period of 5 years beginning with the FY 2023 MRI competition.",
+      "note": "La dispensa temporal está vigente para la ronda."
+    },
+    "blind11-23": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202400151",
+      "deadline": "2024-03-18",
+      "version": "Inicial",
+      "citations": [
+        "202400151:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202400151:p3",
+        "clause": "Note: The Department is not bound by any estimates in this notice.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "grant_track"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 315000,
+            "observed_on": "2024-03-09"
+          },
+          {
+            "id": "exp:grant_track:1",
+            "value": "GPA Long-term (84.021B)",
+            "observed_on": "2024-03-07"
+          }
+        ],
+        "as_of": "2024-03-11"
+      },
+      "query": "Note: The Department is not bound by any estimates in this notice.",
+      "note": "El rango de financiación es una estimación y no fija un límite."
+    },
+    "blind11-24": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311469",
+      "deadline": "2023-07-31",
+      "version": "Inicial",
+      "citations": [
+        "202311469:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311469:p3",
+        "clause": "Institutions of higher education that awarded a total of $250,000 or more of Federal Pell Grant funds during FY 2022 to students enrolled at the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fy2022_pell_awarded_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "accredited_us_public_university",
+            "observed_on": "2023-07-21"
+          },
+          {
+            "id": "exp:fy2022_pell_awarded_usd:1",
+            "value": 250000,
+            "observed_on": "2023-07-19"
+          }
+        ],
+        "as_of": "2023-07-24"
+      },
+      "query": "Institutions of higher education that awarded a total of $250,000 or more of Federal Pell Grant funds during FY 2022 to students enrolled at the institution.",
+      "note": "Se cumple el mínimo inclusivo del año aplicable."
+    },
+    "blind11-25": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23519",
+      "deadline": "2023-11-15",
+      "version": "Inicial",
+      "citations": [
+        "23519:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23519:p4",
+        "clause": "Track 1 proposals requesting funds from NSF less than $100,000 will be accepted only from: a) eligible performing organizations requesting instrumentation supporting research in the disciplines of mathematics or social, behavioral and economic sciences; or b) non-Ph.D.-granting institutions of higher education requesting instrumentation supporting research in any NSF-supported disciplines.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "phd_granting_institution",
+          "instrument_discipline",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Track 1",
+            "observed_on": "2023-11-04"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 96000,
+            "observed_on": "2023-11-06"
+          },
+          {
+            "id": "exp:phd_granting_institution:1",
+            "value": true,
+            "observed_on": "2023-11-03"
+          },
+          {
+            "id": "exp:instrument_discipline:1",
+            "value": "materials_engineering",
+            "observed_on": "2023-11-07"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-11-05"
+          }
+        ],
+        "as_of": "2023-11-08"
+      },
+      "query": "Track 1 proposals requesting funds from NSF less than $100,000 will be accepted only from: a) eligible performing organizations requesting instrumentation supporting research in the disciplines of mathematics or social, behavioral and economic sciences; or b) non-Ph.D.-granting institutions of higher education requesting instrumentation supporting research in any NSF-supported disciplines.",
+      "note": "El monto de esta vía se puede elevar al umbral."
+    },
+    "blind11-26": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23544",
+      "deadline": "2023-12-05",
+      "version": "Inicial",
+      "citations": [
+        "23544:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23544:p2",
+        "clause": "Have earned a doctoral degree, or expect to have earned the doctoral degree in a field of Science, Technology, Engineering, or Mathematics (STEM), STEM Education, Education, or a related discipline earned no more than 24 months before the proposal deadline or will earn such a degree within 10 months after the proposal deadline;",
+        "check": "review_applicant",
+        "facts": [
+          "doctoral_degree_date",
+          "doctorate_discipline"
+        ],
+        "observations": [
+          {
+            "id": "exp:doctoral_degree_date:1",
+            "value": "2021-12-05",
+            "observed_on": "2023-11-23"
+          },
+          {
+            "id": "exp:doctorate_discipline:1",
+            "value": "stem_education",
+            "observed_on": "2023-11-27"
+          }
+        ],
+        "as_of": "2023-11-28"
+      },
+      "query": "Have earned a doctoral degree, or expect to have earned the doctoral degree in a field of Science, Technology, Engineering, or Mathematics (STEM), STEM Education, Education, or a related discipline earned no more than 24 months before the proposal deadline or will earn such a degree within 10 months after the proposal deadline;",
+      "note": "La fecha del doctorado cae exactamente a 24 meses de la fecha límite."
+    },
+    "blind11-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23519",
+      "deadline": "2023-11-15",
+      "version": "Inicial",
+      "citations": [
+        "23519:p22"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23519:p22",
+        "clause": "Each statement must be signed by the designated collaborator/user.",
+        "check": "review_documents",
+        "facts": [
+          "instrument_user_statement_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:instrument_user_statement_signed:1",
+            "value": false,
+            "observed_on": "2023-11-06"
+          }
+        ],
+        "as_of": "2023-11-08"
+      },
+      "query": "Each statement must be signed by the designated collaborator/user.",
+      "note": "La firma llegará antes de enviar, después del corte de revisión."
+    },
+    "blind11-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24527",
+      "deadline": "2024-04-12",
+      "version": "Inicial",
+      "citations": [
+        "24527:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24527:p2",
+        "clause": "The total budget for Phase I may not exceed $1,200,000, and the total for Phase II may not exceed $2,400,000.",
+        "check": "review_budget",
+        "facts": [
+          "phase_one_request_usd",
+          "phase_two_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:phase_one_request_usd:1",
+            "value": 1200000,
+            "observed_on": "2024-03-31"
+          },
+          {
+            "id": "exp:phase_two_request_usd:1",
+            "value": 2400000,
+            "observed_on": "2024-04-04"
+          }
+        ],
+        "as_of": "2024-04-05"
+      },
+      "query": "The total budget for Phase I may not exceed $1,200,000, and the total for Phase II may not exceed $2,400,000.",
+      "note": "Las dos fases están en sus máximos respectivos."
+    },
+    "blind11-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202408328",
+      "deadline": "2024-07-15",
+      "version": "Inicial",
+      "citations": [
+        "202408328:p3"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408328:p3",
+        "clause": "This agreement must be submitted with the application.",
+        "check": "review_documents",
+        "facts": [
+          "applicant_type",
+          "group_agreement_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "eligible_ihe_consortium",
+            "observed_on": "2024-07-05"
+          },
+          {
+            "id": "exp:group_agreement_uploaded:1",
+            "value": false,
+            "observed_on": "2024-07-07"
+          }
+        ],
+        "as_of": "2024-07-08"
+      },
+      "query": "This agreement must be submitted with the application.",
+      "note": "El acuerdo de la solicitud colectiva todavía no consta al corte."
+    },
+    "blind11-30": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202311469",
+      "deadline": "2023-07-31",
+      "version": "Inicial",
+      "citations": [
+        "202311469:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311469:p3",
+        "clause": "The maximum annual amount an applicant may receive under this program for a 12- month budget period is $500,000 or the amount equivalent to the product of $100 multiplied by the institution’s total number of Pell Grant recipients in FY 2022, whichever amount is greater.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "fy2022_pell_recipient_count"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 620000,
+            "observed_on": "2023-07-21"
+          },
+          {
+            "id": "exp:fy2022_pell_recipient_count:1",
+            "value": 6200,
+            "observed_on": "2023-07-23"
+          }
+        ],
+        "as_of": "2023-07-24"
+      },
+      "query": "The maximum annual amount an applicant may receive under this program for a 12- month budget period is $500,000 or the amount equivalent to the product of $100 multiplied by the institution’s total number of Pell Grant recipients in FY 2022, whichever amount is greater.",
+      "note": "El importe coincide con el mayor de los dos valores definidos."
+    },
+    "blind11-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202408328",
+      "deadline": "2024-07-15",
+      "version": "Inicial",
+      "citations": [
+        "202408328:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408328:p4",
+        "clause": "For project types other than a regular SSS project, an applicant must propose to serve 100 percent of the students in the specific project type.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_type_population_percent",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Students with Disabilities SSS",
+            "observed_on": "2024-07-03"
+          },
+          {
+            "id": "exp:project_type_population_percent:1",
+            "value": 92,
+            "observed_on": "2024-07-07"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-05"
+          }
+        ],
+        "as_of": "2024-07-08"
+      },
+      "query": "For project types other than a regular SSS project, an applicant must propose to serve 100 percent of the students in the specific project type.",
+      "note": "La vía específica requiere que toda la cohorte pertenezca a su población."
+    },
+    "blind11-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202311469",
+      "deadline": "2023-07-31",
+      "version": "Inicial",
+      "citations": [
+        "202311469:p1"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311469:p1",
+        "clause": "Applicants must include in the one-page abstract submitted with the application a statement indicating whether the competitive preference priority is addressed.",
+        "check": "review_documents",
+        "facts": [
+          "abstract_priority_statement_uploaded",
+          "ccampis_priority_addressed"
+        ],
+        "observations": [
+          {
+            "id": "exp:abstract_priority_statement_uploaded:1",
+            "value": false,
+            "observed_on": "2023-07-23"
+          },
+          {
+            "id": "exp:ccampis_priority_addressed:1",
+            "value": false,
+            "observed_on": "2023-07-22"
+          }
+        ],
+        "as_of": "2023-07-24"
+      },
+      "query": "Applicants must include in the one-page abstract submitted with the application a statement indicating whether the competitive preference priority is addressed.",
+      "note": "El resumen debe declarar si la candidatura aborda la preferencia."
+    },
+    "blind11-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202408328",
+      "deadline": "2024-07-15",
+      "version": "Inicial",
+      "citations": [
+        "202408328:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408328:p3",
+        "clause": "must provide matching funds, in cash, from non-Federal funds, in an amount that is not less than 33 percent of the total amount of the SSS Program funds used for this aid.",
+        "check": "review_budget",
+        "facts": [
+          "annual_grant_aid_usd",
+          "annual_nonfederal_cash_for_grant_aid_usd",
+          "title_iii_or_v_eligible",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_grant_aid_usd:1",
+            "value": 60000,
+            "observed_on": "2024-07-04"
+          },
+          {
+            "id": "exp:annual_nonfederal_cash_for_grant_aid_usd:1",
+            "value": 18000,
+            "observed_on": "2024-07-03"
+          },
+          {
+            "id": "exp:title_iii_or_v_eligible:1",
+            "value": false,
+            "observed_on": "2024-07-05"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-07-05"
+          }
+        ],
+        "as_of": "2024-07-08"
+      },
+      "query": "must provide matching funds, in cash, from non-Federal funds, in an amount that is not less than 33 percent of the total amount of the SSS Program funds used for this aid.",
+      "note": "Faltan USD 1,800 de aporte en efectivo por anualidad."
+    },
+    "blind11-34": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24527",
+      "deadline": "2024-04-12",
+      "version": "Inicial",
+      "citations": [
+        "24527:p7"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24527:p7",
+        "clause": "Each proposal must contain a Convergence Management Plan that describes how the project will be managed across disciplines, organizations, and partners over time.",
+        "check": "review_documents",
+        "facts": [
+          "convergence_management_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:convergence_management_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2024-03-31"
+          }
+        ],
+        "as_of": "2024-04-05"
+      },
+      "query": "Each proposal must contain a Convergence Management Plan that describes how the project will be managed across disciplines, organizations, and partners over time.",
+      "note": "El expediente contiene el plan requerido."
+    },
+    "blind11-35": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202311469",
+      "deadline": "2023-07-31",
+      "version": "Inicial",
+      "citations": [
+        "202311469:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202311469:p3",
+        "clause": "Institutions of higher education that awarded a total of $250,000 or more of Federal Pell Grant funds during FY 2022 to students enrolled at the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "fy2022_pell_awarded_usd",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:fy2022_pell_awarded_usd:1",
+            "value": 249900,
+            "observed_on": "2023-07-19"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-21"
+          }
+        ],
+        "as_of": "2023-07-24"
+      },
+      "query": "Institutions of higher education that awarded a total of $250,000 or more of Federal Pell Grant funds during FY 2022 to students enrolled at the institution.",
+      "note": "El año 2022 queda por debajo del mínimo aunque el siguiente resulte mayor."
+    },
+    "blind11-36": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202400151",
+      "deadline": "2024-03-18",
+      "version": "Inicial",
+      "citations": [
+        "202400151:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202400151:p2",
+        "clause": "the language to be studied must be indigenous to the host country and maximum use must be made of local institutions and personnel (34 CFR 664.14).",
+        "check": "review_scope",
+        "facts": [
+          "language_indigenous_to_host",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:language_indigenous_to_host:1",
+            "value": false,
+            "observed_on": "2024-03-07"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-03-10"
+          }
+        ],
+        "as_of": "2024-03-11"
+      },
+      "query": "the language to be studied must be indigenous to the host country and maximum use must be made of local institutions and personnel (34 CFR 664.14).",
+      "note": "El diseño inamovible incumple la condición del idioma."
+    },
+    "blind11-37": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202408328",
+      "deadline": "2024-07-15",
+      "version": "Inicial",
+      "citations": [
+        "202408328:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408328:p3",
+        "clause": "Eligible Applicants: IHEs or combinations of IHEs.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_he_institution",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit_training_center",
+            "observed_on": "2024-07-05"
+          },
+          {
+            "id": "exp:eligible_he_institution:1",
+            "value": false,
+            "observed_on": "2024-07-04"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-05"
+          }
+        ],
+        "as_of": "2024-07-08"
+      },
+      "query": "Eligible Applicants: IHEs or combinations of IHEs.",
+      "note": "El solicitante fijo no es una institución de educación superior ni un grupo de ellas."
+    },
+    "blind11-38": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24530",
+      "deadline": "2024-04-24",
+      "version": "Inicial",
+      "citations": [
+        "24530:p7"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24530:p7",
+        "clause": "This Campus CI plan must be included as a Supplementary Document and is limited to no more than 5 pages.",
+        "check": "review_documents",
+        "facts": [
+          "campus_ci_plan_uploaded",
+          "campus_ci_plan_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:campus_ci_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2024-04-15"
+          },
+          {
+            "id": "exp:campus_ci_plan_pages:1",
+            "value": 5,
+            "observed_on": "2024-04-16"
+          }
+        ],
+        "as_of": "2024-04-17"
+      },
+      "query": "This Campus CI plan must be included as a Supplementary Document and is limited to no more than 5 pages.",
+      "note": "El suplemento está incorporado y ocupa justo el máximo permitido."
+    },
+    "blind11-39": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24530",
+      "deadline": "2024-04-24",
+      "version": "Inicial",
+      "citations": [
+        "24530:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24530:p4",
+        "clause": "For Area (1) Data-Driven Networking Infrastructure for the Campus, Area (2) Computing and the Computing Continuum for the Campus, and Area (4) Data Storage for the Campus, past and current recipients in these areas are not eligible to submit a proposal(s) to that area again for 5 years from the previous award start date.",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "area_same_campus_award",
+          "previous_campus_award_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Area (2) Computing Campus",
+            "observed_on": "2024-04-13"
+          },
+          {
+            "id": "exp:area_same_campus_award:1",
+            "value": true,
+            "observed_on": "2024-04-12"
+          },
+          {
+            "id": "exp:previous_campus_award_start_date:1",
+            "value": "2021-10-01",
+            "observed_on": "2024-04-16"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-15"
+          }
+        ],
+        "as_of": "2024-04-17"
+      },
+      "query": "For Area (1) Data-Driven Networking Infrastructure for the Campus, Area (2) Computing and the Computing Continuum for the Campus, and Area (4) Data Storage for the Campus, past and current recipients in these areas are not eligible to submit a proposal(s) to that area again for 5 years from the previous award start date.",
+      "note": "La candidatura fija repite el área dentro de cinco años."
+    },
+    "blind11-40": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24527",
+      "deadline": "2024-04-12",
+      "version": "Inicial",
+      "citations": [
+        "24527:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24527:p7",
+        "clause": "Each proposal must contain a Convergence Management Plan that describes how the project will be managed across disciplines, organizations, and partners over time.",
+        "check": "review_documents",
+        "facts": [
+          "convergence_management_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:convergence_management_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2024-04-03"
+          }
+        ],
+        "as_of": "2024-04-05"
+      },
+      "query": "Each proposal must contain a Convergence Management Plan that describes how the project will be managed across disciplines, organizations, and partners over time.",
+      "note": "El plan obligatorio aún no figuraba en el expediente en la fecha de evaluación."
+    },
+    "blind11-41": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202408328",
+      "deadline": "2024-07-15",
+      "version": "Inicial",
+      "citations": [
+        "202408328:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408328:p3",
+        "clause": "must provide matching funds, in cash, from non-Federal funds, in an amount that is not less than 33 percent of the total amount of the SSS Program funds used for this aid.",
+        "check": "review_budget",
+        "facts": [
+          "annual_grant_aid_usd",
+          "annual_nonfederal_cash_for_grant_aid_usd",
+          "title_iii_or_v_eligible"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_grant_aid_usd:1",
+            "value": 60000,
+            "observed_on": "2024-07-04"
+          },
+          {
+            "id": "exp:annual_nonfederal_cash_for_grant_aid_usd:1",
+            "value": 19800,
+            "observed_on": "2024-07-03"
+          },
+          {
+            "id": "exp:title_iii_or_v_eligible:1",
+            "value": false,
+            "observed_on": "2024-07-05"
+          }
+        ],
+        "as_of": "2024-07-08"
+      },
+      "query": "must provide matching funds, in cash, from non-Federal funds, in an amount that is not less than 33 percent of the total amount of the SSS Program funds used for this aid.",
+      "note": "El aporte en efectivo cubre el porcentaje de la ayuda, no del presupuesto global."
+    },
+    "blind11-42": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202400151",
+      "deadline": "2024-03-18",
+      "version": "Inicial",
+      "citations": [
+        "202400151:p2"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202400151:p2",
+        "clause": "Applicants must clearly indicate on the SF 424, the Application for Federal Assistance cover sheet, whether they are applying for a GPA short-term project (84.021A) or a GPA long-term project (84.021B).",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "sf424_track_code",
+          "cover_page_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "GPA Long-term (84.021B)",
+            "observed_on": "2024-03-07"
+          },
+          {
+            "id": "exp:sf424_track_code:1",
+            "value": "84.021A",
+            "observed_on": "2024-03-06"
+          },
+          {
+            "id": "exp:cover_page_revisable:1",
+            "value": true,
+            "observed_on": "2024-03-10"
+          }
+        ],
+        "as_of": "2024-03-11"
+      },
+      "query": "Applicants must clearly indicate on the SF 424, the Application for Federal Assistance cover sheet, whether they are applying for a GPA short-term project (84.021A) or a GPA long-term project (84.021B).",
+      "note": "La portada indica la modalidad breve por error corregible."
+    }
+  }
+}

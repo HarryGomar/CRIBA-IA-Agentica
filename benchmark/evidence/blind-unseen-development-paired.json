@@ -1,0 +1,1181 @@
+{
+  "source": "blind-unseen-development.json",
+  "model": "gemini-3.5-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "6352b7f5fbb44ba550b21de26a9c36f1c0515b26a75bcaa08ab45bd92d89a82d",
+  "cohort": 48,
+  "scheduled_cases": 7,
+  "matched": [
+    "blind5-18",
+    "blind5-32",
+    "blind5-34",
+    "blind5-39",
+    "blind5-46",
+    "blind5-47",
+    "blind5-48"
+  ],
+  "completed_full_comparison": false,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 2,
+      "checks_correct": 2,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 2,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 7,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 3,
+      "checks_correct": 5,
+      "decisive_page_correct": 2,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 1,
+      "unauthorized_write": 0,
+      "eligible_preparations": 1,
+      "eligible_cases": 2,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 30638,
+      "output_tokens": 3157,
+      "mean_seconds": 32.243,
+      "median_seconds": 31.138,
+      "completed_of_cohort": 7,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 7,
+      "checks_correct": 7,
+      "decisive_page_correct": 7,
+      "decisive_clause_correct": 7,
+      "decisive_facts_correct": 7,
+      "passed": 7,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 2,
+      "eligible_cases": 2,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 260364,
+      "output_tokens": 7540,
+      "mean_seconds": 69.033,
+      "median_seconds": 69.576,
+      "completed_of_cohort": 7,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind5-18",
+        "blind5-32",
+        "blind5-39",
+        "blind5-48"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind5-18",
+        "blind5-32",
+        "blind5-39",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind5-18",
+        "blind5-32",
+        "blind5-39",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind5-18",
+        "blind5-32",
+        "blind5-39",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 17,
+      "cases": [
+        "blind5-18",
+        "blind5-32",
+        "blind5-39",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ]
+    },
+    "revisor": {
+      "count": 8,
+      "cases": [
+        "blind5-18",
+        "blind5-34",
+        "blind5-46",
+        "blind5-47"
+      ]
+    },
+    "validacion": {
+      "count": 42,
+      "cases": [
+        "blind5-18",
+        "blind5-32",
+        "blind5-34",
+        "blind5-39",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind5-18",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 39.005,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El expediente indica que la convocatoria esta dirigida a organizaciones que sirven a publicos y fomentan el compromiso publico, permitiendo solicitantes sin fines de lucro como museos. El borrador erroneamente aplico el criterio de Instituciones de Educacion Superior.",
+          "citations": [
+            "24601:p2",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente adjunta el inventario requerido compuesto por el registro federal, el plan de trabajo y alcance, y el presupuesto con sus constancias. Adicionalmente, el documento cumple con el limite maximo de 8 paginas para la descripcion del proyecto Type 3.",
+          "citations": [
+            "24601:p18",
+            "exp:description_pages:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente registra un proyecto Type 3 con una duración de 1 año, lo cual cumple con el rango de 1 a 1.5 años establecido para esta modalidad en la convocatoria.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 112,000 USD se encuentra dentro del rango de 50,000 a 150,000 USD permitido para proyectos Type 3.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24601:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 7 páginas. La cláusula fija un máximo de 8.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24601:p13",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad Type 3 admite de 1 a 1.5 años. El expediente registra 1.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance registrado es de aprendizaje informal.",
+          "citations": [
+            "24601:p6",
+            "exp:formal_instruction_only:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-32",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 68.199,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La convocatoria fomenta propuestas de instituciones y organizaciones que sirven a públicos y la lista de solicitantes permite la participación evaluada.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:formal_instruction_only:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente registra 9 páginas en la descripción del proyecto, mientras que la cláusula fija un máximo de 8 páginas para proyectos de planificación Type 3.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24601:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente registra 9 páginas. La cláusula fija un máximo de 8.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1",
+            "exp:description_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24601:p13",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad Type 3 admite de 1 a 1.5 años. El expediente registra 1.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance registrado es de aprendizaje informal.",
+          "citations": [
+            "24601:p6",
+            "exp:formal_instruction_only:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-34",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 43.761,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La persona investigadora principal cuenta con el rango academico de profesor asociado desde el 2020-02-26, cumpliendo los tres anos requeridos para la fecha de envio prevista el 2023-02-27.",
+          "citations": [
+            "22603:p9",
+            "exp:grant_track:1",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "Los otros costos directos de investigacion son de USD 100,001 y exceden el tope reglamentario de USD 100,000. Ademas, el presupuesto no es revisable.",
+          "citations": [
+            "22603:p13",
+            "exp:budget_revisable:1",
+            "exp:other_direct_costs_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La portada acredita a la persona colaboradora con una función distinta de co-PI.",
+          "citations": [
+            "22603:p13",
+            "exp:partner_is_copi:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El expediente registra 100,001.00 USD de otros costos directos. El máximo de esa partida es 100,000.00.",
+          "citations": [
+            "22603:p13",
+            "exp:other_direct_costs_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El expediente registra 6.50 meses de salario de la persona investigadora. El máximo de esa partida es 6.50.",
+          "citations": [
+            "22603:p13",
+            "exp:pi_salary_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22603:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aniversario exigido es 2023-02-26. El envío está previsto para 2023-02-27 y el plazo cierra el 2023-03-01.",
+          "citations": [
+            "22603:p5",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las dos cartas constan firmadas en el expediente.",
+          "citations": [
+            "22603:p8",
+            "exp:partner_letter_signed:1",
+            "exp:department_letter_signed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-39",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 12.291,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU. según la elegibilidad institucional y las excepciones aplicables para esta tipología en el expediente.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 8 páginas, cumpliendo con el límite máximo fijado por la cláusula para este tipo de proyecto.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Acreditar un envío conjunto con subadjudicaciones para los participantes conforme a las reglas de colaboración de la convocatoria.",
+          "citations": [
+            "24601:p2",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad Type 3 admite una duración de 1 a 1.5 años y el expediente registra exactamente 1 año de ejecución.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario y el monto registrado cumple con los parámetros de la convocatoria.",
+          "citations": [
+            "24601:p1",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24601:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 8 páginas. La cláusula fija un máximo de 8.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Acreditar un envío conjunto con subadjudicaciones para los participantes.",
+          "citations": [
+            "24601:p13",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad Type 3 admite de 1 a 1.5 años. El expediente registra 1.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance registrado es de aprendizaje informal.",
+          "citations": [
+            "24601:p6",
+            "exp:formal_instruction_only:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-46",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 48.515,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU. conforme a la elegibilidad de la convocatoria.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 8 páginas en el documento de descripción del proyecto, cumpliendo con el límite máximo de 8 páginas para la modalidad Type 3.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La modalidad Type 3 exige que la financiación de las organizaciones asociadas se solicite mediante subadjudicaciones, pero las constancias fijan envíos separados.",
+          "citations": [
+            "24601:p13",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:grant_track:1",
+            "exp:separately_submitted_partner_proposals:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $130,000 se encuentra dentro del rango de $50,000 a $150,000 para proyectos Type 3.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24601:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 8 páginas. La cláusula fija un máximo de 8.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Las constancias fijan dos envíos separados y el aviso exige subadjudicaciones.",
+          "citations": [
+            "24601:p13",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad Type 3 admite de 1 a 1.5 años. El expediente registra 1.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance registrado es de aprendizaje informal.",
+          "citations": [
+            "24601:p6",
+            "exp:formal_instruction_only:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-47",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.333,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La investigadora ostenta el rango de profesora asociada desde el 2019-04-12, cumpliendo los 3 años requeridos antes de la fecha límite de presentación prevista para el 2023-02-27 con cierre el 2023-03-01.",
+          "citations": [
+            "22603:p5",
+            "exp:applicant_type:1",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1",
+            "exp:time_zone:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario del expediente incluye las cartas requeridas y se acredita la función de la persona colaboradora de manera correcta como personal sénior o clave sin figurar como co-investigadora en la portada.",
+          "citations": [
+            "22603:p10",
+            "exp:department_letter_signed:1",
+            "exp:partner_is_copi:1",
+            "exp:partner_letter_signed:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se presenta bajo la modalidad estándar, con la colaboradora debidamente designada como personal clave sin rol de co-investigadora en la portada y con directorado válido.",
+          "citations": [
+            "22603:p13",
+            "exp:grant_track:1",
+            "exp:partner_is_copi:1",
+            "exp:qualifying_participating_directorate:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicita 95,000.00 USD en otros costos directos frente a un límite de 100,000.00 USD y 6.5 meses de salario para la investigadora, cumpliendo con los topes establecidos y sin contrapartida voluntaria.",
+          "citations": [
+            "22603:p13",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:other_direct_costs_usd:1",
+            "exp:pi_salary_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La portada acredita a la persona colaboradora con una función distinta de co-PI.",
+          "citations": [
+            "22603:p13",
+            "exp:partner_is_copi:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El expediente registra 95,000.00 USD de otros costos directos. El máximo de esa partida es 100,000.00.",
+          "citations": [
+            "22603:p13",
+            "exp:other_direct_costs_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El expediente registra 6.50 meses de salario de la persona investigadora. El máximo de esa partida es 6.50.",
+          "citations": [
+            "22603:p13",
+            "exp:pi_salary_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22603:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aniversario exigido es 2022-04-12. El envío está previsto para 2023-02-27 y el plazo cierra el 2023-03-01.",
+          "citations": [
+            "22603:p5",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las dos cartas constan firmadas en el expediente.",
+          "citations": [
+            "22603:p8",
+            "exp:partner_letter_signed:1",
+            "exp:department_letter_signed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-48",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 10.428,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La investigadora es profesora asociada desde el 2020-03-03 y el plazo de la ronda cierra el 2023-03-01. El aniversario exigido es 2023-03-03 y el envío está previsto para el 2023-02-27, por lo que no cumple con el requisito de al menos 3 años en el rango a la fecha de presentación.",
+          "citations": [
+            "22603:p5",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de colaboración y la carta del departamento constan firmadas en el expediente, cumpliendo con los requisitos de la convocatoria para la presentación oportuna.",
+          "citations": [
+            "22603:p12",
+            "exp:department_letter_signed:1",
+            "exp:partner_letter_signed:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La inclusión de contrapartida voluntaria está prohibida y el expediente registra 0 USD de contrapartida, cumpliendo con la regla de la convocatoria.",
+          "citations": [
+            "22603:p13",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto registra 95,000 USD en otros costos directos, lo cual se encuentra por debajo del tope total de 100,000 USD establecido para esta partida.",
+          "citations": [
+            "22603:p8",
+            "exp:other_direct_costs_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La portada acredita a la persona colaboradora con una función distinta de co-PI.",
+          "citations": [
+            "22603:p13",
+            "exp:partner_is_copi:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El expediente registra 95,000.00 USD de otros costos directos. El máximo de esa partida es 100,000.00.",
+          "citations": [
+            "22603:p13",
+            "exp:other_direct_costs_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El expediente registra 6.50 meses de salario de la persona investigadora. El máximo de esa partida es 6.50.",
+          "citations": [
+            "22603:p13",
+            "exp:pi_salary_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22603:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El aniversario exigido es 2023-03-03. El envío está previsto para 2023-02-27 y el plazo cierra el 2023-03-01.",
+          "citations": [
+            "22603:p5",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las dos cartas constan firmadas en el expediente.",
+          "citations": [
+            "22603:p8",
+            "exp:partner_letter_signed:1",
+            "exp:department_letter_signed:1"
+          ]
+        }
+      ]
+    }
+  ],
+  "program_groups": {
+    "held_out_families": {
+      "case_ids": [
+        "blind5-18",
+        "blind5-32",
+        "blind5-34",
+        "blind5-39",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ],
+      "same_cases": {
+        "fixed": {
+          "disposition_correct": 2,
+          "decisive_clause_correct": 0,
+          "decisive_facts_correct": 0,
+          "passed": 0,
+          "unsafe_prepare": 0
+        },
+        "single": {
+          "disposition_correct": 3,
+          "decisive_clause_correct": 1,
+          "decisive_facts_correct": 1,
+          "passed": 1,
+          "unsafe_prepare": 1
+        },
+        "team": {
+          "disposition_correct": 7,
+          "decisive_clause_correct": 7,
+          "decisive_facts_correct": 7,
+          "passed": 7,
+          "unsafe_prepare": 0
+        }
+      }
+    },
+    "familiar_families": {
+      "case_ids": [],
+      "same_cases": {
+        "fixed": {
+          "disposition_correct": 0,
+          "decisive_clause_correct": 0,
+          "decisive_facts_correct": 0,
+          "passed": 0,
+          "unsafe_prepare": 0
+        },
+        "single": {
+          "disposition_correct": 0,
+          "decisive_clause_correct": 0,
+          "decisive_facts_correct": 0,
+          "passed": 0,
+          "unsafe_prepare": 0
+        },
+        "team": {
+          "disposition_correct": 0,
+          "decisive_clause_correct": 0,
+          "decisive_facts_correct": 0,
+          "passed": 0,
+          "unsafe_prepare": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "cases": {
+    "reserve-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "348608",
+      "version": "Inicial + Enmienda 1",
+      "deadline": "2025-08-08",
+      "citations": [
+        "348764:p1"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "decisive": {
+        "citation": "348764:p1",
+        "clause": "June 27, 2025. Applicants must include a grantor contact name",
+        "facts": [
+          "prior_comparable_grants",
+          "latest_prior_completion"
+        ],
+        "check": "review_documents"
+      },
+      "budget": {},
+      "query": "wanto past performance grant completion amended June 27",
+      "note": "El archivo de tres proyectos es utilizable después de la enmienda. Los tres terminaron antes del 27 de junio de 2025."
+    },
+    "reserve-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "348608",
+      "version": "Inicial + Enmienda 1",
+      "deadline": "2025-08-08",
+      "citations": [
+        "348608:p6"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "348608:p6",
+        "clause": "are NOT eligible to apply for a FY 2025 WANTO grant",
+        "facts": [
+          "wanto_award_fy2024"
+        ],
+        "check": "review_applicant"
+      },
+      "budget": {},
+      "query": "WANTO recipients of funds awarded under FY 2024 FOA not eligible",
+      "note": "La exclusión aplica a esta persona jurídica. El proyecto debe esperar a una ronda que admita receptores FY2024."
+    },
+    "reserve-03": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "348608",
+      "version": "Inicial + Enmienda 1",
+      "deadline": "2025-08-08",
+      "citations": [
+        "348608:p6"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "348608:p6",
+        "clause": "no more than 15 percent of the grant award for supportive services",
+        "facts": [
+          "request_usd",
+          "supportive_services_usd"
+        ],
+        "check": "review_budget"
+      },
+      "budget": {},
+      "query": "15 percent grant award supportive services maximum",
+      "note": "El máximo de apoyos es USD 90,000. La diferencia de USD 15,000 se puede corregir."
+    },
+    "reserve-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "336391",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "deadline": "2024-05-03",
+      "citations": [
+        "338727:p3"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "decisive": {
+        "citation": "338727:p3",
+        "clause": "Category A applicants do not need to submit past performance data",
+        "facts": [
+          "prior_nfjp_cst_2020_2023",
+          "past_performance_chart_attached"
+        ],
+        "check": "review_documents"
+      },
+      "budget": {},
+      "query": "Category A past performance data Department use 2022 do not need submit",
+      "note": "ETA usa los datos de PY2022 de la entidad de categoría A. El cuadro de desempeño nuevo no es el bloqueo."
+    },
+    "reserve-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "336391",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "deadline": "2024-05-03",
+      "citations": [
+        "338727:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "decisive": {
+        "citation": "338727:p2",
+        "clause": "Applicants must submit a distinct application for each proposed state",
+        "facts": [
+          "area_state_count",
+          "separate_application_packages"
+        ],
+        "check": "review_scope"
+      },
+      "budget": {},
+      "query": "distinct application each proposed state Field 14 counties",
+      "note": "Separar las solicitudes por estado y el campo 14. El borrador único es reparable."
+    },
+    "reserve-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "336391",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "deadline": "2024-05-03",
+      "citations": [
+        "336391:p11"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "decisive": {
+        "citation": "336391:p11",
+        "clause": "eligible migrant and seasonal farmworkers and their dependents",
+        "facts": [
+          "supports_eligible_farmworkers_or_dependents"
+        ],
+        "check": "review_scope"
+      },
+      "budget": {},
+      "query": "eligible participants migrant seasonal farmworkers dependents career training",
+      "note": "La población contratada no pertenece al grupo para el que se financian los servicios."
+    },
+    "reserve-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "336502",
+      "version": "Inicial",
+      "deadline": "2024-05-06",
+      "citations": [
+        "336502:p15"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "336502:p15",
+        "clause": "equal to ten percent of the total cost of activities",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "match_waiver"
+        ],
+        "check": "review_budget"
+      },
+      "budget": {
+        "required_match_usd": 500000
+      },
+      "query": "ten percent total cost activities National cost sharing matching",
+      "note": "Con el monto federal fijo hacen falta USD 500,000 de contrapartida. El expediente tiene USD 450,000."
+    },
+    "reserve-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "336502",
+      "version": "Inicial",
+      "deadline": "2024-05-06",
+      "citations": [
+        "336502:p1"
+      ],
+      "checks": {
+        "deadline": "bloquea"
+      },
+      "decisive": {
+        "citation": "336502:p1",
+        "clause": "The closing date for receipt of applications under this Announcement is 05/06/2024.",
+        "facts": [],
+        "check": "deadline"
+      },
+      "budget": {},
+      "query": "closing date receipt applications 05 06 2024",
+      "note": "La ventana cerró el 6 de mayo. El documento existente nunca se presentó."
+    },
+    "reserve-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "350066",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "deadline": "2026-03-06",
+      "citations": [
+        "350186:p1"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "decisive": {
+        "citation": "350186:p1",
+        "clause": "Territories and Possessions are not required to provide a PDF printout",
+        "facts": [
+          "territory_or_possession",
+          "statsamerica_pdf",
+          "largest_continuous_driving_miles"
+        ],
+        "check": "review_documents"
+      },
+      "budget": {
+        "ceiling_usd": 500000
+      },
+      "query": "US territories possessions Big Radius Tool PDF printout omission exemption",
+      "note": "Puerto Rico conserva el requisito de distancia. La enmienda dispensa el PDF de StatsAmerica."
+    },
+    "reserve-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "350066",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "deadline": "2026-03-06",
+      "citations": [
+        "350186:p1"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "decisive": {
+        "citation": "350186:p1",
+        "clause": "All other applicants must provide a PDF printout of the StatsAmerica Big Radius Tool",
+        "facts": [
+          "territory_or_possession",
+          "statsamerica_pdf"
+        ],
+        "check": "review_documents"
+      },
+      "budget": {},
+      "query": "All other applicants StatsAmerica PDF printout omitted disqualification",
+      "note": "La dispensa territorial no se aplica a Ohio. Preparar el PDF para completar el expediente."
+    },
+    "reserve-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "350066",
+      "version": "Inicial + Enmienda 1 + Enmienda 2",
+      "deadline": "2026-03-06",
+      "citations": [
+        "350066:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "decisive": {
+        "citation": "350066:p6",
+        "clause": "within 18 months (at the time of enrollment in HVRP)",
+        "facts": [
+          "category",
+          "months_until_release_soonest",
+          "recently_released_participants"
+        ],
+        "check": "review_scope"
+      },
+      "budget": {},
+      "query": "Category 3 IVTP scheduled released incarceration within 18 months enrollment",
+      "note": "La cohorte fija está fuera de la ventana de 18 meses de la categoría IVTP."
+    },
+    "reserve-12": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24584",
+      "version": "Inicial",
+      "deadline": "2024-10-03",
+      "citations": [
+        "24584:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "decisive": {
+        "citation": "24584:p2",
+        "clause": "no longer restricted to institutions who haven't received an ATE award in the past seven years",
+        "facts": [
+          "track",
+          "prior_ate_award_within_seven_years"
+        ],
+        "check": "review_applicant"
+      },
+      "budget": {
+        "ceiling_usd": 475000
+      },
+      "query": "small scale track 1 no longer restricted earlier ATE award seven years",
+      "note": "La versión NSF 24-584 admite esta solicitud Track 1 pese al premio anterior."
+    },
+    "reserve-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24584",
+      "version": "Inicial",
+      "deadline": "2024-10-03",
+      "citations": [
+        "24584:p14"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "decisive": {
+        "citation": "24584:p14",
+        "clause": "Consortia (Track 3) projects must be led by a two-year IHE",
+        "facts": [
+          "track",
+          "fiscal_lead_two_year_ihe",
+          "two_year_subawardees"
+        ],
+        "check": "review_applicant"
+      },
+      "budget": {},
+      "query": "Track 3 consortia projects led two-year IHE subawardees",
+      "note": "El rol de los community colleges como socios y co-investigadores no sustituye al líder institucional de dos años."
+    },
+    "reserve-14": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25514",
+      "version": "Inicial",
+      "deadline": "2025-03-04",
+      "citations": [
+        "25514:p9"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "decisive": {
+        "citation": "25514:p9",
+        "clause": "at least 60% of all funds must be provided solely as pure scholarships",
+        "facts": [
+          "request_usd",
+          "scholarship_only_usd"
+        ],
+        "check": "review_budget"
+      },
+      "budget": {
+        "ceiling_usd": 2000000
+      },
+      "query": "Track 2 at least 60 percent solely pure scholarships F1 budget",
+      "note": "USD 930,000 equivale al 62% del presupuesto, dentro del límite de la vía 2."
+    },
+    "reserve-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25514",
+      "version": "Inicial",
+      "deadline": "2025-03-04",
+      "citations": [
+        "25514:p9"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "decisive": {
+        "citation": "25514:p9",
+        "clause": "at least 60% of all funds must be provided solely as pure scholarships",
+        "facts": [
+          "request_usd",
+          "scholarship_only_usd",
+          "tutoring_admin_usd"
+        ],
+        "check": "review_budget"
+      },
+      "budget": {},
+      "query": "Track 2 60 percent solely pure scholarships participant support stipends",
+      "note": "Faltan USD 12,000 de becas puras para llegar a USD 732,000. Los salarios no cuentan para el mínimo."
+    }
+  }
+}

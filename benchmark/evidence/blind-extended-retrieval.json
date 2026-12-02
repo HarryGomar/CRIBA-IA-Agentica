@@ -1,0 +1,446 @@
+{
+  "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+  "cases": 36,
+  "clauses_in_packet": 15,
+  "rows": [
+    {
+      "id": "blind2-01",
+      "expected_page": "291405:p11",
+      "matches": [],
+      "page_in_packet": false,
+      "policy_characters": 6051,
+      "dossier_characters": 786,
+      "mcp_calls": 9
+    },
+    {
+      "id": "blind2-02",
+      "expected_page": "291405:p18",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 6051,
+      "dossier_characters": 967,
+      "mcp_calls": 9
+    },
+    {
+      "id": "blind2-03",
+      "expected_page": "291405:p3",
+      "matches": [],
+      "page_in_packet": false,
+      "policy_characters": 8567,
+      "dossier_characters": 849,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-04",
+      "expected_page": "291405:p18",
+      "matches": [
+        {
+          "handle": "E14",
+          "citation": "291405:p18",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 6051,
+      "dossier_characters": 812,
+      "mcp_calls": 9
+    },
+    {
+      "id": "blind2-05",
+      "expected_page": "301362:p17",
+      "matches": [
+        {
+          "handle": "E17",
+          "citation": "301847:p2",
+          "excerpt": 5
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 9826,
+      "dossier_characters": 1071,
+      "mcp_calls": 12
+    },
+    {
+      "id": "blind2-06",
+      "expected_page": "301362:p17",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 9826,
+      "dossier_characters": 1086,
+      "mcp_calls": 12
+    },
+    {
+      "id": "blind2-07",
+      "expected_page": "301362:p6",
+      "matches": [],
+      "page_in_packet": false,
+      "policy_characters": 10936,
+      "dossier_characters": 1106,
+      "mcp_calls": 14
+    },
+    {
+      "id": "blind2-08",
+      "expected_page": "301362:p6",
+      "matches": [],
+      "page_in_packet": false,
+      "policy_characters": 10979,
+      "dossier_characters": 1138,
+      "mcp_calls": 14
+    },
+    {
+      "id": "blind2-09",
+      "expected_page": "322811:p1",
+      "matches": [
+        {
+          "handle": "E16",
+          "citation": "322811:p1",
+          "excerpt": 3
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12939,
+      "dossier_characters": 1078,
+      "mcp_calls": 20
+    },
+    {
+      "id": "blind2-10",
+      "expected_page": "321369:p27",
+      "matches": [
+        {
+          "handle": "E27",
+          "citation": "321369:p27",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12939,
+      "dossier_characters": 1122,
+      "mcp_calls": 20
+    },
+    {
+      "id": "blind2-11",
+      "expected_page": "322103:p1",
+      "matches": [
+        {
+          "handle": "E17",
+          "citation": "322103:p1",
+          "excerpt": 4
+        },
+        {
+          "handle": "E32",
+          "citation": "322103:p1",
+          "excerpt": 5
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12939,
+      "dossier_characters": 1121,
+      "mcp_calls": 20
+    },
+    {
+      "id": "blind2-12",
+      "expected_page": "321369:p22",
+      "matches": [
+        {
+          "handle": "E26",
+          "citation": "321369:p4",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12939,
+      "dossier_characters": 1079,
+      "mcp_calls": 20
+    },
+    {
+      "id": "blind2-13",
+      "expected_page": "339332:p33",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12287,
+      "dossier_characters": 1020,
+      "mcp_calls": 17
+    },
+    {
+      "id": "blind2-14",
+      "expected_page": "339332:p34",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12287,
+      "dossier_characters": 1028,
+      "mcp_calls": 17
+    },
+    {
+      "id": "blind2-15",
+      "expected_page": "339332:p28",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12287,
+      "dossier_characters": 1082,
+      "mcp_calls": 17
+    },
+    {
+      "id": "blind2-16",
+      "expected_page": "339331:p3",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12287,
+      "dossier_characters": 1034,
+      "mcp_calls": 17
+    },
+    {
+      "id": "blind2-17",
+      "expected_page": "351241:p2",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10945,
+      "dossier_characters": 1032,
+      "mcp_calls": 12
+    },
+    {
+      "id": "blind2-18",
+      "expected_page": "351241:p2",
+      "matches": [
+        {
+          "handle": "E15",
+          "citation": "351241:p2",
+          "excerpt": 6
+        },
+        {
+          "handle": "E17",
+          "citation": "351241:p2",
+          "excerpt": 7
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 10945,
+      "dossier_characters": 1068,
+      "mcp_calls": 12
+    },
+    {
+      "id": "blind2-19",
+      "expected_page": "351241:p1",
+      "matches": [
+        {
+          "handle": "E14",
+          "citation": "351241:p1",
+          "excerpt": 6
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12436,
+      "dossier_characters": 1119,
+      "mcp_calls": 14
+    },
+    {
+      "id": "blind2-20",
+      "expected_page": "350951:p24",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 13847,
+      "dossier_characters": 1254,
+      "mcp_calls": 16
+    },
+    {
+      "id": "blind2-21",
+      "expected_page": "327137:p12",
+      "matches": [
+        {
+          "handle": "E12",
+          "citation": "327137:p12",
+          "excerpt": 3
+        },
+        {
+          "handle": "E20",
+          "citation": "327137:p12",
+          "excerpt": 4
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 7622,
+      "dossier_characters": 852,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-22",
+      "expected_page": "327137:p12",
+      "matches": [
+        {
+          "handle": "E12",
+          "citation": "327137:p12",
+          "excerpt": 3
+        },
+        {
+          "handle": "E20",
+          "citation": "327137:p12",
+          "excerpt": 4
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 7622,
+      "dossier_characters": 861,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-23",
+      "expected_page": "327137:p11",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 7622,
+      "dossier_characters": 993,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-24",
+      "expected_page": "327137:p2",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 7622,
+      "dossier_characters": 795,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-25",
+      "expected_page": "23510:p8",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 8427,
+      "dossier_characters": 1008,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-26",
+      "expected_page": "23510:p8",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 8427,
+      "dossier_characters": 963,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-27",
+      "expected_page": "23510:p4",
+      "matches": [
+        {
+          "handle": "E18",
+          "citation": "23510:p12",
+          "excerpt": 1
+        },
+        {
+          "handle": "E19",
+          "citation": "23510:p4",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 8427,
+      "dossier_characters": 968,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-28",
+      "expected_page": "23510:p10",
+      "matches": [
+        {
+          "handle": "E12",
+          "citation": "23510:p10",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 8427,
+      "dossier_characters": 1015,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-29",
+      "expected_page": "24503:p6",
+      "matches": [],
+      "page_in_packet": false,
+      "policy_characters": 5491,
+      "dossier_characters": 1177,
+      "mcp_calls": 9
+    },
+    {
+      "id": "blind2-30",
+      "expected_page": "24503:p13",
+      "matches": [
+        {
+          "handle": "E4",
+          "citation": "24503:p13",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 5491,
+      "dossier_characters": 1150,
+      "mcp_calls": 9
+    },
+    {
+      "id": "blind2-31",
+      "expected_page": "24503:p8",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 5491,
+      "dossier_characters": 1170,
+      "mcp_calls": 9
+    },
+    {
+      "id": "blind2-32",
+      "expected_page": "24503:p11",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 5491,
+      "dossier_characters": 1113,
+      "mcp_calls": 9
+    },
+    {
+      "id": "blind2-33",
+      "expected_page": "23586:p2",
+      "matches": [
+        {
+          "handle": "E9",
+          "citation": "23586:p2",
+          "excerpt": 2
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 6499,
+      "dossier_characters": 1131,
+      "mcp_calls": 11
+    },
+    {
+      "id": "blind2-34",
+      "expected_page": "23586:p12",
+      "matches": [
+        {
+          "handle": "E13",
+          "citation": "23586:p14",
+          "excerpt": 2
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 6499,
+      "dossier_characters": 1171,
+      "mcp_calls": 11
+    },
+    {
+      "id": "blind2-35",
+      "expected_page": "23586:p10",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 8116,
+      "dossier_characters": 1169,
+      "mcp_calls": 13
+    },
+    {
+      "id": "blind2-36",
+      "expected_page": "23586:p5",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 6499,
+      "dossier_characters": 1096,
+      "mcp_calls": 11
+    }
+  ]
+}

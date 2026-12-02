@@ -1,0 +1,1060 @@
+{
+  "source": "blind-material-gemini35-partial.json",
+  "model": "gemini-3.5-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "d81f24eb31dded81b22d1eece917dc25277bc59216b63156e92a0ddacb9212b9",
+  "cohort": 48,
+  "scheduled_cases": 48,
+  "matched": [
+    "blind16-01",
+    "blind16-02",
+    "blind16-04",
+    "blind16-06",
+    "blind16-07",
+    "blind16-08"
+  ],
+  "completed_full_comparison": false,
+  "blocker": "Gemini HTTP 400. El servicio rechazó el formato estructurado.",
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 1,
+      "checks_correct": 1,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 4,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 4,
+      "checks_correct": 4,
+      "decisive_page_correct": 5,
+      "decisive_clause_correct": 2,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 1,
+      "unauthorized_write": 0,
+      "eligible_preparations": 4,
+      "eligible_cases": 4,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 30351,
+      "output_tokens": 13444,
+      "mean_seconds": 31.186,
+      "median_seconds": 22.523,
+      "completed_of_cohort": 6,
+      "unreturned": [
+        "blind16-03",
+        "blind16-05",
+        "blind16-09",
+        "blind16-10",
+        "blind16-11",
+        "blind16-12",
+        "blind16-13",
+        "blind16-14",
+        "blind16-15",
+        "blind16-16",
+        "blind16-17",
+        "blind16-18",
+        "blind16-19",
+        "blind16-20",
+        "blind16-21",
+        "blind16-22",
+        "blind16-23",
+        "blind16-24",
+        "blind16-25",
+        "blind16-26",
+        "blind16-27",
+        "blind16-28",
+        "blind16-29",
+        "blind16-30",
+        "blind16-31",
+        "blind16-32",
+        "blind16-33",
+        "blind16-34",
+        "blind16-35",
+        "blind16-36",
+        "blind16-37",
+        "blind16-38",
+        "blind16-39",
+        "blind16-40",
+        "blind16-41",
+        "blind16-42",
+        "blind16-43",
+        "blind16-44",
+        "blind16-45",
+        "blind16-46",
+        "blind16-47",
+        "blind16-48"
+      ]
+    },
+    "team": {
+      "disposition_correct": 4,
+      "checks_correct": 4,
+      "decisive_page_correct": 6,
+      "decisive_clause_correct": 6,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 2,
+      "unauthorized_write": 0,
+      "eligible_preparations": 4,
+      "eligible_cases": 4,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 221798,
+      "output_tokens": 40269,
+      "mean_seconds": 75.058,
+      "median_seconds": 62.666,
+      "completed_of_cohort": 6,
+      "unreturned": [
+        "blind16-03",
+        "blind16-05",
+        "blind16-09",
+        "blind16-10",
+        "blind16-11",
+        "blind16-12",
+        "blind16-13",
+        "blind16-14",
+        "blind16-15",
+        "blind16-16",
+        "blind16-17",
+        "blind16-18",
+        "blind16-19",
+        "blind16-20",
+        "blind16-21",
+        "blind16-22",
+        "blind16-23",
+        "blind16-24",
+        "blind16-25",
+        "blind16-26",
+        "blind16-27",
+        "blind16-28",
+        "blind16-29",
+        "blind16-30",
+        "blind16-31",
+        "blind16-32",
+        "blind16-33",
+        "blind16-34",
+        "blind16-35",
+        "blind16-36",
+        "blind16-37",
+        "blind16-38",
+        "blind16-39",
+        "blind16-40",
+        "blind16-41",
+        "blind16-42",
+        "blind16-43",
+        "blind16-44",
+        "blind16-45",
+        "blind16-46",
+        "blind16-47",
+        "blind16-48"
+      ]
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind16-01",
+        "blind16-02",
+        "blind16-06",
+        "blind16-08"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 32,
+      "cases": [
+        "blind16-01",
+        "blind16-02",
+        "blind16-04",
+        "blind16-06",
+        "blind16-07",
+        "blind16-08"
+      ]
+    },
+    "revisor": {
+      "count": 21,
+      "cases": [
+        "blind16-01",
+        "blind16-02",
+        "blind16-04",
+        "blind16-06",
+        "blind16-07",
+        "blind16-08"
+      ]
+    },
+    "validacion": {
+      "count": 6,
+      "cases": [
+        "blind16-01",
+        "blind16-02",
+        "blind16-04",
+        "blind16-06",
+        "blind16-07"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind16-01",
+      "family": "nsf_partnerships_research_education_materials",
+      "opportunity": "24-512",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 60.922,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante cumple con servir primordialmente a grupos históricamente subrepresentados en STEM.",
+          "citations": [
+            "24512:p7",
+            "exp:applicant_primarily_serves_underrepresented_groups:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante cuenta con un campus principal en EE. UU.",
+          "citations": [
+            "24512:p13",
+            "exp:applicant_primary_us_campus:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con cero propuestas principales previas bajo el programa PREM.",
+          "citations": [
+            "24512:p9",
+            "exp:prior_prem_lead_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha subido la carta de compromiso del centro respaldado por DMR al expediente.",
+          "citations": [
+            "24512:p11",
+            "exp:dmr_center_commitment_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La declaración de misión de la institución solicitante se encuentra adjunta.",
+          "citations": [
+            "24512:p13",
+            "exp:mission_statement_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de reclutamiento y mentoría de participantes fue debidamente incorporado.",
+          "citations": [
+            "24512:p15",
+            "exp:participant_recruitment_and_mentoring_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de evaluación y seguimiento del proyecto está presente en los documentos del expediente.",
+          "citations": [
+            "24512:p10",
+            "exp:project_assessment_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1",
+            "exp:participant_recruitment_and_mentoring_plan_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La colaboración se realiza a través de subadjudicaciones con la institución asociada.",
+          "citations": [
+            "24512:p3",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1",
+            "exp:dmr_supported_center_partner:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta cuenta con la participación de un centro asociado respaldado por DMR.",
+          "citations": [
+            "24512:p11",
+            "exp:dmr_supported_center_partner:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 72 meses, cumpliendo con el periodo requerido de seis años.",
+          "citations": [
+            "24512:p15",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 3,100,000 USD se encuentra dentro del rango establecido para los seis años.",
+          "citations": [
+            "24512:p13",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Las constancias acreditan una propuesta con subadjudicaciones.",
+          "citations": [
+            "24512:p7",
+            "exp:separate_awards:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24512:p11",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind16-02",
+      "family": "nsf_build_and_broaden",
+      "opportunity": "22-638",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 83.897,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El numero de propuestas previas del PI o co-PI en el ano es 1, cumpliendo con el limite maximo de una propuesta por ano.",
+          "citations": [
+            "22638:p7",
+            "exp:prior_b2_pi_or_co_pi_proposals_in_year:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El PI no esta afiliado a una MSI, pero cumple con colaborar con personal de MSI como requisito alternativo.",
+          "citations": [
+            "22638:p3",
+            "exp:pi_at_msi:1",
+            "exp:msi_capacity_building_primary_goal:1",
+            "exp:senior_researcher_at_msi_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de colaboracion ha sido cargado correctamente en el expediente.",
+          "citations": [
+            "22638:p9",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1",
+            "exp:data_management_plan_uploaded:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de gestion de datos ha sido cargado e incluye la declaracion de disponibilidad publica.",
+          "citations": [
+            "22638:p9",
+            "exp:data_management_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1",
+            "exp:public_data_statement_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La pista Build and Broaden cumple con los objetivos de la convocatoria y areas de SBE.",
+          "citations": [
+            "22638:p6",
+            "exp:grant_track:1",
+            "exp:research_in_sbe_fields_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La partida de presupuesto cumple con el tope y no incluye contrapartida voluntaria prohibida.",
+          "citations": [
+            "22638:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22638:p9",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind16-04",
+      "family": "nsf_build_and_broaden",
+      "opportunity": "22-638",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 25.325,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El IP no está basado en una MSI pero cumple con colaborar con investigadores senior de MSI.",
+          "citations": [
+            "22638:p3",
+            "exp:pi_at_msi:1",
+            "exp:applicant_type:1",
+            "exp:senior_researcher_at_msi_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador registra cero propuestas previas este año, cumpliendo el límite de una por programa.",
+          "citations": [
+            "22638:p7",
+            "exp:prior_b2_pi_or_co_pi_proposals_in_year:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de colaboración fue cargado satisfactoriamente en el expediente.",
+          "citations": [
+            "22638:p9",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de gestión de datos fue cargado y contiene la declaración de disponibilidad pública.",
+          "citations": [
+            "22638:p9",
+            "exp:data_management_plan_uploaded:1",
+            "exp:public_data_statement_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La declaración sobre datos públicos se encuentra debidamente integrada en el plan.",
+          "citations": [
+            "22638:p9",
+            "exp:public_data_statement_uploaded:1",
+            "exp:data_management_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad Build and Broaden está debidamente seleccionada y documentada.",
+          "citations": [
+            "22638:p6",
+            "exp:grant_track:1",
+            "exp:msi_capacity_building_primary_goal:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 36 meses conforme a los plazos establecidos.",
+          "citations": [
+            "22638:p12",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto de 420000 USD respeta los límites de la convocatoria y prohíbe la contrapartida voluntaria.",
+          "citations": [
+            "22638:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22638:p9",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind16-06",
+      "family": "neh_preservation_assistance_smaller_institutions",
+      "opportunity": "NEH-20250109-PG",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 27.919,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Se permite que distintas entidades de recoleccion dentro de una organizacion mas grande presenten solicitudes por separado.",
+          "citations": [
+            "202501091:p9",
+            "exp:prior_distinct_collecting_entity_applications:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La coleccion esta directamente gestionada por el solicitante conforme a los requisitos del programa.",
+          "citations": [
+            "202501091:p4",
+            "exp:collection_directly_managed_by_applicant:1",
+            "exp:public_humanities_collection_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organizacion cuenta con el reconocimiento de exencion de impuestos bajo la seccion 501(c)(3).",
+          "citations": [
+            "202501091:p9",
+            "exp:institution_tax_exempt_confirmed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha cargado correctamente el alcance de la consulta y los documentos requeridos.",
+          "citations": [
+            "202501091:p31",
+            "exp:consultation_scope_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se han verificado y adjuntado los formularios y anexos obligatorios de la convocatoria.",
+          "citations": [
+            "202501091:p13",
+            "exp:required_application_attachments_verified:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La vía de la beca seleccionada corresponde a Preservation Assistance para instituciones.",
+          "citations": [
+            "202501091:p31",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto tiene una duración de 12 meses, cumpliendo con el límite de hasta dieciocho meses.",
+          "citations": [
+            "202501091:p2",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:project_in_non_contiguous_jurisdiction:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto está programada para el 1 de octubre de 2025, dentro del periodo permitido.",
+          "citations": [
+            "202501091:p18",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "No se solicitan fondos adicionales por costos de viaje o envíos desde fuera de la jurisdicción.",
+          "citations": [
+            "202501091:p5",
+            "exp:extra_travel_shipping_from_outside_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 9800 USD respeta el tope máximo de 10000 USD establecido para la modalidad en estados contiguos.",
+          "citations": [
+            "202501091:p8",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202501091:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind16-07",
+      "family": "nsf_enabling_partnerships_innovation_capacity",
+      "opportunity": "23-528",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 38.659,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución cuenta con la invitación formal para enviar la propuesta completa.",
+          "citations": [
+            "23528:p5",
+            "exp:invited_to_submit_full_proposal:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador principal posee nombramiento a tiempo completo.",
+          "citations": [
+            "23528:p12",
+            "exp:pi_full_time_appointment_confirmed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:pi_is_adjunct_faculty:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Se verifica que la institución proponente es un colegio comunitario de dos años acreditado.",
+          "citations": [
+            "23528:p7",
+            "exp:two_year_institution_confirmed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El director de proyecto cumple con el nombramiento de tiempo completo requerido.",
+          "citations": [
+            "23528:p2",
+            "exp:applicant_type:1",
+            "exp:pi_full_time_appointment_confirmed:1",
+            "exp:two_year_institution_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El plan de gestión de datos fue adjuntado de acuerdo con los requisitos.",
+          "citations": [
+            "23528:p8",
+            "exp:data_management_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El compromiso de los socios de innovación fue cargado en el expediente.",
+          "citations": [
+            "23528:p1",
+            "exp:innovation_partners_commitment_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La carta de invitación a propuesta completa se encuentra adjunta.",
+          "citations": [
+            "23528:p8",
+            "exp:invitation_letter_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1",
+            "exp:data_management_plan_uploaded:1",
+            "exp:innovation_partners_commitment_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma la ruta de propuesta completa EPIIC en el expediente.",
+          "citations": [
+            "23528:p8",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La duración del proyecto de 36 meses cumple con los lineamientos de la convocatoria.",
+          "citations": [
+            "23528:p8",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado respeta el tope máximo establecido por la modalidad y no contempla contrapartida voluntaria.",
+          "citations": [
+            "23528:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23528:p8",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind16-08",
+      "family": "neh_preservation_assistance_smaller_institutions",
+      "opportunity": "NEH-20250109-PG",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 26.511,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Se confirma el estatus de organización sin fines de lucro exenta de impuestos bajo la sección 501(c)(3).",
+          "citations": [
+            "202501091:p9",
+            "exp:institution_tax_exempt_confirmed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "No se presentaron solicitudes previas por parte de la misma entidad colectora.",
+          "citations": [
+            "202501091:p9",
+            "exp:prior_same_collecting_entity_applications:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El alcance de la consulta y los adjuntos requeridos fueron cargados correctamente en formato PDF.",
+          "citations": [
+            "202501091:p30",
+            "exp:consultation_scope_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se verificaron satisfactoriamente todos los anexos y formularios requeridos en el paquete de postulación.",
+          "citations": [
+            "202501091:p13",
+            "exp:required_application_attachments_verified:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada se alinea con los prop3sitos del programa Preservation Assistance Grants.",
+          "citations": [
+            "202501091:p31",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duraci3n del proyecto de 12 meses cumple con el per7odo m3ximo de ejecuci3n autorizado.",
+          "citations": [
+            "202501091:p2",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Los costos de viaje y env5o adicionales desde fuera de la jurisdicci3n no superan el l7mite establecido.",
+          "citations": [
+            "202501091:p5",
+            "exp:extra_travel_shipping_from_outside_usd:1",
+            "exp:project_in_non_contiguous_jurisdiction:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto total cumple con los l7mites establecidos para la modalidad y jurisdicci3n no contigua.",
+          "citations": [
+            "202501091:p8",
+            "exp:extra_travel_shipping_from_outside_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

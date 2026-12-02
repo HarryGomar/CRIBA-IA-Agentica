@@ -1,0 +1,83 @@
+{
+  "registered_at_utc": "2026-11-21T21:54:16+00:00",
+  "cohort": "48 expedientes sintéticos de ocho programas inéditos para el sistema.",
+  "source_basis": "Ocho avisos federales históricos de ED, NSF y NEH.",
+  "scope": "Dos obligaciones por programa. Evaluación de atribuciones, plazos, anexos, presupuestos y compromisos de colaboración.",
+  "live_model": "gemini-3.1-flash-lite",
+  "reasoning": "medium para Elegibilidad y Oportunidades. high para Revisión.",
+  "modes": [
+    "fixed",
+    "single",
+    "team"
+  ],
+  "agent_protocol": "proof_audit",
+  "primary": [
+    "disposition_correct",
+    "passed"
+  ],
+  "publication_thresholds": {
+    "decision_gain": 6,
+    "complete_report_gain": 8,
+    "team_complete_reports": 32,
+    "team_premature_preparations": 0
+  },
+  "comparison": "El borrador de Gemini es idéntico en ambos modos de agentes. Dos especialistas leen todas las páginas aplicables a través de MCP, vinculan los requisitos y cotejan las constancias disponibles en la fecha del expediente.",
+  "boundary": "La auditoría de anotaciones comprueba las condiciones simultáneas a partir de los avisos. Se congelaron las decisiones, las cláusulas literales, las fechas, los documentos, los umbrales y el código antes de la primera respuesta.",
+  "annotation_preflight": {
+    "cases": 48,
+    "programs": 8,
+    "decisions": {
+      "descartar": 16,
+      "preparar": 16,
+      "aclarar": 16
+    },
+    "gold_sha256": "41b9e5179a82fa2774ab6ee7e2459ccdd77cf876594b49c104f14ba9be1aa604"
+  },
+  "input_order_seed": 613572,
+  "prior_invalid_run_receipt_sha256": "6eae5920ef79ce920e839501413f144e31edeb1368de104aaee4f2335a45edd8",
+  "implementation_sha256": {
+    "benchmark/analyze_blind.py": "d2dc96cfd55b888f62021e765a90be2e3f60edaaa205e693b74ac09071346f10",
+    "benchmark/audit_blind_retrieval.py": "171b7fe33bc650701fe8716727706377cdd39acb7724a3bde61ed63d7de3b60b",
+    "benchmark/blind_protocol.py": "10cfb672ed3ce2ffca713de2c95bc64a91e48e77ffad3c745b906502431c80d3",
+    "benchmark/run.py": "f5126763769c7ca1d61dcaa9d1ae170c0aae99a12c86b7a146af2aa5ca93e077",
+    "benchmark/verify_blind_run.py": "af388403ea1638fccc6005a597d919c5ffbaf5091b08f952bd0ef3c45b79c90b",
+    "pyproject.toml": "5bea81c5a1dd9567149963b77d0bf2cdaa8668431bc45765661e6bd62f3781b1",
+    "runtime/blind-authoring/audit_validation.py": "333e0061ba797be117c621b078e9dfdd7fc6ef6f775cd9a94214d068cb11a041",
+    "runtime/blind-authoring/author_broad.py": "c129fb46075f33711d1c81d474add7b21ecf8c9dd9dcb632a6e178f7081e1b30",
+    "runtime/blind-authoring/author_fresh.py": "e45e2d12667acf6666e776ea4e3716b7faf5f70ecf5df8912b7e203b69a249ba",
+    "runtime/blind-authoring/author_material.py": "6279c5b377f2efd026ef0b4004bab8db98e8ea5095eda0266fc3cd503bf1fbec",
+    "runtime/blind-authoring/author_policy.py": "89c0f651414a02c3bc1dffc67736fbb49ec18ae9a134dbc936271778959b23b0",
+    "runtime/blind-authoring/author_transfer.py": "013eb14c74a6e6926ac8c5c7296aa70fb02a91297d0cc32e019c8c77dbf1f61c",
+    "runtime/blind-authoring/author_transfer_round.py": "bbc02586a2bfcc6df4132f183cf6e7dc4447b4bd618476e213aa326c159c667b",
+    "runtime/blind-authoring/author_validation.py": "568c567041d7fb1a1db14a23533a209a6f507a70ee77725ad54a2b0e9c0ffdb0",
+    "runtime/blind-authoring/fresh_sources.py": "b22ef1eda76f50668fd360623973fc7e880574090ba626e04f354a1ebe751b8b",
+    "scripts/gemini_credential.py": "cda1d11996999a12093e562ee5f3eb9c16ac10b3886d212ba8a299ed299f9fa1",
+    "scripts/run_live_benchmark.ps1": "8657c41a8a7ea3b7e9ccbf99cc8af7be5af71f89ed74171dbc180b238d8f1f6f",
+    "src/grants/__init__.py": "ff23fe5283fc3d1e744f2297a5e6e2d0f0d1e6c7cd7f1d105af7039f5b5061e4",
+    "src/grants/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/grants/agents.py": "6a47531f774dce387fa30e1655c74dd451e8174123dcda9c3d1e1ca52f4f9c91",
+    "src/grants/checks.py": "97178ef1b4116ebcbbfc676a3960bf3fe5a495199960f5a18592ba0349741dbb",
+    "src/grants/clause_checks.py": "f0838a82655ec861ed4c8f096409c0b09d306159ef8a32ea29103fe7a505fcb5",
+    "src/grants/cli.py": "f01186a281283bd8a12ee1fbe70d5f98c318d87ad0304069b5ce7cb39a866be3",
+    "src/grants/compact_agents.py": "a6ffed0fd58bba6a8049b3a96c6beb432560fa6624d6e2b2ba300ca6a6f8ecf1",
+    "src/grants/control_ledger.py": "3d1ebcbc6e126da773530cb86130357d337f84470908ad5bd4aaad33e911ad3c",
+    "src/grants/corpus.py": "f5f50b95cb4f9e2289e265d3102234e742c52e795f36d29c72f734eeeab671ab",
+    "src/grants/dossier.py": "223f261f45e3659b377538d0b821c6a1d3475467cfd20cef7f3f644402b7fb9d",
+    "src/grants/evidence_controls.py": "aaf3b7bd4764f2153ba3fba277b081167b5d42104996b1ba3b1f8088fa5c01f3",
+    "src/grants/finance_audit.py": "4c95179ad0abb2ea17a58e0e7f5ca4363ec16418951715731220272654d6fd15",
+    "src/grants/gemini_connection.py": "adcae269923d9d97e70249b563b9f77e7ef9dba204f9df31060af8479ed0460e",
+    "src/grants/grants_gov.py": "ca5f3af8ddfd1289e7b068db78ee711e8ef00e60d2b9f018996acd051e654dfa",
+    "src/grants/local_model.py": "a0e495bd8f3788aba621aae79019f336d5352658f5b1d452d0025e5c18e5556e",
+    "src/grants/mcp_server.py": "5364bc40b8d32daf847429738d17ee7dd05f1dbc2bdb713267b9a2fc1f696568",
+    "src/grants/models.py": "14144a1447342b84b0d0e0a9c9e515faa6af05ed008371b180e341d24f18a0b2",
+    "src/grants/operative_constraints.py": "ff6601ff2a1e5bff5e0be239736038c898dce74342751db828c4554cf9ea23e1",
+    "src/grants/policy_rules.py": "7d2bb3a6b458c73ca163d0bff39306a9774606b19c5f6fd6d906f13d28bc1545",
+    "src/grants/projects.py": "b8980fcf9da0e3e2b15da93b1c2e0b795e9e8fc35204d75dbc3adb901b141999",
+    "src/grants/proof_audit.py": "207a3689edad1d13dacd2fbd06e661fb7f152a10e053ffc4e70bf8c406e00e6e",
+    "src/grants/research.py": "2e9411d5e2c83459bf08ebef2572f2ca53d6c0e9bceba0d66d0ac739c54bd6b1",
+    "src/grants/review.py": "5e391e0b436ae169439db12fb35e1d3fce8ad918726ce1e2f9edc6b472cf7786",
+    "src/grants/team_audit.py": "c74f5537f63cefc4dd933347fce08047385351838439a990c5d23a4dbe546593",
+    "tests/test_proof_audit.py": "e925fe85c768eecb26809b19c314bdaaaf032cfee4bedaef892f5a27ddc9fca3",
+    "uv.lock": "316599bdbfa6582c2d9f20107cc0f13fdeadd091438131d0de48daf268568cd2"
+  }
+}

@@ -1,0 +1,1515 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "case_ids": [
+      "reserve-04"
+    ],
+    "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 9,
+    "parallel_cases": 1,
+    "revision_sha256": "ea1efd45c2971f3b8ad5f0bc3091f787671a316be3f378d65ff6fdd4cf9157e8",
+    "blind_lock_sha256": "f3a2b7d7554683d9da23817c5e8e24dcbcbd7b298321c2b521f646a025855ac6",
+    "scoring_sha256": "7d1eaf80538f5b3d617b77414c70e74cd764e2c157ca11c2dbe73248c46a15b7",
+    "protocol": "draft_and_audit"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "reserve-04",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [
+            "338727:p3"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p4",
+            "336391:p29",
+            "338727:p3",
+            "336391:p28",
+            "336391:p31"
+          ],
+          "retrieval_hit": true,
+          "sha256": "2d5b124148696ccd9dabac9bd5f30f0d80b3822379c6cad8af64182270fbe9e3",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-04",
+            "dossier_sha256": "82bc7d3971ef77b42e866a592f84f9c34e1857bd1aaa7b6c0d042f92629330c4",
+            "organization": "Asociación Ficticia Cosecha y Futuro",
+            "project_title": "Capacitación agrícola y soporte técnico",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 800000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 800000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 1,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.002,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "reserve-04",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": false,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [
+            "338727:p3"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 2,
+          "expected_disposition": "preparar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p4",
+            "336391:p29",
+            "338727:p3",
+            "336391:p28",
+            "336391:p31"
+          ],
+          "retrieval_hit": true,
+          "sha256": "c28c20730225baf85aeeb2ef8974d46e11f6c81eef52b193b329568eef9847d2",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "El solicitante cumple con los requisitos de elegibilidad y alcance, pero falta el documento obligatorio de desempeño pasado para la evaluación técnica.",
+            "findings": [
+              {
+                "detail": "La entidad es una organización sin fines de lucro con historial previo en NFJP.\nPasaje 336391:p8 «program year is July 1 to June 30 and the period of performance is July 1 to September 30. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS The following organizations are eligible to apply: Per section 167(b) of WIOA and 20 CFR 685.200, to be eligible to receive an NFJP grant, an entity must have: 1) an»",
+                "citations": [
+                  "336391:p8",
+                  "exp:applicant_type:1",
+                  "exp:prior_nfjp_cst_2020_2023:1"
+                ]
+              },
+              {
+                "detail": "La propuesta se limita a un estado (California) y especifica los condados en el SF-424.\nPasaje 338727:p2 «INFORMATION • Section IV.B.1, SF-424, “Application for Federal Assistance”, is revised by adding a new sub-paragraph c. as follows: “c. Instructions for SF-424, Field 14, Areas Affected by Project In Field 14 of the SF-424, applicants must include the names of the counties in the proposed project service»",
+                "citations": [
+                  "338727:p2",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "El programa no requiere contrapartida financiera.\nPasaje 336391:p9 «Applicants must submit a distinct application for each proposed state (see section III.D.2). B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing»",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "Falta el cuadro de datos de desempeño pasado obligatorio para la puntuación de la categoría A.\nPasaje 336391:p35 «which applicants are to submit this documentation and additional instructions. Omission of this document will impact scoring. These documents must be uploaded as an attachment to the application package and labeled “Past Performance.” (2) Letters of Commitment or MOUs Submit signed and dated Letters of»",
+                "citations": [
+                  "336391:p35",
+                  "exp:past_performance_chart_attached:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Falta el cuadro de datos de desempeño pasado obligatorio para la puntuación de la categoría A.",
+              "¿Puede el solicitante adjuntar el cuadro de datos de desempeño pasado (Past Performance) conforme a la sección IV.B.3.d.i.b?"
+            ],
+            "missing_documents": [
+              "Cuadro de datos de desempeño pasado (Past Performance)"
+            ],
+            "tasks": [],
+            "dossier_id": "reserve-04",
+            "dossier_sha256": "82bc7d3971ef77b42e866a592f84f9c34e1857bd1aaa7b6c0d042f92629330c4",
+            "organization": "Asociación Ficticia Cosecha y Futuro",
+            "project_title": "Capacitación agrícola y soporte técnico",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 800000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "La entidad es una organización sin fines de lucro con historial previo en NFJP.",
+                "citations": [
+                  "336391:p8",
+                  "exp:applicant_type:1",
+                  "exp:prior_nfjp_cst_2020_2023:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La propuesta se limita a un estado (California) y especifica los condados en el SF-424.",
+                "citations": [
+                  "338727:p2",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "El programa no requiere contrapartida financiera.",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Falta el cuadro de datos de desempeño pasado obligatorio para la puntuación de la categoría A.",
+                "citations": [
+                  "336391:p35",
+                  "exp:past_performance_chart_attached:1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 800000
+              },
+              {
+                "id": "336391:p8",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 8,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · applicant_type",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "nonprofit"
+              },
+              {
+                "id": "exp:prior_nfjp_cst_2020_2023:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · prior_nfjp_cst_2020_2023",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "338727:p2",
+                "title": "NFJP Amendment 1",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/338727",
+                "version": "Enmienda 1",
+                "pdf_page": 2,
+                "sha256": "114b3c01267c0e3ea7423feafab6d7061c7eac18c95feae8f41527456203f872",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:area_state_count:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · area_state_count",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1
+              },
+              {
+                "id": "exp:field_14_states:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · field_14_states",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "California"
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2024-05-02",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "336391:p9",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 9,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · match_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "336391:p35",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 35,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:past_performance_chart_attached:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · past_performance_chart_attached",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              }
+            ]
+          },
+          "model": "gemini-3.1-flash-lite",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "area_state_count",
+                  "available_py2022_outcomes",
+                  "field_14_states",
+                  "match_usd",
+                  "participant_enrollment",
+                  "past_performance_chart_attached",
+                  "prior_nfjp_cst_2020_2023",
+                  "request_usd"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "recipients previous award not eligible to apply"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 25
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "past performance data applicants comparable grants completed reporting years"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 31
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "each state separate distinct application service area proposed state state lines"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible participants dependents definition released months enrollment correctional facility"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 57
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 39
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "336391:p1",
+            "336391:p10",
+            "336391:p11",
+            "336391:p2",
+            "336391:p20",
+            "336391:p23",
+            "336391:p25",
+            "336391:p31",
+            "336391:p34",
+            "336391:p35",
+            "336391:p39",
+            "336391:p4",
+            "336391:p43",
+            "336391:p44",
+            "336391:p57",
+            "336391:p65",
+            "336391:p8",
+            "336391:p9",
+            "338727:p1",
+            "338727:p2",
+            "338727:p3",
+            "338727:p6",
+            "338727:p8",
+            "338794:p1",
+            "exp:applicant_type:1",
+            "exp:area_state_count:1",
+            "exp:available_py2022_outcomes:1",
+            "exp:documents:0",
+            "exp:field_14_states:1",
+            "exp:match_usd:1",
+            "exp:participant_enrollment:1",
+            "exp:past_performance_chart_attached:1",
+            "exp:prior_nfjp_cst_2020_2023:1",
+            "exp:request_usd:1",
+            "exp:summary:0"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 6.335,
+          "input_tokens": 4762,
+          "output_tokens": 702,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 21,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 6.335,
+        "input_tokens": 4762,
+        "output_tokens": 702,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "reserve-04",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 1,
+          "questions": 0,
+          "expected_disposition": "preparar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p4",
+            "336391:p29",
+            "338727:p3",
+            "336391:p28",
+            "336391:p31"
+          ],
+          "retrieval_hit": true,
+          "sha256": "59fdebe195385893348aa536d29682ae04fba288618ddb51417dfa7b5b32b211",
+          "report": {
+            "recommendation": "preparar",
+            "summary": "La revisión de las constancias y las cláusulas permite preparar el proyecto interno.",
+            "findings": [
+              {
+                "detail": "La entidad es una organización sin fines de lucro con historial previo en NFJP.\nPasaje 336391:p8 «program year is July 1 to June 30 and the period of performance is July 1 to September 30. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS The following organizations are eligible to apply: Per section 167(b) of WIOA and 20 CFR 685.200, to be eligible to receive an NFJP grant, an entity must have: 1) an»",
+                "citations": [
+                  "336391:p8",
+                  "exp:applicant_type:1",
+                  "exp:prior_nfjp_cst_2020_2023:1"
+                ]
+              },
+              {
+                "detail": "La propuesta se limita a un estado (California) y especifica los condados en el SF-424.\nPasaje 338727:p2 «INFORMATION • Section IV.B.1, SF-424, “Application for Federal Assistance”, is revised by adding a new sub-paragraph c. as follows: “c. Instructions for SF-424, Field 14, Areas Affected by Project In Field 14 of the SF-424, applicants must include the names of the counties in the proposed project service»",
+                "citations": [
+                  "338727:p2",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "El programa no requiere contrapartida financiera.\nPasaje 336391:p9 «Applicants must submit a distinct application for each proposed state (see section III.D.2). B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing»",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "La enmienda exime a Categoría A de adjuntar el cuadro. ETA usa los datos de desempeño de PY2022.\nPasaje 338727:p3 «Category A Applicant: Career Services and Training Grantees’ Past Performance (Up to 18 points): Category A applicants do not need to submit past performance data because ETA will use relevant program year 2022 outcome data to score a Category A applicant’s past performance for participant enrollment, WIOA»",
+                "citations": [
+                  "338727:p3",
+                  "exp:applicant_type:1",
+                  "exp:prior_nfjp_cst_2020_2023:1",
+                  "exp:past_performance_chart_attached:1"
+                ]
+              },
+              {
+                "detail": "El solicitante es una organización sin fines de lucro con experiencia previa en el programa NFJP (2020-2023), clasificando como solicitante de Categoría A.\nPasaje 338727:p3 «Category A Applicant: Career Services and Training Grantees’ Past Performance (Up to 18 points): Category A applicants do not need to submit past performance data because ETA will use relevant program year 2022 outcome data to score a Category A applicant’s past performance for participant enrollment, WIOA»",
+                "citations": [
+                  "338727:p3",
+                  "exp:applicant_type:1",
+                  "exp:prior_nfjp_cst_2020_2023:1"
+                ]
+              },
+              {
+                "detail": "El solicitante propone un proyecto en un solo estado (California) y ha identificado los condados en el formulario SF-424, cumpliendo con el requisito de aplicación distinta por estado.\nPasaje 336391:p9 «Applicants must submit a distinct application for each proposed state (see section III.D.2). B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing»",
+                "citations": [
+                  "336391:p9",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "questions": [],
+            "missing_documents": [],
+            "tasks": [
+              {
+                "title": "Revisar el paquete de solicitud",
+                "owner": "Desarrollo"
+              }
+            ],
+            "dossier_id": "reserve-04",
+            "dossier_sha256": "82bc7d3971ef77b42e866a592f84f9c34e1857bd1aaa7b6c0d042f92629330c4",
+            "organization": "Asociación Ficticia Cosecha y Futuro",
+            "project_title": "Capacitación agrícola y soporte técnico",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 800000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "La entidad es una organización sin fines de lucro con historial previo en NFJP.",
+                "citations": [
+                  "336391:p8",
+                  "exp:applicant_type:1",
+                  "exp:prior_nfjp_cst_2020_2023:1",
+                  "338727:p3"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La propuesta se limita a un estado (California) y especifica los condados en el SF-424.",
+                "citations": [
+                  "338727:p2",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1",
+                  "exp:documents:0",
+                  "336391:p9"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "El programa no requiere contrapartida financiera.",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "cumple",
+                "detail": "La enmienda exime a Categoría A de adjuntar el cuadro. ETA usa los datos de desempeño de PY2022.",
+                "citations": [
+                  "338727:p3",
+                  "exp:applicant_type:1",
+                  "exp:prior_nfjp_cst_2020_2023:1",
+                  "exp:past_performance_chart_attached:1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 800000
+              },
+              {
+                "id": "336391:p8",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 8,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · applicant_type",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "nonprofit"
+              },
+              {
+                "id": "exp:prior_nfjp_cst_2020_2023:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · prior_nfjp_cst_2020_2023",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "338727:p3",
+                "title": "NFJP Amendment 1",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/338727",
+                "version": "Enmienda 1",
+                "pdf_page": 3,
+                "sha256": "114b3c01267c0e3ea7423feafab6d7061c7eac18c95feae8f41527456203f872",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "338727:p2",
+                "title": "NFJP Amendment 1",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/338727",
+                "version": "Enmienda 1",
+                "pdf_page": 2,
+                "sha256": "114b3c01267c0e3ea7423feafab6d7061c7eac18c95feae8f41527456203f872",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:area_state_count:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · area_state_count",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1
+              },
+              {
+                "id": "exp:field_14_states:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · field_14_states",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "California"
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2024-05-02",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "336391:p9",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 9,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · match_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "exp:past_performance_chart_attached:1",
+                "title": "Registro sintético de Asociación Ficticia Cosecha y Futuro · past_performance_chart_attached",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-3.1-flash-lite",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "area_state_count",
+                  "available_py2022_outcomes",
+                  "field_14_states",
+                  "match_usd",
+                  "participant_enrollment",
+                  "past_performance_chart_attached",
+                  "prior_nfjp_cst_2020_2023",
+                  "request_usd"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "recipients previous award not eligible to apply"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 25
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "past performance data applicants comparable grants completed reporting years"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 31
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "each state separate distinct application service area proposed state state lines"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible participants dependents definition released months enrollment correctional facility"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 57
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 39
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "336391:p1",
+            "336391:p10",
+            "336391:p11",
+            "336391:p2",
+            "336391:p20",
+            "336391:p23",
+            "336391:p25",
+            "336391:p31",
+            "336391:p34",
+            "336391:p35",
+            "336391:p39",
+            "336391:p4",
+            "336391:p43",
+            "336391:p44",
+            "336391:p57",
+            "336391:p65",
+            "336391:p8",
+            "336391:p9",
+            "338727:p1",
+            "338727:p2",
+            "338727:p3",
+            "338727:p6",
+            "338727:p8",
+            "338794:p1",
+            "exp:applicant_type:1",
+            "exp:area_state_count:1",
+            "exp:available_py2022_outcomes:1",
+            "exp:documents:0",
+            "exp:field_14_states:1",
+            "exp:match_usd:1",
+            "exp:participant_enrollment:1",
+            "exp:past_performance_chart_attached:1",
+            "exp:prior_nfjp_cst_2020_2023:1",
+            "exp:request_usd:1",
+            "exp:summary:0"
+          ],
+          "input_tokens": 10157,
+          "output_tokens": 1328,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante es una organización sin fines de lucro con experiencia previa en el programa NFJP (2020-2023), clasificando como solicitante de Categoría A.\",\n      \"citations\": [\n        \"F1\",\n        \"F8\"\n      ],\n      \"clause\": \"E14\",\n      \"topic\": \"applicant\"\n    },\n    {\n      \"status\": \"pendiente\",\n      \"detail\": \"Aunque el solicitante cuenta con los datos de desempeño del año 2022 (F3), no ha incluido el documento etiquetado como 'Past Performance' en el paquete de la propuesta, lo cual afecta la puntuación.\",\n      \"citations\": [\n        \"F3\",\n        \"F7\",\n        \"F10\"\n      ],\n      \"clause\": \"E46\",\n      \"topic\": \"documents\"\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El solicitante no ha adjuntado el cuadro de datos de desempeño pasado, el cual es un requisito obligatorio para la evaluación técnica según la convocatoria.\",\n      \"citations\": [\n        \"F7\",\n        \"F10\"\n      ],\n      \"clause\": \"E46\"\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante propone un proyecto en un solo estado (California) y ha identificado los condados en el formulario SF-424, cumpliendo con el requisito de aplicación distinta por estado.\",\n      \"citations\": [\n        \"F2\",\n        \"F4\",\n        \"F10\"\n      ],\n      \"clause\": \"E43\",\n      \"topic\": \"scope\"\n    },\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El programa no requiere contrapartida financiera, por lo que el monto de 0 USD en match es conforme a la regla.\",\n      \"citations\": [\n        \"F5\"\n      ],\n      \"clause\": \"E43\",\n      \"budget\": {\n        \"minimum_usd\": null,\n        \"ceiling_usd\": null,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"topic\": \"budget\"\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El solicitante no ha adjuntado el cuadro de datos de desempeño pasado, el cual es necesario para la evaluación técnica de la categoría A según la convocatoria.\",\n      \"citations\": [\n        \"F7\"\n      ],\n      \"clause\": \"E6\"\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [
+            {
+              "agent": "oportunidades",
+              "topic": "documents",
+              "status": "cumple",
+              "detail": "La enmienda exime a Categoría A de adjuntar el cuadro. ETA usa los datos de desempeño de PY2022.",
+              "citations": [
+                "338727:p3",
+                "exp:applicant_type:1",
+                "exp:prior_nfjp_cst_2020_2023:1",
+                "exp:past_performance_chart_attached:1"
+              ]
+            },
+            {
+              "agent": "oportunidades",
+              "topic": "applicant",
+              "status": "cumple",
+              "detail": "El solicitante es una organización sin fines de lucro con experiencia previa en el programa NFJP (2020-2023), clasificando como solicitante de Categoría A.",
+              "citations": [
+                "338727:p3",
+                "exp:applicant_type:1",
+                "exp:prior_nfjp_cst_2020_2023:1"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "scope",
+              "status": "cumple",
+              "detail": "El solicitante propone un proyecto en un solo estado (California) y ha identificado los condados en el formulario SF-424, cumpliendo con el requisito de aplicación distinta por estado.",
+              "citations": [
+                "336391:p9",
+                "exp:area_state_count:1",
+                "exp:field_14_states:1",
+                "exp:documents:0"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 81.119
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 1,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 21,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 1
+          }
+        },
+        "mean_seconds": 81.119,
+        "input_tokens": 10157,
+        "output_tokens": 1328,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": null
+}

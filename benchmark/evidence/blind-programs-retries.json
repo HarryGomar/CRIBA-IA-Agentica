@@ -1,0 +1,25 @@
+{
+  "checkpoint_before_retry_sha256": "5114d8007de7bedb4b9799b8529773186ddee985ef77151736c067ade8f98ebc",
+  "error_rows": [
+    {
+      "id": "blind7-21",
+      "family": "nsf_experiential_learning_emerging_technology",
+      "expected_disposition": "aclarar",
+      "report": null,
+      "passed": false,
+      "error": "ADK terminó en grants_audit (ValueError).",
+      "service_status": null,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": false,
+      "seconds": 61.256,
+      "failure_path": [
+        "cli.py:51 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "compact_agents.py:682 research_compact"
+      ]
+    }
+  ]
+}

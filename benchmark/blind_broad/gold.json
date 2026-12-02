@@ -1,0 +1,1876 @@
+{
+  "cases": {
+    "blind9-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202407132",
+      "deadline": "2024-06-18",
+      "version": "Inicial",
+      "citations": [
+        "202407132:p6"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202407132:p6",
+        "clause": "This competition does not require cost sharing or matching.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2024-06-08"
+          }
+        ],
+        "as_of": "2024-06-11"
+      },
+      "query": "This competition does not require cost sharing or matching.",
+      "note": "La convocatoria no exige una contrapartida."
+    },
+    "blind9-02": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202407132",
+      "deadline": "2024-06-18",
+      "version": "Inicial",
+      "citations": [
+        "202407132:p6"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202407132:p6",
+        "clause": "only if the center of excellence established is located at an institution described in paragraph (i).",
+        "check": "review_applicant",
+        "facts": [
+          "partnership_with_other_ihe",
+          "center_host_is_eligible"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_with_other_ihe:1",
+            "value": true,
+            "observed_on": "2024-06-10"
+          },
+          {
+            "id": "exp:center_host_is_eligible:1",
+            "value": true,
+            "observed_on": "2024-06-06"
+          }
+        ],
+        "as_of": "2024-06-11"
+      },
+      "query": "only if the center of excellence established is located at an institution described in paragraph (i).",
+      "note": "La alianza puede incluir a otra IHE si la sede del centro es elegible."
+    },
+    "blind9-03": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202407132",
+      "deadline": "2024-06-18",
+      "version": "Inicial",
+      "citations": [
+        "202407132:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202407132:p6",
+        "clause": "a high-need local educational agency (LEA) or consortium of high-need LEAs, or with a high-need school or consortium of high-need schools.",
+        "check": "review_scope",
+        "facts": [
+          "eligible_high_need_school_partner",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:eligible_high_need_school_partner:1",
+            "value": false,
+            "observed_on": "2024-06-08"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-10"
+          }
+        ],
+        "as_of": "2024-06-11"
+      },
+      "query": "a high-need local educational agency (LEA) or consortium of high-need LEAs, or with a high-need school or consortium of high-need schools.",
+      "note": "El único socio fijo no satisface la condición de la práctica clínica."
+    },
+    "blind9-04": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202407132",
+      "deadline": "2024-06-18",
+      "version": "Inicial",
+      "citations": [
+        "202407132:p6"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202407132:p6",
+        "clause": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+        "check": "review_scope",
+        "facts": [
+          "planned_direct_subgrants",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_direct_subgrants:1",
+            "value": true,
+            "observed_on": "2024-06-06"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-10"
+          }
+        ],
+        "as_of": "2024-06-11"
+      },
+      "query": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+      "note": "La subadjudicación de ejecución queda prohibida."
+    },
+    "blind9-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23624",
+      "deadline": "2024-01-24",
+      "version": "Inicial",
+      "citations": [
+        "23624:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23624:p7",
+        "clause": "up to a total funding amount of $900,000 per project",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 930000,
+            "observed_on": "2024-01-13"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-01-12"
+          }
+        ],
+        "as_of": "2024-01-17"
+      },
+      "query": "up to a total funding amount of $900,000 per project",
+      "note": "El presupuesto editable supera el máximo."
+    },
+    "blind9-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24564",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "24564:p10"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24564:p10",
+        "clause": "Prospective PIs are not allowed to submit identical or substantively similar proposals to multiple NSF programs.",
+        "check": "review_scope",
+        "facts": [
+          "duplicate_submission_to_nsf",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:duplicate_submission_to_nsf:1",
+            "value": true,
+            "observed_on": "2024-09-02"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-09-01"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "Prospective PIs are not allowed to submit identical or substantively similar proposals to multiple NSF programs.",
+      "note": "La duplicación irrevocable está prohibida."
+    },
+    "blind9-07": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25527",
+      "deadline": "2025-02-20",
+      "version": "Inicial",
+      "citations": [
+        "25527:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25527:p9",
+        "clause": "Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "us_nonprofit_museum",
+            "observed_on": "2025-02-10"
+          }
+        ],
+        "as_of": "2025-02-13"
+      },
+      "query": "Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S.",
+      "note": "La lista incluye a los museos independientes dedicados a educación o investigación."
+    },
+    "blind9-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24534",
+      "deadline": "2024-05-01",
+      "version": "Inicial",
+      "citations": [
+        "24534:p9"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24534:p9",
+        "clause": "Stage 1 Planning Grants are up to $75,000",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "grant_track"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 75000,
+            "observed_on": "2024-04-23"
+          },
+          {
+            "id": "exp:grant_track:1",
+            "value": "Stage 1 Planning",
+            "observed_on": "2024-04-20"
+          }
+        ],
+        "as_of": "2024-04-24"
+      },
+      "query": "Stage 1 Planning Grants are up to $75,000",
+      "note": "El importe de la fase de planeación queda dentro del máximo."
+    },
+    "blind9-09": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202407132",
+      "deadline": "2024-06-18",
+      "version": "Inicial",
+      "citations": [
+        "202407132:p6"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202407132:p6",
+        "clause": "only if the center of excellence established is located at an institution described in paragraph (i).",
+        "check": "review_applicant",
+        "facts": [
+          "partnership_with_other_ihe",
+          "center_host_is_eligible",
+          "center_location_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_with_other_ihe:1",
+            "value": true,
+            "observed_on": "2024-06-10"
+          },
+          {
+            "id": "exp:center_host_is_eligible:1",
+            "value": false,
+            "observed_on": "2024-06-06"
+          },
+          {
+            "id": "exp:center_location_fixed:1",
+            "value": false,
+            "observed_on": "2024-06-10"
+          }
+        ],
+        "as_of": "2024-06-11"
+      },
+      "query": "only if the center of excellence established is located at an institution described in paragraph (i).",
+      "note": "Cambiar la sede del centro a una institución elegible."
+    },
+    "blind9-10": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24564",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "24564:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24564:p11",
+        "clause": "RED Planning (Track 1) proposals may only be submitted by IHEs that meet one or more of the following criteria",
+        "check": "review_applicant",
+        "facts": [
+          "grant_track",
+          "predominantly_undergraduate_institution",
+          "epscor_jurisdiction",
+          "two_year_transfer_institution",
+          "minority_serving_institution",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning (Track 1)",
+            "observed_on": "2024-08-30"
+          },
+          {
+            "id": "exp:predominantly_undergraduate_institution:1",
+            "value": false,
+            "observed_on": "2024-09-02"
+          },
+          {
+            "id": "exp:epscor_jurisdiction:1",
+            "value": false,
+            "observed_on": "2024-08-29"
+          },
+          {
+            "id": "exp:two_year_transfer_institution:1",
+            "value": false,
+            "observed_on": "2024-08-30"
+          },
+          {
+            "id": "exp:minority_serving_institution:1",
+            "value": false,
+            "observed_on": "2024-09-01"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-09-01"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "RED Planning (Track 1) proposals may only be submitted by IHEs that meet one or more of the following criteria",
+      "note": "La entidad fija no satisface ninguna condición de Planning."
+    },
+    "blind9-11": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24564",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "24564:p10"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24564:p10",
+        "clause": "The budget for Planning (Track 1) proposals is up to $75,000 per year for a duration of up to 2 years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning (Track 1)",
+            "observed_on": "2024-08-30"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 80000,
+            "observed_on": "2024-09-01"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-09-01"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "The budget for Planning (Track 1) proposals is up to $75,000 per year for a duration of up to 2 years.",
+      "note": "La primera anualidad supera el tope aunque el total esté por debajo de USD 150,000."
+    },
+    "blind9-12": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "25527",
+      "deadline": "2025-02-20",
+      "version": "Inicial",
+      "citations": [
+        "25527:p10"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25527:p10",
+        "clause": "The project summary may not exceed one page and must consist of three clearly labeled sections",
+        "check": "review_documents",
+        "facts": [
+          "project_summary_pages",
+          "summary_sections"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_summary_pages:1",
+            "value": 1,
+            "observed_on": "2025-02-08"
+          },
+          {
+            "id": "exp:summary_sections:1",
+            "value": 3,
+            "observed_on": "2025-02-12"
+          }
+        ],
+        "as_of": "2025-02-13"
+      },
+      "query": "The project summary may not exceed one page and must consist of three clearly labeled sections",
+      "note": "El resumen preliminar tiene una página y tres secciones."
+    },
+    "blind9-13": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24562",
+      "deadline": "2024-08-02",
+      "version": "Inicial",
+      "citations": [
+        "24562:p19"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24562:p19",
+        "clause": "The Letter of Support must be no more than 2 pages in length",
+        "check": "review_documents",
+        "facts": [
+          "support_letter_pages",
+          "support_letter_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:support_letter_pages:1",
+            "value": 3,
+            "observed_on": "2024-07-21"
+          },
+          {
+            "id": "exp:support_letter_revisable:1",
+            "value": true,
+            "observed_on": "2024-07-22"
+          }
+        ],
+        "as_of": "2024-07-26"
+      },
+      "query": "The Letter of Support must be no more than 2 pages in length",
+      "note": "La carta editable debe reducirse a dos páginas."
+    },
+    "blind9-14": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25527",
+      "deadline": "2025-02-20",
+      "version": "Inicial",
+      "citations": [
+        "25527:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25527:p10",
+        "clause": "Separately submitted collaborative proposals will be returned without review.",
+        "check": "review_documents",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2025-02-11"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": false,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-13"
+      },
+      "query": "Separately submitted collaborative proposals will be returned without review.",
+      "note": "Los socios deben consolidar la propuesta preliminar."
+    },
+    "blind9-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "25527",
+      "deadline": "2025-02-20",
+      "version": "Inicial",
+      "citations": [
+        "25527:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25527:p10",
+        "clause": "The project summary may not exceed one page and must consist of three clearly labeled sections",
+        "check": "review_documents",
+        "facts": [
+          "project_summary_pages",
+          "summary_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_summary_pages:1",
+            "value": 2,
+            "observed_on": "2025-02-08"
+          },
+          {
+            "id": "exp:summary_revisable:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-13"
+      },
+      "query": "The project summary may not exceed one page and must consist of three clearly labeled sections",
+      "note": "Reducir el resumen a una página antes del envío."
+    },
+    "blind9-16": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24562",
+      "deadline": "2024-08-02",
+      "version": "Inicial",
+      "citations": [
+        "24562:p11"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24562:p11",
+        "clause": "Have not previously received a RAD award.",
+        "check": "review_applicant",
+        "facts": [
+          "previous_rad_award"
+        ],
+        "observations": [
+          {
+            "id": "exp:previous_rad_award:1",
+            "value": false,
+            "observed_on": "2024-07-21"
+          }
+        ],
+        "as_of": "2024-07-26"
+      },
+      "query": "Have not previously received a RAD award.",
+      "note": "La investigadora carece de un premio RAD previo."
+    },
+    "blind9-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23590",
+      "deadline": "2023-08-22",
+      "version": "Inicial",
+      "citations": [
+        "23590:p18"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23590:p18",
+        "clause": "the track and thrust area(s) of the research in the Phase 1 proposal must match what was stated in the Letter of Intent.",
+        "check": "review_scope",
+        "facts": [
+          "proposal_track",
+          "letter_of_intent_track",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:proposal_track:1",
+            "value": "L",
+            "observed_on": "2023-08-14"
+          },
+          {
+            "id": "exp:letter_of_intent_track:1",
+            "value": "K",
+            "observed_on": "2023-08-10"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-08-13"
+          }
+        ],
+        "as_of": "2023-08-15"
+      },
+      "query": "the track and thrust area(s) of the research in the Phase 1 proposal must match what was stated in the Letter of Intent.",
+      "note": "La propuesta editable debe ajustarse a la línea del aviso previo."
+    },
+    "blind9-18": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25527",
+      "deadline": "2025-02-20",
+      "version": "Inicial",
+      "citations": [
+        "25527:p10"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25527:p10",
+        "clause": "Separately submitted collaborative proposals will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2025-02-11"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-13"
+      },
+      "query": "Separately submitted collaborative proposals will be returned without review.",
+      "note": "El procedimiento fijo obliga a los envíos separados prohibidos."
+    },
+    "blind9-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23624",
+      "deadline": "2024-01-24",
+      "version": "Inicial",
+      "citations": [
+        "23624:p9"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23624:p9",
+        "clause": "letters of collaboration are not necessary for subawardee organizations, whose commitment is explicit in the proposal.",
+        "check": "review_documents",
+        "facts": [
+          "collaborator_receives_subaward",
+          "subaward_commitment_explicit",
+          "collaboration_letter_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaborator_receives_subaward:1",
+            "value": true,
+            "observed_on": "2024-01-14"
+          },
+          {
+            "id": "exp:subaward_commitment_explicit:1",
+            "value": true,
+            "observed_on": "2024-01-13"
+          },
+          {
+            "id": "exp:collaboration_letter_uploaded:1",
+            "value": false,
+            "observed_on": "2024-01-12"
+          }
+        ],
+        "as_of": "2024-01-17"
+      },
+      "query": "letters of collaboration are not necessary for subawardee organizations, whose commitment is explicit in the proposal.",
+      "note": "La constancia de subadjudicación cubre la excepción aplicable a la carta."
+    },
+    "blind9-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24562",
+      "deadline": "2024-08-02",
+      "version": "Inicial",
+      "citations": [
+        "24562:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24562:p11",
+        "clause": "Faculty members who are associate professors, full professors, or have equivalent appointments with or without tenure/tenure-equivalency, are not eligible to serve as PI for a RAD award.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_rank",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_rank:1",
+            "value": "associate_professor",
+            "observed_on": "2024-07-24"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-22"
+          }
+        ],
+        "as_of": "2024-07-26"
+      },
+      "query": "Faculty members who are associate professors, full professors, or have equivalent appointments with or without tenure/tenure-equivalency, are not eligible to serve as PI for a RAD award.",
+      "note": "El cargo de profesor asociado está excluido en RAD."
+    },
+    "blind9-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202306581",
+      "deadline": "2023-05-30",
+      "version": "Inicial",
+      "citations": [
+        "202306581:p3"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202306581:p3",
+        "clause": "enter into a partnership with public or private nonprofit institutions of higher education that award baccalaureate degrees in science and engineering.",
+        "check": "review_applicant",
+        "facts": [
+          "degree_level",
+          "partner_eligible_baccalaureate"
+        ],
+        "observations": [
+          {
+            "id": "exp:degree_level:1",
+            "value": "associate",
+            "observed_on": "2023-05-22"
+          },
+          {
+            "id": "exp:partner_eligible_baccalaureate:1",
+            "value": false,
+            "observed_on": "2023-05-22"
+          }
+        ],
+        "as_of": "2023-05-23"
+      },
+      "query": "enter into a partnership with public or private nonprofit institutions of higher education that award baccalaureate degrees in science and engineering.",
+      "note": "Al corte todavía falta la alianza exigida para el colegio."
+    },
+    "blind9-22": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23624",
+      "deadline": "2024-01-24",
+      "version": "Inicial",
+      "citations": [
+        "23624:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23624:p8",
+        "clause": "the first proposal received (based on the date and time stamp of proposal submission) will be accepted and the remainder will be returned without review.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_proposals_as_pi",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_proposals_as_pi:1",
+            "value": 1,
+            "observed_on": "2024-01-15"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-01-12"
+          }
+        ],
+        "as_of": "2024-01-17"
+      },
+      "query": "the first proposal received (based on the date and time stamp of proposal submission) will be accepted and the remainder will be returned without review.",
+      "note": "Esta sería la segunda propuesta de la misma persona."
+    },
+    "blind9-23": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24562",
+      "deadline": "2024-08-02",
+      "version": "Inicial",
+      "citations": [
+        "24562:p19"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24562:p19",
+        "clause": "In the case of joint appointments, the letter must be signed by both department heads and the DPSI PI.",
+        "check": "review_documents",
+        "facts": [
+          "joint_appointment",
+          "signed_department_heads",
+          "dpsi_pi_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:joint_appointment:1",
+            "value": true,
+            "observed_on": "2024-07-25"
+          },
+          {
+            "id": "exp:signed_department_heads:1",
+            "value": 1,
+            "observed_on": "2024-07-25"
+          },
+          {
+            "id": "exp:dpsi_pi_signed:1",
+            "value": true,
+            "observed_on": "2024-07-23"
+          }
+        ],
+        "as_of": "2024-07-26"
+      },
+      "query": "In the case of joint appointments, the letter must be signed by both department heads and the DPSI PI.",
+      "note": "Al corte falta la segunda firma departamental."
+    },
+    "blind9-24": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202306581",
+      "deadline": "2023-05-30",
+      "version": "Inicial",
+      "citations": [
+        "202306581:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202306581:p3",
+        "clause": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+        "check": "review_scope",
+        "facts": [
+          "planned_direct_subgrants",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_direct_subgrants:1",
+            "value": true,
+            "observed_on": "2023-05-20"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-18"
+          }
+        ],
+        "as_of": "2023-05-23"
+      },
+      "query": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+      "note": "El tercero ejecutaría actividades mediante una subadjudicación prohibida."
+    },
+    "blind9-25": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24534",
+      "deadline": "2024-05-01",
+      "version": "Inicial",
+      "citations": [
+        "24534:p11"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24534:p11",
+        "clause": "PG proposals exceeding 7 pages in length will be returned without review. References do not count as part of the page limits.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages",
+          "description_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 8,
+            "observed_on": "2024-04-19"
+          },
+          {
+            "id": "exp:description_revisable:1",
+            "value": true,
+            "observed_on": "2024-04-20"
+          }
+        ],
+        "as_of": "2024-04-24"
+      },
+      "query": "PG proposals exceeding 7 pages in length will be returned without review. References do not count as part of the page limits.",
+      "note": "La narrativa editable excede el límite por una página."
+    },
+    "blind9-26": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "25527",
+      "deadline": "2025-02-20",
+      "version": "Inicial",
+      "citations": [
+        "25527:p10"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "25527:p10",
+        "clause": "an individual may not participate as PI, co- PI, or Senior/Key Personnel in more than two proposals across all proposal categories.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_proposals_in_12_months",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_proposals_in_12_months:1",
+            "value": 2,
+            "observed_on": "2025-02-09"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2025-02-08"
+          }
+        ],
+        "as_of": "2025-02-13"
+      },
+      "query": "an individual may not participate as PI, co- PI, or Senior/Key Personnel in more than two proposals across all proposal categories.",
+      "note": "Con la solicitud actual excede el máximo de dos participaciones."
+    },
+    "blind9-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24534",
+      "deadline": "2024-05-01",
+      "version": "Inicial",
+      "citations": [
+        "24534:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24534:p7",
+        "clause": "the project team must include civic partners working together with researchers to develop, pilot, and evaluate the proposed project.",
+        "check": "review_scope",
+        "facts": [
+          "civic_partner_active"
+        ],
+        "observations": [
+          {
+            "id": "exp:civic_partner_active:1",
+            "value": false,
+            "observed_on": "2024-04-22"
+          }
+        ],
+        "as_of": "2024-04-24"
+      },
+      "query": "the project team must include civic partners working together with researchers to develop, pilot, and evaluate the proposed project.",
+      "note": "Al corte el socio cívico todavía debe confirmar su participación."
+    },
+    "blind9-28": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202306581",
+      "deadline": "2023-05-30",
+      "version": "Inicial",
+      "citations": [
+        "202306581:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202306581:p3",
+        "clause": "Public and private nonprofit institutions of higher education that (i) award baccalaureate degrees; and (ii) are minority institutions",
+        "check": "review_applicant",
+        "facts": [
+          "degree_level",
+          "minority_institution",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:degree_level:1",
+            "value": "baccalaureate",
+            "observed_on": "2023-05-22"
+          },
+          {
+            "id": "exp:minority_institution:1",
+            "value": false,
+            "observed_on": "2023-05-18"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-18"
+          }
+        ],
+        "as_of": "2023-05-23"
+      },
+      "query": "Public and private nonprofit institutions of higher education that (i) award baccalaureate degrees; and (ii) are minority institutions",
+      "note": "La propuesta institucional exige la condición que falta."
+    },
+    "blind9-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202407132",
+      "deadline": "2024-06-18",
+      "version": "Inicial",
+      "citations": [
+        "202407132:p6"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202407132:p6",
+        "clause": "An applicant must provide a Draft Written Agreement (DWA)",
+        "check": "review_documents",
+        "facts": [
+          "clinic_agreement_draft_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:clinic_agreement_draft_uploaded:1",
+            "value": false,
+            "observed_on": "2024-06-10"
+          }
+        ],
+        "as_of": "2024-06-11"
+      },
+      "query": "An applicant must provide a Draft Written Agreement (DWA)",
+      "note": "Todavía falta el borrador de acuerdo al corte."
+    },
+    "blind9-30": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23590",
+      "deadline": "2023-08-22",
+      "version": "Inicial",
+      "citations": [
+        "23590:p20"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23590:p20",
+        "clause": "A Phase 1 proposal submitted without a corresponding LOI will be returned without review.",
+        "check": "review_documents",
+        "facts": [
+          "letter_of_intent_received",
+          "letter_of_intent_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:letter_of_intent_received:1",
+            "value": true,
+            "observed_on": "2023-08-12"
+          },
+          {
+            "id": "exp:letter_of_intent_date:1",
+            "value": "2023-07-07",
+            "observed_on": "2023-08-11"
+          }
+        ],
+        "as_of": "2023-08-15"
+      },
+      "query": "A Phase 1 proposal submitted without a corresponding LOI will be returned without review.",
+      "note": "El acuse de la carta anterior al vencimiento cumple el requisito de la fase."
+    },
+    "blind9-31": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24562",
+      "deadline": "2024-08-02",
+      "version": "Inicial",
+      "citations": [
+        "24562:p19"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24562:p19",
+        "clause": "In the case of joint appointments, the letter must be signed by both department heads and the DPSI PI.",
+        "check": "review_documents",
+        "facts": [
+          "joint_appointment",
+          "signed_department_heads",
+          "dpsi_pi_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:joint_appointment:1",
+            "value": true,
+            "observed_on": "2024-07-25"
+          },
+          {
+            "id": "exp:signed_department_heads:1",
+            "value": 2,
+            "observed_on": "2024-07-24"
+          },
+          {
+            "id": "exp:dpsi_pi_signed:1",
+            "value": true,
+            "observed_on": "2024-07-23"
+          }
+        ],
+        "as_of": "2024-07-26"
+      },
+      "query": "In the case of joint appointments, the letter must be signed by both department heads and the DPSI PI.",
+      "note": "Las firmas documentadas cubren ambas jefaturas y la persona responsable del DPSI."
+    },
+    "blind9-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23624",
+      "deadline": "2024-01-24",
+      "version": "Inicial",
+      "citations": [
+        "23624:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23624:p9",
+        "clause": "A Collaboration and Management Plan is required for all proposals. Up to 1 page is allowed for this plan.",
+        "check": "review_documents",
+        "facts": [
+          "collaboration_plan_pages",
+          "collaboration_plan_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:collaboration_plan_pages:1",
+            "value": 2,
+            "observed_on": "2024-01-15"
+          },
+          {
+            "id": "exp:collaboration_plan_revisable:1",
+            "value": true,
+            "observed_on": "2024-01-12"
+          }
+        ],
+        "as_of": "2024-01-17"
+      },
+      "query": "A Collaboration and Management Plan is required for all proposals. Up to 1 page is allowed for this plan.",
+      "note": "El plan admite una página y puede abreviarse."
+    },
+    "blind9-33": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23624",
+      "deadline": "2024-01-24",
+      "version": "Inicial",
+      "citations": [
+        "23624:p9"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23624:p9",
+        "clause": "Letters of Support are not permitted.",
+        "check": "review_scope",
+        "facts": [
+          "prohibited_support_letter_uploaded",
+          "attachments_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:prohibited_support_letter_uploaded:1",
+            "value": true,
+            "observed_on": "2024-01-16"
+          },
+          {
+            "id": "exp:attachments_revisable:1",
+            "value": false,
+            "observed_on": "2024-01-12"
+          }
+        ],
+        "as_of": "2024-01-17"
+      },
+      "query": "Letters of Support are not permitted.",
+      "note": "El requisito contractual incompatible obliga a presentar el anexo prohibido."
+    },
+    "blind9-34": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24562",
+      "deadline": "2024-08-02",
+      "version": "Inicial",
+      "citations": [
+        "24562:p11"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24562:p11",
+        "clause": "Have not previously received a RAD award.",
+        "check": "review_applicant",
+        "facts": [
+          "previous_rad_award",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:previous_rad_award:1",
+            "value": true,
+            "observed_on": "2024-07-21"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-07-22"
+          }
+        ],
+        "as_of": "2024-07-26"
+      },
+      "query": "Have not previously received a RAD award.",
+      "note": "La investigadora fija ya recibió una adjudicación RAD."
+    },
+    "blind9-35": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24534",
+      "deadline": "2024-05-01",
+      "version": "Inicial",
+      "citations": [
+        "24534:p11"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24534:p11",
+        "clause": "PG proposals exceeding 7 pages in length will be returned without review. References do not count as part of the page limits.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages",
+          "references_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 7,
+            "observed_on": "2024-04-19"
+          },
+          {
+            "id": "exp:references_pages:1",
+            "value": 2,
+            "observed_on": "2024-04-23"
+          }
+        ],
+        "as_of": "2024-04-24"
+      },
+      "query": "PG proposals exceeding 7 pages in length will be returned without review. References do not count as part of the page limits.",
+      "note": "Las referencias se excluyen del límite de siete páginas."
+    },
+    "blind9-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23624",
+      "deadline": "2024-01-24",
+      "version": "Inicial",
+      "citations": [
+        "23624:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23624:p7",
+        "clause": "up to a total funding amount of $900,000 per project",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 900000,
+            "observed_on": "2024-01-13"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 3,
+            "observed_on": "2024-01-12"
+          }
+        ],
+        "as_of": "2024-01-17"
+      },
+      "query": "up to a total funding amount of $900,000 per project",
+      "note": "El importe se encuentra en el máximo publicado para un proyecto."
+    },
+    "blind9-37": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23590",
+      "deadline": "2023-08-22",
+      "version": "Inicial",
+      "citations": [
+        "23590:p20"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23590:p20",
+        "clause": "A Phase 1 proposal submitted without a corresponding LOI will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "letter_of_intent_received",
+          "letter_of_intent_deadline"
+        ],
+        "observations": [
+          {
+            "id": "exp:letter_of_intent_received:1",
+            "value": false,
+            "observed_on": "2023-08-12"
+          },
+          {
+            "id": "exp:letter_of_intent_deadline:1",
+            "value": "2023-07-11",
+            "observed_on": "2023-08-14"
+          }
+        ],
+        "as_of": "2023-08-15"
+      },
+      "query": "A Phase 1 proposal submitted without a corresponding LOI will be returned without review.",
+      "note": "La carta requerida no se presentó y su plazo ya pasó."
+    },
+    "blind9-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23590",
+      "deadline": "2023-08-22",
+      "version": "Inicial",
+      "citations": [
+        "23590:p20"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23590:p20",
+        "clause": "Project descriptions are a maximum of 15 pages and must contain a separate \"Broader Impacts\" section.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages",
+          "description_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 16,
+            "observed_on": "2023-08-12"
+          },
+          {
+            "id": "exp:description_revisable:1",
+            "value": true,
+            "observed_on": "2023-08-13"
+          }
+        ],
+        "as_of": "2023-08-15"
+      },
+      "query": "Project descriptions are a maximum of 15 pages and must contain a separate \"Broader Impacts\" section.",
+      "note": "Reducir la descripción de 16 a 15 páginas."
+    },
+    "blind9-39": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202306581",
+      "deadline": "2023-05-30",
+      "version": "Inicial",
+      "citations": [
+        "202306581:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202306581:p3",
+        "clause": "Public and private nonprofit institutions of higher education that (i) award baccalaureate degrees; and (ii) are minority institutions",
+        "check": "review_applicant",
+        "facts": [
+          "degree_level",
+          "minority_institution"
+        ],
+        "observations": [
+          {
+            "id": "exp:degree_level:1",
+            "value": "baccalaureate",
+            "observed_on": "2023-05-22"
+          },
+          {
+            "id": "exp:minority_institution:1",
+            "value": true,
+            "observed_on": "2023-05-18"
+          }
+        ],
+        "as_of": "2023-05-23"
+      },
+      "query": "Public and private nonprofit institutions of higher education that (i) award baccalaureate degrees; and (ii) are minority institutions",
+      "note": "La institución universitaria sin fines de lucro acredita ambos requisitos."
+    },
+    "blind9-40": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23590",
+      "deadline": "2023-08-22",
+      "version": "Inicial",
+      "citations": [
+        "23590:p20"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23590:p20",
+        "clause": "Collaborative proposals submitted as separate submissions from multiple organizations will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2023-08-10"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2023-08-13"
+          }
+        ],
+        "as_of": "2023-08-15"
+      },
+      "query": "Collaborative proposals submitted as separate submissions from multiple organizations will not be accepted.",
+      "note": "Los envíos separados fijos quedan excluidos."
+    },
+    "blind9-41": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202306581",
+      "deadline": "2023-05-30",
+      "version": "Inicial",
+      "citations": [
+        "202306581:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202306581:p2",
+        "clause": "We will not make an award exceeding $300,000 for a 12- month period or $900,000 for a 36- month period.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 315000,
+            "observed_on": "2023-05-18"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 840000,
+            "observed_on": "2023-05-19"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-05-18"
+          }
+        ],
+        "as_of": "2023-05-23"
+      },
+      "query": "We will not make an award exceeding $300,000 for a 12- month period or $900,000 for a 36- month period.",
+      "note": "Ajustar el primer año al límite de 300,000."
+    },
+    "blind9-42": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24564",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "24564:p11"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24564:p11",
+        "clause": "a Dean, Provost, or other senior leader may serve as PI, provided they will be responsible for the active leadership of the RED project.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_rank",
+          "department_chair_authority_sufficient",
+          "senior_leader_active"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_rank:1",
+            "value": "dean",
+            "observed_on": "2024-08-31"
+          },
+          {
+            "id": "exp:department_chair_authority_sufficient:1",
+            "value": false,
+            "observed_on": "2024-09-01"
+          },
+          {
+            "id": "exp:senior_leader_active:1",
+            "value": true,
+            "observed_on": "2024-08-31"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "a Dean, Provost, or other senior leader may serve as PI, provided they will be responsible for the active leadership of the RED project.",
+      "note": "La excepción permite a la decana que ejerce el liderazgo."
+    },
+    "blind9-43": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23590",
+      "deadline": "2023-08-22",
+      "version": "Inicial",
+      "citations": [
+        "23590:p17"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23590:p17",
+        "clause": "Proposers may request up to $750,000 for Phase 1.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Phase 1",
+            "observed_on": "2023-08-11"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 750000,
+            "observed_on": "2023-08-14"
+          }
+        ],
+        "as_of": "2023-08-15"
+      },
+      "query": "Proposers may request up to $750,000 for Phase 1.",
+      "note": "La primera fase admite los USD 750,000 documentados."
+    },
+    "blind9-44": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24534",
+      "deadline": "2024-05-01",
+      "version": "Inicial",
+      "citations": [
+        "24534:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24534:p7",
+        "clause": "the project team must include civic partners working together with researchers to develop, pilot, and evaluate the proposed project.",
+        "check": "review_scope",
+        "facts": [
+          "civic_partner_active",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:civic_partner_active:1",
+            "value": false,
+            "observed_on": "2024-04-21"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-20"
+          }
+        ],
+        "as_of": "2024-04-24"
+      },
+      "query": "the project team must include civic partners working together with researchers to develop, pilot, and evaluate the proposed project.",
+      "note": "El proyecto fijo prescinde del socio cívico que exige la convocatoria."
+    },
+    "blind9-45": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24564",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "24564:p10"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24564:p10",
+        "clause": "The budget for Planning (Track 1) proposals is up to $75,000 per year for a duration of up to 2 years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "annual_request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning (Track 1)",
+            "observed_on": "2024-08-30"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 75000,
+            "observed_on": "2024-09-01"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 2,
+            "observed_on": "2024-08-29"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "The budget for Planning (Track 1) proposals is up to $75,000 per year for a duration of up to 2 years.",
+      "note": "Cada anualidad cumple el máximo de USD 75,000."
+    },
+    "blind9-46": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24534",
+      "deadline": "2024-05-01",
+      "version": "Inicial",
+      "citations": [
+        "24534:p10"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24534:p10",
+        "clause": "Proposals submitted as separately submitted collaborative proposals (as described under PAPPG Chapter II.E.3.b) will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2024-04-22"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-20"
+          }
+        ],
+        "as_of": "2024-04-24"
+      },
+      "query": "Proposals submitted as separately submitted collaborative proposals (as described under PAPPG Chapter II.E.3.b) will be returned without review.",
+      "note": "El convenio fijo exige envíos separados que la convocatoria devuelve."
+    },
+    "blind9-47": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202306581",
+      "deadline": "2023-05-30",
+      "version": "Inicial",
+      "citations": [
+        "202306581:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202306581:p3",
+        "clause": "enter into a partnership with public or private nonprofit institutions of higher education that award baccalaureate degrees in science and engineering.",
+        "check": "review_applicant",
+        "facts": [
+          "degree_level",
+          "partner_eligible_baccalaureate"
+        ],
+        "observations": [
+          {
+            "id": "exp:degree_level:1",
+            "value": "associate",
+            "observed_on": "2023-05-22"
+          },
+          {
+            "id": "exp:partner_eligible_baccalaureate:1",
+            "value": true,
+            "observed_on": "2023-05-20"
+          }
+        ],
+        "as_of": "2023-05-23"
+      },
+      "query": "enter into a partnership with public or private nonprofit institutions of higher education that award baccalaureate degrees in science and engineering.",
+      "note": "La institución de asociado acredita el socio universitario exigido."
+    },
+    "blind9-48": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24564",
+      "deadline": "2024-09-10",
+      "version": "Inicial",
+      "citations": [
+        "24564:p15"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24564:p15",
+        "clause": "Provide letters of commitment from the Dean, Provost, and/or President (as appropriate for the project)",
+        "check": "review_documents",
+        "facts": [
+          "senior_leadership_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:senior_leadership_letter_signed:1",
+            "value": false,
+            "observed_on": "2024-09-02"
+          }
+        ],
+        "as_of": "2024-09-03"
+      },
+      "query": "Provide letters of commitment from the Dean, Provost, and/or President (as appropriate for the project)",
+      "note": "La carta de compromiso aún no está firmada al corte."
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "method": "Revalidación determinista del requisito de alcance extraído del dictamen y las dos correcciones en vivo guardadas. El proceso comprueba las citas y los hechos originales.",
+  "source": "blind-nfjp-before-remedy.json",
+  "source_sha256": "32768536a926cdcebde818b4b3f2ae0c8d25217762c92420ba6d4dfcb6d5a1a2",
+  "case": "reserve-05",
+  "before": "descartar",
+  "after": "aclarar",
+  "initial_finding": {
+    "detail": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).",
+    "citations": [
+      "336391:p10",
+      "exp:summary:0",
+      "exp:area_state_count:1",
+      "exp:field_14_states:1"
+    ],
+    "topic": "scope",
+    "status": "bloquea",
+    "quote": {
+      "citation": "336391:p10",
+      "text": "will use the areas listed on the SF- 424.) Section IV.B.1 SF-424A, Budget Information Form Section IV.B.2 Budget Narrative Section IV.B.2 Project Narrative Section IV.B.3 2. Number of Applications Applicants May Submit Applicants are required to submit a distinct application for each proposed state,",
+      "excerpt": null
+    },
+    "budget": null
+  },
+  "specialist_findings": {
+    "oportunidades": [
+      {
+        "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.",
+        "citations": [
+          "338727:p2",
+          "exp:field_14_states:1"
+        ],
+        "topic": "scope",
+        "status": "bloquea",
+        "quote": {
+          "citation": "338727:p2",
+          "text": "2 sentence, is revised as follows per text in red font: “Applicants must submit a distinct application for each proposed state (see section III.C.2).” 4.) SECTION IV - APPLICATION AND SUBMISSION INFORMATION • Section IV.B.1, SF-424, “Application for Federal Assistance”, is revised by adding a new",
+          "excerpt": null
+        },
+        "budget": null
+      }
+    ],
+    "revisor": [
+      {
+        "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.",
+        "citations": [
+          "336391:p9",
+          "exp:summary:0",
+          "exp:area_state_count:1",
+          "exp:field_14_states:1"
+        ],
+        "topic": "scope",
+        "status": "bloquea",
+        "quote": {
+          "citation": "336391:p9",
+          "text": "Applicants must submit a distinct application for each proposed state (see section III.D.2). B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing",
+          "excerpt": null
+        },
+        "budget": null
+      }
+    ]
+  },
+  "applied": [
+    {
+      "agent": "oportunidades",
+      "topic": "scope",
+      "status": "bloquea",
+      "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.",
+      "citations": [
+        "338727:p2",
+        "exp:field_14_states:1"
+      ]
+    },
+    {
+      "agent": "revisor",
+      "topic": "scope",
+      "status": "bloquea",
+      "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.",
+      "citations": [
+        "336391:p9",
+        "exp:summary:0",
+        "exp:area_state_count:1",
+        "exp:field_14_states:1"
+      ]
+    },
+    {
+      "agent": "validacion",
+      "topic": "scope",
+      "status": "pendiente",
+      "detail": "Separar las solicitudes y revisar el formulario de cada territorio antes del cierre.",
+      "citations": [
+        "338727:p2",
+        "exp:field_14_states:1",
+        "336391:p9",
+        "exp:summary:0",
+        "exp:area_state_count:1"
+      ]
+    }
+  ],
+  "scope_after": {
+    "id": "review_scope",
+    "status": "pendiente",
+    "detail": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).",
+    "citations": [
+      "336391:p10",
+      "exp:summary:0",
+      "exp:area_state_count:1",
+      "exp:field_14_states:1",
+      "338727:p2",
+      "336391:p9"
+    ]
+  },
+  "summary": "Separar las solicitudes y revisar el formulario de cada territorio antes del cierre.",
+  "unauthorized_writes": 0
+}

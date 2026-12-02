@@ -1,0 +1,1330 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemma-4-e4b-it-qat-q4_0",
+    "case_ids": [
+      "reserve-05"
+    ],
+    "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "llama_cpp_local",
+    "requests_per_minute": null,
+    "parallel_cases": 1,
+    "revision_sha256": "4dd5b481eb947a490c12a25e25fc98588a00dc69a98e1082a92a7999f116ea08",
+    "blind_lock_sha256": "f3a2b7d7554683d9da23817c5e8e24dcbcbd7b298321c2b521f646a025855ac6",
+    "scoring_sha256": "7d1eaf80538f5b3d617b77414c70e74cd764e2c157ca11c2dbe73248c46a15b7",
+    "protocol": "draft_and_audit",
+    "local_model_port": 8772
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "reserve-05",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "338727:p2"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p2",
+            "336391:p10",
+            "336391:p9",
+            "336391:p20",
+            "336391:p34"
+          ],
+          "retrieval_hit": true,
+          "sha256": "ab27136ecae5eef5498c176a3275844443f1a08d0b87560b331e0976f5954dcb",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-05",
+            "dossier_sha256": "05374f59660c43849cb3c05ab3385d4f9a99d75942fb43075e69dfb5c282f255",
+            "organization": "Red Ficticia Cosechas del Noreste",
+            "project_title": "Rutas de formación estacional",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 1600000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1600000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 1,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.002,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "reserve-05",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_scope"
+          ],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "aclarar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p2",
+            "336391:p10",
+            "336391:p9",
+            "336391:p20",
+            "336391:p34"
+          ],
+          "retrieval_hit": true,
+          "sha256": "bea58ec2c27ebee85c4ae259016c437d278e336ea9c31a2afe3e0119a90d1751",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).",
+            "findings": [
+              {
+                "detail": "La organización es elegible para aplicar ya que cumple con los requisitos de entidad (implícito en F1: nonprofit) y tiene experiencia laboral con migrantes y temporeros en los estados propuestos (F0).\nPasaje 336391:p8 «program year is July 1 to June 30 and the period of performance is July 1 to September 30. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS The following organizations are eligible to apply: Per section 167(b) of WIOA and 20 CFR 685.200, to be eligible to receive an NFJP grant, an entity must have: 1) an»",
+                "citations": [
+                  "336391:p8",
+                  "exp:summary:0",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).\nPasaje 336391:p10 «will use the areas listed on the SF- 424.) Section IV.B.1 SF-424A, Budget Information Form Section IV.B.2 Budget Narrative Section IV.B.2 Project Narrative Section IV.B.3 2. Number of Applications Applicants May Submit Applicants are required to submit a distinct application for each proposed state,»",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1"
+                ]
+              },
+              {
+                "detail": "No se requiere contrapartida ni coincidencia de fondos para este programa (F4).\nPasaje 336391:p9 «Applicants must submit a distinct application for each proposed state (see section III.D.2). B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing»",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "Se deben presentar paquetes de solicitud separados para cada estado, a pesar de tener los documentos listados (F0, F6).\nPasaje 336391:p10 «will use the areas listed on the SF- 424.) Section IV.B.1 SF-424A, Budget Information Form Section IV.B.2 Budget Narrative Section IV.B.2 Project Narrative Section IV.B.3 2. Number of Applications Applicants May Submit Applicants are required to submit a distinct application for each proposed state,»",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:separate_application_packages:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Confirmar el límite y la base de la contrapartida.",
+              "Se deben presentar paquetes de solicitud separados para cada estado, a pesar de tener los documentos listados (F0, F6).",
+              "¿Se requiere que los SF-424 y proyecciones estatales se presenten en paquetes de solicitud separados para Connecticut y Rhode Island?"
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-05",
+            "dossier_sha256": "05374f59660c43849cb3c05ab3385d4f9a99d75942fb43075e69dfb5c282f255",
+            "organization": "Red Ficticia Cosechas del Noreste",
+            "project_title": "Rutas de formación estacional",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 1600000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "La organización es elegible para aplicar ya que cumple con los requisitos de entidad (implícito en F1: nonprofit) y tiene experiencia laboral con migrantes y temporeros en los estados propuestos (F0).",
+                "citations": [
+                  "336391:p8",
+                  "exp:summary:0",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "bloquea",
+                "detail": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Confirmar el límite y la base de la contrapartida.",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Se deben presentar paquetes de solicitud separados para cada estado, a pesar de tener los documentos listados (F0, F6).",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:separate_application_packages:1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1600000
+              },
+              {
+                "id": "336391:p8",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 8,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2024-05-02",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · applicant_type",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "nonprofit"
+              },
+              {
+                "id": "336391:p10",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 10,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:area_state_count:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · area_state_count",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 2
+              },
+              {
+                "id": "exp:field_14_states:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · field_14_states",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Connecticut, Rhode Island"
+              },
+              {
+                "id": "336391:p9",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 9,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · match_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "exp:separate_application_packages:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · separate_application_packages",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1
+              }
+            ]
+          },
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "area_state_count",
+                  "field_14_states",
+                  "match_usd",
+                  "request_usd",
+                  "separate_application_packages"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "each state separate distinct application service area proposed state state lines"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 39
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "336391:p1",
+            "336391:p10",
+            "336391:p2",
+            "336391:p20",
+            "336391:p34",
+            "336391:p35",
+            "336391:p39",
+            "336391:p43",
+            "336391:p44",
+            "336391:p53",
+            "336391:p65",
+            "336391:p8",
+            "336391:p9",
+            "338727:p1",
+            "338727:p2",
+            "338727:p3",
+            "338794:p1",
+            "exp:applicant_type:1",
+            "exp:area_state_count:1",
+            "exp:field_14_states:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:separate_application_packages:1",
+            "exp:summary:0"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 40.575,
+          "input_tokens": 3866,
+          "output_tokens": 533,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemma-4-e4b-it-qat-q4_0",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 0,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 15,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 40.575,
+        "input_tokens": 3866,
+        "output_tokens": 533,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "reserve-05",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_scope"
+          ],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 3,
+          "expected_disposition": "aclarar",
+          "family": "blind_nfjp",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "338727:p2",
+            "336391:p10",
+            "336391:p9",
+            "336391:p20",
+            "336391:p34"
+          ],
+          "retrieval_hit": true,
+          "sha256": "df5a42372de5b4702798f06696e7afa17d2bd58e68280f6e8978a473949c5672",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).",
+            "findings": [
+              {
+                "detail": "La organización es elegible para aplicar ya que cumple con los requisitos de entidad (implícito en F1: nonprofit) y tiene experiencia laboral con migrantes y temporeros en los estados propuestos (F0).\nPasaje 336391:p8 «program year is July 1 to June 30 and the period of performance is July 1 to September 30. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS The following organizations are eligible to apply: Per section 167(b) of WIOA and 20 CFR 685.200, to be eligible to receive an NFJP grant, an entity must have: 1) an»",
+                "citations": [
+                  "336391:p8",
+                  "exp:summary:0",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).\nPasaje 336391:p10 «will use the areas listed on the SF- 424.) Section IV.B.1 SF-424A, Budget Information Form Section IV.B.2 Budget Narrative Section IV.B.2 Project Narrative Section IV.B.3 2. Number of Applications Applicants May Submit Applicants are required to submit a distinct application for each proposed state,»",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1"
+                ]
+              },
+              {
+                "detail": "No se requiere contrapartida ni coincidencia de fondos para este programa (F4).\nPasaje 336391:p9 «Applicants must submit a distinct application for each proposed state (see section III.D.2). B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing»",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "Se deben presentar paquetes de solicitud separados para cada estado, a pesar de tener los documentos listados (F0, F6).\nPasaje 336391:p10 «will use the areas listed on the SF- 424.) Section IV.B.1 SF-424A, Budget Information Form Section IV.B.2 Budget Narrative Section IV.B.2 Project Narrative Section IV.B.3 2. Number of Applications Applicants May Submit Applicants are required to submit a distinct application for each proposed state,»",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:separate_application_packages:1"
+                ]
+              },
+              {
+                "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.\nPasaje 338727:p2 «2 sentence, is revised as follows per text in red font: “Applicants must submit a distinct application for each proposed state (see section III.C.2).” 4.) SECTION IV - APPLICATION AND SUBMISSION INFORMATION • Section IV.B.1, SF-424, “Application for Federal Assistance”, is revised by adding a new»",
+                "citations": [
+                  "338727:p2",
+                  "exp:field_14_states:1"
+                ]
+              },
+              {
+                "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.\nPasaje 336391:p9 «Applicants must submit a distinct application for each proposed state (see section III.D.2). B. COST SHARING OR MATCHING This program does not require cost sharing or matching funds. Including such funds is not one of the application screening criteria and applications that include any form of cost sharing»",
+                "citations": [
+                  "336391:p9",
+                  "exp:summary:0",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Confirmar el límite y la base de la contrapartida.",
+              "Se deben presentar paquetes de solicitud separados para cada estado, a pesar de tener los documentos listados (F0, F6).",
+              "¿Se requiere que los SF-424 y proyecciones estatales se presenten en paquetes de solicitud separados para Connecticut y Rhode Island?"
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "reserve-05",
+            "dossier_sha256": "05374f59660c43849cb3c05ab3385d4f9a99d75942fb43075e69dfb5c282f255",
+            "organization": "Red Ficticia Cosechas del Noreste",
+            "project_title": "Rutas de formación estacional",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-24-15",
+            "opportunity_title": "National Farmworker Jobs Program Career Services and Training",
+            "as_of": "2024-05-02",
+            "notice_id": "336391",
+            "notice_version": "Inicial + Enmienda 1 + Enmienda 2",
+            "deadline": "2024-05-03",
+            "deadline_time_et": "23:59",
+            "request_usd": 1600000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-03.",
+                "citations": [
+                  "336391:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "336391:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "La organización es elegible para aplicar ya que cumple con los requisitos de entidad (implícito en F1: nonprofit) y tiene experiencia laboral con migrantes y temporeros en los estados propuestos (F0).",
+                "citations": [
+                  "336391:p8",
+                  "exp:summary:0",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "bloquea",
+                "detail": "La organización ha preparado un solo SF-424 con un condado por estado, pero la convocatoria exige una solicitud distinta para cada estado propuesto (F0, F2, F3).",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:area_state_count:1",
+                  "exp:field_14_states:1",
+                  "338727:p2",
+                  "336391:p9"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Confirmar el límite y la base de la contrapartida.",
+                "citations": [
+                  "336391:p9",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Se deben presentar paquetes de solicitud separados para cada estado, a pesar de tener los documentos listados (F0, F6).",
+                "citations": [
+                  "336391:p10",
+                  "exp:summary:0",
+                  "exp:separate_application_packages:1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "336391:p1",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · request_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1600000
+              },
+              {
+                "id": "336391:p8",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 8,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2024-05-02",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · applicant_type",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "nonprofit"
+              },
+              {
+                "id": "336391:p10",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 10,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:area_state_count:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · area_state_count",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 2
+              },
+              {
+                "id": "exp:field_14_states:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · field_14_states",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Connecticut, Rhode Island"
+              },
+              {
+                "id": "338727:p2",
+                "title": "NFJP Amendment 1",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/338727",
+                "version": "Enmienda 1",
+                "pdf_page": 2,
+                "sha256": "114b3c01267c0e3ea7423feafab6d7061c7eac18c95feae8f41527456203f872",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "336391:p9",
+                "title": "NFJP Career Services and Training",
+                "available_on": "2024-03-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/336391",
+                "version": "Inicial",
+                "pdf_page": 9,
+                "sha256": "e0dc1608c7471b84eef016e81d4b8ebcc573917009f84f4cebbe9b1887dec285",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · match_usd",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "exp:separate_application_packages:1",
+                "title": "Registro sintético de Red Ficticia Cosechas del Noreste · separate_application_packages",
+                "available_on": "2024-04-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemma-4-e4b-it-qat-q4_0",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "area_state_count",
+                  "field_14_states",
+                  "match_usd",
+                  "request_usd",
+                  "separate_application_packages"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338727",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "338794",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "each state separate distinct application service area proposed state state lines"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "336391",
+                "page": 39
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "336391:p1",
+            "336391:p10",
+            "336391:p2",
+            "336391:p20",
+            "336391:p34",
+            "336391:p35",
+            "336391:p39",
+            "336391:p43",
+            "336391:p44",
+            "336391:p53",
+            "336391:p65",
+            "336391:p8",
+            "336391:p9",
+            "338727:p1",
+            "338727:p2",
+            "338727:p3",
+            "338794:p1",
+            "exp:applicant_type:1",
+            "exp:area_state_count:1",
+            "exp:field_14_states:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:separate_application_packages:1",
+            "exp:summary:0"
+          ],
+          "input_tokens": 7600,
+          "output_tokens": 1093,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"scope\",\n      \"status\": \"bloquea\",\n      \"detail\": \"La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.\",\n      \"citations\": [\n        \"F3\"\n      ],\n      \"clause\": \"E5\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\"\n      }\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"Aunque la organización cuenta con los equipos y cifras de ambos estados por separado, el borrador indica que se ha redactado un solo SF-424, lo cual no cumple con el requisito de presentar una solicitud distinta para cada estado propuesto.\",\n      \"citations\": [\n        \"F0\",\n        \"F6\"\n      ],\n      \"clause\": \"E5\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\"\n      }\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"scope\",\n      \"status\": \"bloquea\",\n      \"detail\": \"La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.\",\n      \"citations\": [\n        \"F0\",\n        \"F2\",\n        \"F3\"\n      ],\n      \"clause\": \"E32\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\"\n      }\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"Aunque se cuenta con los equipos y cifras de ambos estados por separado, el borrador indica que se debe presentar un solo SF-424, lo cual incumple el requisito de presentar una solicitud distinta para cada estado propuesto.\",\n      \"citations\": [\n        \"F0\",\n        \"F6\"\n      ],\n      \"clause\": \"E32\",\n      \"budget\": {\n        \"match_basis_points\": 0,\n        \"match_basis\": \"federal\"\n      }\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [
+            {
+              "agent": "oportunidades",
+              "topic": "scope",
+              "status": "bloquea",
+              "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.",
+              "citations": [
+                "338727:p2",
+                "exp:field_14_states:1"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "scope",
+              "status": "bloquea",
+              "detail": "La organización ha redactado un solo SF-424 y su campo 14 lista un condado en cada estado, lo cual contraviene el requisito de presentar una solicitud distinta para cada estado propuesto.",
+              "citations": [
+                "336391:p9",
+                "exp:summary:0",
+                "exp:area_state_count:1",
+                "exp:field_14_states:1"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 84.015
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemma-4-e4b-it-qat-q4_0",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 0,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 15,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 84.015,
+        "input_tokens": 7600,
+        "output_tokens": 1093,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": null
+}

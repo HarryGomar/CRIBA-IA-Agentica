@@ -1,0 +1,281 @@
+{
+  "source": "blind-five-repairs-gemini.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "draft_and_audit",
+  "revision_sha256": "300c852e4af900418b585ad340d0b8f3faeba54079ad9a070b9bb400404f90f0",
+  "cohort": 15,
+  "scheduled_cases": 5,
+  "matched": [
+    "reserve-02",
+    "reserve-06",
+    "reserve-11",
+    "reserve-13",
+    "reserve-15"
+  ],
+  "completed_full_comparison": false,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 1,
+      "checks_correct": 1,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.005,
+      "median_seconds": 0.005,
+      "completed_of_cohort": 5,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 5,
+      "checks_correct": 5,
+      "decisive_page_correct": 5,
+      "decisive_clause_correct": 5,
+      "decisive_facts_correct": 5,
+      "passed": 5,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 18468,
+      "output_tokens": 2573,
+      "mean_seconds": 20.312,
+      "median_seconds": 17.36,
+      "completed_of_cohort": 5,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 5,
+      "checks_correct": 5,
+      "decisive_page_correct": 5,
+      "decisive_clause_correct": 5,
+      "decisive_facts_correct": 5,
+      "passed": 5,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 44015,
+      "output_tokens": 5857,
+      "mean_seconds": 56.935,
+      "median_seconds": 55.263,
+      "completed_of_cohort": 5,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 3,
+      "cases": [
+        "reserve-06",
+        "reserve-11",
+        "reserve-15"
+      ]
+    },
+    "revisor": {
+      "count": 2,
+      "cases": [
+        "reserve-06",
+        "reserve-15"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "reserve-02",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 20.498,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-06",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 49.704,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La población objetivo propuesta (empleados de almacenes de paquetería) no cumple con el requisito de ser trabajadores agrícolas migrantes o estacionales ni sus dependientes.",
+          "citations": [
+            "336391:p65",
+            "exp:summary:0",
+            "exp:supports_eligible_farmworkers_or_dependents:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La población definida no incluye trabajadores agrícolas migrantes o estacionales elegibles ni sus dependientes.",
+          "citations": [
+            "336391:p11",
+            "exp:supports_eligible_farmworkers_or_dependents:1",
+            "exp:fixed_participant_population:1",
+            "exp:summary:0"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-11",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 58.995,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La cohorte fija de Categoría 3 incluye a personas cuya primera liberación sería en 23 meses y registra cero participantes liberados recientemente. Queda fuera de ambas vías de inscripción.",
+          "citations": [
+            "350066:p6",
+            "exp:category:1",
+            "exp:months_until_release_soonest:1",
+            "exp:recently_released_participants:1",
+            "exp:fixed_participant_population:1",
+            "exp:summary:0",
+            "exp:months_until_release_latest:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-13",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 25.938,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-15",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 27.979,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha presentado la carta de necesidad no cubierta firmada por la oficina de ayuda financiera, cumpliendo con el requisito de justificación de elegibilidad.",
+          "citations": [
+            "25514:p11",
+            "exp:financial_aid_signed_letter:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto es un Track 2 con una duración de 5 años, cumpliendo con el límite máximo de 6 años.",
+          "citations": [
+            "25514:p5",
+            "exp:summary:0",
+            "exp:project_years:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

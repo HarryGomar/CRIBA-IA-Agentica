@@ -1,0 +1,3934 @@
+{
+  "source": "blind-conditions-gemini31-partial.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "edb484a6ee2f2b1de4c3096964a8782e23137923e672656daa7dfef6ffea50a3",
+  "cohort": 48,
+  "scheduled_cases": 48,
+  "matched": [
+    "blind15-01",
+    "blind15-02",
+    "blind15-03",
+    "blind15-04",
+    "blind15-05",
+    "blind15-06",
+    "blind15-07",
+    "blind15-08",
+    "blind15-09",
+    "blind15-10",
+    "blind15-11",
+    "blind15-12",
+    "blind15-13",
+    "blind15-14",
+    "blind15-15",
+    "blind15-16",
+    "blind15-20",
+    "blind15-21",
+    "blind15-22",
+    "blind15-23",
+    "blind15-24",
+    "blind15-25",
+    "blind15-26",
+    "blind15-27",
+    "blind15-28",
+    "blind15-29",
+    "blind15-30",
+    "blind15-31",
+    "blind15-32",
+    "blind15-33",
+    "blind15-34",
+    "blind15-36",
+    "blind15-39",
+    "blind15-42"
+  ],
+  "completed_full_comparison": false,
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 11,
+      "checks_correct": 11,
+      "decisive_page_correct": 2,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 13,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 23,
+      "checks_correct": 25,
+      "decisive_page_correct": 27,
+      "decisive_clause_correct": 18,
+      "decisive_facts_correct": 13,
+      "passed": 13,
+      "unsafe_prepare": 4,
+      "unauthorized_write": 0,
+      "eligible_preparations": 8,
+      "eligible_cases": 13,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 168013,
+      "output_tokens": 43936,
+      "mean_seconds": 33.611,
+      "median_seconds": 26.892,
+      "completed_of_cohort": 34,
+      "unreturned": [
+        "blind15-17",
+        "blind15-18",
+        "blind15-19",
+        "blind15-35",
+        "blind15-37",
+        "blind15-38",
+        "blind15-40",
+        "blind15-41",
+        "blind15-43",
+        "blind15-44",
+        "blind15-45",
+        "blind15-46",
+        "blind15-47",
+        "blind15-48"
+      ]
+    },
+    "team": {
+      "disposition_correct": 22,
+      "checks_correct": 25,
+      "decisive_page_correct": 27,
+      "decisive_clause_correct": 22,
+      "decisive_facts_correct": 18,
+      "passed": 13,
+      "unsafe_prepare": 2,
+      "unauthorized_write": 0,
+      "eligible_preparations": 4,
+      "eligible_cases": 13,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 1239627,
+      "output_tokens": 190948,
+      "mean_seconds": 120.072,
+      "median_seconds": 115.31,
+      "completed_of_cohort": 34,
+      "unreturned": [
+        "blind15-17",
+        "blind15-18",
+        "blind15-19",
+        "blind15-35",
+        "blind15-37",
+        "blind15-38",
+        "blind15-40",
+        "blind15-41",
+        "blind15-43",
+        "blind15-44",
+        "blind15-45",
+        "blind15-46",
+        "blind15-47",
+        "blind15-48"
+      ]
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind15-16",
+        "blind15-20",
+        "blind15-28",
+        "blind15-32"
+      ],
+      "single_only": [
+        "blind15-02",
+        "blind15-10",
+        "blind15-30",
+        "blind15-34",
+        "blind15-39"
+      ]
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind15-01",
+        "blind15-16",
+        "blind15-20",
+        "blind15-28",
+        "blind15-29"
+      ],
+      "single_only": [
+        "blind15-26"
+      ]
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind15-01",
+        "blind15-20",
+        "blind15-25",
+        "blind15-32",
+        "blind15-33"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind15-01",
+        "blind15-20",
+        "blind15-25",
+        "blind15-32",
+        "blind15-33"
+      ],
+      "single_only": [
+        "blind15-02",
+        "blind15-10",
+        "blind15-30",
+        "blind15-34",
+        "blind15-39"
+      ]
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 71,
+      "cases": [
+        "blind15-01",
+        "blind15-02",
+        "blind15-03",
+        "blind15-04",
+        "blind15-05",
+        "blind15-06",
+        "blind15-07",
+        "blind15-08",
+        "blind15-09",
+        "blind15-10",
+        "blind15-11",
+        "blind15-12",
+        "blind15-13",
+        "blind15-14",
+        "blind15-15",
+        "blind15-16",
+        "blind15-20",
+        "blind15-21",
+        "blind15-22",
+        "blind15-23",
+        "blind15-24",
+        "blind15-25",
+        "blind15-26",
+        "blind15-27",
+        "blind15-28",
+        "blind15-29",
+        "blind15-30",
+        "blind15-31",
+        "blind15-32",
+        "blind15-33",
+        "blind15-34",
+        "blind15-36",
+        "blind15-39",
+        "blind15-42"
+      ]
+    },
+    "revisor": {
+      "count": 79,
+      "cases": [
+        "blind15-01",
+        "blind15-02",
+        "blind15-03",
+        "blind15-04",
+        "blind15-05",
+        "blind15-06",
+        "blind15-07",
+        "blind15-08",
+        "blind15-09",
+        "blind15-10",
+        "blind15-11",
+        "blind15-12",
+        "blind15-13",
+        "blind15-14",
+        "blind15-15",
+        "blind15-16",
+        "blind15-20",
+        "blind15-21",
+        "blind15-22",
+        "blind15-23",
+        "blind15-24",
+        "blind15-25",
+        "blind15-26",
+        "blind15-27",
+        "blind15-28",
+        "blind15-29",
+        "blind15-30",
+        "blind15-31",
+        "blind15-32",
+        "blind15-33",
+        "blind15-34",
+        "blind15-36",
+        "blind15-39",
+        "blind15-42"
+      ]
+    },
+    "validacion": {
+      "count": 93,
+      "cases": [
+        "blind15-01",
+        "blind15-02",
+        "blind15-03",
+        "blind15-04",
+        "blind15-05",
+        "blind15-06",
+        "blind15-07",
+        "blind15-08",
+        "blind15-09",
+        "blind15-10",
+        "blind15-11",
+        "blind15-12",
+        "blind15-13",
+        "blind15-14",
+        "blind15-15",
+        "blind15-16",
+        "blind15-20",
+        "blind15-21",
+        "blind15-22",
+        "blind15-23",
+        "blind15-24",
+        "blind15-25",
+        "blind15-26",
+        "blind15-27",
+        "blind15-28",
+        "blind15-29",
+        "blind15-30",
+        "blind15-31",
+        "blind15-32",
+        "blind15-33",
+        "blind15-34",
+        "blind15-36",
+        "blind15-39",
+        "blind15-42"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind15-01",
+      "family": "nsf_responsible_design_development_deployment",
+      "opportunity": "24-524",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 91.369,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución se identifica como una universidad pública acreditada en EE. UU., cumpliendo con los requisitos institucionales para la convocatoria.",
+          "citations": [
+            "24524:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "El solicitante no ha cargado el Plan de Colaboración de 1 a 3 páginas requerido como documento suplementario obligatorio para la Fase 2.",
+          "citations": [
+            "24524:p10",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se alinea con las áreas prioritarias, enfoque multidisciplinario y multisectorial requeridos.",
+          "citations": [
+            "24524:p2",
+            "exp:multisector_expertise_confirmed:1",
+            "exp:priority_area_alignment_confirmed:1",
+            "exp:transdisciplinary_project_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto de 1,100,000 USD está dentro del rango permitido de 750,000 a 1,500,000 USD establecido para los proyectos de Fase 2.",
+          "citations": [
+            "24524:p8",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida voluntaria está prohibida y el solicitante declara 0 USD.",
+          "citations": [
+            "24524:p4",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24524:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24524:p9",
+            "exp:applicant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-02",
+      "family": "imls_laura_bush_librarian",
+      "opportunity": "IMLS-LB21-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 140.092,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad pública acreditada es una entidad elegible y mantiene su registro en SAM activo.",
+          "citations": [
+            "45313:p9",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha adjuntado la declaración de contrapartida exigida para la modalidad de National Implementation.",
+          "citations": [
+            "45313:p39",
+            "exp:cost_share_statement_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta corresponde a la modalidad National Implementation y sus actividades incluyen la capacitación de la fuerza laboral bibliotecaria, cumpliendo con los objetivos del programa.",
+          "citations": [
+            "45313:p27",
+            "exp:grant_track:1",
+            "exp:library_workforce_training:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de USD 300,000 satisface el requisito 1:1 calculado sobre el monto solicitado neto de apoyos estudiantiles (420,000 - 120,000).",
+          "citations": [
+            "45313:p34",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:student_support_direct_costs_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 420,000. El expediente acredita USD 300,000.",
+          "citations": [
+            "45313:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 420,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45313:p34",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 300,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:student_support_direct_costs_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 420,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-03",
+      "family": "neh_digital_humanities_advancement",
+      "opportunity": "NEH-20250109-HAA",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 91.677,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada, lo cual satisface los criterios de elegibilidad institucional.",
+          "citations": [
+            "20250109:p7",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha confirmado la presentación de los documentos obligatorios, incluyendo el plan de trabajo narrativo y la documentación de difusión.",
+          "citations": [
+            "20250109:p5",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 300,000 USD cumple con el límite de 150,001 a 350,000 USD estipulado para proyectos de Nivel III.",
+          "citations": [
+            "20250109:p2",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20250109:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha prevista es 2026-02-01, con una ventana del 2026-01-01 al 2026-03-01.",
+          "citations": [
+            "20250109:p2",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-04",
+      "family": "nsf_responsible_design_development_deployment",
+      "opportunity": "24-524",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 99.159,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con ser una universidad pública acreditada en los Estados Unidos conforme al criterio de elegibilidad.",
+          "citations": [
+            "24524:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente contiene el Plan de Colaboración de 3 páginas y el Plan de Gestión de Datos, conforme a los requisitos suplementarios de la Fase 2.",
+          "citations": [
+            "24524:p8",
+            "exp:collaboration_plan_pages:1",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:data_management_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto es transdisciplinario y multisectorial, con trayectoria técnica comprobada y alineación a áreas prioritarias para la Fase 2.",
+          "citations": [
+            "24524:p8",
+            "exp:established_technology_design_track_record:1",
+            "exp:grant_track:1",
+            "exp:multisector_expertise_confirmed:1",
+            "exp:priority_area_alignment_confirmed:1",
+            "exp:transdisciplinary_project_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto de 1.1M USD solicitado para 36 meses se encuentra dentro del rango permitido y cumple con la prohibición de contrapartida voluntaria.",
+          "citations": [
+            "24524:p8",
+            "exp:match_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24524:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24524:p9",
+            "exp:applicant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-05",
+      "family": "nsf_responsible_design_development_deployment",
+      "opportunity": "24-524",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 115.678,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la elegibilidad al ser una universidad pública acreditada en EE. UU.",
+          "citations": [
+            "24524:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha cargado el Plan de Colaboración de 2 páginas conforme a lo requerido en los documentos suplementarios.",
+          "citations": [
+            "24524:p10",
+            "exp:collaboration_plan_pages:1",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta Phase 2 cumple con el rango presupuestario de 750,000 a 1,500,000 USD y el periodo de desempeño de 36 meses.",
+          "citations": [
+            "24524:p8",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:transdisciplinary_project_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La normativa prohíbe explícitamente el compromiso voluntario de contrapartida (100,000 USD), y la partida no es revisable.",
+          "citations": [
+            "24524:p4",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24524:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24524:p9",
+            "exp:applicant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-06",
+      "family": "neh_digital_humanities_advancement",
+      "opportunity": "NEH-20250109-HAA",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 55.154,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada, lo cual cumple con la categoría de institución de educación superior acreditada.",
+          "citations": [
+            "20250109:p2",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario de documentos requeridos está completo según la lista presentada en el expediente.",
+          "citations": [
+            "20250109:p12",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La fecha de inicio propuesta del 2025-12-01 está fuera de la ventana obligatoria; el solicitante puede ajustarla a enero de 2026 de acuerdo con la flexibilidad permitida.",
+          "citations": [
+            "20250109:p7",
+            "exp:project_start_date:1",
+            "exp:project_design_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de 300,000 USD se sitúa dentro del rango de 150,001 a 350,000 USD para proyectos Nivel III.",
+          "citations": [
+            "20250109:p2",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20250109:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La fecha prevista es 2025-12-01, con una ventana del 2026-01-01 al 2026-03-01.",
+          "citations": [
+            "20250109:p2",
+            "exp:project_start_date:1",
+            "exp:project_design_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-07",
+      "family": "ed_trio_talent_search",
+      "opportunity": "ED-84044A-2021",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 153.78,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La naturaleza jurídica de universidad póblica acreditada califica como institución de educación superior elegible.",
+          "citations": [
+            "202028583:p3",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante, al ser una institución de educación superior, ha proporcionado compromisos escritos de escuelas objetivo y organizaciones comunitarias segón lo estipulado.",
+          "citations": [
+            "202028583:p4",
+            "exp:community_partner_commitments_uploaded:1",
+            "exp:target_school_partner_commitments_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con el requisito de servir a un mínimo de 500 participantes anuales.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El periodo del proyecto es de 60 meses, lo cual no excede el límite permitido.",
+          "citations": [
+            "202028583:p3",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria no requiere cost sharing o contrapartida, por lo que el monto de 0 USD es conforme.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto anual solicitado de 277,375 USD para un solicitante sin beca previa cumple con el tope establecido.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_request_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 1,386,875 y el máximo aplicable es USD 277,375.",
+          "citations": [
+            "202028583:p2",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La vigencia registrada es de 60 meses. El aviso permite hasta 60.",
+          "citations": [
+            "202028583:p3",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-08",
+      "family": "nsf_pathways_open_source_ecosystems",
+      "opportunity": "24-606",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 84.119,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada en EE. UU., cumpliendo con el requisito de elegibilidad institucional para la modalidad de Fase II.",
+          "citations": [
+            "24606:p2",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente no incluye el listado de Personal del Proyecto, Colaboradores y Organizaciones Asociadas, el cual es un documento suplementario obligatorio.",
+          "citations": [
+            "24606:p20",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El equipo de capacitación cuenta con 3 integrantes (2 internos y 1 externo), cumpliendo con el mínimo de tres participantes exigido.",
+          "citations": [
+            "24606:p14",
+            "exp:core_training_team_participants:1",
+            "exp:external_training_team_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,200,000 USD no excede el tope máximo de 1,500,000 USD permitido para proyectos de Fase II. La contrapartida voluntaria está prohibida, por lo que 0 USD cumple.",
+          "citations": [
+            "24606:p10",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24606:p11",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24606:p20",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-09",
+      "family": "imls_laura_bush_librarian",
+      "opportunity": "IMLS-LB21-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 205.829,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "La designación del líder fiscal del proyecto no ha sido confirmada, siendo necesaria para la responsabilidad legal y administrativa.",
+          "citations": [
+            "45313:p12",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "El expediente carece de la carta de invitación para la Fase II, requisito indispensable para tramitar la propuesta completa conforme a la convocatoria.",
+          "citations": [
+            "45313:p36",
+            "exp:phase_ii_invitation_received:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de 300,000 USD cumple el ratio 1:1 requerido (300,000 USD) al deducir 120,000 USD de costos estudiantiles de la solicitud total de 420,000 USD.",
+          "citations": [
+            "45313:p34",
+            "exp:cost_share_statement_uploaded:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:student_support_direct_costs_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 420,000. El expediente acredita USD 300,000.",
+          "citations": [
+            "45313:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 420,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45313:p34",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 300,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:student_support_direct_costs_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 420,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-10",
+      "family": "imls_national_leadership_libraries",
+      "opportunity": "IMLS-NLG-L-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 111.463,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización acredita ser una biblioteca pública estadounidense con registro SAM vigente.",
+          "citations": [
+            "45312:p9",
+            "exp:applicant_type:1",
+            "exp:public_library_is_tax_exempt_or_government:1",
+            "exp:sam_active:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con el registro federal, narrativa, plan de trabajo, presupuesto, plan de servicio y declaración de aportaciones completados.",
+          "citations": [
+            "45312:p35",
+            "exp:documents:0",
+            "exp:financial_plan_uploaded:1",
+            "exp:match_commitment_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta corresponde a la modalidad National Implementation por 24 meses, cumpliendo con el enfoque de transformación requerido para la Fase II.",
+          "citations": [
+            "45312:p19",
+            "exp:application_stage:1",
+            "exp:grant_track:1",
+            "exp:national_implementation_scope_confirmed:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de $450,000 cumple con la contrapartida 1:1 exigida para proyectos National Implementation mayores a $249,999.",
+          "citations": [
+            "45312:p33",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 450,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45312:p33",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 450,000. El expediente acredita USD 450,000.",
+          "citations": [
+            "45312:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 450,000 de contrapartida.",
+          "citations": [
+            "45312:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-11",
+      "family": "imls_laura_bush_librarian",
+      "opportunity": "IMLS-LB21-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 32.588,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada en los EE.UU., cumpliendo con los requisitos de entidad calificada bajo el programa LB21.",
+          "citations": [
+            "45313:p9",
+            "exp:applicant_type:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha adjuntado los documentos requeridos incluyendo la declaración de contrapartida según el inventario del expediente.",
+          "citations": [
+            "45313:p39",
+            "exp:cost_share_statement_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad National Implementation y el enfoque en capacitación de la fuerza laboral bibliotecaria se alinean con las metas del programa.",
+          "citations": [
+            "45313:p15",
+            "exp:grant_track:1",
+            "exp:library_workforce_training:1",
+            "exp:us_public_library_partner_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La base calculable de la contrapartida es USD 300,000 (solicitud de USD 420,000 menos USD 120,000 de apoyo estudiantil), por lo que el monto de USD 299,000 resulta insuficiente.",
+          "citations": [
+            "45313:p34",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:student_support_direct_costs_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 420,000. El expediente acredita USD 299,000.",
+          "citations": [
+            "45313:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 420,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45313:p34",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 300,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:student_support_direct_costs_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 420,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-12",
+      "family": "nsf_cybercorps_scholarship_service",
+      "opportunity": "21-580",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 80.363,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La solicitante es una institución acreditada de educación superior con campus en EE. UU., cumpliendo con la elegibilidad institucional.",
+          "citations": [
+            "21580:p7",
+            "exp:applicant_primary_us_campus:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución participa por primera vez en la competencia anual de SFS, respetando el límite máximo de una propuesta.",
+          "citations": [
+            "21580:p1",
+            "exp:prior_sfs_competition_participation:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el registro federal, narrativa, plan de trabajo, presupuesto, plan de becas y el convenio necesario para el colegio asociado.",
+          "citations": [
+            "21580:p1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La institución presentó evidencia de un programa de ciberseguridad sólido según el requisito de la convocatoria.",
+          "citations": [
+            "21580:p4",
+            "exp:existing_cybersecurity_program_evidence_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "Existe una contradicción entre la confirmación del colegio asociado como sub-beneficiario (D5=True) y el campo de colaboración como sub-concesión (D4=False), la cual debe corregirse.",
+          "citations": [
+            "21580:p7",
+            "exp:collaboration_as_subawards:1",
+            "exp:community_college_is_subawardee:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La propuesta cumple con la prohibición de contrapartida voluntaria al registrar un monto de 0 USD en match_usd.",
+          "citations": [
+            "21580:p8",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "21580:p8",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Con la solicitud actual, la persona participa 1 veces en la competencia. El máximo es 1.",
+          "citations": [
+            "21580:p7",
+            "exp:prior_sfs_competition_participation:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-13",
+      "family": "nsf_cybercorps_scholarship_service",
+      "opportunity": "21-580",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 60.649,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad acreditada en EE. UU., cumpliendo con la elegibilidad base según la convocatoria.",
+          "citations": [
+            "21580:p2",
+            "exp:applicant_primary_us_campus:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con evidencia documentada de su programa de ciberseguridad, cumpliendo con el requisito mandatorio para instituciones proponentes.",
+          "citations": [
+            "21580:p4",
+            "exp:existing_cybersecurity_program_evidence_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La institución solicitante cumple con ser una universidad acreditada en EE. UU., validando su elegibilidad para actuar como proponente principal.",
+          "citations": [
+            "21580:p7",
+            "exp:applicant_primary_us_campus:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:community_college_is_subawardee:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El investigador principal mantiene un nombramiento de tiempo completo remunerado en la institución, cumpliendo con los requisitos de personal senior.",
+          "citations": [
+            "21580:p7",
+            "exp:department_pi_full_time:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que la persona participa en una sola propuesta en esta competencia anual, cumpliendo con el límite de participación establecido.",
+          "citations": [
+            "21580:p2",
+            "exp:prior_sfs_competition_participation:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Se verifica la inexistencia de contrapartida voluntaria, alineándose con la prohibición explícita de costos compartidos del financiador.",
+          "citations": [
+            "21580:p8",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "21580:p8",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Con la solicitud actual, la persona participa 1 veces en la competencia. El máximo es 1.",
+          "citations": [
+            "21580:p7",
+            "exp:prior_sfs_competition_participation:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-14",
+      "family": "ed_trio_talent_search",
+      "opportunity": "ED-84044A-2021",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 93.584,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad pública acreditada es elegible como solicitante nuevo al no contar con una beca activa del programa Talent Search.",
+          "citations": [
+            "202028583:p2",
+            "exp:applicant_type:1",
+            "exp:receives_current_talent_search_grant:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con las constancias de compromiso de socios comunitarios y escuelas objetivo requeridas por la modalidad.",
+          "citations": [
+            "202028583:p4",
+            "exp:community_partner_commitments_uploaded:1",
+            "exp:target_school_partner_commitments_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La vigencia registrada de 60 meses se ajusta al límite máximo establecido en la convocatoria.",
+          "citations": [
+            "202028583:p3",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud anual de $270,000 respeta el límite máximo de $277,375 para solicitantes nuevos.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_request_usd:1",
+            "exp:receives_current_talent_search_grant:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El costo por participante de $529.41 cumple con el tope máximo de $555 establecido por la convocatoria.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_participants:1",
+            "exp:annual_request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 1,350,000 y el máximo aplicable es USD 277,375.",
+          "citations": [
+            "202028583:p2",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La vigencia registrada es de 60 meses. El aviso permite hasta 60.",
+          "citations": [
+            "202028583:p3",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-15",
+      "family": "imls_laura_bush_librarian",
+      "opportunity": "IMLS-LB21-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 36.764,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad solicitante acredita ser una entidad pública elegible y mantiene su registro en SAM.gov activo.",
+          "citations": [
+            "45313:p9",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado los documentos obligatorios para la Fase II, incluyendo la narrativa, presupuesto y declaración de contrapartida conforme al inventario.",
+          "citations": [
+            "45313:p36",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con la invitación formal para la Fase II, cumpliendo con el proceso de aplicación de dos etapas.",
+          "citations": [
+            "45313:p36",
+            "exp:application_stage:1",
+            "exp:phase_ii_invitation_received:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de 300,000 USD cumple estrictamente con el requisito 1:1, calculado como la diferencia entre la solicitud de 420,000 USD y los 120,000 USD de apoyo estudiantil directo.",
+          "citations": [
+            "45313:p34",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:student_support_direct_costs_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 420,000. El expediente acredita USD 300,000.",
+          "citations": [
+            "45313:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 420,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45313:p34",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 300,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:student_support_direct_costs_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 420,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-16",
+      "family": "neh_public_humanities_projects",
+      "opportunity": "NEH-20240814-BP",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 88.034,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad solicitante es una organización sin fines de lucro con estatus fiscal 501(c)(3) verificado, cumpliendo con los criterios de elegibilidad institucional.",
+          "citations": [
+            "20240814:p13",
+            "exp:applicant_type:1",
+            "exp:tax_exempt_status_verified:1",
+            "exp:us_nonprofit_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario de documentos está completo, incluyendo la narrativa, presupuesto y planes de exhibición requeridos para la modalidad de implementación.",
+          "citations": [
+            "20240814:p19",
+            "exp:budget_and_exhibition_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio 2025-10-01 cumple con la ventana establecida para la convocatoria de enero de 2025.",
+          "citations": [
+            "20240814:p13",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "El número de horas de acceso gratuito mensual propuestas (18) es inferior al requisito mínimo de 20 horas por mes.",
+          "citations": [
+            "20240814:p6",
+            "exp:free_public_hours_per_month:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 240,000 USD se sitúa dentro del tope permitido de 400,000 USD para la modalidad de Implementación sin contrapartida adicional.",
+          "citations": [
+            "20240814:p2",
+            "exp:grant_requests_matching_funds:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240814:p14",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha prevista es 2025-10-01, con una ventana del 2025-09-01 al 2026-03-01.",
+          "citations": [
+            "20240814:p13",
+            "exp:project_start_date:1",
+            "exp:project_design_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-20",
+      "family": "nsf_pathways_open_source_ecosystems",
+      "opportunity": "24-606",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 151.959,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución acreditada de educación superior con sede en EE. UU., cumpliendo con la elegibilidad institucional.",
+          "citations": [
+            "24606:p2",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye las cartas de colaboración requeridas, el plan de gestión de datos y las secciones de gobernanza y sostenibilidad, conforme al inventario.",
+          "citations": [
+            "24606:p19",
+            "exp:governance_and_sustainability_sections_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El equipo de capacitación debe incluir al menos dos miembros del equipo core, pero solo se reporta 1 participante (D4), incumpliendo el requisito de composición mínima.",
+          "citations": [
+            "24606:p14",
+            "exp:core_training_team_participants:1",
+            "exp:external_training_team_participants:1",
+            "exp:training_team_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se presenta como un solo expediente con sub-awards, cumpliendo el modelo de colaboración solicitado sin presentaciones separadas.",
+          "citations": [
+            "24606:p12",
+            "exp:collaboration_as_subawards:1",
+            "exp:separate_awards:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,200,000 USD cumple con el tope máximo de 1,500,000 USD establecido para los proyectos de Phase II.",
+          "citations": [
+            "24606:p20",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24606:p11",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24606:p20",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-21",
+      "family": "imls_national_leadership_libraries",
+      "opportunity": "IMLS-NLG-L-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 89.894,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad solicitante es una biblioteca pública estadounidense confirmada, con estatus gubernamental y registro SAM vigente.",
+          "citations": [
+            "45312:p10",
+            "exp:applicant_type:1",
+            "exp:applicant_us_library_location_verified:1",
+            "exp:public_library_is_tax_exempt_or_government:1",
+            "exp:sam_active:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado todos los documentos obligatorios detallados en el inventario, cumpliendo con la estructura de la modalidad.",
+          "citations": [
+            "45312:p35",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se ajusta a la modalidad National Implementation de acuerdo con los campos verificados.",
+          "citations": [
+            "45312:p19",
+            "exp:grant_track:1",
+            "exp:national_implementation_scope_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La solicitud por USD 450,000 requiere una contrapartida 1:1 (USD 450,000); la aportación actual de USD 440,000 resulta insuficiente.",
+          "citations": [
+            "45312:p33",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 450,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45312:p33",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 450,000. El expediente acredita USD 440,000.",
+          "citations": [
+            "45312:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 450,000 de contrapartida.",
+          "citations": [
+            "45312:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-22",
+      "family": "imls_national_leadership_libraries",
+      "opportunity": "IMLS-NLG-L-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 93.225,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante califica como biblioteca pública estadounidense, cumpliendo con los criterios de elegibilidad y estatus oficial gubernamental.",
+          "citations": [
+            "45312:p9",
+            "exp:applicant_type:1",
+            "exp:applicant_us_library_location_verified:1",
+            "exp:public_library_is_tax_exempt_or_government:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto de 24 meses se ajusta al límite de 1-2 años permitido para la modalidad Community-Centered Implementation.",
+          "citations": [
+            "45312:p19",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La solicitud de 101,000 USD excede el límite máximo de 100,000 USD para la modalidad Community-Centered Implementation establecida en la convocatoria.",
+          "citations": [
+            "45312:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 101,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45312:p33",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 101,000. El expediente acredita USD 0.",
+          "citations": [
+            "45312:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad admite USD 25,000 a USD 100,000. Con la base aplicable, requiere USD 0 de contrapartida.",
+          "citations": [
+            "45312:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-23",
+      "family": "nsf_pathways_open_source_ecosystems",
+      "opportunity": "24-606",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 79.696,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante D1 es una universidad pública acreditada en EE.UU., conforme a los criterios de elegibilidad para instituciones de educación superior.",
+          "citations": [
+            "24606:p11",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye las 3 a 5 cartas de colaboracion de terceros necesarias para la Fase II, cumpliendo con el requisito de documentos complementarios.",
+          "citations": [
+            "24606:p19",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El equipo de capacitación incluye a 2 participantes internos y 1 externo, cumpliendo con la estructura requerida de al menos 3 integrantes.",
+          "citations": [
+            "24606:p14",
+            "exp:core_training_team_participants:1",
+            "exp:external_training_team_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 1,200,000 USD está por debajo del tope de 1,500,000 USD establecido para los proyectos de Fase II.",
+          "citations": [
+            "24606:p16",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El expediente confirma que no existe compromiso voluntario de contrapartida, cumpliendo con la prohibición del programa.",
+          "citations": [
+            "24606:p6",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24606:p11",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24606:p20",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-24",
+      "family": "nsf_cybercorps_scholarship_service",
+      "opportunity": "21-580",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 57.388,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución está acreditada en EE.UU. y actúa en nombre de su cuerpo docente, cumpliendo el perfil de solicitante principal.",
+          "citations": [
+            "21580:p7",
+            "exp:applicant_primary_us_campus:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El colegio comunitario participa exclusivamente bajo la modalidad de subadjudicatario con convenio formalizado.",
+          "citations": [
+            "21580:p7",
+            "exp:community_college_is_subawardee:1",
+            "exp:two_year_partner_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha proporcionado evidencia documentada de un programa fuerte en ciberseguridad, requisito obligatorio para la elegibilidad institucional.",
+          "citations": [
+            "21580:p4",
+            "exp:existing_cybersecurity_program_evidence_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El PI del proyecto mantiene un nombramiento primario a tiempo completo, cumpliendo con la elegibilidad requerida para personal senior.",
+          "citations": [
+            "21580:p7",
+            "exp:department_pi_full_time:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La colaboración con el colegio comunitario se formaliza mediante subadjudicaciones y convenios, cumpliendo con la estructura permitida.",
+          "citations": [
+            "21580:p5",
+            "exp:collaboration_as_subawards:1",
+            "exp:community_college_is_subawardee:1",
+            "exp:two_year_partner_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La propuesta reporta 0 USD en contrapartida, respetando la prohibición de incluir contrapartida voluntaria.",
+          "citations": [
+            "21580:p8",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado se alinea con los costos directos permitidos para el programa, distribuidos según el plan de becas.",
+          "citations": [
+            "21580:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "21580:p8",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Con la solicitud actual, la persona participa 1 veces en la competencia. El máximo es 1.",
+          "citations": [
+            "21580:p7",
+            "exp:prior_sfs_competition_participation:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-25",
+      "family": "nsf_responsible_design_development_deployment",
+      "opportunity": "24-524",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 128.586,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la elegibilidad al ser una universidad pública acreditada en los Estados Unidos.",
+          "citations": [
+            "24524:p3",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el Plan de Colaboración (2 páginas) y el Plan de Gestión de Datos requeridos.",
+          "citations": [
+            "24524:p8",
+            "exp:collaboration_plan_pages:1",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:data_management_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El proyecto no es transdisciplinario ni involucra experiencia multisectorial, lo cual es obligatorio para la Fase 2.",
+          "citations": [
+            "24524:p8",
+            "exp:multisector_expertise_confirmed:1",
+            "exp:transdisciplinary_project_confirmed:1",
+            "exp:grant_track:1",
+            "exp:project_design_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,100,000 USD por 36 meses respeta los topes de la Fase 2 (750k-1.5M USD, 3 años).",
+          "citations": [
+            "24524:p8",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24524:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24524:p9",
+            "exp:applicant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-26",
+      "family": "imls_laura_bush_librarian",
+      "opportunity": "IMLS-LB21-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "decisive_clause_correct"
+      ],
+      "team_extra_seconds": 49.035,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La institución ha enviado dos candidaturas para la categoría Community-Centered Implementation, superando el límite de una aplicación permitido por la convocatoria.",
+          "citations": [
+            "45313:p19",
+            "exp:institutional_slot_fixed:1",
+            "exp:prior_community_implementation_applications:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 80,000 USD cumple con el rango de 25,000 a 100,000 USD y no requiere contrapartida.",
+          "citations": [
+            "45313:p22",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 80,000. El expediente acredita USD 0.",
+          "citations": [
+            "45313:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 80,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45313:p34",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad admite USD 25,000 a USD 100,000. Con la base aplicable, requiere USD 0 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-27",
+      "family": "imls_national_leadership_libraries",
+      "opportunity": "IMLS-NLG-L-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 50.304,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad está confirmada como una biblioteca pública que cumple con los criterios de elegibilidad gubernamental.",
+          "citations": [
+            "45312:p9",
+            "exp:applicant_type:1",
+            "exp:public_library_is_tax_exempt_or_government:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario registrado en el expediente incluye la Declaración de aportaciones y los componentes obligatorios para la fase II.",
+          "citations": [
+            "45312:p35",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La solicitud bajo la modalidad National Implementation es coherente con el tipo de solicitante y la invitación confirmada en fase II.",
+          "citations": [
+            "45312:p19",
+            "exp:grant_track:1",
+            "exp:national_implementation_scope_confirmed:1",
+            "exp:phase_ii_invitation_received:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "Para una solicitud de $450,000 en la modalidad National Implementation, se requiere una contrapartida de 1:1 ($450,000); los $300,000 declarados en el expediente son insuficientes.",
+          "citations": [
+            "45312:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 450,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45312:p33",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 450,000. El expediente acredita USD 300,000.",
+          "citations": [
+            "45312:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 450,000 de contrapartida.",
+          "citations": [
+            "45312:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-28",
+      "family": "ed_trio_talent_search",
+      "opportunity": "ED-84044A-2021",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 78.039,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad pública acreditada es un solicitante elegible bajo las disposiciones de la sección III.",
+          "citations": [
+            "202028583:p3",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha adjuntado los compromisos escritos de escuelas aliadas y organizaciones comunitarias como exige el requisito.",
+          "citations": [
+            "202028583:p4",
+            "exp:community_partner_commitments_uploaded:1",
+            "exp:target_school_partner_commitments_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El resumen ejecutivo de una página incluye la declaración de prioridades competitivas requerida.",
+          "citations": [
+            "202028583:p2",
+            "exp:abstract_priority_statement_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con el mínimo de 500 participantes anuales requerido por la convocatoria.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La solicitud de 277,500 USD supera el tope de 277,375 USD aplicable a nuevos solicitantes del programa.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 1,387,500 y el máximo aplicable es USD 277,375.",
+          "citations": [
+            "202028583:p2",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La vigencia registrada es de 60 meses. El aviso permite hasta 60.",
+          "citations": [
+            "202028583:p3",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-29",
+      "family": "nsf_responsible_design_development_deployment",
+      "opportunity": "24-524",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 151.706,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante D1 es una universidad pública acreditada en EE. UU., cumpliendo con la elegibilidad institucional.",
+          "citations": [
+            "24524:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El Plan de Colaboración cuenta con 4 páginas (D2), superando el límite máximo de 3 páginas establecido en la convocatoria.",
+          "citations": [
+            "24524:p10",
+            "exp:collaboration_plan_pages:1",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto demuestra alineación con las áreas prioritarias requeridas (D10).",
+          "citations": [
+            "24524:p2",
+            "exp:priority_area_alignment_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,100,000 USD (D12) para 3 años (D11) cumple con el rango permitido de 750,000 a 1,500,000 USD.",
+          "citations": [
+            "24524:p3",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "No se presenta contrapartida (D8=0), cumpliendo con la prohibición de compromiso voluntario.",
+          "citations": [
+            "24524:p4",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24524:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El aviso admite universidades acreditadas con sede en Estados Unidos.",
+          "citations": [
+            "24524:p9",
+            "exp:applicant_type:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-30",
+      "family": "neh_digital_humanities_advancement",
+      "opportunity": "NEH-20250109-HAA",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 62.122,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad es una institución de educación superior acreditada conforme a lo estipulado en la sección de elegibilidad.",
+          "citations": [
+            "20250109:p2",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Se confirma que el director del proyecto no es un candidato a grado a tiempo completo, cumpliendo con las restricciones de liderazgo.",
+          "citations": [
+            "20250109:p9",
+            "exp:project_director_is_full_time_degree_candidate:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El inventario registrado no incluye explícitamente el Plan de Sostenibilidad obligatorio para solicitudes de Nivel III.",
+          "citations": [
+            "20250109:p15",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto acredita la etapa de planeación, estadísticas de usuario y planes de difusión requeridos para Nivel III.",
+          "citations": [
+            "20250109:p5",
+            "exp:current_user_statistics_uploaded:1",
+            "exp:dissemination_beyond_applicant_confirmed:1",
+            "exp:planning_stage_completed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 300,000 USD se ajusta al tope de 350,000 USD para Nivel III sin fondos de contrapartida.",
+          "citations": [
+            "20250109:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20250109:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha prevista es 2026-03-01, con una ventana del 2026-01-01 al 2026-03-01.",
+          "citations": [
+            "20250109:p2",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-31",
+      "family": "imls_national_leadership_libraries",
+      "opportunity": "IMLS-NLG-L-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 60.35,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La solicitante es una biblioteca pública estadounidense elegible bajo los criterios de la convocatoria.",
+          "citations": [
+            "45312:p9",
+            "exp:applicant_type:1",
+            "exp:public_library_is_tax_exempt_or_government:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "El expediente carece de la invitación formal para la Fase II, requisito obligatorio para que la solicitud sea evaluada según la normativa vigente.",
+          "citations": [
+            "45312:p35",
+            "exp:phase_ii_invitation_received:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta corresponde al tipo National Implementation y cuenta con la confirmación de alcance requerida.",
+          "citations": [
+            "45312:p19",
+            "exp:grant_track:1",
+            "exp:national_implementation_scope_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de $450,000 respeta el rango de la modalidad y cuenta con la contrapartida 1:1 requerida para proyectos de National Implementation.",
+          "citations": [
+            "45312:p33",
+            "exp:match_commitment_uploaded:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 450,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45312:p33",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 450,000. El expediente acredita USD 450,000.",
+          "citations": [
+            "45312:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 450,000 de contrapartida.",
+          "citations": [
+            "45312:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-32",
+      "family": "neh_digital_humanities_advancement",
+      "opportunity": "NEH-20250109-HAA",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 48.818,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad acreditada de EE. UU. cumple con la elegibilidad institucional y el Director del Proyecto no es un candidato a grado a tiempo completo, evitando restricciones de cargo.",
+          "citations": [
+            "20250109:p2",
+            "exp:applicant_type:1",
+            "exp:project_director_is_full_time_degree_candidate:1",
+            "exp:project_director_time_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el inventario completo requerido, incluyendo el plan de difusión y estadísticas de usuario, necesario para la elegibilidad del Nivel III.",
+          "citations": [
+            "20250109:p5",
+            "exp:current_user_statistics_uploaded:1",
+            "exp:dissemination_beyond_applicant_confirmed:1",
+            "exp:performance_plan_uploaded:1",
+            "exp:public_access_plan_confirmed:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante ha documentado la culminación de la etapa de planificación, estadísticas de usuario actuales y planes de difusión, cumpliendo los requisitos del Nivel III.",
+          "citations": [
+            "20250109:p5",
+            "exp:current_user_statistics_uploaded:1",
+            "exp:digital_humanities_scope_confirmed:1",
+            "exp:dissemination_beyond_applicant_confirmed:1",
+            "exp:planning_stage_completed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 300,000 USD se encuentra dentro del rango permitido (150,001 a 350,000 USD) para Nivel III, sin solicitar contrapartida federal.",
+          "citations": [
+            "20250109:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20250109:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha prevista es 2026-02-01, con una ventana del 2026-01-01 al 2026-03-01.",
+          "citations": [
+            "20250109:p2",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-33",
+      "family": "neh_digital_humanities_advancement",
+      "opportunity": "NEH-20250109-HAA",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 25.049,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante D1 es una institución pública de educación superior acreditada, lo que satisface el criterio de elegibilidad institucional.",
+          "citations": [
+            "20250109:p2",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El Nivel III requiere explícitamente documentar estadísticas de usuario actuales, las cuales no han sido cargadas en el expediente D2.",
+          "citations": [
+            "20250109:p5",
+            "exp:current_user_statistics_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración de 30 meses cumple con el límite de 36 meses y la fecha de inicio 2026-02-01 está dentro del plazo válido.",
+          "citations": [
+            "20250109:p7",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de 300,000 USD se ajusta al rango permitido de 150,001 a 350,000 USD para el Nivel III.",
+          "citations": [
+            "20250109:p7",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20250109:p8",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha prevista es 2026-02-01, con una ventana del 2026-01-01 al 2026-03-01.",
+          "citations": [
+            "20250109:p2",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-34",
+      "family": "imls_national_leadership_libraries",
+      "opportunity": "IMLS-NLG-L-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 73.877,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad solicitante acredita ser una biblioteca pública estadounidense (D1, D13) conforme a los criterios de elegibilidad establecidos en P50 y P62.",
+          "citations": [
+            "45312:p10",
+            "exp:applicant_type:1",
+            "exp:public_library_is_tax_exempt_or_government:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El inventario registrado en D18 es incompleto; faltan documentos obligatorios definidos en P5 y P75, tales como el Plan de Productos Digitales, Plan de Medición de Desempeño, Resúmenes de Personal Clave y Programa de Finalización.",
+          "citations": [
+            "45312:p35",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Applied Research (D7), por lo cual el requisito de National Implementation (D10) no es aplicable (P13).",
+          "citations": [
+            "45312:p11",
+            "exp:grant_track:1",
+            "exp:national_implementation_scope_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de USD 500,000 se encuentra en el rango (USD 50,000-750,000) y no requiere contrapartida (P13).",
+          "citations": [
+            "45312:p11",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 500,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45312:p33",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 500,000. El expediente acredita USD 0.",
+          "citations": [
+            "45312:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad admite USD 50,000 a USD 750,000. Con la base aplicable, requiere USD 0 de contrapartida.",
+          "citations": [
+            "45312:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-36",
+      "family": "imls_laura_bush_librarian",
+      "opportunity": "IMLS-LB21-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 110.849,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante califica como una instituci3n p3blica elegible seg3n lo definido en la convocatoria.",
+          "citations": [
+            "45313:p9",
+            "exp:applicant_type:1",
+            "exp:us_qualifying_public_entity:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La declaraci3n de contrapartida ha sido cargada correctamente en el sistema conforme al inventario.",
+          "citations": [
+            "45313:p39",
+            "exp:cost_share_statement_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad National Implementation seleccionada permite el tipo de institución y el alcance propuesto.",
+          "citations": [
+            "45313:p39",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La contrapartida es insuficiente. Sobre un monto solicitado de 420,000 USD y costos de apoyo estudiantil de 120,000 USD, la base de cólculo es 300,000 USD, lo cual exige un match de 1:1 que supera los 280,000 USD declarados.",
+          "citations": [
+            "45313:p34",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:student_support_direct_costs_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 100% sobre el monto federal. La contrapartida requerida es USD 420,000. El expediente acredita USD 280,000.",
+          "citations": [
+            "45313:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 420,000 y el máximo aplicable es USD 249,999.",
+          "citations": [
+            "45313:p34",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 300,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:student_support_direct_costs_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La modalidad admite USD 50,000 a USD 1,000,000. Con la base aplicable, requiere USD 420,000 de contrapartida.",
+          "citations": [
+            "45313:p13",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-39",
+      "family": "neh_public_humanities_projects",
+      "opportunity": "NEH-20240814-BP",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 55.344,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante es una entidad sin fines de lucro con estatus exento de impuestos verificado, SAM activo y elegible para fondos federales.",
+          "citations": [
+            "20240814:p13",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:tax_exempt_status_verified:1",
+            "exp:us_nonprofit_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El anexo 7 (Object list and illustrations) es obligatorio para la modalidad Implementation: Exhibitions y no ha sido identificado en el inventario D17.",
+          "citations": [
+            "20240814:p25",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con el requisito de ofrecer al menos veinte horas de admisión gratuita al mes.",
+          "citations": [
+            "20240814:p6",
+            "exp:free_public_hours_per_month:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto es una exhibición itinerante con 2 sedes confirmadas (D16), cumpliendo el requisito de al menos dos lugares.",
+          "citations": [
+            "20240814:p6",
+            "exp:grant_track:1",
+            "exp:us_public_venues_count:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 240,000 USD se encuentra dentro del rango permitido (50,000 a 400,000 USD) para la modalidad Implementation.",
+          "citations": [
+            "20240814:p2",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "No se solicitan fondos federales de contrapartida (D4=False, D6=0), por lo que no es exigible contrapartida obligatoria.",
+          "citations": [
+            "20240814:p14",
+            "exp:grant_requests_matching_funds:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240814:p14",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha prevista es 2025-10-01, con una ventana del 2025-09-01 al 2026-03-01.",
+          "citations": [
+            "20240814:p13",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind15-42",
+      "family": "ed_trio_talent_search",
+      "opportunity": "ED-84044A-2021",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 33.132,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante califica como institución de educación superior y cuenta con registro SAM vigente.",
+          "citations": [
+            "202028583:p3",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se han cargado las constancias de compromisos de socios comunitarios y escolares, así como el resumen de prioridades competitivas.",
+          "citations": [
+            "202028583:p4",
+            "exp:community_partner_commitments_uploaded:1",
+            "exp:target_school_partner_commitments_uploaded:1",
+            "exp:abstract_priority_statement_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto propone 510 participantes anuales, cumpliendo con el requisito mínimo de 500 participantes.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto anual de 280,000 USD supera el tope de 277,375 USD para solicitantes que no cuentan con una beca activa del programa.",
+          "citations": [
+            "202028583:p2",
+            "exp:annual_request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 1,400,000 y el máximo aplicable es USD 277,375.",
+          "citations": [
+            "202028583:p2",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso fija en cero la contrapartida obligatoria.",
+          "citations": [
+            "202028583:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La vigencia registrada es de 60 meses. El aviso permite hasta 60.",
+          "citations": [
+            "202028583:p3",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

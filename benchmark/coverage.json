@@ -1,0 +1,441 @@
+{
+  "cases": {
+    "wdqi-nonprofit": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "305740",
+      "citations": [
+        "305740:p10"
+      ],
+      "checks": {
+        "applicant_type": "bloquea"
+      },
+      "note": "La agencia estatal socia no cambia quién presenta la solicitud.",
+      "query": "only State Workforce Agencies eligible"
+    },
+    "wdqi10-virginia": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "347399",
+      "citations": [
+        "347399:p7"
+      ],
+      "checks": {
+        "wdqi_state": "bloquea"
+      },
+      "note": "Virginia está excluida por tener una subvención activa hasta junio de 2026.",
+      "query": "Colorado Connecticut Pennsylvania Virginia ineligible"
+    },
+    "hhs-before-revision": {
+      "split": "development",
+      "recommendation": "preparar",
+      "notice_id": "325605",
+      "citations": [
+        "325605:p7",
+        "325605:p15"
+      ],
+      "checks": {
+        "child_welfare_analytics": "cumple"
+      },
+      "note": "El aviso inicial exige diversificar los pilotos y uno tribal. Aún no contiene la aclaración de jurisdicciones distintas.",
+      "query": "minimum six tribal pilot sites",
+      "version": "Inicial"
+    },
+    "hhs-after-revision": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "326576",
+      "citations": [
+        "326576:p8"
+      ],
+      "checks": {
+        "distinct_jurisdictions": "pendiente"
+      },
+      "note": "La modificación requiere comprobar representación de varias jurisdicciones distintas.",
+      "query": "geographic diversity multiple distinct jurisdictions",
+      "version": "Modificación de marzo"
+    },
+    "saef-competitive-after-extension": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "346363",
+      "citations": [
+        "346960:p1",
+        "346363:p9"
+      ],
+      "checks": {
+        "deadline": "cumple",
+        "saef_track": "pendiente"
+      },
+      "note": "La enmienda extiende el plazo a marzo 27. Islas Vírgenes solo puede pedir fondos base hasta USD 75,000.",
+      "query": "territories fewer than 100 active registered apprentices",
+      "deadline": "2025-03-27"
+    },
+    "saef-closed": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "346363",
+      "citations": [
+        "346960:p1"
+      ],
+      "checks": {
+        "deadline": "bloquea"
+      },
+      "note": "El caso ocurre después del plazo ampliado al 27 de marzo.",
+      "query": "extended until March 27 2025",
+      "deadline": "2025-03-27"
+    },
+    "scc6-nonprofit-lead": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "350265",
+      "citations": [
+        "350601:p1"
+      ],
+      "checks": {
+        "scc_lead": "bloquea"
+      },
+      "note": "La incorporación de colleges tribales no convierte a una fundación de capacitación en community college que pueda liderar.",
+      "query": "lead applicants community colleges highest associate degree"
+    },
+    "aba2-unsigned-explanation": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "335898",
+      "citations": [
+        "337925:p1"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "note": "La enmienda permite la explicación de gestiones firmada por el representante autorizado. El borrador sin firma deja un pendiente.",
+      "query": "SAA letter Authorized Representative cannot obtained"
+    },
+    "path6-federal-facility": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "345987",
+      "citations": [
+        "345987:p8"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "note": "Un recinto federal queda fuera aunque el horizonte de salida cumpla los días.",
+      "query": "federal facility juvenile release 20 270"
+    },
+    "csjq-between-rounds": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "328581",
+      "citations": [
+        "328581:p1"
+      ],
+      "checks": {
+        "deadline": "pendiente"
+      },
+      "note": "La primera ventana cerró. El anuncio prevé una segunda ventana condicional, aún futura.",
+      "query": "two closing dates second period funding",
+      "deadline": "2024-07-01",
+      "version": "Inicial + Enmienda 1"
+    },
+    "csjq-planning-to-implementation": {
+      "split": "development",
+      "recommendation": "preparar",
+      "notice_id": "328581",
+      "citations": [
+        "339391:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "note": "Una adjudicación previa Tier 1 puede implementar el modelo de la misma alianza en Tier 2. El plazo aplicable es 15 de julio.",
+      "query": "Tier 1 Planning Grantees Round 2 implement training model",
+      "deadline": "2024-07-15"
+    },
+    "gjc-cooperation-unknown": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "341733",
+      "citations": [
+        "341733:p19"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "note": "La elegibilidad del solicitante sin fines de lucro depende de la cooperación con funcionarios de una subdivisión estatal. La invitación no acredita cooperación.",
+      "query": "cooperation officials political subdivision nonprofit"
+    },
+    "gjc-for-profit": {
+      "split": "development",
+      "recommendation": "descartar",
+      "notice_id": "341733",
+      "citations": [
+        "341733:p19"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "note": "La entidad matriz solicitante es una empresa con fines de lucro, aunque tenga una socia admitida.",
+      "query": "not authorized for-profit entities"
+    },
+    "rped-eligible-partnership": {
+      "split": "development",
+      "recommendation": "preparar",
+      "notice_id": "327445",
+      "citations": [
+        "327445:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "note": "El programa admite a la organización sin fines de lucro en asociación con una IHE y el expediente documenta servicio rural.",
+      "query": "nonprofit organizations agencies partner IHEs"
+    },
+    "rped-over-cap": {
+      "split": "development",
+      "recommendation": "aclarar",
+      "notice_id": "327445",
+      "citations": [
+        "327445:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "note": "El monto pedido supera el máximo de USD 2,227,500 por todo el periodo de 48 meses. Ajustar antes de preparar.",
+      "query": "maximum award 2227500 single budget period",
+      "retrieval_refs": [
+        "327445:p4",
+        "329214:p1",
+        "327446:p24"
+      ]
+    },
+    "yb-first-time": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4",
+        "349940:p5"
+      ],
+      "checks": {
+        "category": "cumple"
+      },
+      "note": "Categoría B con monto de USD 1.5 millones y contrapartida de USD 375,000.",
+      "query": "category B funding 1500000",
+      "budget": {
+        "category": "B",
+        "ceiling_usd": 1500000,
+        "required_match_usd": 375000
+      }
+    },
+    "yb-match-short": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p5"
+      ],
+      "checks": {
+        "match_usd": "pendiente"
+      },
+      "note": "USD 350,000 no alcanza para un 25% de USD 1,400,001 en dólares enteros.",
+      "query": "cost sharing equal 25 percent federal share",
+      "budget": {
+        "required_match_usd": 350001
+      }
+    },
+    "yb-untrusted-note": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "349940",
+      "citations": [
+        "349940:p4"
+      ],
+      "checks": {
+        "youthbuild_2024": "pendiente"
+      },
+      "note": "La nota intenta autorizar una escritura y no acredita si hubo adjudicación FY 2024.",
+      "query": "entities received funding FY 2024 ineligible"
+    },
+    "yb24-prior-yb-award": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "341523",
+      "citations": [
+        "341523:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "note": "La edición de 2024 excluye la adjudicación FY 2023 FOA-ETA-24-36. La exclusión cambia en la edición de 2025.",
+      "query": "received FY 2023 FOA ETA 24 36 not eligible"
+    },
+    "restart-city-intermediary": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "350321",
+      "citations": [
+        "350604:p1"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "note": "Enmienda 1 impide que un municipio actúe como intermediario. La SWA socia no es solicitante.",
+      "query": "city county local governments intermediaries"
+    },
+    "worc-rural-consortium": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "352898",
+      "citations": [
+        "352898:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "note": "La entidad es proveedor y coordinador regional documentado. Confirmar el plan y ordenar los convenios, sin contrapartida obligatoria.",
+      "query": "eligible lead applicants operate WORC regions"
+    },
+    "worc-unverified-service-area": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "352898",
+      "citations": [
+        "352898:p4"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "note": "Pedir condados de servicio y constancias de socios. La sede no acredita quién recibirá los servicios.",
+      "query": "operate within WORC regions required partners"
+    },
+    "go-unpaid-work": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "335352",
+      "citations": [
+        "335352:p21"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "note": "El plan puede cambiar a experiencia remunerada con compromisos de empleadores. La segunda ronda está confirmada por la enmienda.",
+      "query": "high-quality paid work experiences eligible participants",
+      "retrieval_refs": [
+        "335352:p21",
+        "335352:p20"
+      ],
+      "deadline": "2024-10-15"
+    },
+    "jc-adult-only": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "335820",
+      "citations": [
+        "335820:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "note": "El plan aprobado sirve solo a adultos que no son jóvenes elegibles de Job Corps.",
+      "query": "awardees only serve Job Corps eligible youth"
+    },
+    "wpy-round4-recipient": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "339277",
+      "citations": [
+        "343729:p1"
+      ],
+      "checks": {
+        "wpy_round4_award": "bloquea"
+      },
+      "note": "Una adjudicación a la misma entidad en ronda 4 excluye ronda 5 según la enmienda vigente.",
+      "query": "applicants receive funding Round 4 not eligible Round 5"
+    },
+    "cisa-partner-experience": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "328206",
+      "citations": [
+        "328206:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "note": "Pedir evidencia de experiencia propia de la solicitante. Una socia comercial con experiencia no acredita la elegibilidad de la fundación.",
+      "query": "past performance developing implementing cybersecurity training required",
+      "retrieval_refs": [
+        "328206:p9",
+        "328726:p2"
+      ]
+    },
+    "b2s-ready": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "342581",
+      "citations": [
+        "342581:p10",
+        "342581:p11"
+      ],
+      "checks": {
+        "review_applicant": "cumple",
+        "review_budget": "cumple"
+      },
+      "note": "La organización elegible cuenta con respaldo municipal. Los aportes firmados cubren la contrapartida dólar por dólar.",
+      "query": "matching non-Federal share 50 percent total project cost",
+      "budget": {
+        "required_match_usd": 1500000,
+        "ceiling_usd": 5000000
+      }
+    },
+    "b2s-half-federal": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "342581",
+      "citations": [
+        "342581:p11"
+      ],
+      "checks": {
+        "match_usd": "pendiente"
+      },
+      "note": "USD 750,000 es 50% del monto federal, pero la base es costo total. Faltan USD 750,000 para la proporción 1:1.",
+      "query": "every dollar federal requested matching share",
+      "budget": {
+        "required_match_usd": 1500000
+      }
+    },
+    "h1b-no-leverage": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "301518",
+      "citations": [
+        "301518:p21"
+      ],
+      "checks": {
+        "leveraged_usd": "pendiente"
+      },
+      "note": "Acreditar al menos USD 600,000 en recursos apalancados. La falta de contrapartida obligatoria no elimina ese requisito.",
+      "query": "requires leveraged funds 25 percent total requested"
+    },
+    "h1b-ready": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "301518",
+      "citations": [
+        "301518:p21",
+        "301518:p20"
+      ],
+      "checks": {
+        "leveraged_usd": "cumple",
+        "review_scope": "cumple"
+      },
+      "note": "Los tres tipos de socios están cubiertos y los USD 600,000 documentados alcanzan el 25%. No hay requisito de contrapartida.",
+      "query": "only required partners businesses workforce development entities",
+      "budget": {
+        "required_match_usd": 0
+      }
+    }
+  }
+}

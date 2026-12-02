@@ -1,0 +1,1857 @@
+{
+  "cases": {
+    "blind14-01": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23606",
+      "deadline": "2024-03-14",
+      "version": "Inicial",
+      "citations": [
+        "23606:p7"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23606:p7",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 300000,
+            "observed_on": "2024-03-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-03-02"
+          }
+        ],
+        "as_of": "2024-03-07"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "El presupuesto fijo contiene contrapartida voluntaria prohibida."
+    },
+    "blind14-02": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23606",
+      "deadline": "2024-03-14",
+      "version": "Inicial",
+      "citations": [
+        "23606:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23606:p5",
+        "clause": "Award amounts are anticipated to range from approximately $2.5 million per year to $6 million per year for up to five years.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 2500000,
+            "observed_on": "2024-03-04"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 5,
+            "observed_on": "2024-03-03"
+          }
+        ],
+        "as_of": "2024-03-07"
+      },
+      "query": "Award amounts are anticipated to range from approximately $2.5 million per year to $6 million per year for up to five years.",
+      "note": "La estimación se expresa por año y la duración prevista es de cinco años."
+    },
+    "blind14-03": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24506",
+      "deadline": "2024-10-28",
+      "version": "Inicial",
+      "citations": [
+        "24506:p10"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24506:p10",
+        "clause": "Letters of Collaboration from foreign researchers/collaborators who will serve as mentor(s) for the IRES students or otherwise participate in the IRES program are required.",
+        "check": "review_documents",
+        "facts": [
+          "foreign_mentors_letters_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:foreign_mentors_letters_uploaded:1",
+            "value": false,
+            "observed_on": "2024-10-20"
+          }
+        ],
+        "as_of": "2024-10-21"
+      },
+      "query": "Letters of Collaboration from foreign researchers/collaborators who will serve as mentor(s) for the IRES students or otherwise participate in the IRES program are required.",
+      "note": "La fuente exige cartas de quienes actuarán como mentores y aún no constan."
+    },
+    "blind14-04": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23606",
+      "deadline": "2024-03-14",
+      "version": "Inicial",
+      "citations": [
+        "23606:p7"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23606:p7",
+        "clause": "Inclusion of voluntary committed cost sharing is prohibited.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 250000,
+            "observed_on": "2024-03-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-03-02"
+          }
+        ],
+        "as_of": "2024-03-07"
+      },
+      "query": "Inclusion of voluntary committed cost sharing is prohibited.",
+      "note": "Hay que retirar la contrapartida voluntaria comprometida."
+    },
+    "blind14-05": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24570",
+      "deadline": "2024-08-13",
+      "version": "Inicial",
+      "citations": [
+        "24570:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24570:p8",
+        "clause": "At least two and no more than eleven additional senior/key personnel are required for project activities and management.",
+        "check": "review_applicant",
+        "facts": [
+          "additional_senior_personnel_count",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:additional_senior_personnel_count:1",
+            "value": 12,
+            "observed_on": "2024-08-03"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-08-05"
+          }
+        ],
+        "as_of": "2024-08-06"
+      },
+      "query": "At least two and no more than eleven additional senior/key personnel are required for project activities and management.",
+      "note": "El equipo fijo excede el máximo de once integrantes adicionales."
+    },
+    "blind14-06": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23576",
+      "deadline": "2023-09-20",
+      "version": "Inicial",
+      "citations": [
+        "23576:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23576:p7",
+        "clause": "Project Description must be no longer than 10 pages.",
+        "check": "review_documents",
+        "facts": [
+          "description_pages",
+          "description_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:description_pages:1",
+            "value": 11,
+            "observed_on": "2023-09-10"
+          },
+          {
+            "id": "exp:description_revisable:1",
+            "value": true,
+            "observed_on": "2023-09-10"
+          }
+        ],
+        "as_of": "2023-09-13"
+      },
+      "query": "Project Description must be no longer than 10 pages.",
+      "note": "Hay que reducir la descripción a diez páginas."
+    },
+    "blind14-07": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23576",
+      "deadline": "2023-09-20",
+      "version": "Inicial",
+      "citations": [
+        "23576:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23576:p7",
+        "clause": "Must include as a Supplementary Document a department chair letter, prepared using the Department Chair/Head Letter template [https://www.nsf.gov/cise/crii/deptchair.pdf] certifying that the PI meets the eligibility criteria.",
+        "check": "review_documents",
+        "facts": [
+          "department_chair_letter_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:department_chair_letter_uploaded:1",
+            "value": false,
+            "observed_on": "2023-09-12"
+          }
+        ],
+        "as_of": "2023-09-13"
+      },
+      "query": "Must include as a Supplementary Document a department chair letter, prepared using the Department Chair/Head Letter template [https://www.nsf.gov/cise/crii/deptchair.pdf] certifying that the PI meets the eligibility criteria.",
+      "note": "El envío requiere la carta y su depósito aún no consta al corte."
+    },
+    "blind14-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24570",
+      "deadline": "2024-08-13",
+      "version": "Inicial",
+      "citations": [
+        "24570:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24570:p4",
+        "clause": "For proposals submitted by a single U.S.-based IHE, with or without subawards, it is required that the proposing IHE grant a doctoral degree in the mathematical sciences.",
+        "check": "review_applicant",
+        "facts": [
+          "single_ihe_application",
+          "lead_grants_mathematical_sciences_doctorate"
+        ],
+        "observations": [
+          {
+            "id": "exp:single_ihe_application:1",
+            "value": true,
+            "observed_on": "2024-08-05"
+          },
+          {
+            "id": "exp:lead_grants_mathematical_sciences_doctorate:1",
+            "value": true,
+            "observed_on": "2024-08-04"
+          }
+        ],
+        "as_of": "2024-08-06"
+      },
+      "query": "For proposals submitted by a single U.S.-based IHE, with or without subawards, it is required that the proposing IHE grant a doctoral degree in the mathematical sciences.",
+      "note": "La institución titular cumple la condición doctoral."
+    },
+    "blind14-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23576",
+      "deadline": "2023-09-20",
+      "version": "Inicial",
+      "citations": [
+        "23576:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23576:p2",
+        "clause": "A PI may submit one proposal per annual competition. In addition, a Principal Investigator may not participate in more than two CRII competitions.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_crii_competitions",
+          "earlier_crii_proposals_this_year"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_crii_competitions:1",
+            "value": 1,
+            "observed_on": "2023-09-10"
+          },
+          {
+            "id": "exp:earlier_crii_proposals_this_year:1",
+            "value": 0,
+            "observed_on": "2023-09-09"
+          }
+        ],
+        "as_of": "2023-09-13"
+      },
+      "query": "A PI may submit one proposal per annual competition. In addition, a Principal Investigator may not participate in more than two CRII competitions.",
+      "note": "Esta sería la segunda competencia de la persona y su única solicitud anual."
+    },
+    "blind14-10": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23576",
+      "deadline": "2023-09-20",
+      "version": "Inicial",
+      "citations": [
+        "23576:p7"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23576:p7",
+        "clause": "Maximum budget must not exceed $175,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 175000,
+            "observed_on": "2023-09-11"
+          }
+        ],
+        "as_of": "2023-09-13"
+      },
+      "query": "Maximum budget must not exceed $175,000.",
+      "note": "El importe solicitado está en el máximo y no lo rebasa."
+    },
+    "blind14-11": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23606",
+      "deadline": "2024-03-14",
+      "version": "Inicial",
+      "citations": [
+        "23606:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23606:p5",
+        "clause": "Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_us_campus",
+          "applicant_accredited_us_ihe"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_us_campus:1",
+            "value": true,
+            "observed_on": "2024-03-06"
+          },
+          {
+            "id": "exp:applicant_accredited_us_ihe:1",
+            "value": true,
+            "observed_on": "2024-03-05"
+          }
+        ],
+        "as_of": "2024-03-07"
+      },
+      "query": "Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US",
+      "note": "La institución satisface la rama IHE de la elegibilidad."
+    },
+    "blind14-12": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305745",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305745:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305745:p3",
+        "clause": "UISFL program grantees must provide matching funds in either of the following ways: (i) cash contributions from private sector corporations or foundations equal to one-third of the total project costs; or (ii) a combination of institutional and noninstitutional cash or in-kind contributions, including State and private sector corporation or foundation contributions, equal to one- half of the total project costs.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "match_from_private_foundation_cash",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 270000,
+            "observed_on": "2023-05-10"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 125000,
+            "observed_on": "2023-05-13"
+          },
+          {
+            "id": "exp:match_from_private_foundation_cash:1",
+            "value": true,
+            "observed_on": "2023-05-12"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "UISFL program grantees must provide matching funds in either of the following ways: (i) cash contributions from private sector corporations or foundations equal to one-third of the total project costs; or (ii) a combination of institutional and noninstitutional cash or in-kind contributions, including State and private sector corporation or foundation contributions, equal to one- half of the total project costs.",
+      "note": "La aportación en efectivo queda por debajo de un tercio del costo total."
+    },
+    "blind14-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305745",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305745:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305745:p3",
+        "clause": "Eligible Applicants: (a) IHEs; (b) consortia of IHEs; (c) partnerships between nonprofit educational organizations and IHEs; and (d) public and private nonprofit agencies and organizations, including professional and scholarly associations.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_for_profit",
+            "observed_on": "2023-05-12"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Eligible Applicants: (a) IHEs; (b) consortia of IHEs; (c) partnerships between nonprofit educational organizations and IHEs; and (d) public and private nonprofit agencies and organizations, including professional and scholarly associations.",
+      "note": "La entidad con fines de lucro no está en la lista de solicitantes."
+    },
+    "blind14-14": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23576",
+      "deadline": "2023-09-20",
+      "version": "Inicial",
+      "citations": [
+        "23576:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23576:p2",
+        "clause": "The PI may not submit a CRII proposal in the same calendar year in which they submit a CAREER proposal. A CRII proposal submitted in the same calendar year as a CAREER proposal by the same PI will be returned without review.",
+        "check": "review_applicant",
+        "facts": [
+          "career_submission_same_year",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:career_submission_same_year:1",
+            "value": true,
+            "observed_on": "2023-09-08"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-09-10"
+          }
+        ],
+        "as_of": "2023-09-13"
+      },
+      "query": "The PI may not submit a CRII proposal in the same calendar year in which they submit a CAREER proposal. A CRII proposal submitted in the same calendar year as a CAREER proposal by the same PI will be returned without review.",
+      "note": "El aviso prohíbe la combinación anual y la designación está fijada."
+    },
+    "blind14-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24506",
+      "deadline": "2024-10-28",
+      "version": "Inicial",
+      "citations": [
+        "24506:p10"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24506:p10",
+        "clause": "Maximum total budget is $150,000 per year.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 151000,
+            "observed_on": "2024-10-18"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-10-16"
+          }
+        ],
+        "as_of": "2024-10-21"
+      },
+      "query": "Maximum total budget is $150,000 per year.",
+      "note": "Una anualidad revisable supera el máximo por mil dólares."
+    },
+    "blind14-16": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202419579",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419579:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419579:p4",
+        "clause": "We will not make an award exceeding $475,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 475000,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "We will not make an award exceeding $475,000 for a single budget period of 12 months.",
+      "note": "El máximo se aplica a cada ejercicio de doce meses."
+    },
+    "blind14-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202408771",
+      "deadline": "2024-06-24",
+      "version": "Inicial",
+      "citations": [
+        "202408771:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408771:p3",
+        "clause": "The amount of a grant to an academic department may not be less than $100,000 and may not be more than $750,000 in a fiscal year (648.5(a)).",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 760000,
+            "observed_on": "2024-06-12"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-06-13"
+          }
+        ],
+        "as_of": "2024-06-17"
+      },
+      "query": "The amount of a grant to an academic department may not be less than $100,000 and may not be more than $750,000 in a fiscal year (648.5(a)).",
+      "note": "La anualidad supera el máximo del departamento y se puede corregir."
+    },
+    "blind14-18": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202419579",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419579:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419579:p4",
+        "clause": "We will not make an award exceeding $475,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 470000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:annual_request_usd:2",
+            "value": 480000,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "We will not make an award exceeding $475,000 for a single budget period of 12 months.",
+      "note": "Las dos constancias quedan a lados distintos del máximo anual."
+    },
+    "blind14-19": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202408771",
+      "deadline": "2024-06-24",
+      "version": "Inicial",
+      "citations": [
+        "202408771:p3"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408771:p3",
+        "clause": "Any academic department of an IHE that provides a course of study that—(i) Leads to a graduate degree in an area of national need; and (ii) Has been in existence for at least four years at the time of an application for a grant under this competition.",
+        "check": "review_applicant",
+        "facts": [
+          "academic_department_exists_years",
+          "graduate_degree_in_national_need_area"
+        ],
+        "observations": [
+          {
+            "id": "exp:academic_department_exists_years:1",
+            "value": 4,
+            "observed_on": "2024-06-16"
+          },
+          {
+            "id": "exp:graduate_degree_in_national_need_area:1",
+            "value": true,
+            "observed_on": "2024-06-15"
+          }
+        ],
+        "as_of": "2024-06-17"
+      },
+      "query": "Any academic department of an IHE that provides a course of study that—(i) Leads to a graduate degree in an area of national need; and (ii) Has been in existence for at least four years at the time of an application for a grant under this competition.",
+      "note": "La unidad alcanza los cuatro años y otorga un posgrado en el área correspondiente."
+    },
+    "blind14-20": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202408771",
+      "deadline": "2024-06-24",
+      "version": "Inicial",
+      "citations": [
+        "202408771:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408771:p3",
+        "clause": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+        "check": "review_scope",
+        "facts": [
+          "planned_direct_subgrants",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_direct_subgrants:1",
+            "value": true,
+            "observed_on": "2024-06-16"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-13"
+          }
+        ],
+        "as_of": "2024-06-17"
+      },
+      "query": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+      "note": "El diseño fijo se basa en subadjudicar actividades que el anuncio prohíbe subadjudicar."
+    },
+    "blind14-21": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24570",
+      "deadline": "2024-08-13",
+      "version": "Inicial",
+      "citations": [
+        "24570:p12"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24570:p12",
+        "clause": "One support letter, up to two pages in length and submitted as a Supplementary Document, is required from an appropriate senior university administrator at the lead institution.",
+        "check": "review_documents",
+        "facts": [
+          "institutional_support_letter_pages",
+          "institutional_support_letter_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:institutional_support_letter_pages:1",
+            "value": 4,
+            "observed_on": "2024-08-04"
+          },
+          {
+            "id": "exp:institutional_support_letter_revisable:1",
+            "value": true,
+            "observed_on": "2024-08-05"
+          }
+        ],
+        "as_of": "2024-08-06"
+      },
+      "query": "One support letter, up to two pages in length and submitted as a Supplementary Document, is required from an appropriate senior university administrator at the lead institution.",
+      "note": "La carta institucional debe ajustarse al máximo de dos páginas."
+    },
+    "blind14-22": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202419579",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419579:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419579:p4",
+        "clause": "Therefore, we may reject any application that does not propose a five- year project period as reflected on the applicant’s ED 524 form, Section A, and budget narrative form, submitted as a part of the application.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "Therefore, we may reject any application that does not propose a five- year project period as reflected on the applicant’s ED 524 form, Section A, and budget narrative form, submitted as a part of the application.",
+      "note": "El periodo fijo no se puede convertir en los cinco años exigidos."
+    },
+    "blind14-23": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202419579",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419579:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419579:p4",
+        "clause": "Eligible Applicants: An IHE (as defined in section 101 and 102 of the HEA) or a private nonprofit (as those terms are defined in 34 CFR 77.1) organization may apply for a grant to operate a HEP project.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_for_profit",
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "Eligible Applicants: An IHE (as defined in section 101 and 102 of the HEA) or a private nonprofit (as those terms are defined in 34 CFR 77.1) organization may apply for a grant to operate a HEP project.",
+      "note": "El acuerdo fija una entidad no incluida entre las clases de solicitantes."
+    },
+    "blind14-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202419595",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419595:p4"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419595:p4",
+        "clause": "If a private nonprofit organization other than an IHE applies for a CAMP grant, that organization must plan the project in cooperation with an IHE and must propose to operate the project with the facilities of that IHE.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "nonprofit_ihe_cooperation",
+          "nonprofit_uses_ihe_facilities",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:nonprofit_ihe_cooperation:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:nonprofit_uses_ihe_facilities:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "If a private nonprofit organization other than an IHE applies for a CAMP grant, that organization must plan the project in cooperation with an IHE and must propose to operate the project with the facilities of that IHE.",
+      "note": "La cooperación requerida aún se puede acreditar antes del envío."
+    },
+    "blind14-25": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23606",
+      "deadline": "2024-03-14",
+      "version": "Inicial",
+      "citations": [
+        "23606:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23606:p5",
+        "clause": "Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_us_campus",
+          "applicant_accredited_us_ihe",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_us_campus:1",
+            "value": false,
+            "observed_on": "2024-03-06"
+          },
+          {
+            "id": "exp:applicant_accredited_us_ihe:1",
+            "value": false,
+            "observed_on": "2024-03-05"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-03-02"
+          }
+        ],
+        "as_of": "2024-03-07"
+      },
+      "query": "Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US",
+      "note": "La única titular no encaja en la rama IHE ni en la alternativa de organización estadounidense."
+    },
+    "blind14-26": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202419595",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419595:p5"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419595:p5",
+        "clause": "CAMP grantees may not use more than 10 percent of funds awarded to them for follow-up services.",
+        "check": "review_budget",
+        "facts": [
+          "followup_services_usd",
+          "request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:followup_services_usd:1",
+            "value": 200000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 2000000,
+            "observed_on": "2024-11-01"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "CAMP grantees may not use more than 10 percent of funds awarded to them for follow-up services.",
+      "note": "La partida usa exactamente una décima parte del importe federal."
+    },
+    "blind14-27": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24570",
+      "deadline": "2024-08-13",
+      "version": "Inicial",
+      "citations": [
+        "24570:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24570:p8",
+        "clause": "an individual cannot serve as PI or co-PI on more than one Research Training Groups proposal or award at a time.",
+        "check": "review_applicant",
+        "facts": [
+          "other_current_rtg_pi_or_co_pi",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:other_current_rtg_pi_or_co_pi:1",
+            "value": true,
+            "observed_on": "2024-08-02"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-08-05"
+          }
+        ],
+        "as_of": "2024-08-06"
+      },
+      "query": "an individual cannot serve as PI or co-PI on more than one Research Training Groups proposal or award at a time.",
+      "note": "La misma persona no puede mantener dos nombramientos RTG simultáneos."
+    },
+    "blind14-28": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23576",
+      "deadline": "2023-09-20",
+      "version": "Inicial",
+      "citations": [
+        "23576:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23576:p7",
+        "clause": "No proposal may be submitted from a PI affiliated with a Carnegie Classification R1 institution.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_affiliated_r1",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_affiliated_r1:1",
+            "value": true,
+            "observed_on": "2023-09-09"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-09-10"
+          }
+        ],
+        "as_of": "2023-09-13"
+      },
+      "query": "No proposal may be submitted from a PI affiliated with a Carnegie Classification R1 institution.",
+      "note": "La afiliación R1 de la investigadora designada excluye su propuesta."
+    },
+    "blind14-29": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24570",
+      "deadline": "2024-08-13",
+      "version": "Inicial",
+      "citations": [
+        "24570:p8"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24570:p8",
+        "clause": "Duration: 3 to 5 years",
+        "check": "review_scope",
+        "facts": [
+          "project_years",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_years:1",
+            "value": 2,
+            "observed_on": "2024-08-02"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-08-05"
+          }
+        ],
+        "as_of": "2024-08-06"
+      },
+      "query": "Duration: 3 to 5 years",
+      "note": "Se requiere una duración de por lo menos tres años."
+    },
+    "blind14-30": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202419595",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419595:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419595:p4",
+        "clause": "If a private nonprofit organization other than an IHE applies for a CAMP grant, that organization must plan the project in cooperation with an IHE and must propose to operate the project with the facilities of that IHE.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "nonprofit_ihe_cooperation",
+          "nonprofit_uses_ihe_facilities"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:nonprofit_ihe_cooperation:1",
+            "value": true,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:nonprofit_uses_ihe_facilities:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "If a private nonprofit organization other than an IHE applies for a CAMP grant, that organization must plan the project in cooperation with an IHE and must propose to operate the project with the facilities of that IHE.",
+      "note": "La titular acredita las dos condiciones aplicables a entidades privadas sin fines de lucro."
+    },
+    "blind14-31": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202419595",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419595:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419595:p4",
+        "clause": "Therefore, we may reject any application that does not propose a five- year project period as reflected on the applicant’s ED 524 form, Section A, and budget narrative form, submitted as a part of the application.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-11-02"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "Therefore, we may reject any application that does not propose a five- year project period as reflected on the applicant’s ED 524 form, Section A, and budget narrative form, submitted as a part of the application.",
+      "note": "El diseño no alcanza cinco años y el convenio no admite una extensión."
+    },
+    "blind14-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202305745",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305745:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305745:p3",
+        "clause": "We will not make an award exceeding $150,000 for a single applicant for a single budget period of 12 months, or an award exceeding $180,000 for a consortium or partnership applicant for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Single applicant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 151000,
+            "observed_on": "2023-05-14"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "We will not make an award exceeding $150,000 for a single applicant for a single budget period of 12 months, or an award exceeding $180,000 for a consortium or partnership applicant for a single budget period of 12 months.",
+      "note": "El tope anual de la solicitante única es menor al solicitado."
+    },
+    "blind14-33": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202419579",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419579:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419579:p4",
+        "clause": "If a private nonprofit organization other than an IHE applies for a HEP grant, that organization must plan the project in cooperation with an IHE and must propose to operate some aspects of the project with the facilities of that IHE.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "nonprofit_ihe_cooperation",
+          "nonprofit_uses_ihe_facilities"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "private_nonprofit",
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:nonprofit_ihe_cooperation:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:nonprofit_uses_ihe_facilities:1",
+            "value": true,
+            "observed_on": "2024-11-02"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "If a private nonprofit organization other than an IHE applies for a HEP grant, that organization must plan the project in cooperation with an IHE and must propose to operate some aspects of the project with the facilities of that IHE.",
+      "note": "El convenio acredita la cooperación y el acceso a las instalaciones."
+    },
+    "blind14-34": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305745",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305745:p3"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305745:p3",
+        "clause": "For consortia or partnership grants: Up to 36 months.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_months"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Consortium or partnership",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 36,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "For consortia or partnership grants: Up to 36 months.",
+      "note": "El consorcio puede trabajar tres años."
+    },
+    "blind14-35": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202408771",
+      "deadline": "2024-06-24",
+      "version": "Inicial",
+      "citations": [
+        "202408771:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408771:p3",
+        "clause": "An institution must provide, from non- Federal funds, an institutional matching contribution equal to at least 25 percent of the grant amount received.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 900000,
+            "observed_on": "2024-06-13"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 225000,
+            "observed_on": "2024-06-15"
+          }
+        ],
+        "as_of": "2024-06-17"
+      },
+      "query": "An institution must provide, from non- Federal funds, an institutional matching contribution equal to at least 25 percent of the grant amount received.",
+      "note": "La contrapartida alcanza el veinticinco por ciento del monto federal."
+    },
+    "blind14-36": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23606",
+      "deadline": "2024-03-14",
+      "version": "Inicial",
+      "citations": [
+        "23606:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23606:p7",
+        "clause": "Letters of support or endorsement and letters of a laudatory nature for the proposed project are not acceptable.",
+        "check": "review_documents",
+        "facts": [
+          "letters_of_support_included",
+          "letters_of_support_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:letters_of_support_included:1",
+            "value": true,
+            "observed_on": "2024-03-02"
+          },
+          {
+            "id": "exp:letters_of_support_revisable:1",
+            "value": true,
+            "observed_on": "2024-03-02"
+          }
+        ],
+        "as_of": "2024-03-07"
+      },
+      "query": "Letters of support or endorsement and letters of a laudatory nature for the proposed project are not acceptable.",
+      "note": "El paquete contiene cartas de respaldo excluidas por la convocatoria."
+    },
+    "blind14-37": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202305745",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305745:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305745:p3",
+        "clause": "Project Period: For single applicant grants: Up to 24 months.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Single applicant",
+            "observed_on": "2023-05-11"
+          },
+          {
+            "id": "exp:project_months:1",
+            "value": 36,
+            "observed_on": "2023-05-10"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-10"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "Project Period: For single applicant grants: Up to 24 months.",
+      "note": "La solicitante única tiene un máximo de veinticuatro meses."
+    },
+    "blind14-38": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202419595",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419595:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419595:p4",
+        "clause": "We will not make an award exceeding $475,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 475050,
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "We will not make an award exceeding $475,000 for a single budget period of 12 months.",
+      "note": "La anualidad requiere un recorte de cincuenta dólares."
+    },
+    "blind14-39": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202408771",
+      "deadline": "2024-06-24",
+      "version": "Inicial",
+      "citations": [
+        "202408771:p3"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408771:p3",
+        "clause": "A school or department of divinity is not eligible for a grant.",
+        "check": "review_applicant",
+        "facts": [
+          "academic_department_is_divinity",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:academic_department_is_divinity:1",
+            "value": true,
+            "observed_on": "2024-06-14"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-06-13"
+          }
+        ],
+        "as_of": "2024-06-17"
+      },
+      "query": "A school or department of divinity is not eligible for a grant.",
+      "note": "La clase de departamento está expresamente excluida."
+    },
+    "blind14-40": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202419595",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419595:p5"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419595:p5",
+        "clause": "CAMP grantees may not use more than 10 percent of funds awarded to them for follow-up services.",
+        "check": "review_budget",
+        "facts": [
+          "followup_services_usd",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:followup_services_usd:1",
+            "value": 215000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 2000000,
+            "observed_on": "2024-11-01"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "CAMP grantees may not use more than 10 percent of funds awarded to them for follow-up services.",
+      "note": "La partida fija rebasa el porcentaje permitido."
+    },
+    "blind14-41": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202305745",
+      "deadline": "2023-05-22",
+      "version": "Inicial",
+      "citations": [
+        "202305745:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202305745:p3",
+        "clause": "UISFL program grantees must provide matching funds in either of the following ways: (i) cash contributions from private sector corporations or foundations equal to one-third of the total project costs; or (ii) a combination of institutional and noninstitutional cash or in-kind contributions, including State and private sector corporation or foundation contributions, equal to one- half of the total project costs.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "match_from_private_foundation_cash"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 270000,
+            "observed_on": "2023-05-10"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 135000,
+            "observed_on": "2023-05-13"
+          },
+          {
+            "id": "exp:match_from_private_foundation_cash:1",
+            "value": true,
+            "observed_on": "2023-05-12"
+          }
+        ],
+        "as_of": "2023-05-15"
+      },
+      "query": "UISFL program grantees must provide matching funds in either of the following ways: (i) cash contributions from private sector corporations or foundations equal to one-third of the total project costs; or (ii) a combination of institutional and noninstitutional cash or in-kind contributions, including State and private sector corporation or foundation contributions, equal to one- half of the total project costs.",
+      "note": "El efectivo de la fundación representa un tercio del costo total."
+    },
+    "blind14-42": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24506",
+      "deadline": "2024-10-28",
+      "version": "Inicial",
+      "citations": [
+        "24506:p10"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24506:p10",
+        "clause": "Maximum total budget is $150,000 per year.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 150000,
+            "observed_on": "2024-10-18"
+          }
+        ],
+        "as_of": "2024-10-21"
+      },
+      "query": "Maximum total budget is $150,000 per year.",
+      "note": "Cada anualidad puede alcanzar el máximo sin reducir el total multianual a ese importe."
+    },
+    "blind14-43": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24506",
+      "deadline": "2024-10-28",
+      "version": "Inicial",
+      "citations": [
+        "24506:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24506:p3",
+        "clause": "Student participants supported by IRES funds must be citizens, nationals, or permanent residents of the United States.",
+        "check": "review_scope",
+        "facts": [
+          "all_funded_students_meet_us_residency",
+          "participant_roster_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:all_funded_students_meet_us_residency:1",
+            "value": false,
+            "observed_on": "2024-10-18"
+          },
+          {
+            "id": "exp:participant_roster_fixed:1",
+            "value": true,
+            "observed_on": "2024-10-16"
+          }
+        ],
+        "as_of": "2024-10-21"
+      },
+      "query": "Student participants supported by IRES funds must be citizens, nationals, or permanent residents of the United States.",
+      "note": "El padrón fijo incluye a una persona fuera de las categorías financiables."
+    },
+    "blind14-44": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202419579",
+      "deadline": "2024-11-13",
+      "version": "Inicial",
+      "citations": [
+        "202419579:p4"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202419579:p4",
+        "clause": "Therefore, we may reject any application that does not propose a five- year project period as reflected on the applicant’s ED 524 form, Section A, and budget narrative form, submitted as a part of the application.",
+        "check": "review_scope",
+        "facts": [
+          "project_months",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_months:1",
+            "value": 48,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2024-11-05"
+          }
+        ],
+        "as_of": "2024-11-06"
+      },
+      "query": "Therefore, we may reject any application that does not propose a five- year project period as reflected on the applicant’s ED 524 form, Section A, and budget narrative form, submitted as a part of the application.",
+      "note": "La entidad puede ajustar la duración al ciclo exigido."
+    },
+    "blind14-45": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202408771",
+      "deadline": "2024-06-24",
+      "version": "Inicial",
+      "citations": [
+        "202408771:p2"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202408771:p2",
+        "clause": "Applicants must include in the one-page abstract submitted with the application a statement indicating which, if any, competitive preference priorities or invitational priority is addressed.",
+        "check": "review_documents",
+        "facts": [
+          "abstract_priority_statement_uploaded",
+          "absolute_priority_addressed"
+        ],
+        "observations": [
+          {
+            "id": "exp:abstract_priority_statement_uploaded:1",
+            "value": false,
+            "observed_on": "2024-06-15"
+          },
+          {
+            "id": "exp:absolute_priority_addressed:1",
+            "value": true,
+            "observed_on": "2024-06-15"
+          }
+        ],
+        "as_of": "2024-06-17"
+      },
+      "query": "Applicants must include in the one-page abstract submitted with the application a statement indicating which, if any, competitive preference priorities or invitational priority is addressed.",
+      "note": "La declaración solicitada aún no está incorporada al resumen."
+    },
+    "blind14-46": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24570",
+      "deadline": "2024-08-13",
+      "version": "Inicial",
+      "citations": [
+        "24570:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24570:p8",
+        "clause": "At least two and no more than eleven additional senior/key personnel are required for project activities and management.",
+        "check": "review_applicant",
+        "facts": [
+          "additional_senior_personnel_count"
+        ],
+        "observations": [
+          {
+            "id": "exp:additional_senior_personnel_count:1",
+            "value": 2,
+            "observed_on": "2024-08-03"
+          }
+        ],
+        "as_of": "2024-08-06"
+      },
+      "query": "At least two and no more than eleven additional senior/key personnel are required for project activities and management.",
+      "note": "La remuneración y las funciones se asignan a dos integrantes adicionales, el mínimo publicado."
+    },
+    "blind14-47": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24506",
+      "deadline": "2024-10-28",
+      "version": "Inicial",
+      "citations": [
+        "24506:p6"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24506:p6",
+        "clause": "The cohort concept requires that within an IRES project, each participating student must have an individual research project for which they are responsible.",
+        "check": "review_scope",
+        "facts": [
+          "individual_student_research_projects"
+        ],
+        "observations": [
+          {
+            "id": "exp:individual_student_research_projects:1",
+            "value": true,
+            "observed_on": "2024-10-16"
+          }
+        ],
+        "as_of": "2024-10-21"
+      },
+      "query": "The cohort concept requires that within an IRES project, each participating student must have an individual research project for which they are responsible.",
+      "note": "Cada participante tiene responsabilidad sobre un proyecto propio."
+    },
+    "blind14-48": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24506",
+      "deadline": "2024-10-28",
+      "version": "Inicial",
+      "citations": [
+        "24506:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24506:p8",
+        "clause": "An individual may serve as Principal Investigator (PI) or co-PI on only one proposal submitted to the IRES program per annual competition.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_ires_pi_submissions_this_competition",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_ires_pi_submissions_this_competition:1",
+            "value": 1,
+            "observed_on": "2024-10-20"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2024-10-16"
+          }
+        ],
+        "as_of": "2024-10-21"
+      },
+      "query": "An individual may serve as Principal Investigator (PI) or co-PI on only one proposal submitted to the IRES program per annual competition.",
+      "note": "El nuevo envío rebasaría el cupo personal de la competencia."
+    }
+  }
+}

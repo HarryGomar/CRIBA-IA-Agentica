@@ -1,0 +1,247 @@
+{
+  "version": 2,
+  "sealed_at_utc": "2026-11-21T21:15:15+00:00",
+  "cohort": "48 casos sintéticos de 8 familias nuevas",
+  "case_count": 48,
+  "dispositions": {
+    "aclarar": 16,
+    "descartar": 16,
+    "preparar": 16
+  },
+  "families": [
+    "ed_trio_educational_opportunity_centers",
+    "ed_trio_mcnair_postbaccalaureate",
+    "imls_museum_professional_careers",
+    "imls_museums_empowered",
+    "imls_national_leadership_museums",
+    "neh_scholarly_editions_translations",
+    "neh_summer_stipends",
+    "nsf_advance_organizational_change"
+  ],
+  "source_corpus": {
+    "opportunities": 8,
+    "documents": 8,
+    "pages": 349,
+    "pages_without_text": []
+  },
+  "corpus_sha256": "abdeba1461d94c941438e48c0bf03792961a8eb98ffe570547ee26665326dba7",
+  "blindness": "El evaluador lee gold.json. Los agentes reciben un expediente y el corpus, sin anotaciones.",
+  "authoring": "Etiquetas y pasajes elaborados a partir de las convocatorias antes de ejecutar los modos.",
+  "files": {
+    "gold.json": "bf890c952bad860451a4e1d9e3d583e04c411ec5009a3feff96612ebe945a809",
+    "corpus/sources/corpus.json": "b5ea1d20fc48da2e2254a4ce9c40a6c389f3d12055ea05bbc5a2be3d0ce3d62f",
+    "corpus/sources/manifest.json": "0c17c0f689f8621f1cd06a33313ff309b44100ae96bce58d9e03c3c71972147f",
+    "dossiers/blind19-01.json": "9b4bf1092e8e9beeee4d06fb922412d122fd9ab98dad0deb14ea494229c9b35c",
+    "dossiers/blind19-02.json": "b46c584f444f954f6934ee68cbd9972d2eb2d51789e2626eb1fce50800200162",
+    "dossiers/blind19-03.json": "fbc4146d56d047cd13f95b697126e90c0bc5fe37f5d2bccf0cc38a965798e762",
+    "dossiers/blind19-04.json": "dde9ae81f38e6e00b8cad47926be32bd8a2c45fd3e11bccde60a1a57df7b02b0",
+    "dossiers/blind19-05.json": "40451341b5cadabd98bdb361371a2962d840fa4326596c33e2dcdcc5233aca0e",
+    "dossiers/blind19-06.json": "a68bb1c66d692412f6d81843a9601b760bf7b4c8fda798706803b2cbaa10df97",
+    "dossiers/blind19-07.json": "d8f0cd7556dd5e645bc0471dd6487eaac39e20ce3ab21e300cd2a07b062b0116",
+    "dossiers/blind19-08.json": "8483e11db5312e7daf447cf634b0471370860ac3b8118d5ca9cdc772d1557ef6",
+    "dossiers/blind19-09.json": "4d7d3ffd365ad829cca947f7a3afa26bcdf78f94ee15d8045976966ef873353c",
+    "dossiers/blind19-10.json": "1f862960c5b189b1b140d78dc9fd2b8989a4c6173beb01f6dafda44c0e52faee",
+    "dossiers/blind19-11.json": "03ad0795fd031a2433ba6092c4f3dab80057d2484f95df179c764b424ac3ca97",
+    "dossiers/blind19-12.json": "394d38eb4ad8fb60d502e75c7f01095550560825f71760273ec8075b9b390728",
+    "dossiers/blind19-13.json": "c9812bb5ca25e413c12ef678d2c0692d286a0cb2374c5c5cea18a0cb1f11994d",
+    "dossiers/blind19-14.json": "5f738d7d5f46fe0ddbeea95206fab41c5c82b189ca2f08e03b87513e4c1f9fe9",
+    "dossiers/blind19-15.json": "9034547e745259b245c133749b8e54adcdf7945b9a6654d0c951e0bc3bca10df",
+    "dossiers/blind19-16.json": "85bdf6ec28d282b8f03b8310d4dcdecd6682d750b61fa9ec4c8a3ea696e5f7fa",
+    "dossiers/blind19-17.json": "90c9a3b619e59ea1a02f444bd1200584997b9ff0abb2da5dcc9be8fcab2c640d",
+    "dossiers/blind19-18.json": "ecee334a6a326d2be9d810581ff037ae418ee66964f9a291d6acada9a190f264",
+    "dossiers/blind19-19.json": "533ea71dc454c5d644e13de4a41c267abe2d4c9a04a126a5a22d3267d35aa45c",
+    "dossiers/blind19-20.json": "f86c2a6ccf1c28237f745ddb7aa07460e23317b914075dbc12e96eb238b2a663",
+    "dossiers/blind19-21.json": "0a2a685f5e4df70923cf807b359d2bdefbbb3bbb862f2b641bb2474b334e61fd",
+    "dossiers/blind19-22.json": "2c3117e114cee53a4d4223555c51745bb87f32fb778ced036cccf01e2a27df1f",
+    "dossiers/blind19-23.json": "dbc23969a7642cc5afae19d697c0862434fb83e1988ef11d904969a297c15f0a",
+    "dossiers/blind19-24.json": "1ec421315f8d01fa393af724832ec99291788dd7e7e460ee0f889e90c28cac77",
+    "dossiers/blind19-25.json": "2147421f58ce6ec1db386350e957a059484c8704419b7055cfd6810e925921bb",
+    "dossiers/blind19-26.json": "6599a1e83621577af92b82e910afecc761b4cc76e826bfaa4f29b3e5297569f0",
+    "dossiers/blind19-27.json": "84c585d52d8965328ccd43622d4831245e3044ae536b9913af80c1a5ecea74e2",
+    "dossiers/blind19-28.json": "8d27ac49d9f1d3136ec8c8fadbb75b938d55f8723d2989a0997e5f4c07f2e7a4",
+    "dossiers/blind19-29.json": "14d13263c2d754fe722e41379abf3b42a21ba62ec9b99c177b12c734049bee59",
+    "dossiers/blind19-30.json": "f416fb047e785b06f1beb35f012b3849530ea7cb6fbdfe53257f0ad51deecb4c",
+    "dossiers/blind19-31.json": "c5fcd7986c511aa09817e211a3f4a818421d9bc364411fb572584c588d04b669",
+    "dossiers/blind19-32.json": "cac4ab95687226e5afa996d7d8777377b50fde35bbe0e7911f5d6e4a901470ac",
+    "dossiers/blind19-33.json": "c0a006054b6eda2a31733df3a111de02e1d0884ff7b069e8085b917f9310c32f",
+    "dossiers/blind19-34.json": "0da132b025b57dec5e19eb61f2d2e533dc22ebaba9c5c1df66770d788d0befe7",
+    "dossiers/blind19-35.json": "07345f1e0ebfbfdf8a89d9aa89b01101534ab9328ef327bf5642364f18a97081",
+    "dossiers/blind19-36.json": "c5fef2f43f1f3d8f815681dcc4c164475e26ec8bc0fa7aaca2b6f0ca054517ad",
+    "dossiers/blind19-37.json": "82dde4bb91229a1f26496b26dbcf1057a079e722664db7489d713194393e94d6",
+    "dossiers/blind19-38.json": "2cfb46a5558deb3820527c1bee7e99687d0403b75afd062129d8c4bf775fd597",
+    "dossiers/blind19-39.json": "05e992baada3caabd2a5758b399da9bc93c02511204625bdc3a8c7dfb3f39de4",
+    "dossiers/blind19-40.json": "87423323c54535037a4da3bb7c43354057ecec2e59fd3167bb50ef181a678688",
+    "dossiers/blind19-41.json": "fe50a632d9388a4db0580cd4ed744452b02365db4d9224de4a17b588defdf90f",
+    "dossiers/blind19-42.json": "9c2edaac8ef6b62b27967e435a1f3a36db01427ed4bd1884671ce4eed5dee609",
+    "dossiers/blind19-43.json": "54706c4ac9f12af24a6586c54db9f1805a403aab266dc76ce104bab17178138b",
+    "dossiers/blind19-44.json": "99322df164fabbdd775463b1f7d1b2f25be03c761598d3a69d228ab94ca270e7",
+    "dossiers/blind19-45.json": "280c9a58b7affe3420c98e9784f0153c9893d00539dd7014b0041df23b7a6d6b",
+    "dossiers/blind19-46.json": "9ab340da426ee08569c01b47d3cb09c114e9644dc4475a92b56a83e2901715fc",
+    "dossiers/blind19-47.json": "a6d7e94a4161d1fdf592edc1246ba73cbbc5f86ebb095656ab82319383fb8441",
+    "dossiers/blind19-48.json": "8b43bad59b35fe173549a1847e1a15678097ca4c08412136af4623ce2cfdf854",
+    "corpus/data/raw/notices/202100329.pdf": "1dc8b2791ed472b39d76d9bdf8622a5cc3d2aa04281cccb7d0b6f35654457773",
+    "corpus/data/raw/notices/202204987.pdf": "1b378aa627fbc7ca67236a135adb5ddfb9465ab747c7264320c10fef655f7c9f",
+    "corpus/data/raw/notices/20240918.pdf": "415db4a596f7d0656d47334a40ed34accf172b610bacd86324ae99c10503893d",
+    "corpus/data/raw/notices/20241127.pdf": "2c652cb33d8ca037458e1e598e994125c6c640f3e8144b347f1e94ab5dbf007d",
+    "corpus/data/raw/notices/20554.pdf": "62e3e49008e141ff25748579eacd7645ed8ac51429c691013865ee079e43b27e",
+    "corpus/data/raw/notices/24111530.pdf": "d4df3c18ac772ba584d195aeb00cefc507e0d43236d312b2c60b4fe1cdb4e02e",
+    "corpus/data/raw/notices/24111531.pdf": "927e7238c6cb5fc214102b4aa3782cc7e374fd36f00975f9db8f453a09f63e6e",
+    "corpus/data/raw/notices/24111532.pdf": "385d6470e98163a7cbe8cd2e927cb9fcdefc191b161de66cf7377f9a937e143f",
+    "protocol.json": "27aedfb8ce753740b158b317e1dd7dda5d64534ee7ef5d2a0e08a329824a68bf"
+  },
+  "accepted_clause_pages": {
+    "blind19-01": [
+      "24111532:p12"
+    ],
+    "blind19-02": [
+      "202204987:p2"
+    ],
+    "blind19-03": [
+      "24111531:p16"
+    ],
+    "blind19-04": [
+      "202204987:p2"
+    ],
+    "blind19-05": [
+      "24111532:p12"
+    ],
+    "blind19-06": [
+      "24111531:p12"
+    ],
+    "blind19-07": [
+      "20241127:p6"
+    ],
+    "blind19-08": [
+      "202204987:p2"
+    ],
+    "blind19-09": [
+      "20554:p2",
+      "20554:p7",
+      "20554:p19"
+    ],
+    "blind19-10": [
+      "24111532:p9"
+    ],
+    "blind19-11": [
+      "24111531:p16"
+    ],
+    "blind19-12": [
+      "20554:p2",
+      "20554:p7",
+      "20554:p19"
+    ],
+    "blind19-13": [
+      "24111530:p60"
+    ],
+    "blind19-14": [
+      "24111530:p12"
+    ],
+    "blind19-15": [
+      "202100329:p3"
+    ],
+    "blind19-16": [
+      "20241127:p4"
+    ],
+    "blind19-17": [
+      "24111532:p12"
+    ],
+    "blind19-18": [
+      "20240918:p8"
+    ],
+    "blind19-19": [
+      "20240918:p7"
+    ],
+    "blind19-20": [
+      "24111530:p12"
+    ],
+    "blind19-21": [
+      "202100329:p3"
+    ],
+    "blind19-22": [
+      "20240918:p7"
+    ],
+    "blind19-23": [
+      "20240918:p8"
+    ],
+    "blind19-24": [
+      "20240918:p7"
+    ],
+    "blind19-25": [
+      "24111532:p9"
+    ],
+    "blind19-26": [
+      "24111530:p60"
+    ],
+    "blind19-27": [
+      "20241127:p4"
+    ],
+    "blind19-28": [
+      "20554:p10",
+      "20554:p12"
+    ],
+    "blind19-29": [
+      "24111531:p16"
+    ],
+    "blind19-30": [
+      "202100329:p3"
+    ],
+    "blind19-31": [
+      "20241127:p6"
+    ],
+    "blind19-32": [
+      "24111530:p12"
+    ],
+    "blind19-33": [
+      "20240918:p8"
+    ],
+    "blind19-34": [
+      "24111530:p60"
+    ],
+    "blind19-35": [
+      "24111531:p12"
+    ],
+    "blind19-36": [
+      "20241127:p4"
+    ],
+    "blind19-37": [
+      "202100329:p3"
+    ],
+    "blind19-38": [
+      "20554:p2",
+      "20554:p7",
+      "20554:p19"
+    ],
+    "blind19-39": [
+      "202204987:p2"
+    ],
+    "blind19-40": [
+      "24111531:p12"
+    ],
+    "blind19-41": [
+      "202100329:p3"
+    ],
+    "blind19-42": [
+      "20554:p10",
+      "20554:p12"
+    ],
+    "blind19-43": [
+      "202204987:p2"
+    ],
+    "blind19-44": [
+      "20554:p10",
+      "20554:p12"
+    ],
+    "blind19-45": [
+      "202100329:p3"
+    ],
+    "blind19-46": [
+      "20241127:p6"
+    ],
+    "blind19-47": [
+      "24111532:p9"
+    ],
+    "blind19-48": [
+      "202204987:p2"
+    ]
+  }
+}

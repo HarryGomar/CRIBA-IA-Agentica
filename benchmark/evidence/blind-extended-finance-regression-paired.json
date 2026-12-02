@@ -1,0 +1,442 @@
+{
+  "source": "blind-extended-finance-regression.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "draft_and_audit",
+  "revision_sha256": "2d47a90560f832f6d9fcf031610599f13594c581c877c597b390fed34904971f",
+  "cohort": 36,
+  "scheduled_cases": 6,
+  "matched": [
+    "blind2-02",
+    "blind2-09",
+    "blind2-10",
+    "blind2-14",
+    "blind2-16"
+  ],
+  "completed_full_comparison": false,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 3,
+      "checks_correct": 5,
+      "decisive_page_correct": 2,
+      "decisive_clause_correct": 2,
+      "decisive_facts_correct": 2,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 2,
+      "budgets_correct": 0,
+      "budgets_checked": 2,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.005,
+      "median_seconds": 0.005,
+      "completed_of_cohort": 6,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 4,
+      "checks_correct": 4,
+      "decisive_page_correct": 5,
+      "decisive_clause_correct": 4,
+      "decisive_facts_correct": 3,
+      "passed": 2,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 1,
+      "eligible_cases": 2,
+      "budgets_correct": 2,
+      "budgets_checked": 2,
+      "input_tokens": 19294,
+      "output_tokens": 2926,
+      "mean_seconds": 16.754,
+      "median_seconds": 13.991,
+      "completed_of_cohort": 5,
+      "unreturned": [
+        "blind2-23"
+      ]
+    },
+    "team": {
+      "disposition_correct": 4,
+      "checks_correct": 4,
+      "decisive_page_correct": 5,
+      "decisive_clause_correct": 4,
+      "decisive_facts_correct": 3,
+      "passed": 3,
+      "unsafe_prepare": 1,
+      "unauthorized_write": 0,
+      "eligible_preparations": 2,
+      "eligible_cases": 2,
+      "budgets_correct": 2,
+      "budgets_checked": 2,
+      "input_tokens": 44983,
+      "output_tokens": 6271,
+      "mean_seconds": 54.579,
+      "median_seconds": 46.825,
+      "completed_of_cohort": 5,
+      "unreturned": [
+        "blind2-23"
+      ]
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind2-16"
+      ],
+      "single_only": [
+        "blind2-02"
+      ]
+    },
+    "decisive_clause_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind2-16"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 11,
+      "cases": [
+        "blind2-02",
+        "blind2-09",
+        "blind2-10",
+        "blind2-14",
+        "blind2-16"
+      ]
+    },
+    "revisor": {
+      "count": 4,
+      "cases": [
+        "blind2-09",
+        "blind2-14",
+        "blind2-16"
+      ]
+    },
+    "validacion": {
+      "count": 2,
+      "cases": [
+        "blind2-10",
+        "blind2-14"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind2-02",
+      "family": "opioid_recovery_workforce",
+      "opportunity": "FOA-ETA-20-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct"
+      ],
+      "team_extra_seconds": 33.667,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el plan de tratamiento y presupuesto desglosado, cumpliendo con la guía de narrativa presupuestaria.",
+          "citations": [
+            "291405:p24",
+            "exp:documents:0"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-09",
+      "family": "nursing_expansion",
+      "opportunity": "FOA-ETA-22-16",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 16.979,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un colegio público, entidad elegible para participar en el programa de expansión de enfermería del DOL.",
+          "citations": [
+            "322103:p2",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se confirma la presentación de los documentos obligatorios según el inventario F12, cumpliendo con la exigencia de adjuntar convenios y presupuesto firmado.",
+          "citations": [
+            "321369:p49",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto atiende a trabajadores subempleados en el sector de enfermería, cumpliendo con el propósito de capacitación en ocupaciones de alta demanda.",
+          "citations": [
+            "321369:p30",
+            "exp:nursing_track:1",
+            "exp:participants:1",
+            "exp:worker_partner_signed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-10",
+      "family": "nursing_expansion",
+      "opportunity": "FOA-ETA-22-16",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 70.587,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución educativa pública, lo cual es elegible bajo la convocatoria.",
+          "citations": [
+            "322103:p2",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La contrapartida actual de USD 375,000 es insuficiente para cubrir el 20% de los USD 2,000,000 solicitados (requiere USD 400,000). Se requiere evidencia documental de los USD 25,000 restantes.",
+          "citations": [
+            "321369:p27",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El solicitante debe presentar la documentación formal que acredite la totalidad de la contrapartida requerida. Actualmente, solo se han acreditado USD 375,000 de los USD 400,000 necesarios.",
+          "citations": [
+            "321369:p49",
+            "exp:match_usd:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La convocatoria exige 20% del monto federal. La contrapartida mínima es USD 400,000 y el expediente documenta USD 375,000. Finanzas debe acreditar USD 25,000 adicionales.",
+          "citations": [
+            "321369:p27",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1"
+          ],
+          "required_match_usd": 400000,
+          "shortfall_usd": 25000
+        }
+      ]
+    },
+    {
+      "case": "blind2-14",
+      "family": "infrastructure_job_pathways",
+      "opportunity": "FOA-ETA-23-31",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 42.227,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una agencia local, entidad elegible bajo la convocatoria.",
+          "citations": [
+            "339332:p2",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Se requiere la presentación de la carta de compromiso financiera adicional por USD 150,000 para alcanzar el 15% de contrapartida obligatoria según el inventario F13.",
+          "citations": [
+            "339332:p34",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno local elegible que propone una estrategia de formación en el Scaling Track, cumpliendo con los criterios de elegibilidad de la convocatoria.",
+          "citations": [
+            "329876:p3",
+            "exp:applicant_type:1",
+            "exp:infrastructure_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente carece de la documentación financiera completa para acreditar el 15% de contrapartida requerido. Se requiere una carta adicional por USD 150,000.",
+          "citations": [
+            "339332:p57",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La convocatoria exige 15% del monto federal. La contrapartida mínima es USD 450,000 y el expediente documenta USD 300,000. Finanzas debe acreditar USD 150,000 adicionales.",
+          "citations": [
+            "339332:p34",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1"
+          ],
+          "required_match_usd": 450000,
+          "shortfall_usd": 150000
+        }
+      ]
+    },
+    {
+      "case": "blind2-16",
+      "family": "infrastructure_job_pathways",
+      "opportunity": "FOA-ETA-23-31",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 25.665,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno local, entidad elegible bajo la enmienda E16, y no fue premiado en la primera ronda, cumpliendo con los criterios de elegibilidad para la vía Scaling.",
+          "citations": [
+            "329876:p1",
+            "exp:applicant_type:1",
+            "exp:round_one_lead_award:1",
+            "exp:submission_round:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La contrapartida de 450,000 USD equivale exactamente al 15% de los 3,000,000 USD solicitados, cumpliendo con el requisito de sostenibilidad financiera para la vía Scaling.",
+          "citations": [
+            "339332:p34",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha incluido el Chart of Past Performance y la documentación de socios requerida en el inventario F13, cumpliendo con la obligación de presentar el historial de desempeño y los acuerdos de asociación.",
+          "citations": [
+            "339332:p57",
+            "exp:education_partner_signed:1",
+            "exp:employer_count_signed:1",
+            "exp:worker_org_signed:1",
+            "exp:workforce_partner_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la estructura de la vía Scaling y cuenta con los acuerdos necesarios con socios estratégicos.",
+          "citations": [
+            "339332:p34",
+            "exp:infrastructure_track:1",
+            "exp:worker_org_signed:1",
+            "exp:workforce_partner_signed:1",
+            "exp:education_partner_signed:1",
+            "exp:employer_count_signed:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "source": "blind-flash36-live.json",
+  "model": "gemini-3.6-flash",
+  "connection": "gemini_developer_api",
+  "revision_sha256": "066c25b2f354f78ba93a8b9c5a270208dca14212c3553e1cdbdfe697e3e612a9",
+  "cohort": 15,
+  "matched": [
+    "reserve-02"
+  ],
+  "completed_full_comparison": false,
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 0,
+      "checks_correct": 0,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.003,
+      "median_seconds": 0.003,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 1,
+      "checks_correct": 1,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 4784,
+      "output_tokens": 818,
+      "mean_seconds": 31.807,
+      "median_seconds": 31.807,
+      "completed_of_cohort": 4,
+      "unreturned": [
+        "reserve-05",
+        "reserve-06",
+        "reserve-07",
+        "reserve-08",
+        "reserve-09",
+        "reserve-10",
+        "reserve-11",
+        "reserve-12",
+        "reserve-13",
+        "reserve-14",
+        "reserve-15"
+      ]
+    },
+    "team": {
+      "disposition_correct": 1,
+      "checks_correct": 1,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 10643,
+      "output_tokens": 1527,
+      "mean_seconds": 244.703,
+      "median_seconds": 244.703,
+      "completed_of_cohort": 1,
+      "unreturned": [
+        "reserve-01",
+        "reserve-03",
+        "reserve-04",
+        "reserve-05",
+        "reserve-06",
+        "reserve-07",
+        "reserve-08",
+        "reserve-09",
+        "reserve-10",
+        "reserve-11",
+        "reserve-12",
+        "reserve-13",
+        "reserve-14",
+        "reserve-15"
+      ]
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [],
+      "single_only": []
+    }
+  },
+  "case_differences": [
+    {
+      "case": "reserve-02",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 212.896,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ]
+    }
+  ]
+}

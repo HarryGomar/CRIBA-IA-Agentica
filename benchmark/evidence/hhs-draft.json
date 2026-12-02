@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "sha256": "db922cd6742b1d608125d321f42502485795bb9ab33787a502ae5561d0125b9a",
+  "report": {
+    "recommendation": "preparar",
+    "summary": "La investigación de la convocatoria HHS-2023-ACF-ACYF-CT-0010 y el expediente hhs-before-revision confirma que se cumplen todos los requisitos de elegibilidad, alcance, presupuesto y plazo vigentes. Se recomienda proceder con los trabajos internos de preparación de la propuesta.",
+    "findings": [
+      {
+        "detail": "La organización solicitante cumple con el tipo de entidad elegible al tratarse de una institución pública o sin fines de lucro dedicada a la investigación o al bienestar infantil, conforme al artículo 426(a)(1)(A) de la Ley de Seguridad Social.\nPasaje 325605:p15 «Eligibility is open to public or other nonprofit institutions of higher learning and to public or other nonprofit agencies and organizations engaged in research or child welfare activities.»",
+        "citations": [
+          "325605:p15",
+          "exp:applicant_type:1"
+        ]
+      },
+      {
+        "detail": "El proyecto se alinea con el alcance de la convocatoria al proponer la creación de un centro de analítica de la fuerza laboral de bienestar infantil, contemplando al menos seis sitios piloto y al menos un sitio tribal para evaluar intervenciones de retención laboral y analítica de datos.\nPasaje 325605:p4 «The Quality Improvement Center for Workforce Analytics (QIC-WA) will partner with jurisdictions, tribes, and territories to support systematic data collection and data use to:  Establish workforce analytics frameworks and data visualization strategies.»",
+        "citations": [
+          "325605:p4",
+          "exp:child_welfare_analytics:1",
+          "exp:pilot_site_count:1",
+          "exp:tribal_site:1",
+          "exp:summary:0"
+        ]
+      },
+      {
+        "detail": "La convocatoria establece que no se requiere contrapartida (Cost Sharing / Matching Requirement: No). La solicitud federal se ubica en USD 1,191,000, cumpliendo con el rango permitido de USD 1,000,000 a USD 1,270,000 para el primer periodo presupuestal.\nPasaje 325605:p15 «Cost Sharing / Matching Requirement: No»",
+        "citations": [
+          "325605:p15",
+          "exp:request_usd:1"
+        ]
+      },
+      {
+        "detail": "El plazo de presentación de solicitudes está vigente hasta el 5 de mayo de 2023. No se identifican documentos faltantes bloqueantes a la fecha de evaluación.\nPasaje 325605:p1 «Application Due Date: 05/05/2023»",
+        "citations": [
+          "325605:p1"
+        ]
+      }
+    ],
+    "questions": [],
+    "missing_documents": [
+      "SF-424 y SF-424A",
+      "Descripción del proyecto y plan de sitios piloto",
+      "Documentación de estatus legal"
+    ],
+    "tasks": [
+      {
+        "title": "Preparar SF-424 y SF-424A",
+        "owner": "Finanzas"
+      },
+      {
+        "title": "Preparar Descripción del proyecto y plan de sitios piloto",
+        "owner": "Programa"
+      },
+      {
+        "title": "Preparar Documentación de estatus legal",
+        "owner": "Cumplimiento"
+      },
+      {
+        "title": "Ajustar y consolidar la propuesta técnica del centro de analítica",
+        "owner": "Desarrollo"
+      },
+      {
+        "title": "Validar los compromisos de los sitios piloto y el sitio tribal",
+        "owner": "Programa"
+      },
+      {
+        "title": "Revisar el presupuesto detallado y la justificación financiera",
+        "owner": "Finanzas"
+      },
+      {
+        "title": "Verificar certificaciones y requisitos institucionales estándar",
+        "owner": "Cumplimiento"
+      }
+    ],
+    "dossier_id": "hhs-before-revision",
+    "dossier_sha256": "82a66a589dc9d316107c201ec5e0011b7852bfe89a5206a9335ce4a4f60fd25c",
+    "organization": "Centro Ficticio de Investigación Social",
+    "project_title": "Analítica para bienestar infantil",
+    "synthetic": true,
+    "opportunity": "HHS-2023-ACF-ACYF-CT-0010",
+    "opportunity_title": "Quality Improvement Center on Workforce Analytics",
+    "as_of": "2023-03-20",
+    "notice_id": "325605",
+    "notice_version": "Inicial",
+    "deadline": "2023-05-05",
+    "deadline_time_et": "23:59",
+    "request_usd": 1191000,
+    "match_usd": null,
+    "required_match_usd": 0,
+    "category": null,
+    "ceiling_usd": 1270000,
+    "checks": [
+      {
+        "id": "deadline",
+        "status": "cumple",
+        "detail": "Plazo vigente a la fecha de evaluación: 2023-05-05.",
+        "citations": [
+          "325605:p1"
+        ]
+      },
+      {
+        "id": "applicant_type",
+        "status": "cumple",
+        "detail": "Institución de educación superior pública o sin fines de lucro, o entidad pública o sin fines de lucro dedicada a investigación o bienestar infantil",
+        "citations": [
+          "325605:p15",
+          "exp:applicant_type:1"
+        ]
+      },
+      {
+        "id": "child_welfare_analytics",
+        "status": "cumple",
+        "detail": "El proyecto desarrolla analítica de la fuerza laboral de bienestar infantil",
+        "citations": [
+          "325605:p4",
+          "exp:child_welfare_analytics:1"
+        ]
+      },
+      {
+        "id": "pilot_site_count",
+        "status": "cumple",
+        "detail": "Plan para al menos seis sitios piloto de bienestar infantil",
+        "citations": [
+          "325605:p7",
+          "exp:pilot_site_count:1"
+        ]
+      },
+      {
+        "id": "tribal_site",
+        "status": "cumple",
+        "detail": "El plan incluye al menos un sitio tribal",
+        "citations": [
+          "325605:p7",
+          "exp:tribal_site:1"
+        ]
+      },
+      {
+        "id": "request_usd",
+        "status": "cumple",
+        "detail": "Solicitud federal de USD 1,000,000 a 1,270,000 para el primer periodo presupuestal",
+        "citations": [
+          "325605:p13",
+          "exp:request_usd:1"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "325605:p1",
+        "title": "QIC Workforce Analytics",
+        "available_on": "2023-03-06",
+        "section": "Application Due Date",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/325605",
+        "version": "Inicial",
+        "pdf_page": 1,
+        "sha256": "22272eeb288343f456f43e343c82b9a18cd0ab559d3a20c7edf768ea335b7172",
+        "retrieved_on": "2026-11-17",
+        "observed_value": null
+      },
+      {
+        "id": "325605:p15",
+        "title": "QIC Workforce Analytics",
+        "available_on": "2023-03-06",
+        "section": "III.1 Eligible Applicants / III.2 Cost Sharing",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/325605",
+        "version": "Inicial",
+        "pdf_page": 15,
+        "sha256": "22272eeb288343f456f43e343c82b9a18cd0ab559d3a20c7edf768ea335b7172",
+        "retrieved_on": "2026-11-17",
+        "observed_value": null
+      },
+      {
+        "id": "exp:applicant_type:1",
+        "title": "Expediente ficticio hhs-before-revision · applicant_type",
+        "available_on": "2023-03-17",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": "nonprofit_research"
+      },
+      {
+        "id": "325605:p4",
+        "title": "QIC Workforce Analytics",
+        "available_on": "2023-03-06",
+        "section": "I. Program Description",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/325605",
+        "version": "Inicial",
+        "pdf_page": 4,
+        "sha256": "22272eeb288343f456f43e343c82b9a18cd0ab559d3a20c7edf768ea335b7172",
+        "retrieved_on": "2026-11-17",
+        "observed_value": null
+      },
+      {
+        "id": "exp:child_welfare_analytics:1",
+        "title": "Expediente ficticio hhs-before-revision · child_welfare_analytics",
+        "available_on": "2023-03-17",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": true
+      },
+      {
+        "id": "325605:p7",
+        "title": "QIC Workforce Analytics",
+        "available_on": "2023-03-06",
+        "section": "I. Target Population and Site Selection",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/325605",
+        "version": "Inicial",
+        "pdf_page": 7,
+        "sha256": "22272eeb288343f456f43e343c82b9a18cd0ab559d3a20c7edf768ea335b7172",
+        "retrieved_on": "2026-11-17",
+        "observed_value": null
+      },
+      {
+        "id": "exp:pilot_site_count:1",
+        "title": "Expediente ficticio hhs-before-revision · pilot_site_count",
+        "available_on": "2023-03-17",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": 6
+      },
+      {
+        "id": "exp:tribal_site:1",
+        "title": "Expediente ficticio hhs-before-revision · tribal_site",
+        "available_on": "2023-03-17",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": true
+      },
+      {
+        "id": "325605:p13",
+        "title": "QIC Workforce Analytics",
+        "available_on": "2023-03-06",
+        "section": "II. Federal Award Information",
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/325605",
+        "version": "Inicial",
+        "pdf_page": 13,
+        "sha256": "22272eeb288343f456f43e343c82b9a18cd0ab559d3a20c7edf768ea335b7172",
+        "retrieved_on": "2026-11-17",
+        "observed_value": null
+      },
+      {
+        "id": "exp:request_usd:1",
+        "title": "Expediente ficticio hhs-before-revision · request_usd",
+        "available_on": "2023-03-17",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": 1191000
+      },
+      {
+        "id": "exp:summary:0",
+        "title": "Descripción del proyecto",
+        "available_on": "2023-03-20",
+        "section": null,
+        "url": null,
+        "version": null,
+        "pdf_page": null,
+        "sha256": null,
+        "retrieved_on": null,
+        "observed_value": null
+      }
+    ]
+  }
+}

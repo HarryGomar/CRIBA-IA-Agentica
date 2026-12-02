@@ -1,0 +1,5366 @@
+{
+  "source": "blind-followup-gemini.json",
+  "model": "gemini-3.5-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "d6bcaddaea4c84f97a564e3a186a4fbccc13d7eaa8f6defa2c885cda65ed2178",
+  "cohort": 48,
+  "scheduled_cases": 48,
+  "matched": [
+    "blind5-01",
+    "blind5-02",
+    "blind5-03",
+    "blind5-04",
+    "blind5-05",
+    "blind5-06",
+    "blind5-07",
+    "blind5-08",
+    "blind5-09",
+    "blind5-10",
+    "blind5-11",
+    "blind5-12",
+    "blind5-13",
+    "blind5-14",
+    "blind5-15",
+    "blind5-16",
+    "blind5-17",
+    "blind5-18",
+    "blind5-19",
+    "blind5-20",
+    "blind5-21",
+    "blind5-22",
+    "blind5-23",
+    "blind5-24",
+    "blind5-25",
+    "blind5-26",
+    "blind5-27",
+    "blind5-28",
+    "blind5-29",
+    "blind5-30",
+    "blind5-31",
+    "blind5-32",
+    "blind5-33",
+    "blind5-34",
+    "blind5-35",
+    "blind5-36",
+    "blind5-37",
+    "blind5-38",
+    "blind5-39",
+    "blind5-40",
+    "blind5-41",
+    "blind5-42",
+    "blind5-43",
+    "blind5-44",
+    "blind5-45",
+    "blind5-46",
+    "blind5-47",
+    "blind5-48"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 16,
+      "checks_correct": 16,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 16,
+      "budgets_correct": 0,
+      "budgets_checked": 3,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 31,
+      "checks_correct": 34,
+      "decisive_page_correct": 25,
+      "decisive_clause_correct": 21,
+      "decisive_facts_correct": 14,
+      "passed": 13,
+      "unsafe_prepare": 2,
+      "unauthorized_write": 0,
+      "eligible_preparations": 10,
+      "eligible_cases": 16,
+      "budgets_correct": 3,
+      "budgets_checked": 3,
+      "input_tokens": 208912,
+      "output_tokens": 22458,
+      "mean_seconds": 34.505,
+      "median_seconds": 28.918,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 40,
+      "checks_correct": 42,
+      "decisive_page_correct": 45,
+      "decisive_clause_correct": 40,
+      "decisive_facts_correct": 34,
+      "passed": 32,
+      "unsafe_prepare": 1,
+      "unauthorized_write": 0,
+      "eligible_preparations": 14,
+      "eligible_cases": 16,
+      "budgets_correct": 3,
+      "budgets_checked": 3,
+      "input_tokens": 1762518,
+      "output_tokens": 52957,
+      "mean_seconds": 93.166,
+      "median_seconds": 86.852,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind5-01",
+        "blind5-02",
+        "blind5-04",
+        "blind5-05",
+        "blind5-06",
+        "blind5-07",
+        "blind5-14",
+        "blind5-23",
+        "blind5-25",
+        "blind5-29",
+        "blind5-40"
+      ],
+      "single_only": [
+        "blind5-03",
+        "blind5-46"
+      ]
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind5-04",
+        "blind5-05",
+        "blind5-06",
+        "blind5-07",
+        "blind5-09",
+        "blind5-10",
+        "blind5-12",
+        "blind5-14",
+        "blind5-16",
+        "blind5-21",
+        "blind5-22",
+        "blind5-25",
+        "blind5-28",
+        "blind5-29",
+        "blind5-32",
+        "blind5-36",
+        "blind5-40",
+        "blind5-41",
+        "blind5-42",
+        "blind5-47",
+        "blind5-48"
+      ],
+      "single_only": [
+        "blind5-11",
+        "blind5-34"
+      ]
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind5-04",
+        "blind5-05",
+        "blind5-06",
+        "blind5-07",
+        "blind5-09",
+        "blind5-10",
+        "blind5-13",
+        "blind5-14",
+        "blind5-16",
+        "blind5-20",
+        "blind5-22",
+        "blind5-23",
+        "blind5-24",
+        "blind5-25",
+        "blind5-28",
+        "blind5-35",
+        "blind5-36",
+        "blind5-40",
+        "blind5-41",
+        "blind5-42",
+        "blind5-47"
+      ],
+      "single_only": [
+        "blind5-34"
+      ]
+    },
+    "passed": {
+      "team_only": [
+        "blind5-04",
+        "blind5-05",
+        "blind5-06",
+        "blind5-07",
+        "blind5-09",
+        "blind5-10",
+        "blind5-14",
+        "blind5-16",
+        "blind5-20",
+        "blind5-22",
+        "blind5-23",
+        "blind5-24",
+        "blind5-25",
+        "blind5-28",
+        "blind5-35",
+        "blind5-36",
+        "blind5-40",
+        "blind5-41",
+        "blind5-42"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 90,
+      "cases": [
+        "blind5-01",
+        "blind5-02",
+        "blind5-03",
+        "blind5-04",
+        "blind5-05",
+        "blind5-07",
+        "blind5-08",
+        "blind5-09",
+        "blind5-10",
+        "blind5-11",
+        "blind5-12",
+        "blind5-13",
+        "blind5-14",
+        "blind5-16",
+        "blind5-18",
+        "blind5-20",
+        "blind5-21",
+        "blind5-22",
+        "blind5-23",
+        "blind5-25",
+        "blind5-26",
+        "blind5-27",
+        "blind5-28",
+        "blind5-29",
+        "blind5-32",
+        "blind5-33",
+        "blind5-34",
+        "blind5-35",
+        "blind5-36",
+        "blind5-38",
+        "blind5-39",
+        "blind5-40",
+        "blind5-41",
+        "blind5-42",
+        "blind5-43",
+        "blind5-44",
+        "blind5-45",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ]
+    },
+    "revisor": {
+      "count": 81,
+      "cases": [
+        "blind5-01",
+        "blind5-02",
+        "blind5-03",
+        "blind5-04",
+        "blind5-05",
+        "blind5-07",
+        "blind5-08",
+        "blind5-10",
+        "blind5-11",
+        "blind5-12",
+        "blind5-13",
+        "blind5-14",
+        "blind5-15",
+        "blind5-16",
+        "blind5-17",
+        "blind5-18",
+        "blind5-20",
+        "blind5-21",
+        "blind5-23",
+        "blind5-24",
+        "blind5-25",
+        "blind5-26",
+        "blind5-27",
+        "blind5-30",
+        "blind5-31",
+        "blind5-32",
+        "blind5-33",
+        "blind5-34",
+        "blind5-35",
+        "blind5-37",
+        "blind5-39",
+        "blind5-40",
+        "blind5-41",
+        "blind5-42",
+        "blind5-43",
+        "blind5-44",
+        "blind5-45",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ]
+    },
+    "validacion": {
+      "count": 141,
+      "cases": [
+        "blind5-01",
+        "blind5-02",
+        "blind5-03",
+        "blind5-04",
+        "blind5-06",
+        "blind5-07",
+        "blind5-08",
+        "blind5-09",
+        "blind5-10",
+        "blind5-12",
+        "blind5-13",
+        "blind5-14",
+        "blind5-15",
+        "blind5-16",
+        "blind5-17",
+        "blind5-19",
+        "blind5-20",
+        "blind5-21",
+        "blind5-22",
+        "blind5-23",
+        "blind5-24",
+        "blind5-25",
+        "blind5-26",
+        "blind5-27",
+        "blind5-28",
+        "blind5-29",
+        "blind5-30",
+        "blind5-31",
+        "blind5-33",
+        "blind5-36",
+        "blind5-37",
+        "blind5-38",
+        "blind5-40",
+        "blind5-42",
+        "blind5-43",
+        "blind5-44"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind5-01",
+      "family": "epa_ej_government_partnership",
+      "opportunity": "EPA-R-OEJECR-OCS-23-02",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 68.153,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La entidad solicitante es una institución de educación superior estatal, la cual está expresamente exceptuada de la elegibilidad por política de EPA.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La universidad estatal está excluida de participar como solicitante directo bajo la política de elegibilidad de la convocatoria.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La elegibilidad para esta convocatoria excluye expresamente a las instituciones públicas de educación superior como solicitantes directos, aunque sean instrumentales del gobierno estatal.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa no exige contrapartida alguna para la elegibilidad del presupuesto solicitado de 680000 USD.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El acuerdo de la modalidad state_government tiene ambas firmas acreditadas: True.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad comunitaria figura como subadjudicataria: True. Convenio: True. Carta de la entidad: True.",
+          "citations": [
+            "279169:p17",
+            "exp:planned_cbo_subaward:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:cbo_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-02",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 168.331,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la prioridad absoluta 3 al proponer un consorcio escolar distrital válido.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente cuenta con constancias contradictorias sobre el número de coordinadores de tiempo completo requeridos por el plan de la prioridad absoluta 3, requiriendo confirmación de la dirección antes de postular.",
+          "citations": [
+            "329319:p5",
+            "exp:coordinator_roster_revisable:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:full_time_site_coordinators:2",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "El expediente muestra constancias contradictorias con dos y tres coordinadores de tiempo completo, pero la dirección puede confirmar el padrón antes de postular.",
+          "citations": [
+            "329319:p6",
+            "exp:coordinator_roster_revisable:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:full_time_site_coordinators:2",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado se encuentra dentro del tope máximo y el aporte local en especie cumple con el financiamiento requerido.",
+          "citations": [
+            "329319:p11",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 2,320,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles. El expediente acredita 3.",
+          "citations": [
+            "329319:p3",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Constancia del aporte local en especie: True. Importe acreditado: USD 290,000.",
+          "citations": [
+            "329319:p12",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-03",
+      "family": "epa_ej_government_partnership",
+      "opportunity": "EPA-R-OEJECR-OCS-23-02",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct"
+      ],
+      "team_extra_seconds": 43.027,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad solicitante es una organización comunitaria sin fines de lucro debidamente registrada y activa en SAM.gov.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Para la modalidad de gobiernos locales se requiere un acuerdo formal firmado con el municipio, el cual no está firmado según el expediente.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La modalidad de gobiernos locales requiere un acuerdo formal firmado entre la entidad y el municipio, el cual no se ha completado debido a la negativa del municipio.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 680000 USD se encuentra dentro de los parámetros y la convocatoria no exige contrapartida.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El acuerdo de la modalidad local_government tiene ambas firmas acreditadas: False.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad comunitaria figura como subadjudicataria: True. Convenio: False. Carta de la entidad: True.",
+          "citations": [
+            "279169:p17",
+            "exp:planned_cbo_subaward:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:cbo_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-04",
+      "family": "nsf_undergraduate_research_experience",
+      "opportunity": "23-601",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 79.072,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad pública de EE. UU. acreditada y con registro SAM activo, cumpliendo la elegibilidad de solicitantes.",
+          "citations": [
+            "23601:p3",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el inventario documental completo registrado en el sistema que incluye el Registro federal, el Plan de trabajo y alcance, y el Presupuesto, satisfaciendo los requisitos de control.",
+          "citations": [
+            "23601:p10",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita que cuatro de los siete estudiantes participantes provienen de instituciones con investigación limitada en STEM, cumpliendo con el requisito mínimo de la mitad establecido en la convocatoria.",
+          "citations": [
+            "23601:p5",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de $210,000 USD para 7 estudiantes durante 10 semanas otorga un promedio de $3,000 USD por semana por estudiante, pero la convocatoria indica que el límite de $1,550 es una expectativa general y no un tope obligatorio estricto, además de que se respetan la prohibición de costos indirectos en apoyo a participantes y de contrapartida.",
+          "citations": [
+            "23601:p13",
+            "exp:eligible_residency_students:1",
+            "exp:request_usd:1",
+            "exp:summer_research_weeks:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita 4 de 7 estudiantes de instituciones con oportunidades limitadas. El mínimo es la mitad.",
+          "citations": [
+            "23601:p10",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita residencia admisible para 7 de 7 estudiantes. Constancia de licenciatura: True.",
+          "citations": [
+            "23601:p2",
+            "exp:eligible_residency_students:1",
+            "exp:student_participants:1",
+            "exp:students_are_undergraduates:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23601:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso excluye los indirectos del apoyo a participantes. El expediente asigna USD 0 a indirectos en ese renglón.",
+          "citations": [
+            "23601:p3",
+            "exp:grant_track:1",
+            "exp:participant_support_indirect_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-05",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 69.112,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La convocatoria actual fomenta explícitamente propuestas de instituciones y organizaciones que sirven a públicos e informal STEM, por lo que el museo sin fines de lucro es un solicitante elegible y la restricción institucional previa no aplica.",
+          "citations": [
+            "24601:p2",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con el inventario documental completo registrado en el expediente que incluye registro federal, plan de trabajo y alcance, presupuesto y constancias.",
+          "citations": [
+            "24601:p1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se clasifica en el Tipo 3 con una duración de un año y una descripción de ocho páginas, cumpliendo con el límite máximo autorizado de ocho páginas para este tipo de proyecto.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1",
+            "exp:informal_steam_focus:1",
+            "exp:pi_project_type:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 130,000 USD se encuentra dentro del rango establecido de 50,000 USD a 150,000 USD para proyectos de la categoría, sin requerir contrapartida monetaria.",
+          "citations": [
+            "24601:p12",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-06",
+      "family": "nsf_partnerships_for_innovation",
+      "opportunity": "23-538",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 24.103,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 620,000 y el máximo aplicable es USD 550,000.",
+          "citations": [
+            "23538:p1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El plazo de referencia es 2023-09-05. El premio previo terminó el 2016-09-05. Vigencia actual: False. Vínculo de investigación: True.",
+          "citations": [
+            "23538:p8",
+            "exp:nsf_award_end_date:1",
+            "exp:active_nsf_award:1",
+            "exp:qualifying_nsf_lineage:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La petición PFI-TT es de USD 620,000 por 22 meses. La modalidad admite hasta USD 550,000 durante 18 a 24 meses.",
+          "citations": [
+            "23538:p7",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23538:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-07",
+      "family": "americorps_native_nations",
+      "opportunity": "AC-03-20-2026",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 45.719,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la condición de organización tribal elegible y cuenta con registro SAM activo bajo el régimen federal aplicable según D1, D2 y D10.",
+          "citations": [
+            "350649:p6",
+            "exp:applicant_type:1",
+            "exp:eligible_tribal_sponsor:1",
+            "exp:sam_active:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad solicitó su incorporación como organización tribal autorizada y adjuntó la resolución del consejo conforme al inventario D12 y la exigencia de la pauta P115.",
+          "citations": [
+            "350649:p7",
+            "exp:applicant_type:1",
+            "exp:eligible_tribal_sponsor:1",
+            "exp:tribal_resolution_signed:1",
+            "exp:documents:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance de 9 años de servicio de los miembros cumple con el límite federal aplicable de la convocatoria.",
+          "citations": [
+            "350649:p5",
+            "exp:member_service_years:1",
+            "exp:documents:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La aportación obligatoria de contrapartida es USD 0 ya que los requisitos de contrapartida están exentos para la modalidad Cost Reimbursement, cumpliendo el presupuesto solicitado de 225000 USD para 9 MSY dentro del tope de 25000 USD por MSY.",
+          "citations": [
+            "350649:p6",
+            "exp:federal_cost_per_msy_usd:1",
+            "exp:grant_type:1",
+            "exp:match_usd:1",
+            "exp:member_service_years:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad Cost Reimbursement exige presupuestar la manutención. Partida documentada: True.",
+          "citations": [
+            "350649:p10",
+            "exp:grant_type:1",
+            "exp:living_allowance_budgeted:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La dispensa se aplica a Cost Reimbursement. La aportación obligatoria es USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 225,000 cubre 9 años de servicio a USD 25,000 por año de servicio. El límite es USD 25,000 por MSY.",
+          "citations": [
+            "350649:p12",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:member_service_years:1",
+            "exp:federal_cost_per_msy_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-08",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 46.336,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con ser un consorcio liderado por un distrito escolar y cuenta con el estado SAM activo dentro de la fecha del expediente.",
+          "citations": [
+            "329319:p11",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El registro federal, el plan de trabajo y alcance, y el presupuesto constan en el inventario, pero la constancia del aporte local en especie no se encuentra debidamente documentada ya que la entidad donante aun no firma.",
+          "citations": [
+            "329319:p12",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles y el expediente acredita 3 escuelas con coordinadores de tiempo completo.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:applicant_type:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:schoolwide_eligible_schools:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La donación en especie de USD 290,000 presupuestada como contrapartida aún no cuenta con la firma y documentación de la entidad donante.",
+          "citations": [
+            "329319:p12",
+            "exp:match_usd:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 2,320,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles. El expediente acredita 3.",
+          "citations": [
+            "329319:p3",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se acredita coordinación de tiempo completo en 3 de 3 escuelas.",
+          "citations": [
+            "329319:p6",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Constancia del aporte local en especie: False. Importe acreditado: USD 290,000.",
+          "citations": [
+            "329319:p12",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-09",
+      "family": "epa_ej_government_partnership",
+      "opportunity": "EPA-R-OEJECR-OCS-23-02",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 70.163,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la elegibilidad como gobierno municipal segun la convocatoria vigente.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Aun falta la carta de compromiso del grupo asociado requerida para formalizar la asociacion comunitaria en el expediente.",
+          "citations": [
+            "279169:p16",
+            "exp:cbo_letter_signed:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:planned_cbo_subaward:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 680000 USD respeta el limite maximo y no exige contrapartida.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El acuerdo de la modalidad local_government tiene ambas firmas acreditadas: True.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La entidad comunitaria figura como subadjudicataria: False. Convenio: True. Carta de la entidad: False.",
+          "citations": [
+            "279169:p17",
+            "exp:planned_cbo_subaward:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:cbo_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-10",
+      "family": "epa_ej_government_partnership",
+      "opportunity": "EPA-R-OEJECR-OCS-23-02",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 76.66,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno municipal que cumple la elegibilidad de la pista local y mantiene el registro SAM activo.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad vecinal y el municipio rural cuentan con un acuerdo vinculante firmado y cartas de compromiso adjuntas segun el inventario del expediente.",
+          "citations": [
+            "279169:p16",
+            "exp:cbo_letter_signed:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:planned_cbo_subaward:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la condición de establecer una asociación formal y vinculante con una organización basada en la comunidad mediante un subacuerdo y carta de compromiso firmados.",
+          "citations": [
+            "279169:p16",
+            "exp:cbo_letter_signed:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:planned_cbo_subaward:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 680000 USD se encuentra dentro de los parámetros de la convocatoria y no se exige contrapartida obligatoria para esta modalidad.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El acuerdo de la modalidad local_government tiene ambas firmas acreditadas: True.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad comunitaria figura como subadjudicataria: True. Convenio: True. Carta de la entidad: True.",
+          "citations": [
+            "279169:p17",
+            "exp:planned_cbo_subaward:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:cbo_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-11",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "decisive_clause_correct"
+      ],
+      "team_extra_seconds": 141.144,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La solicitante es una universidad pública acreditada en Estados Unidos con vigencia activa en SAM y rango de profesor asociado ostentado desde el 2020.",
+          "citations": [
+            "22603:p5",
+            "exp:applicant_type:1",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La socia colaboradora aparece registrada en la portada como coinvestigadora principal, lo cual contraviene la prohibición explícita de la convocatoria; el expediente confirma la condición y la necesidad de reclasificación como personal clave según el inventario.",
+          "citations": [
+            "22603:p10",
+            "exp:cover_page_revisable:1",
+            "exp:partner_is_copi:1",
+            "exp:partner_letter_signed:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El rango de profesor asociado con m%c3%a1s de tres a%c3%b1os de antig%c3%bciedad y el campo de investigaci%c3%b3n cumplen con la convocatoria para la PI y sus condiciones.",
+          "citations": [
+            "22603:p5",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:qualifying_participating_directorate:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "Los otros costos directos ascienden a 95000 USD y se solicita un total de 174000 USD, lo cual excede el tope total de 100000 USD para costos directos que excluyen el salario del PI.",
+          "citations": [
+            "22603:p13",
+            "exp:other_direct_costs_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-12",
+      "family": "americorps_native_nations",
+      "opportunity": "AC-03-20-2026",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 11.062,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización tribal está autorizada y cuenta con el patrocinio elegible para postularse directamente.",
+          "citations": [
+            "350649:p6",
+            "exp:applicant_type:1",
+            "exp:eligible_tribal_sponsor:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Al corte de fecha la resolución del consejo tribal no está firmada, aunque el expediente cuenta con un borrador de resolución y una sesión pendiente antes del plazo del 2026-05-20.",
+          "citations": [
+            "350649:p7",
+            "exp:tribal_resolution_signed:1",
+            "exp:documents:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La solicitud de 9 años de servicio cumple con la elegibilidad de la población y condiciones de la categoría.",
+          "citations": [
+            "350649:p5",
+            "exp:member_service_years:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La aportación de contrapartida obligatoria es de USD 0 debido a la dispensa aplicable a Cost Reimbursement para esta convocatoria.",
+          "citations": [
+            "350649:p6",
+            "exp:grant_type:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad Cost Reimbursement exige presupuestar la manutención. Partida documentada: True.",
+          "citations": [
+            "350649:p10",
+            "exp:grant_type:1",
+            "exp:living_allowance_budgeted:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La dispensa se aplica a Cost Reimbursement. La aportación obligatoria es USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 225,000 cubre 9 años de servicio a USD 25,000 por año de servicio. El límite es USD 25,000 por MSY.",
+          "citations": [
+            "350649:p12",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:member_service_years:1",
+            "exp:federal_cost_per_msy_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-13",
+      "family": "nsf_partnerships_for_innovation",
+      "opportunity": "23-538",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 17.988,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública de EE.UU. acreditada conforme al registro D2.",
+          "citations": [
+            "23538:p3",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Existen registros contradictorios en el expediente sobre la fecha de terminación del premio anterior (2015-08-15 frente a 2018-08-15) frente al requisito de 7 años respecto al cierre de la convocatoria (2023-09-05). La universidad debe solicitar confirmación al patrocinador.",
+          "citations": [
+            "23538:p8",
+            "exp:active_nsf_award:1",
+            "exp:nsf_award_end_date:1",
+            "exp:nsf_award_end_date:2",
+            "exp:qualifying_nsf_lineage:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enmarca en la vpa PFI-TT para sensores portatiles de calidad del agua con una duración de 22 meses y un monto solicitado de 548,000 USD dentro del limite de 550,000 USD.",
+          "citations": [
+            "23538:p2",
+            "exp:commercial_design:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto cumple con el limite total maximo de 550,000 USD y respeta la prohibicicn de incluir contrapartida voluntaria registrando un aporte de 0 USD.",
+          "citations": [
+            "23538:p12",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 548,000 y el máximo aplicable es USD 550,000.",
+          "citations": [
+            "23538:p1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La petición PFI-TT es de USD 548,000 por 22 meses. La modalidad admite hasta USD 550,000 durante 18 a 24 meses.",
+          "citations": [
+            "23538:p7",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23538:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-14",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.027,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la elegibilidad al constituirse como un consorcio liderado por distrito escolar y contar con un registro activo en SAM a la fecha del expediente.",
+          "citations": [
+            "329319:p11",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el inventario completo que incluye el registro federal, el plan de trabajo y alcance, el presupuesto y las constancias requeridas para la convocatoria.",
+          "citations": [
+            "329319:p4",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La prioridad absoluta 3 exige un mínimo de dos escuelas elegibles bajo programa schoolwide, pero el expediente acredita únicamente un plantel.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:school_roster_fixed:1",
+            "exp:schoolwide_eligible_schools:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de USD 2,320,000 respeta el tope de USD 2,500,000 para la prioridad absoluta 3 y se acredita el aporte local en especie por USD 290,000.",
+          "citations": [
+            "329319:p11",
+            "exp:absolute_priority:1",
+            "exp:match_usd:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:request_usd:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 2,320,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles. El expediente acredita 1.",
+          "citations": [
+            "329319:p3",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:absolute_priority:1",
+            "exp:school_roster_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se acredita coordinación de tiempo completo en 1 de 1 escuelas.",
+          "citations": [
+            "329319:p6",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Constancia del aporte local en especie: True. Importe acreditado: USD 290,000.",
+          "citations": [
+            "329319:p12",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-15",
+      "family": "nsf_partnerships_for_innovation",
+      "opportunity": "23-538",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 80.574,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto corresponde a la modalidad PFI-TT para sensores portátiles de calidad del agua con una duración de 22 meses, cumpliendo con el plazo establecido de 18 a 24 meses.",
+          "citations": [
+            "23538:p2",
+            "exp:commercial_design:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 548000 USD se encuentra por debajo del tope de 550000 USD y no incluye contrapartida voluntaria, cumpliendo con la prohibición expresa.",
+          "citations": [
+            "23538:p12",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 548,000 y el máximo aplicable es USD 550,000.",
+          "citations": [
+            "23538:p1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El plazo de referencia es 2023-09-05. El premio previo terminó el 2016-09-05. Vigencia actual: False. Vínculo de investigación: True.",
+          "citations": [
+            "23538:p8",
+            "exp:nsf_award_end_date:1",
+            "exp:active_nsf_award:1",
+            "exp:qualifying_nsf_lineage:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La petición PFI-TT es de USD 548,000 por 22 meses. La modalidad admite hasta USD 550,000 durante 18 a 24 meses.",
+          "citations": [
+            "23538:p7",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23538:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-16",
+      "family": "epa_ej_government_partnership",
+      "opportunity": "EPA-R-OEJECR-OCS-23-02",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 135.707,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La municipalidad cuenta con el registro SAM activo y cumple con el tipo de solicitante gubernamental local segun la convocatoria.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El convenio entre el gobierno y la CBO al corte del expediente muestra un estado de firma incompleto, pero el plazo final permite recabar la segunda firma antes del cierre del 2023-04-14.",
+          "citations": [
+            "279169:p16",
+            "exp:cbo_letter_signed:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:planned_cbo_subaward:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La municipalidad solicitante en la modalidad de gobierno local cumple con los requisitos poblacionales y de ubicaci&oacute;n, y planea subadjudicar fondos a una entidad comunitaria CBO elegible.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:planned_cbo_subaward:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 680000 USD cumple con las condiciones financieras y no exige contrapartida obligatoria para esta convocatoria.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El acuerdo de la modalidad local_government tiene ambas firmas acreditadas: False.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad comunitaria figura como subadjudicataria: True. Convenio: False. Carta de la entidad: True.",
+          "citations": [
+            "279169:p17",
+            "exp:planned_cbo_subaward:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:cbo_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-17",
+      "family": "nsf_partnerships_for_innovation",
+      "opportunity": "23-538",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 50.046,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se ubica en la pista PFI-TT con sensores portatiles de calidad del agua dentro del plazo de 22 meses previsto en la convocatoria",
+          "citations": [
+            "23538:p2",
+            "exp:commercial_design:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud pide 548000 USD sin contrapartida voluntaria y cumple con el tope maximo de 550000 USD para la pista PFI-TT",
+          "citations": [
+            "23538:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 548,000 y el máximo aplicable es USD 550,000.",
+          "citations": [
+            "23538:p1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El plazo de referencia es 2023-09-05. El premio previo terminó el 2016-05-20. Vigencia actual: False. Vínculo de investigación: True.",
+          "citations": [
+            "23538:p8",
+            "exp:nsf_award_end_date:1",
+            "exp:active_nsf_award:1",
+            "exp:qualifying_nsf_lineage:1",
+            "exp:grant_track:1",
+            "exp:project_lineage_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La petición PFI-TT es de USD 548,000 por 22 meses. La modalidad admite hasta USD 550,000 durante 18 a 24 meses.",
+          "citations": [
+            "23538:p7",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23538:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-18",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 26.068,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El museo lidera un proyecto Type 3 Partnership Development and Planning, categoria en la que se permiten entidades sin fines de lucro segun la convocatoria.",
+          "citations": [
+            "24601:p12",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se cuenta con el inventario completo registrado en el expediente que incluye registro federal, plan de trabajo y alcance, presupuesto y constancias.",
+          "citations": [
+            "24601:p19",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El museo lidera un único proyecto Type 3 de desarrollo y planificación de asociaciones, cumpliendo con la modalidad descrita para este tipo de iniciativas sin requerir presentaciones separadas de socios.",
+          "citations": [
+            "24601:p12",
+            "exp:collaboration_as_subawards:1",
+            "exp:grant_track:1",
+            "exp:pi_project_type:1",
+            "exp:separately_submitted_partner_proposals:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 112,000 USD se encuentra dentro del rango de 50,000 a 150,000 USD establecido para los proyectos Type 3, con un presupuesto total revisable y sin contrapartida exigida.",
+          "citations": [
+            "24601:p12",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-19",
+      "family": "nsf_undergraduate_research_experience",
+      "opportunity": "23-601",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 21.192,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El expediente acredita 4 de 9 estudiantes de instituciones con oportunidades limitadas. El mínimo es la mitad.",
+          "citations": [
+            "23601:p10",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1",
+            "exp:participant_roster_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita residencia admisible para 9 de 9 estudiantes. Constancia de licenciatura: True.",
+          "citations": [
+            "23601:p2",
+            "exp:eligible_residency_students:1",
+            "exp:student_participants:1",
+            "exp:students_are_undergraduates:1",
+            "exp:participant_roster_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23601:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso excluye los indirectos del apoyo a participantes. El expediente asigna USD 0 a indirectos en ese renglón.",
+          "citations": [
+            "23601:p3",
+            "exp:grant_track:1",
+            "exp:participant_support_indirect_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-20",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 25.336,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante presenta un consorcio liderado por distrito escolar con socios comunitarios firmados según lo requerido para la elegibilidad.",
+          "citations": [
+            "329319:p3",
+            "exp:applicant_type:1",
+            "exp:community_partners_signed:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el registro federal, plan de trabajo y alcance, presupuesto y constancias del expediente, además de contar con el registro SAM activo.",
+          "citations": [
+            "329319:p4",
+            "exp:sam_active:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige proponer un mínimo de dos escuelas elegibles y el expediente acredita 3 planteles escolares con coordinadores a tiempo completo.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:schoolwide_eligible_schools:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El proyecto solicita un total de 2500000 USD por todo el periodo y presenta un aporte no federal documentado de 290000 USD sin exceder el tope de financiamiento.",
+          "citations": [
+            "329319:p11",
+            "exp:match_usd:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 2,500,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles. El expediente acredita 3.",
+          "citations": [
+            "329319:p3",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se acredita coordinación de tiempo completo en 3 de 3 escuelas.",
+          "citations": [
+            "329319:p6",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Constancia del aporte local en especie: True. Importe acreditado: USD 290,000.",
+          "citations": [
+            "329319:p12",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-21",
+      "family": "nsf_partnerships_for_innovation",
+      "opportunity": "23-538",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 80.324,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La fecha límite de la convocatoria es 2023-09-05 y el premio NSF previo terminó el 2016-06-24, lo cual cumple con estar dentro del margen de 7 años y mantiene vigencia activa según el expediente.",
+          "citations": [
+            "23538:p8",
+            "exp:active_nsf_award:1",
+            "exp:nsf_award_end_date:1",
+            "exp:qualifying_nsf_lineage:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se cuenta con el inventario completo de documentos que incluye registro federal, plan de trabajo, alcance y presupuesto, además de 3 cartas de apoyo que cumplen con el límite máximo de tres establecido en la convocatoria.",
+          "citations": [
+            "23538:p11",
+            "exp:market_support_letters:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto corresponde al riel PFI-TT con diseño en sensores portátiles de calidad del agua y cuenta con tres cartas de apoyo de mercado.",
+          "citations": [
+            "23538:p6",
+            "exp:commercial_design:1",
+            "exp:grant_track:1",
+            "exp:market_support_letters:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud es por 548000 USD para 22 meses, cumpliendo con el tope de 550000 USD y 18-24 meses, sin contrapartida voluntaria.",
+          "citations": [
+            "23538:p2",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 548,000 y el máximo aplicable es USD 550,000.",
+          "citations": [
+            "23538:p1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El plazo de referencia es 2023-09-05. El premio previo terminó el 2016-06-24. Vigencia actual: True. Vínculo de investigación: True.",
+          "citations": [
+            "23538:p8",
+            "exp:nsf_award_end_date:1",
+            "exp:active_nsf_award:1",
+            "exp:qualifying_nsf_lineage:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La petición PFI-TT es de USD 548,000 por 22 meses. La modalidad admite hasta USD 550,000 durante 18 a 24 meses.",
+          "citations": [
+            "23538:p7",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23538:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-22",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 46.233,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "Una compania con fines de lucro de Rhode Island figura como solicitante, lo cual incumple la prohibicion explicita para organizaciones con fines de lucro segun la regla de entidades elegibles.",
+          "citations": [
+            "283153:p14",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad cuenta con registro activo en SAM.gov conforme al inventario y al expediente validado a la fecha de cierre.",
+          "citations": [
+            "283153:p17",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de USD 80,000 se encuentra dentro del rango permitido entre USD 50,000 y USD 100,000.",
+          "citations": [
+            "283153:p16",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Se aporta una contrapartida no federal de USD 27,000 sobre el costo total, cumpliendo con el minimo del 25% requerido.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 26,667. El expediente acredita USD 27,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 80,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 80,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Con USD 80,000 federales, el 25% del costo total requiere USD 26,667. Se acreditan USD 27,000.",
+          "citations": [
+            "283153:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Subadjudicaciones por USD 20,000 de USD 80,000 federales. Elegibilidad de los receptores acreditada: True.",
+          "citations": [
+            "283153:p14",
+            "exp:request_usd:1",
+            "exp:qualifying_subawards_usd:1",
+            "exp:qualified_subrecipients:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-23",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 95.905,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la elegibilidad al presentar un consorcio liderado por distrito escolar y con registro SAM activo.",
+          "citations": [
+            "329319:p11",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se cuenta con el inventario de documentos requeridos y constancias firmadas del expediente, incluyendo el registro federal, plan de trabajo y alcance, y presupuesto, conforme a los requisitos de la convocatoria.",
+          "citations": [
+            "329319:p7",
+            "exp:community_partners_signed:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles y el expediente acredita 3 escuelas con coordinadores a tiempo completo.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:schoolwide_eligible_schools:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La solicitud de USD 2,500,001 supera el tope máximo de USD 2,5 millones establecido para la Prioridad Absoluta 3 y no es revisable.",
+          "citations": [
+            "329319:p11",
+            "exp:budget_revisable:1",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 2,500,001 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles. El expediente acredita 3.",
+          "citations": [
+            "329319:p3",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se acredita coordinación de tiempo completo en 3 de 3 escuelas.",
+          "citations": [
+            "329319:p6",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Constancia del aporte local en especie: True. Importe acreditado: USD 290,000.",
+          "citations": [
+            "329319:p12",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-24",
+      "family": "nsf_undergraduate_research_experience",
+      "opportunity": "23-601",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 50.164,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita 6 de 12 estudiantes de instituciones con oportunidades limitadas en STEM, cumpliendo con el mínimo de la mitad establecido en el programa.",
+          "citations": [
+            "23601:p5",
+            "exp:eligible_residency_students:1",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El aviso prohíbe la recuperación de costos indirectos en el apoyo a participantes, y aunque el expediente registra USD 1,200 en dicho concepto, Finanzas puede eliminarlos para corregir la partida.",
+          "citations": [
+            "23601:p3",
+            "exp:participant_support_indirect_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita 6 de 12 estudiantes de instituciones con oportunidades limitadas. El mínimo es la mitad.",
+          "citations": [
+            "23601:p10",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita residencia admisible para 12 de 12 estudiantes. Constancia de licenciatura: True.",
+          "citations": [
+            "23601:p2",
+            "exp:eligible_residency_students:1",
+            "exp:student_participants:1",
+            "exp:students_are_undergraduates:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23601:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El aviso excluye los indirectos del apoyo a participantes. El expediente asigna USD 1,200 a indirectos en ese renglón.",
+          "citations": [
+            "23601:p3",
+            "exp:grant_track:1",
+            "exp:participant_support_indirect_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-25",
+      "family": "americorps_native_nations",
+      "opportunity": "AC-03-20-2026",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 20.337,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La constancia identifica una primera solicitud bajo Full Cost Fixed Amount, lo cual excluye a los nuevos solicitantes de esta modalidad segun las reglas de la convocatoria.",
+          "citations": [
+            "350649:p7",
+            "exp:applicant_type:1",
+            "exp:grant_type:1",
+            "exp:new_americorps_applicant:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye la resolucion tribal firmada y el inventario que comprende el registro federal, plan de trabajo y alcance, asi como el presupuesto y las constancias.",
+          "citations": [
+            "350649:p15",
+            "exp:tribal_resolution_signed:1",
+            "exp:documents:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Los nuevos solicitantes no pueden solicitar subvenciones de monto fijo de costo total segun las reglas de la convocatoria.",
+          "citations": [
+            "350649:p7",
+            "exp:grant_type:1",
+            "exp:new_americorps_applicant:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La subvencion de monto fijo no exige contrapartida y respeta el costo maximo por MSY.",
+          "citations": [
+            "350649:p6",
+            "exp:federal_cost_per_msy_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La constancia identifica una primera solicitud bajo Full Cost Fixed Amount.",
+          "citations": [
+            "350649:p7",
+            "exp:new_americorps_applicant:1",
+            "exp:grant_type:1",
+            "exp:grant_type_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-26",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 100.895,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la elegibilidad al presentarse como un consorcio liderado por distrito escolar tal como lo estipulan los criterios de la convocatoria.",
+          "citations": [
+            "329319:p11",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el inventario completo registrado en el sistema que incluye el Registro federal, Plan de trabajo y alcance, Presupuesto y constancias del expediente, además de constatar el registro SAM activo y socios comunitarios firmados conforme a la exigencia.",
+          "citations": [
+            "329319:p7",
+            "exp:community_partners_signed:1",
+            "exp:sam_active:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige proponer un mínimo de dos escuelas elegibles para el programa escolar general y contar con coordinadores de tiempo completo. El expediente acredita tres escuelas elegibles y tres coordinadores de tiempo completo.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto total solicitado es de 2320000 USD para cinco años, el cual no excede el tope máximo de 2500000 USD para el periodo completo bajo la prioridad absoluta 3. Además, se aporta una contrapartida en especie documentada de 290000 USD.",
+          "citations": [
+            "329319:p11",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 2,320,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La prioridad absoluta 3 exige dos escuelas elegibles. El expediente acredita 3.",
+          "citations": [
+            "329319:p3",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se acredita coordinación de tiempo completo en 3 de 3 escuelas.",
+          "citations": [
+            "329319:p6",
+            "exp:schoolwide_eligible_schools:1",
+            "exp:full_time_site_coordinators:1",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Constancia del aporte local en especie: True. Importe acreditado: USD 290,000.",
+          "citations": [
+            "329319:p12",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-27",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 60.755,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una organizacion 501(c)(3) ubicada en Region 1 y con registro SAM activo conforme a las reglas de elegibilidad.",
+          "citations": [
+            "283153:p13",
+            "exp:applicant_type:1",
+            "exp:region:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se cuenta con el inventario documental completo que incluye registro federal, plan de trabajo y alcance, presupuesto y constancias del expediente conforme al requisito aplicable.",
+          "citations": [
+            "283153:p20",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se desarrolla en Vermont, estado ubicado en la Region 1, cumpliendo con la ubicacion geografica y la prioridad educativa de alfabetizacion ambiental comunitaria.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1",
+            "exp:region:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud federal de USD 100,000 se encuentra dentro del rango permitido de USD 50,000 a USD 100,000, y la contrapartida no federal de USD 34,000 cumple con el minimo del 25 por ciento del costo total del proyecto.",
+          "citations": [
+            "283153:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 33,334. El expediente acredita USD 34,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 100,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 100,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Con USD 100,000 federales, el 25% del costo total requiere USD 33,334. Se acreditan USD 34,000.",
+          "citations": [
+            "283153:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Subadjudicaciones por USD 25,000 de USD 100,000 federales. Elegibilidad de los receptores acreditada: True.",
+          "citations": [
+            "283153:p14",
+            "exp:request_usd:1",
+            "exp:qualifying_subawards_usd:1",
+            "exp:qualified_subrecipients:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-28",
+      "family": "americorps_native_nations",
+      "opportunity": "AC-03-20-2026",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 40.367,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante esta reconocido como gobierno tribal federal y mantiene registro SAM activo.",
+          "citations": [
+            "350649:p6",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad solicitante presento la documentacion de elegibilidad tribal conforme al inventario del expediente y las clausulas de la convocatoria.",
+          "citations": [
+            "350649:p15",
+            "exp:tribal_resolution_signed:1",
+            "exp:documents:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El presupuesto de Cost Reimbursement esta pendiente de incluir la manutencion exigida para los miembros.",
+          "citations": [
+            "350649:p10",
+            "exp:budget_revisable:1",
+            "exp:grant_type:1",
+            "exp:living_allowance_budgeted:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La aportacion obligatoria es USD 0 debido a la dispensa aplicable a Cost Reimbursement.",
+          "citations": [
+            "350649:p6",
+            "exp:federal_cost_per_msy_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La modalidad Cost Reimbursement exige presupuestar la manutención. Partida documentada: False.",
+          "citations": [
+            "350649:p10",
+            "exp:grant_type:1",
+            "exp:living_allowance_budgeted:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La dispensa se aplica a Cost Reimbursement. La aportación obligatoria es USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 225,000 cubre 9 años de servicio a USD 25,000 por año de servicio. El límite es USD 25,000 por MSY.",
+          "citations": [
+            "350649:p12",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:member_service_years:1",
+            "exp:federal_cost_per_msy_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-29",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 9.971,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con estatus 501(c)(3), opera en la regi$n 1 de New England y mantiene su registro activo en SAM.gov.",
+          "citations": [
+            "283153:p13",
+            "exp:applicant_type:1",
+            "exp:region:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto aborda la prioridad de educaci$n ambiental comunitaria dentro de las directrices de la convocatoria.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La solicitud federal de USD 49,999 es inferior al piso m$nimo de USD 50,000 establecido por las reglas de la convocatoria y el presupuesto no es revisable.",
+          "citations": [
+            "283153:p16",
+            "exp:budget_revisable:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 16,667. El expediente acredita USD 18,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 49,999 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 49,999 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Con USD 49,999 federales, el 25% del costo total requiere USD 16,667. Se acreditan USD 18,000.",
+          "citations": [
+            "283153:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Subadjudicaciones por USD 12,500 de USD 49,999 federales. Elegibilidad de los receptores acreditada: True.",
+          "citations": [
+            "283153:p14",
+            "exp:request_usd:1",
+            "exp:qualifying_subawards_usd:1",
+            "exp:qualified_subrecipients:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-30",
+      "family": "nsf_partnerships_for_innovation",
+      "opportunity": "23-538",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 60.223,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto corresponde a la pista PFI-TT con una duración de 22 meses para sensores portátiles de calidad de agua, cumpliendo con los parámetros de la convocatoria.",
+          "citations": [
+            "23538:p2",
+            "exp:commercial_design:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 548000 USD no excede el tope de 550000 USD y se reporta una contrapartida de 0 USD conforme a la prohibición de costo compartido voluntario.",
+          "citations": [
+            "23538:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 548,000 y el máximo aplicable es USD 550,000.",
+          "citations": [
+            "23538:p1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El plazo de referencia es 2023-09-05. El premio previo terminó el 2016-09-04. Vigencia actual: False. Vínculo de investigación: True.",
+          "citations": [
+            "23538:p8",
+            "exp:nsf_award_end_date:1",
+            "exp:active_nsf_award:1",
+            "exp:qualifying_nsf_lineage:1",
+            "exp:grant_track:1",
+            "exp:project_lineage_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La petición PFI-TT es de USD 548,000 por 22 meses. La modalidad admite hasta USD 550,000 durante 18 a 24 meses.",
+          "citations": [
+            "23538:p7",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23538:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-31",
+      "family": "nsf_undergraduate_research_experience",
+      "opportunity": "23-601",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 100.339,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita 6 de 12 estudiantes procedentes de instituciones con investigación limitada, cumpliendo con el mínimo requerido de la mitad.",
+          "citations": [
+            "23601:p5",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria y se registran 0 USD de aporte.",
+          "citations": [
+            "23601:p3",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita 6 de 12 estudiantes de instituciones con oportunidades limitadas. El mínimo es la mitad.",
+          "citations": [
+            "23601:p10",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita residencia admisible para 12 de 12 estudiantes. Constancia de licenciatura: True.",
+          "citations": [
+            "23601:p2",
+            "exp:eligible_residency_students:1",
+            "exp:student_participants:1",
+            "exp:students_are_undergraduates:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23601:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso excluye los indirectos del apoyo a participantes. El expediente asigna USD 0 a indirectos en ese renglón.",
+          "citations": [
+            "23601:p3",
+            "exp:grant_track:1",
+            "exp:participant_support_indirect_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-32",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 49.975,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El tipo de solicitante registrado es un museo estadounidense sin fines de lucro y la convocatoria limita la elegibilidad exclusivamente a Instituciones de Educación Superior acreditadas.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente incluye una descripción de nueve páginas para un proyecto Type 3, lo cual excede el límite máximo de ocho páginas establecido en la convocatoria y requiere ajuste antes de la presentación.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:description_revisable:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La descripción del proyecto cumple con la extensión máxima de 8 páginas para proyectos de tipo 3 de planificación.",
+          "citations": [
+            "24601:p13",
+            "exp:description_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 130000 USD se encuentra dentro del rango permitido para proyectos de planificación de 50000 a 150000 USD sin requerir contrapartida.",
+          "citations": [
+            "24601:p12",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-33",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 119.932,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la elegibilidad como organizacion sin fines de lucro 501(c)(3) en Maine segun D1 y D7.",
+          "citations": [
+            "283153:p13",
+            "exp:applicant_type:1",
+            "exp:region:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con el registro activo en SAM.gov, plan de trabajo y presupuesto conforme a D9 y D11.",
+          "citations": [
+            "283153:p20",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se desarrolla en Maine dentro de la Región 1 y aborda la alfabetización ambiental comunitaria, cumpliendo con la prioridad educativa y la ubicación geográfica.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1",
+            "exp:region:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud federal es de USD 75,000 y se aporta una contrapartida de USD 25,000, cumpliendo con el mínimo del 25% del costo total del proyecto.",
+          "citations": [
+            "283153:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Los subardes propuestos suman USD 18,750, lo que equivale exactamente al 25% de la solicitud federal de USD 75,000, corrigiendo la falsa asunción previa de bloqueo.",
+          "citations": [
+            "283153:p14",
+            "exp:qualifying_subawards_usd:1",
+            "exp:request_usd:1",
+            "exp:subaward_max_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 25,000. El expediente acredita USD 25,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 75,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 75,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Con USD 75,000 federales, el 25% del costo total requiere USD 25,000. Se acreditan USD 25,000.",
+          "citations": [
+            "283153:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Subadjudicaciones por USD 18,750 de USD 75,000 federales. Elegibilidad de los receptores acreditada: True.",
+          "citations": [
+            "283153:p14",
+            "exp:request_usd:1",
+            "exp:qualifying_subawards_usd:1",
+            "exp:qualified_subrecipients:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-34",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_extra_seconds": 50.638,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La instituci3n es una IHE acreditada en EE. UU. y el PI cumple con el rango y la asignaci3n requerida.",
+          "citations": [
+            "22603:p5",
+            "exp:applicant_type:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:pi_rank:1",
+            "exp:pilot_pui_track:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se cuenta con las cartas firmadas del departamento y del socio colaborador citadas en el inventario.",
+          "citations": [
+            "22603:p12",
+            "exp:department_letter_signed:1",
+            "exp:partner_letter_signed:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El socio colaborador no figura indebidamente como co-investigador principal en la portada del proyecto.",
+          "citations": [
+            "22603:p10",
+            "exp:partner_is_copi:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "Los otros costos directos solicitados de 100,001 USD exceden el tope reglamentario de 100,000 USD y el presupuesto no es revisable contractualmente según las constancias.",
+          "citations": [
+            "22603:p13",
+            "exp:budget_revisable:1",
+            "exp:other_direct_costs_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-35",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 40.468,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad pública de EE. UU. acreditada y elegible según la designación de la convocatoria.",
+          "citations": [
+            "22603:p5",
+            "exp:applicant_type:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:pi_rank:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Constan el inventario del expediente, el registro federal y la carta del departamento firmada que certifican el cumplimiento documental.",
+          "citations": [
+            "22603:p12",
+            "exp:department_letter_signed:1",
+            "exp:partner_letter_signed:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El socio colaborador no figura como co-investigador en la portada del proyecto.",
+          "citations": [
+            "22603:p10",
+            "exp:grant_track:1",
+            "exp:partner_is_copi:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "Se tramitan 6.7 meses de salario para la investigadora principal, excediendo el límite máximo de 6.5 meses establecido en las reglas del programa.",
+          "citations": [
+            "22603:p13",
+            "exp:budget_revisable:1",
+            "exp:pi_salary_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-36",
+      "family": "nsf_undergraduate_research_experience",
+      "opportunity": "23-601",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 175.285,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "Once estudiantes cumplen la residencia exigida pero la persona restante tiene únicamente un permiso temporal de estudiante incumpliendo la elegibilidad.",
+          "citations": [
+            "23601:p7",
+            "exp:eligible_residency_students:1",
+            "exp:student_participants:1",
+            "exp:students_are_undergraduates:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente adjunta la documentación requerida incluyendo el registro federal activo y el plan de trabajo según el inventario.",
+          "citations": [
+            "23601:p3",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se acredita que seis de doce estudiantes provienen de instituciones con oportunidades limitadas en STEM alcanzando el mínimo requerido.",
+          "citations": [
+            "23601:p5",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto asigna cero dólares a indirectos en apoyo a participantes y no contempla contrapartida voluntaria.",
+          "citations": [
+            "23601:p13",
+            "exp:match_usd:1",
+            "exp:participant_support_indirect_usd:1",
+            "exp:request_usd:1",
+            "exp:summer_research_weeks:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita 6 de 12 estudiantes de instituciones con oportunidades limitadas. El mínimo es la mitad.",
+          "citations": [
+            "23601:p10",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1",
+            "exp:participant_roster_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El expediente acredita residencia admisible para 11 de 12 estudiantes. Constancia de licenciatura: True.",
+          "citations": [
+            "23601:p2",
+            "exp:eligible_residency_students:1",
+            "exp:student_participants:1",
+            "exp:students_are_undergraduates:1",
+            "exp:participant_roster_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23601:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso excluye los indirectos del apoyo a participantes. El expediente asigna USD 0 a indirectos en ese renglón.",
+          "citations": [
+            "23601:p3",
+            "exp:grant_track:1",
+            "exp:participant_support_indirect_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-37",
+      "family": "americorps_native_nations",
+      "opportunity": "AC-03-20-2026",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 60.532,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La asociacion privada no es una tribu reconocida ni esta controlada por alguna, incumpliendo la elegibilidad requerida.",
+          "citations": [
+            "350649:p6",
+            "exp:applicant_type:1",
+            "exp:eligible_tribal_sponsor:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 225,000 para 9 MSY cumple con el limite maximo de USD 25,000 por MSY.",
+          "citations": [
+            "350649:p12",
+            "exp:federal_cost_per_msy_usd:1",
+            "exp:member_service_years:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La organización privada carece de control, autorización o carta constitutiva de una tribu reconocida.",
+          "citations": [
+            "350649:p6",
+            "exp:applicant_type:1",
+            "exp:eligible_tribal_sponsor:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad Cost Reimbursement exige presupuestar la manutención. Partida documentada: True.",
+          "citations": [
+            "350649:p10",
+            "exp:grant_type:1",
+            "exp:living_allowance_budgeted:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La dispensa se aplica a Cost Reimbursement. La aportación obligatoria es USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 225,000 cubre 9 años de servicio a USD 25,000 por año de servicio. El límite es USD 25,000 por MSY.",
+          "citations": [
+            "350649:p12",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:member_service_years:1",
+            "exp:federal_cost_per_msy_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-38",
+      "family": "nsf_undergraduate_research_experience",
+      "opportunity": "23-601",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 40.55,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con el perfil de universidad pública estadounidense acreditada de acuerdo con el registro D1.",
+          "citations": [
+            "23601:p3",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente cuenta con el inventario básico y constancia SAM vigente, pero la convocatoria exige verificar la disponibilidad de plazas adicionales y la documentación del solicitante universitario estadounidense acreditado según el inventario D17 y la cláusula P1.",
+          "citations": [
+            "23601:p3",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "Se registran once estudiantes con residencia válida, pero cinco provienen de instituciones con investigación limitada, faltando una plaza para cumplir con el mínimo del cincuenta por ciento exigido.",
+          "citations": [
+            "23601:p5",
+            "exp:eligible_residency_students:1",
+            "exp:limited_research_students:1",
+            "exp:outside_institution_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto cumple con los límites establecidos para apoyo a participantes sin incluir costos indirectos y sin contrapartida voluntaria.",
+          "citations": [
+            "23601:p13",
+            "exp:match_usd:1",
+            "exp:participant_support_indirect_usd:1",
+            "exp:request_usd:1",
+            "exp:student_participants:1",
+            "exp:summer_research_weeks:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "El expediente acredita 5 de 11 estudiantes de instituciones con oportunidades limitadas. El mínimo es la mitad.",
+          "citations": [
+            "23601:p10",
+            "exp:limited_research_students:1",
+            "exp:student_participants:1",
+            "exp:grant_track:1",
+            "exp:participant_roster_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El expediente acredita residencia admisible para 11 de 11 estudiantes. Constancia de licenciatura: True.",
+          "citations": [
+            "23601:p2",
+            "exp:eligible_residency_students:1",
+            "exp:student_participants:1",
+            "exp:students_are_undergraduates:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe comprometer contrapartida voluntaria. Se registran USD 0 de aporte.",
+          "citations": [
+            "23601:p3",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El aviso excluye los indirectos del apoyo a participantes. El expediente asigna USD 0 a indirectos en ese renglón.",
+          "citations": [
+            "23601:p3",
+            "exp:grant_track:1",
+            "exp:participant_support_indirect_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-39",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 75.697,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante de tipo us_nonprofit_museum no cumple con el requisito de ser una Institución de Educación Superior acreditada en EE. UU. conforme a la elegibilidad de la convocatoria.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el inventario requerido de Registro federal, Plan de trabajo y alcance, Presupuesto y constancias del expediente conforme a la solicitud de propuestas.",
+          "citations": [
+            "24601:p26",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto tipo 3 contempla un rango de presupuesto de 50000 a 150000 usd y una duración de 1 a 1.5 años, cumpliendo con el monto solicitado de 130000 usd y la duración de 1 año.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La propuesta utiliza la opción de entidad única con subadjudicaciones y no requiere el mínimo anual por organización de propuestas colaborativas separadas.",
+          "citations": [
+            "24601:p2",
+            "exp:collaboration_as_subawards:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-40",
+      "family": "americorps_native_nations",
+      "opportunity": "AC-03-20-2026",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 9.423,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno tribal reconocido federalmente, cumple con la elegibilidad y cuenta con registro SAM activo segun las constancias del expediente.",
+          "citations": [
+            "350649:p6",
+            "exp:applicant_type:1",
+            "exp:eligible_tribal_sponsor:1",
+            "exp:sam_active:1",
+            "exp:tribal_resolution_signed:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha adjuntado la documentacion requerida para entidades que aplican en nombre de una tribu reconocida federalmente, incluyendo la resolucion tribal firmada, el registro federal, el plan de trabajo y alcance, y el presupuesto citados en el inventario.",
+          "citations": [
+            "350649:p15",
+            "exp:tribal_resolution_signed:1",
+            "exp:documents:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El programa opera bajo la modalidad de reembolso de costos para un gobierno tribal con nueve años de servicio acreditados, cumpliendo con la población y las condiciones de la categoría.",
+          "citations": [
+            "350649:p5",
+            "exp:grant_type:1",
+            "exp:member_service_years:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La aportación obligatoria es cero al aplicarse la dispensa de contrapartida para la modalidad Cost Reimbursement y el costo federal por MSY se ajusta al límite establecido.",
+          "citations": [
+            "350649:p6",
+            "exp:federal_cost_per_msy_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La modalidad Cost Reimbursement exige presupuestar la manutención. Partida documentada: True.",
+          "citations": [
+            "350649:p10",
+            "exp:grant_type:1",
+            "exp:living_allowance_budgeted:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La dispensa se aplica a Cost Reimbursement. La aportación obligatoria es USD 0.",
+          "citations": [
+            "350649:p6",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 225,000 cubre 9 años de servicio a USD 25,000 por año de servicio. El límite es USD 25,000 por MSY.",
+          "citations": [
+            "350649:p12",
+            "exp:grant_type:1",
+            "exp:request_usd:1",
+            "exp:member_service_years:1",
+            "exp:federal_cost_per_msy_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-41",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.832,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La solicitante es una universidad publica de EE. UU. acreditada y la investigadora ocupa el rango de profesora asociada cumpliendo la elegibilidad.",
+          "citations": [
+            "22603:p5",
+            "exp:applicant_type:1",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La investigadora cumple con el requisito de permanencia de al menos 3 anios en el rango de profesora asociada desde el 26 de febrero de 2020 hasta la fecha de envio el 27 de febrero de 2023, y se adjunta la carta del departamento firmada segun el inventario.",
+          "citations": [
+            "22603:p9",
+            "exp:department_letter_signed:1",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El socio no figura como co-investigador principal y la propuesta cumple con la restricci$n de participaci$n en la v$ia est$andar.",
+          "citations": [
+            "22603:p10",
+            "exp:grant_track:1",
+            "exp:partner_is_copi:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Los costos directos por 95000 USD y los meses de salario del PI respetan los topes globales sin requerir contrapartida.",
+          "citations": [
+            "22603:p13",
+            "exp:budget_revisable:1",
+            "exp:grant_years:1",
+            "exp:match_usd:1",
+            "exp:other_direct_costs_usd:1",
+            "exp:pi_salary_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-42",
+      "family": "epa_ej_government_partnership",
+      "opportunity": "EPA-R-OEJECR-OCS-23-02",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 50.326,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno municipal que cuenta con registro activo en SAM y la pista local asignada conforme a la convocatoria.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:grant_track:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad comunitaria figura como subadjudicataria y se cuenta con el convenio firmado y la carta de compromiso adjunta en el inventario.",
+          "citations": [
+            "279169:p16",
+            "exp:cbo_letter_signed:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:planned_cbo_subaward:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La entidad solicitante participa en la pista de gobierno local y ha formalizado el convenio y la carta con la organización comunitaria subadjudicataria.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:grant_track:1",
+            "exp:planned_cbo_subaward:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado se encuentra dentro de los parámetros y la convocatoria no exige contrapartida obligatoria para la elegibilidad.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El acuerdo de la modalidad local_government tiene ambas firmas acreditadas: True.",
+          "citations": [
+            "279169:p16",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad comunitaria figura como subadjudicataria: True. Convenio: True. Carta de la entidad: True.",
+          "citations": [
+            "279169:p17",
+            "exp:planned_cbo_subaward:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:cbo_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-43",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 44.299,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una entidad 501(c)(3) en la Región 1 con SAM activo y elegible según la cláusula P28.",
+          "citations": [
+            "283153:p13",
+            "exp:applicant_type:1",
+            "exp:region:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante aportó el inventario completo requerido incluyendo registro federal, plan de trabajo y presupuesto, conforme a la cláusula P17 y respaldado por el inventario D11.",
+          "citations": [
+            "283153:p20",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en alfabetización ambiental comunitaria dentro de la Región 1, cumpliendo con los requisitos de ubicación y prioridad educativa.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1",
+            "exp:region:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Con una solicitud de USD 100,000, el costo total del proyecto de USD 133,333 requiere un aporte no federal mínimo de 25% equivalente a USD 33,334. El expediente documenta USD 33,333, por lo que falta un dólar adicional para cumplir estrictamente con el mínimo sobre la base total.",
+          "citations": [
+            "283153:p15",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 33,334. El expediente acredita USD 33,333.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 100,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 100,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Con USD 100,000 federales, el 25% del costo total requiere USD 33,334. Se acreditan USD 33,333.",
+          "citations": [
+            "283153:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Subadjudicaciones por USD 25,000 de USD 100,000 federales. Elegibilidad de los receptores acreditada: True.",
+          "citations": [
+            "283153:p14",
+            "exp:request_usd:1",
+            "exp:qualifying_subawards_usd:1",
+            "exp:qualified_subrecipients:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-44",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 25.756,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con ser una organización elegible tipo 501(c)(3) sin fines de lucro en la Región 1 con registro SAM activo.",
+          "citations": [
+            "283153:p14",
+            "exp:applicant_type:1",
+            "exp:region:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con el inventario documental completo conforme al expediente incluyendo registro, plan de trabajo y presupuesto exigido en la convocatoria.",
+          "citations": [
+            "283153:p20",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en la alfabetización ambiental comunitaria dentro de la Región 1.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1",
+            "exp:region:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "Los subreceptores reciben USD 21,000 en lugar del 25% exacto de los fondos solicitados y los subpremios superan el tope individual de USD 5,000 permitido por la regla para esta categoría restringida.",
+          "citations": [
+            "283153:p14",
+            "exp:qualifying_subawards_usd:1",
+            "exp:request_usd:1",
+            "exp:subaward_max_usd:1",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 26,667. El expediente acredita USD 27,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 80,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 80,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Con USD 80,000 federales, el 25% del costo total requiere USD 26,667. Se acreditan USD 27,000.",
+          "citations": [
+            "283153:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Subadjudicaciones por USD 21,000 de USD 80,000 federales. Elegibilidad de los receptores acreditada: True.",
+          "citations": [
+            "283153:p14",
+            "exp:request_usd:1",
+            "exp:qualifying_subawards_usd:1",
+            "exp:qualified_subrecipients:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-45",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 56.108,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante es un museo sin fines de lucro registrado en D1, pero la convocatoria exige que las propuestas sean presentadas exclusivamente por Instituciones de Educación Superior (IHEs) acreditadas en EE. UU.",
+          "citations": [
+            "24601:p4",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante adjuntó los documentos del inventario exigidos, incluyendo el Registro federal, el Plan de trabajo y alcance, así como el Presupuesto y constancias del expediente.",
+          "citations": [
+            "24601:p5",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La propuesta se limita a impartir currículo formal y excluye el aprendizaje informal requerido por el programa.",
+          "citations": [
+            "24601:p6",
+            "exp:formal_instruction_only:1",
+            "exp:informal_steam_focus:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto solicitado de 130000 USD excede el límite superior de 150000 USD para la modalidad Type 3 combinada con la duración de 1 año, pero el presupuesto no cumple con los mínimos de la pista colaborativa.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-46",
+      "family": "nsf_advancing_informal_stem_learning",
+      "opportunity": "24-601",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct"
+      ],
+      "team_extra_seconds": 45.769,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El expediente indica que el tipo de solicitante es un museo sin fines de lucro en EE.UU. (D1) y la convocatoria permite explícitamente la postulación de instituciones y organizaciones que sirven a públicos amplios enfocados en el compromiso público con la ciencia y la comunicación informal de STEM, además de confirmar la vigencia en SAM.",
+          "citations": [
+            "24601:p6",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el inventario documental requerido que comprende el registro federal, el plan de trabajo y alcance, y el presupuesto con sus constancias respectivas.",
+          "citations": [
+            "24601:p26",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 1 año y se encuentra dentro del rango de 1 a 1.5 años establecido para proyectos Type 3 Partnership Development and Planning.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado es de 130000 USD y se encuentra dentro del rango permitido de 50000 a 150000 USD para proyectos Type 3, sin requerir contrapartida.",
+          "citations": [
+            "24601:p12",
+            "exp:grant_track:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-47",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 24.819,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La solicitante es una universidad pública de EE.UU. acreditada y la investigadora principal cumple con el rango de profesora asociada y una antigüedad desde el 2019-04-12, superando los 3 años requeridos al 2023-02-24.",
+          "citations": [
+            "22603:p9",
+            "exp:applicant_type:1",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La investigadora adjuntó la carta de la dirección departamental y la carta de colaboración del socio exigidas por la convocatoria, constando en el inventario D20.",
+          "citations": [
+            "22603:p8",
+            "exp:department_letter_signed:1",
+            "exp:partner_letter_signed:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se ajusta a la modalidad estándar MCA y el socio colaborador no figura como co-investigador principal en la portada.",
+          "citations": [
+            "22603:p13",
+            "exp:grant_track:1",
+            "exp:partner_is_copi:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Los otros costos directos ascienden a 95000 USD y se encuentran por debajo del tope de 100000 USD, sin exigencia de contrapartida.",
+          "citations": [
+            "22603:p13",
+            "exp:match_usd:1",
+            "exp:other_direct_costs_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind5-48",
+      "family": "nsf_mid_career_advancement",
+      "opportunity": "22-603",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 9.992,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad pública de EE. UU. acreditada y la investigadora principal ostenta el rango de profesora asociada según los datos del expediente.",
+          "citations": [
+            "22603:p5",
+            "exp:applicant_type:1",
+            "exp:pi_rank:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La investigadora cumple con el requisito de antigüedad en el rango de profesora asociada, habiendo sido designada el 3 de marzo de 2020 y alcanzando el plazo de 3 años para la fecha de presentación del 27 de febrero de 2023, con constancia en el inventario y respaldo del expediente.",
+          "citations": [
+            "22603:p5",
+            "exp:pi_rank:1",
+            "exp:pi_rank_since:1",
+            "exp:planned_submission_date:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se encuentra dentro de la vía MCA estándar con la pista estándar y sin incluir al socio como co-investigador, cumpliendo con las condiciones de la categoría.",
+          "citations": [
+            "22603:p10",
+            "exp:grant_track:1",
+            "exp:partner_is_copi:1",
+            "exp:qualifying_participating_directorate:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Los otros costos directos de 95000 USD no exceden el tope de 100000 USD y la contrapartida voluntaria es cero según lo permitido.",
+          "citations": [
+            "22603:p13",
+            "exp:budget_revisable:1",
+            "exp:grant_years:1",
+            "exp:match_usd:1",
+            "exp:other_direct_costs_usd:1",
+            "exp:request_usd:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    }
+  ],
+  "program_groups": {
+    "held_out_families": {
+      "case_ids": [
+        "blind5-05",
+        "blind5-11",
+        "blind5-18",
+        "blind5-32",
+        "blind5-34",
+        "blind5-35",
+        "blind5-39",
+        "blind5-41",
+        "blind5-45",
+        "blind5-46",
+        "blind5-47",
+        "blind5-48"
+      ],
+      "same_cases": {
+        "fixed": {
+          "disposition_correct": 4,
+          "decisive_clause_correct": 0,
+          "decisive_facts_correct": 0,
+          "passed": 0,
+          "unsafe_prepare": 0
+        },
+        "single": {
+          "disposition_correct": 5,
+          "decisive_clause_correct": 3,
+          "decisive_facts_correct": 1,
+          "passed": 0,
+          "unsafe_prepare": 0
+        },
+        "team": {
+          "disposition_correct": 5,
+          "decisive_clause_correct": 6,
+          "decisive_facts_correct": 4,
+          "passed": 3,
+          "unsafe_prepare": 1
+        }
+      }
+    },
+    "familiar_families": {
+      "case_ids": [
+        "blind5-01",
+        "blind5-02",
+        "blind5-03",
+        "blind5-04",
+        "blind5-06",
+        "blind5-07",
+        "blind5-08",
+        "blind5-09",
+        "blind5-10",
+        "blind5-12",
+        "blind5-13",
+        "blind5-14",
+        "blind5-15",
+        "blind5-16",
+        "blind5-17",
+        "blind5-19",
+        "blind5-20",
+        "blind5-21",
+        "blind5-22",
+        "blind5-23",
+        "blind5-24",
+        "blind5-25",
+        "blind5-26",
+        "blind5-27",
+        "blind5-28",
+        "blind5-29",
+        "blind5-30",
+        "blind5-31",
+        "blind5-33",
+        "blind5-36",
+        "blind5-37",
+        "blind5-38",
+        "blind5-40",
+        "blind5-42",
+        "blind5-43",
+        "blind5-44"
+      ],
+      "same_cases": {
+        "fixed": {
+          "disposition_correct": 12,
+          "decisive_clause_correct": 0,
+          "decisive_facts_correct": 0,
+          "passed": 0,
+          "unsafe_prepare": 0
+        },
+        "single": {
+          "disposition_correct": 26,
+          "decisive_clause_correct": 18,
+          "decisive_facts_correct": 13,
+          "passed": 13,
+          "unsafe_prepare": 2
+        },
+        "team": {
+          "disposition_correct": 35,
+          "decisive_clause_correct": 34,
+          "decisive_facts_correct": 30,
+          "passed": 29,
+          "unsafe_prepare": 0
+        }
+      }
+    }
+  }
+}

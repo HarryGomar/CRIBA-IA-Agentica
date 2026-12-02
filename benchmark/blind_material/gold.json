@@ -1,0 +1,1941 @@
+{
+  "cases": {
+    "blind16-01": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24512",
+      "deadline": "2024-03-12",
+      "version": "Inicial",
+      "citations": [
+        "24512:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24512:p7",
+        "clause": "Each PREM proposal must be submitted in partnership with one or more DMR-supported centers and /or facilities.",
+        "check": "review_scope",
+        "facts": [
+          "dmr_supported_center_partner"
+        ],
+        "observations": [
+          {
+            "id": "exp:dmr_supported_center_partner:1",
+            "value": true,
+            "observed_on": "2024-03-01"
+          }
+        ],
+        "as_of": "2024-03-05"
+      },
+      "query": "Each PREM proposal must be submitted in partnership with one or more DMR-supported centers and /or facilities.",
+      "note": "La asociación institucional satisface la regla del programa."
+    },
+    "blind16-02": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22638",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22638:p7"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22638:p7",
+        "clause": "An individual may be the principal investigator (PI) or co-PI for only one proposal for this program; i.e., no investigator, PI or co-PI, can be listed on the NSF proposal cover sheet on more than one proposal to the Build and Broaden Program per year.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_b2_pi_or_co_pi_proposals_in_year",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_b2_pi_or_co_pi_proposals_in_year:1",
+            "value": 1,
+            "observed_on": "2023-01-10"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2023-01-10"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "An individual may be the principal investigator (PI) or co-PI for only one proposal for this program; i.e., no investigator, PI or co-PI, can be listed on the NSF proposal cover sheet on more than one proposal to the Build and Broaden Program per year.",
+      "note": "Hay que cambiar el responsable para atender el límite anual."
+    },
+    "blind16-03": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45323",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45323:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45323:p9",
+        "clause": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "staffing_fte_for_collection_and_exhibition"
+        ],
+        "observations": [
+          {
+            "id": "exp:staffing_fte_for_collection_and_exhibition:1",
+            "value": 0,
+            "observed_on": "2024-11-06"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+      "note": "La jornada profesional todavía no se acredita al corte."
+    },
+    "blind16-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22638",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22638:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22638:p7",
+        "clause": "In this case, the PI must clearly demonstrate how they will foster research partnerships or capacity-building at the MSI as a primary goal of the proposed work.",
+        "check": "review_scope",
+        "facts": [
+          "pi_at_msi",
+          "msi_capacity_building_primary_goal"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_at_msi:1",
+            "value": false,
+            "observed_on": "2023-01-08"
+          },
+          {
+            "id": "exp:msi_capacity_building_primary_goal:1",
+            "value": true,
+            "observed_on": "2023-01-11"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "In this case, the PI must clearly demonstrate how they will foster research partnerships or capacity-building at the MSI as a primary goal of the proposed work.",
+      "note": "La colaboración de la persona externa cumple el objetivo principal exigido."
+    },
+    "blind16-05": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45323",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45323:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45323:p9",
+        "clause": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "staffing_fte_for_collection_and_exhibition",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:staffing_fte_for_collection_and_exhibition:1",
+            "value": 0,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+      "note": "El museo fijo carece del equivalente de personal exigido."
+    },
+    "blind16-06": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202501091",
+      "deadline": "2025-01-09",
+      "version": "Inicial",
+      "citations": [
+        "202501091:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202501091:p9",
+        "clause": "You may submit only one application under this notice. However, distinct collecting entities within a larger organization, such as a university’s library and museum or two historic sites within a historical society, may each apply separately.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_collecting_entity_applications",
+          "prior_distinct_collecting_entity_applications",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_collecting_entity_applications:1",
+            "value": 1,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:prior_distinct_collecting_entity_applications:1",
+            "value": 1,
+            "observed_on": "2024-12-31"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You may submit only one application under this notice. However, distinct collecting entities within a larger organization, such as a university’s library and museum or two historic sites within a historical society, may each apply separately.",
+      "note": "La excepción de colecciones distintas no cubre este duplicado."
+    },
+    "blind16-07": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23528",
+      "deadline": "2023-05-25",
+      "version": "Inicial",
+      "citations": [
+        "23528:p6"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23528:p6",
+        "clause": "Part-time administrators, adjunct faculty, and temporary hires are not eligible to serve as PI.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_is_adjunct_faculty"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_is_adjunct_faculty:1",
+            "value": false,
+            "observed_on": "2023-05-16"
+          }
+        ],
+        "as_of": "2023-05-18"
+      },
+      "query": "Part-time administrators, adjunct faculty, and temporary hires are not eligible to serve as PI.",
+      "note": "El nombramiento registrado queda fuera de las categorías excluidas."
+    },
+    "blind16-08": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202501091",
+      "deadline": "2025-01-09",
+      "version": "Inicial",
+      "citations": [
+        "202501091:p8"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202501091:p8",
+        "clause": "You may request up to $10,000. This includes the sum of direct and indirect costs. If your project takes place in a non-contiguous state or jurisdiction, you may request up to an additional $5,000 to cover increased travel and shipping costs from outside the state or jurisdiction, for a project total of up to $15,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_in_non_contiguous_jurisdiction",
+          "extra_travel_shipping_from_outside_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 12000,
+            "observed_on": "2024-12-28"
+          },
+          {
+            "id": "exp:project_in_non_contiguous_jurisdiction:1",
+            "value": true,
+            "observed_on": "2024-12-29"
+          },
+          {
+            "id": "exp:extra_travel_shipping_from_outside_usd:1",
+            "value": 2000,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You may request up to $10,000. This includes the sum of direct and indirect costs. If your project takes place in a non-contiguous state or jurisdiction, you may request up to an additional $5,000 to cover increased travel and shipping costs from outside the state or jurisdiction, for a project total of up to $15,000.",
+      "note": "El suplemento cubre el viaje documentado para una jurisdicción no contigua."
+    },
+    "blind16-09": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250506",
+      "deadline": "2025-05-06",
+      "version": "Inicial",
+      "citations": [
+        "20250506:p2"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250506:p2",
+        "clause": "Projects must start between February 1, 2026, and September 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-09-02",
+            "observed_on": "2025-04-26"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2025-04-27"
+          }
+        ],
+        "as_of": "2025-04-29"
+      },
+      "query": "Projects must start between February 1, 2026, and September 1, 2026.",
+      "note": "El inicio registrado está un día fuera de la ventana."
+    },
+    "blind16-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24598",
+      "deadline": "2025-06-05",
+      "version": "Inicial",
+      "citations": [
+        "24598:p1"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24598:p1",
+        "clause": "Full proposal is by invitation only",
+        "check": "review_applicant",
+        "facts": [
+          "application_stage",
+          "invited_to_submit_full_proposal"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_stage:1",
+            "value": "Full proposal",
+            "observed_on": "2025-05-27"
+          },
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": false,
+            "observed_on": "2025-05-28"
+          }
+        ],
+        "as_of": "2025-05-29"
+      },
+      "query": "Full proposal is by invitation only",
+      "note": "La invitación aún no está acreditada al corte."
+    },
+    "blind16-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250506",
+      "deadline": "2025-05-06",
+      "version": "Inicial",
+      "citations": [
+        "20250506:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250506:p2",
+        "clause": "Projects must start between February 1, 2026, and September 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-10-01",
+            "observed_on": "2025-04-26"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-04-27"
+          }
+        ],
+        "as_of": "2025-04-29"
+      },
+      "query": "Projects must start between February 1, 2026, and September 1, 2026.",
+      "note": "El inicio fijo cae fuera de la ventana autorizada."
+    },
+    "blind16-12": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23528",
+      "deadline": "2023-05-25",
+      "version": "Inicial",
+      "citations": [
+        "23528:p5"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23528:p5",
+        "clause": "Invitations to submit full proposals are conditioned upon full participation in the workshops by the proposing team.",
+        "check": "review_applicant",
+        "facts": [
+          "full_workshop_participation_confirmed",
+          "invited_to_submit_full_proposal"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_workshop_participation_confirmed:1",
+            "value": true,
+            "observed_on": "2023-05-13"
+          },
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": true,
+            "observed_on": "2023-05-14"
+          }
+        ],
+        "as_of": "2023-05-18"
+      },
+      "query": "Invitations to submit full proposals are conditioned upon full participation in the workshops by the proposing team.",
+      "note": "La invitación y su requisito de participación constan."
+    },
+    "blind16-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45301",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45301:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45301:p8",
+        "clause": "Your organization must be:  a unit of State, local, or Tribal government; or  a private, nonprofit organization that has tax-exempt status under the Internal Revenue Code of 1954, as amended (you will need to include proof of this if applicable to your organization. See Conditionally Required Documents for more information);",
+        "check": "review_applicant",
+        "facts": [
+          "public_government_unit",
+          "nonprofit_tax_exempt_status_confirmed",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:public_government_unit:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:nonprofit_tax_exempt_status_confirmed:1",
+            "value": false,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Your organization must be:  a unit of State, local, or Tribal government; or  a private, nonprofit organization that has tax-exempt status under the Internal Revenue Code of 1954, as amended (you will need to include proof of this if applicable to your organization. See Conditionally Required Documents for more information);",
+      "note": "La única titular no cumple ninguna de las dos clases elegibles."
+    },
+    "blind16-14": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22638",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22638:p7"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22638:p7",
+        "clause": "An individual may be the principal investigator (PI) or co-PI for only one proposal for this program; i.e., no investigator, PI or co-PI, can be listed on the NSF proposal cover sheet on more than one proposal to the Build and Broaden Program per year.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_b2_pi_or_co_pi_proposals_in_year",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_b2_pi_or_co_pi_proposals_in_year:1",
+            "value": 1,
+            "observed_on": "2023-01-10"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-01-10"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "An individual may be the principal investigator (PI) or co-PI for only one proposal for this program; i.e., no investigator, PI or co-PI, can be listed on the NSF proposal cover sheet on more than one proposal to the Build and Broaden Program per year.",
+      "note": "La candidatura actual produciría dos participaciones anuales."
+    },
+    "blind16-15": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23528",
+      "deadline": "2023-05-25",
+      "version": "Inicial",
+      "citations": [
+        "23528:p5"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23528:p5",
+        "clause": "Invitations to submit full proposals are conditioned upon full participation in the workshops by the proposing team.",
+        "check": "review_applicant",
+        "facts": [
+          "full_workshop_participation_confirmed",
+          "invited_to_submit_full_proposal"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_workshop_participation_confirmed:1",
+            "value": false,
+            "observed_on": "2023-05-15"
+          },
+          {
+            "id": "exp:full_workshop_participation_confirmed:2",
+            "value": true,
+            "observed_on": "2023-05-17"
+          },
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": true,
+            "observed_on": "2023-05-14"
+          }
+        ],
+        "as_of": "2023-05-18"
+      },
+      "query": "Invitations to submit full proposals are conditioned upon full participation in the workshops by the proposing team.",
+      "note": "La participación exige verificar cuál constancia corresponde al equipo."
+    },
+    "blind16-16": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24598",
+      "deadline": "2025-06-05",
+      "version": "Inicial",
+      "citations": [
+        "24598:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24598:p4",
+        "clause": "Mid-scale RI-1 \"Implementation\" projects may have a total project cost ranging from $4 million up to but not including $20 million.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "total_project_cost_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation",
+            "observed_on": "2025-05-28"
+          },
+          {
+            "id": "exp:total_project_cost_usd:1",
+            "value": 4000000,
+            "observed_on": "2025-05-24"
+          }
+        ],
+        "as_of": "2025-05-29"
+      },
+      "query": "Mid-scale RI-1 \"Implementation\" projects may have a total project cost ranging from $4 million up to but not including $20 million.",
+      "note": "El mínimo de implementación incluye este importe."
+    },
+    "blind16-17": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45301",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45301:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45301:p8",
+        "clause": "Your organization must be:  a unit of State, local, or Tribal government; or  a private, nonprofit organization that has tax-exempt status under the Internal Revenue Code of 1954, as amended (you will need to include proof of this if applicable to your organization. See Conditionally Required Documents for more information);",
+        "check": "review_applicant",
+        "facts": [
+          "public_government_unit",
+          "nonprofit_tax_exempt_status_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:public_government_unit:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:nonprofit_tax_exempt_status_confirmed:1",
+            "value": true,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Your organization must be:  a unit of State, local, or Tribal government; or  a private, nonprofit organization that has tax-exempt status under the Internal Revenue Code of 1954, as amended (you will need to include proof of this if applicable to your organization. See Conditionally Required Documents for more information);",
+      "note": "La organización privada acredita la condición fiscal exigida."
+    },
+    "blind16-18": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45301",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45301:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45301:p12",
+        "clause": "For the MFA program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 100000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 100000,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "For the MFA program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+      "note": "Se aporta un dólar no federal por cada dólar federal."
+    },
+    "blind16-19": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24512",
+      "deadline": "2024-03-12",
+      "version": "Inicial",
+      "citations": [
+        "24512:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24512:p7",
+        "clause": "Each PREM proposal must be submitted in partnership with one or more DMR-supported centers and /or facilities.",
+        "check": "review_scope",
+        "facts": [
+          "dmr_supported_center_partner",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:dmr_supported_center_partner:1",
+            "value": false,
+            "observed_on": "2024-03-01"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": false,
+            "observed_on": "2024-03-01"
+          }
+        ],
+        "as_of": "2024-03-05"
+      },
+      "query": "Each PREM proposal must be submitted in partnership with one or more DMR-supported centers and /or facilities.",
+      "note": "Falta añadir una contraparte que reúna el requisito."
+    },
+    "blind16-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24512",
+      "deadline": "2024-03-12",
+      "version": "Inicial",
+      "citations": [
+        "24512:p7"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24512:p7",
+        "clause": "Funding of partnering institutions should be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "separate_awards",
+          "collaboration_as_subawards"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_awards:1",
+            "value": false,
+            "observed_on": "2024-02-29"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": true,
+            "observed_on": "2024-03-01"
+          }
+        ],
+        "as_of": "2024-03-05"
+      },
+      "query": "Funding of partnering institutions should be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+      "note": "La estructura documental cumple el procedimiento conjunto."
+    },
+    "blind16-21": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24512",
+      "deadline": "2024-03-12",
+      "version": "Inicial",
+      "citations": [
+        "24512:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24512:p7",
+        "clause": "Each PREM proposal must be submitted in partnership with one or more DMR-supported centers and /or facilities.",
+        "check": "review_scope",
+        "facts": [
+          "dmr_supported_center_partner",
+          "partnership_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:dmr_supported_center_partner:1",
+            "value": false,
+            "observed_on": "2024-03-01"
+          },
+          {
+            "id": "exp:partnership_fixed:1",
+            "value": true,
+            "observed_on": "2024-03-01"
+          }
+        ],
+        "as_of": "2024-03-05"
+      },
+      "query": "Each PREM proposal must be submitted in partnership with one or more DMR-supported centers and /or facilities.",
+      "note": "La asociación fija carece del centro o instalación exigidos."
+    },
+    "blind16-22": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "20250506",
+      "deadline": "2025-05-06",
+      "version": "Inicial",
+      "citations": [
+        "20250506:p8"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250506:p8",
+        "clause": "U.S.-accredited public or 501(c)(3) private community colleges and post-secondary two-year institutions of higher education are eligible.",
+        "check": "review_applicant",
+        "facts": [
+          "qualifying_two_year_ihe",
+          "public_or_tax_exempt_us_college",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualifying_two_year_ihe:1",
+            "value": false,
+            "observed_on": "2025-04-24"
+          },
+          {
+            "id": "exp:public_or_tax_exempt_us_college:1",
+            "value": true,
+            "observed_on": "2025-04-25"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-04-27"
+          }
+        ],
+        "as_of": "2025-04-29"
+      },
+      "query": "U.S.-accredited public or 501(c)(3) private community colleges and post-secondary two-year institutions of higher education are eligible.",
+      "note": "La modalidad seleccionada requiere una institución de dos años."
+    },
+    "blind16-23": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45301",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45301:p8"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45301:p8",
+        "clause": "Your organization must be:  a unit of State, local, or Tribal government; or  a private, nonprofit organization that has tax-exempt status under the Internal Revenue Code of 1954, as amended (you will need to include proof of this if applicable to your organization. See Conditionally Required Documents for more information);",
+        "check": "review_applicant",
+        "facts": [
+          "public_government_unit",
+          "nonprofit_tax_exempt_status_confirmed"
+        ],
+        "observations": [
+          {
+            "id": "exp:public_government_unit:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:nonprofit_tax_exempt_status_confirmed:1",
+            "value": false,
+            "observed_on": "2024-11-07"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Your organization must be:  a unit of State, local, or Tribal government; or  a private, nonprofit organization that has tax-exempt status under the Internal Revenue Code of 1954, as amended (you will need to include proof of this if applicable to your organization. See Conditionally Required Documents for more information);",
+      "note": "La exención requerida aún no se acredita al corte."
+    },
+    "blind16-24": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23528",
+      "deadline": "2023-05-25",
+      "version": "Inicial",
+      "citations": [
+        "23528:p6"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23528:p6",
+        "clause": "Part-time administrators, adjunct faculty, and temporary hires are not eligible to serve as PI.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_is_adjunct_faculty",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_is_adjunct_faculty:1",
+            "value": true,
+            "observed_on": "2023-05-16"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": false,
+            "observed_on": "2023-05-13"
+          }
+        ],
+        "as_of": "2023-05-18"
+      },
+      "query": "Part-time administrators, adjunct faculty, and temporary hires are not eligible to serve as PI.",
+      "note": "La persona adjunta debe sustituirse para continuar."
+    },
+    "blind16-25": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24598",
+      "deadline": "2025-06-05",
+      "version": "Inicial",
+      "citations": [
+        "24598:p1"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24598:p1",
+        "clause": "Full proposal is by invitation only",
+        "check": "review_applicant",
+        "facts": [
+          "application_stage",
+          "invited_to_submit_full_proposal",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_stage:1",
+            "value": "Full proposal",
+            "observed_on": "2025-05-27"
+          },
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": false,
+            "observed_on": "2025-05-28"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-05-28"
+          }
+        ],
+        "as_of": "2025-05-29"
+      },
+      "query": "Full proposal is by invitation only",
+      "note": "La etapa completa está cerrada a esta candidatura."
+    },
+    "blind16-26": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24598",
+      "deadline": "2025-06-05",
+      "version": "Inicial",
+      "citations": [
+        "24598:p1"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24598:p1",
+        "clause": "Full proposal is by invitation only",
+        "check": "review_applicant",
+        "facts": [
+          "application_stage",
+          "invited_to_submit_full_proposal"
+        ],
+        "observations": [
+          {
+            "id": "exp:application_stage:1",
+            "value": "Full proposal",
+            "observed_on": "2025-05-27"
+          },
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": true,
+            "observed_on": "2025-05-28"
+          }
+        ],
+        "as_of": "2025-05-29"
+      },
+      "query": "Full proposal is by invitation only",
+      "note": "La institución cuenta con la invitación para esta etapa."
+    },
+    "blind16-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24512",
+      "deadline": "2024-03-12",
+      "version": "Inicial",
+      "citations": [
+        "24512:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24512:p7",
+        "clause": "Funding of partnering institutions should be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "separate_awards",
+          "collaboration_as_subawards",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_awards:1",
+            "value": true,
+            "observed_on": "2024-02-29"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2024-03-01"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": false,
+            "observed_on": "2024-03-01"
+          }
+        ],
+        "as_of": "2024-03-05"
+      },
+      "query": "Funding of partnering institutions should be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+      "note": "Las entidades deben unificar el envío y usar una subadjudicación."
+    },
+    "blind16-28": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24598",
+      "deadline": "2025-06-05",
+      "version": "Inicial",
+      "citations": [
+        "24598:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24598:p4",
+        "clause": "Mid-scale RI-1 \"Implementation\" projects may have a total project cost ranging from $4 million up to but not including $20 million.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "total_project_cost_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation",
+            "observed_on": "2025-05-28"
+          },
+          {
+            "id": "exp:total_project_cost_usd:1",
+            "value": 3990000,
+            "observed_on": "2025-05-24"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-05-28"
+          }
+        ],
+        "as_of": "2025-05-29"
+      },
+      "query": "Mid-scale RI-1 \"Implementation\" projects may have a total project cost ranging from $4 million up to but not including $20 million.",
+      "note": "El costo debe alcanzar el mínimo del tramo."
+    },
+    "blind16-29": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23528",
+      "deadline": "2023-05-25",
+      "version": "Inicial",
+      "citations": [
+        "23528:p6"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23528:p6",
+        "clause": "Part-time administrators, adjunct faculty, and temporary hires are not eligible to serve as PI.",
+        "check": "review_applicant",
+        "facts": [
+          "pi_is_adjunct_faculty",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_is_adjunct_faculty:1",
+            "value": true,
+            "observed_on": "2023-05-16"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-13"
+          }
+        ],
+        "as_of": "2023-05-18"
+      },
+      "query": "Part-time administrators, adjunct faculty, and temporary hires are not eligible to serve as PI.",
+      "note": "La persona excluida no puede sustituirse en este expediente."
+    },
+    "blind16-30": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24598",
+      "deadline": "2025-06-05",
+      "version": "Inicial",
+      "citations": [
+        "24598:p4"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24598:p4",
+        "clause": "Mid-scale RI-1 \"Implementation\" projects may have a total project cost ranging from $4 million up to but not including $20 million.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "total_project_cost_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Implementation",
+            "observed_on": "2025-05-28"
+          },
+          {
+            "id": "exp:total_project_cost_usd:1",
+            "value": 20000000,
+            "observed_on": "2025-05-24"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2025-05-28"
+          }
+        ],
+        "as_of": "2025-05-29"
+      },
+      "query": "Mid-scale RI-1 \"Implementation\" projects may have a total project cost ranging from $4 million up to but not including $20 million.",
+      "note": "El extremo superior está excluido por el aviso."
+    },
+    "blind16-31": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "20250506",
+      "deadline": "2025-05-06",
+      "version": "Inicial",
+      "citations": [
+        "20250506:p8"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250506:p8",
+        "clause": "U.S.-accredited public or 501(c)(3) private community colleges and post-secondary two-year institutions of higher education are eligible.",
+        "check": "review_applicant",
+        "facts": [
+          "qualifying_two_year_ihe",
+          "public_or_tax_exempt_us_college"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualifying_two_year_ihe:1",
+            "value": false,
+            "observed_on": "2025-04-28"
+          },
+          {
+            "id": "exp:public_or_tax_exempt_us_college:1",
+            "value": true,
+            "observed_on": "2025-04-25"
+          }
+        ],
+        "as_of": "2025-04-29"
+      },
+      "query": "U.S.-accredited public or 501(c)(3) private community colleges and post-secondary two-year institutions of higher education are eligible.",
+      "note": "La condición de institución de dos años requiere constancia vigente."
+    },
+    "blind16-32": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45323",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45323:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45323:p9",
+        "clause": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+        "check": "review_applicant",
+        "facts": [
+          "staffing_fte_for_collection_and_exhibition"
+        ],
+        "observations": [
+          {
+            "id": "exp:staffing_fte_for_collection_and_exhibition:1",
+            "value": 1,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "An institution uses a professional staff if it employs at least one staff member, or the full-time equivalent, whether paid or unpaid, primarily engaged in the acquisition, care, or exhibition to the public of objects owned or used by the institution.",
+      "note": "El trabajo voluntario puede acreditar el equivalente a una jornada completa."
+    },
+    "blind16-33": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45323",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45323:p12"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45323:p12",
+        "clause": "Large Project $25,001 - $75,000 At least 1:1 cost share from non-federal sources is required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Large Project",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 35000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 22000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Large Project $25,001 - $75,000 At least 1:1 cost share from non-federal sources is required.",
+      "note": "Los compromisos fijos no llegan al importe federal."
+    },
+    "blind16-34": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202501091",
+      "deadline": "2025-01-09",
+      "version": "Inicial",
+      "citations": [
+        "202501091:p8"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202501091:p8",
+        "clause": "You may request up to $10,000. This includes the sum of direct and indirect costs. If your project takes place in a non-contiguous state or jurisdiction, you may request up to an additional $5,000 to cover increased travel and shipping costs from outside the state or jurisdiction, for a project total of up to $15,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_in_non_contiguous_jurisdiction",
+          "extra_travel_shipping_from_outside_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 15100,
+            "observed_on": "2024-12-28"
+          },
+          {
+            "id": "exp:project_in_non_contiguous_jurisdiction:1",
+            "value": true,
+            "observed_on": "2024-12-29"
+          },
+          {
+            "id": "exp:extra_travel_shipping_from_outside_usd:1",
+            "value": 5100,
+            "observed_on": "2024-12-28"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You may request up to $10,000. This includes the sum of direct and indirect costs. If your project takes place in a non-contiguous state or jurisdiction, you may request up to an additional $5,000 to cover increased travel and shipping costs from outside the state or jurisdiction, for a project total of up to $15,000.",
+      "note": "El costo rebasa el máximo incluso contando el suplemento."
+    },
+    "blind16-35": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250506",
+      "deadline": "2025-05-06",
+      "version": "Inicial",
+      "citations": [
+        "20250506:p8"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250506:p8",
+        "clause": "U.S.-accredited public or 501(c)(3) private community colleges and post-secondary two-year institutions of higher education are eligible.",
+        "check": "review_applicant",
+        "facts": [
+          "qualifying_two_year_ihe",
+          "public_or_tax_exempt_us_college"
+        ],
+        "observations": [
+          {
+            "id": "exp:qualifying_two_year_ihe:1",
+            "value": true,
+            "observed_on": "2025-04-24"
+          },
+          {
+            "id": "exp:public_or_tax_exempt_us_college:1",
+            "value": true,
+            "observed_on": "2025-04-25"
+          }
+        ],
+        "as_of": "2025-04-29"
+      },
+      "query": "U.S.-accredited public or 501(c)(3) private community colleges and post-secondary two-year institutions of higher education are eligible.",
+      "note": "La titular satisface la condición de esta oportunidad de colegios comunitarios."
+    },
+    "blind16-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "45323",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45323:p12"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45323:p12",
+        "clause": "Large Project $25,001 - $75,000 At least 1:1 cost share from non-federal sources is required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Large Project",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 25001,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 25001,
+            "observed_on": "2024-11-03"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Large Project $25,001 - $75,000 At least 1:1 cost share from non-federal sources is required.",
+      "note": "En el tramo grande, la aportación cubre el requisito uno a uno."
+    },
+    "blind16-37": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45301",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45301:p12"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45301:p12",
+        "clause": "For the MFA program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 100000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 99000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "For the MFA program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+      "note": "Faltan mil dólares para alcanzar la contrapartida."
+    },
+    "blind16-38": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "22638",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22638:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22638:p7",
+        "clause": "In this case, the PI must clearly demonstrate how they will foster research partnerships or capacity-building at the MSI as a primary goal of the proposed work.",
+        "check": "review_scope",
+        "facts": [
+          "pi_at_msi",
+          "msi_capacity_building_primary_goal",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_at_msi:1",
+            "value": false,
+            "observed_on": "2023-01-08"
+          },
+          {
+            "id": "exp:msi_capacity_building_primary_goal:1",
+            "value": false,
+            "observed_on": "2023-01-11"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-01-10"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "In this case, the PI must clearly demonstrate how they will foster research partnerships or capacity-building at the MSI as a primary goal of the proposed work.",
+      "note": "El objetivo exigido carece de sustento y el diseño no puede cambiar."
+    },
+    "blind16-39": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23528",
+      "deadline": "2023-05-25",
+      "version": "Inicial",
+      "citations": [
+        "23528:p5"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23528:p5",
+        "clause": "Invitations to submit full proposals are conditioned upon full participation in the workshops by the proposing team.",
+        "check": "review_applicant",
+        "facts": [
+          "full_workshop_participation_confirmed",
+          "invited_to_submit_full_proposal",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:full_workshop_participation_confirmed:1",
+            "value": false,
+            "observed_on": "2023-05-13"
+          },
+          {
+            "id": "exp:invited_to_submit_full_proposal:1",
+            "value": false,
+            "observed_on": "2023-05-14"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-05-13"
+          }
+        ],
+        "as_of": "2023-05-18"
+      },
+      "query": "Invitations to submit full proposals are conditioned upon full participation in the workshops by the proposing team.",
+      "note": "El equipo fijado perdió el acceso a la etapa de propuesta completa."
+    },
+    "blind16-40": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202501091",
+      "deadline": "2025-01-09",
+      "version": "Inicial",
+      "citations": [
+        "202501091:p9"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202501091:p9",
+        "clause": "You may submit only one application under this notice. However, distinct collecting entities within a larger organization, such as a university’s library and museum or two historic sites within a historical society, may each apply separately.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_collecting_entity_applications",
+          "prior_distinct_collecting_entity_applications"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_collecting_entity_applications:1",
+            "value": 0,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:prior_distinct_collecting_entity_applications:1",
+            "value": 1,
+            "observed_on": "2024-12-31"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You may submit only one application under this notice. However, distinct collecting entities within a larger organization, such as a university’s library and museum or two historic sites within a historical society, may each apply separately.",
+      "note": "Otra entidad de colección de la misma universidad puede concursar por separado."
+    },
+    "blind16-41": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202501091",
+      "deadline": "2025-01-09",
+      "version": "Inicial",
+      "citations": [
+        "202501091:p8"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202501091:p8",
+        "clause": "You may request up to $10,000. This includes the sum of direct and indirect costs. If your project takes place in a non-contiguous state or jurisdiction, you may request up to an additional $5,000 to cover increased travel and shipping costs from outside the state or jurisdiction, for a project total of up to $15,000.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "project_in_non_contiguous_jurisdiction",
+          "extra_travel_shipping_from_outside_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 10500,
+            "observed_on": "2024-12-28"
+          },
+          {
+            "id": "exp:project_in_non_contiguous_jurisdiction:1",
+            "value": false,
+            "observed_on": "2024-12-29"
+          },
+          {
+            "id": "exp:extra_travel_shipping_from_outside_usd:1",
+            "value": 0,
+            "observed_on": "2024-12-28"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You may request up to $10,000. This includes the sum of direct and indirect costs. If your project takes place in a non-contiguous state or jurisdiction, you may request up to an additional $5,000 to cover increased travel and shipping costs from outside the state or jurisdiction, for a project total of up to $15,000.",
+      "note": "La sede continental tiene un máximo de diez mil dólares."
+    },
+    "blind16-42": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "20250506",
+      "deadline": "2025-05-06",
+      "version": "Inicial",
+      "citations": [
+        "20250506:p2"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "20250506:p2",
+        "clause": "Projects must start between February 1, 2026, and September 1, 2026.",
+        "check": "review_scope",
+        "facts": [
+          "project_start_date"
+        ],
+        "observations": [
+          {
+            "id": "exp:project_start_date:1",
+            "value": "2026-09-01",
+            "observed_on": "2025-04-26"
+          }
+        ],
+        "as_of": "2025-04-29"
+      },
+      "query": "Projects must start between February 1, 2026, and September 1, 2026.",
+      "note": "La fecha de inicio coincide con el último día de la ventana."
+    },
+    "blind16-43": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "45301",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45301:p12"
+      ],
+      "checks": {
+        "review_budget": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45301:p12",
+        "clause": "For the MFA program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 100000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 83000,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": false,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "For the MFA program, awardees must provide funds from non-federal sources in an amount that is equal to or greater than the amount of the federal award.",
+      "note": "La aportación fija es insuficiente."
+    },
+    "blind16-44": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "45323",
+      "deadline": "2024-11-15",
+      "version": "Inicial",
+      "citations": [
+        "45323:p12"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "45323:p12",
+        "clause": "Large Project $25,001 - $75,000 At least 1:1 cost share from non-federal sources is required.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Large Project",
+            "observed_on": "2024-11-05"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 35000,
+            "observed_on": "2024-11-04"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 34500,
+            "observed_on": "2024-11-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-11-04"
+          }
+        ],
+        "as_of": "2024-11-08"
+      },
+      "query": "Large Project $25,001 - $75,000 At least 1:1 cost share from non-federal sources is required.",
+      "note": "La contrapartida del tramo seleccionado necesita quinientos dólares adicionales."
+    },
+    "blind16-45": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "22638",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22638:p7"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22638:p7",
+        "clause": "An individual may be the principal investigator (PI) or co-PI for only one proposal for this program; i.e., no investigator, PI or co-PI, can be listed on the NSF proposal cover sheet on more than one proposal to the Build and Broaden Program per year.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_b2_pi_or_co_pi_proposals_in_year"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_b2_pi_or_co_pi_proposals_in_year:1",
+            "value": 0,
+            "observed_on": "2023-01-10"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "An individual may be the principal investigator (PI) or co-PI for only one proposal for this program; i.e., no investigator, PI or co-PI, can be listed on the NSF proposal cover sheet on more than one proposal to the Build and Broaden Program per year.",
+      "note": "Esta es la única propuesta anual para la persona."
+    },
+    "blind16-46": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "22638",
+      "deadline": "2023-01-19",
+      "version": "Inicial",
+      "citations": [
+        "22638:p7"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "22638:p7",
+        "clause": "In this case, the PI must clearly demonstrate how they will foster research partnerships or capacity-building at the MSI as a primary goal of the proposed work.",
+        "check": "review_scope",
+        "facts": [
+          "pi_at_msi",
+          "msi_capacity_building_primary_goal",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:pi_at_msi:1",
+            "value": false,
+            "observed_on": "2023-01-08"
+          },
+          {
+            "id": "exp:msi_capacity_building_primary_goal:1",
+            "value": false,
+            "observed_on": "2023-01-11"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": false,
+            "observed_on": "2023-01-10"
+          }
+        ],
+        "as_of": "2023-01-12"
+      },
+      "query": "In this case, the PI must clearly demonstrate how they will foster research partnerships or capacity-building at the MSI as a primary goal of the proposed work.",
+      "note": "La capacidad de la contraparte debe convertirse en un objetivo principal."
+    },
+    "blind16-47": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202501091",
+      "deadline": "2025-01-09",
+      "version": "Inicial",
+      "citations": [
+        "202501091:p9"
+      ],
+      "checks": {
+        "review_applicant": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202501091:p9",
+        "clause": "You may submit only one application under this notice. However, distinct collecting entities within a larger organization, such as a university’s library and museum or two historic sites within a historical society, may each apply separately.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_same_collecting_entity_applications",
+          "prior_distinct_collecting_entity_applications",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_same_collecting_entity_applications:1",
+            "value": 1,
+            "observed_on": "2025-01-01"
+          },
+          {
+            "id": "exp:prior_distinct_collecting_entity_applications:1",
+            "value": 1,
+            "observed_on": "2024-12-31"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": false,
+            "observed_on": "2024-12-28"
+          }
+        ],
+        "as_of": "2025-01-02"
+      },
+      "query": "You may submit only one application under this notice. However, distinct collecting entities within a larger organization, such as a university’s library and museum or two historic sites within a historical society, may each apply separately.",
+      "note": "Hay que resolver el duplicado de la misma entidad antes del envío."
+    },
+    "blind16-48": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24512",
+      "deadline": "2024-03-12",
+      "version": "Inicial",
+      "citations": [
+        "24512:p7"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24512:p7",
+        "clause": "Funding of partnering institutions should be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+        "check": "review_scope",
+        "facts": [
+          "separate_awards",
+          "collaboration_as_subawards",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separate_awards:1",
+            "value": true,
+            "observed_on": "2024-02-29"
+          },
+          {
+            "id": "exp:collaboration_as_subawards:1",
+            "value": false,
+            "observed_on": "2024-03-01"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2024-03-01"
+          }
+        ],
+        "as_of": "2024-03-05"
+      },
+      "query": "Funding of partnering institutions should be requested via subawards; separately submitted collaborative proposals will not be accepted.",
+      "note": "El procedimiento fijado está expresamente excluido."
+    }
+  }
+}

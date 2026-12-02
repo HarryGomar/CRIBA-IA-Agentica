@@ -1,0 +1,864 @@
+{
+  "source": "blind-gemini-preparation.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "draft_and_audit",
+  "revision_sha256": "185d333b589e36a7d546e9f4fe5921d43dc6bbfc67622b1fe5a0f181ab872c5f",
+  "cohort": 15,
+  "matched": [
+    "reserve-01",
+    "reserve-02",
+    "reserve-03",
+    "reserve-04",
+    "reserve-05",
+    "reserve-06",
+    "reserve-07",
+    "reserve-08",
+    "reserve-09",
+    "reserve-10",
+    "reserve-11",
+    "reserve-12",
+    "reserve-13",
+    "reserve-14",
+    "reserve-15"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 6,
+      "checks_correct": 6,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 5,
+      "budgets_correct": 0,
+      "budgets_checked": 4,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 12,
+      "checks_correct": 11,
+      "decisive_page_correct": 14,
+      "decisive_clause_correct": 11,
+      "decisive_facts_correct": 6,
+      "passed": 2,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 3,
+      "eligible_cases": 5,
+      "budgets_correct": 4,
+      "budgets_checked": 4,
+      "input_tokens": 56117,
+      "output_tokens": 8564,
+      "mean_seconds": 27.803,
+      "median_seconds": 15.419,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 15,
+      "checks_correct": 14,
+      "decisive_page_correct": 15,
+      "decisive_clause_correct": 14,
+      "decisive_facts_correct": 12,
+      "passed": 10,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 5,
+      "eligible_cases": 5,
+      "budgets_correct": 4,
+      "budgets_checked": 4,
+      "input_tokens": 134123,
+      "output_tokens": 18543,
+      "mean_seconds": 71.698,
+      "median_seconds": 52.952,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "reserve-04",
+        "reserve-05",
+        "reserve-14"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "reserve-01",
+        "reserve-04",
+        "reserve-09"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "reserve-01",
+        "reserve-04",
+        "reserve-07",
+        "reserve-09",
+        "reserve-10",
+        "reserve-12"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "reserve-01",
+        "reserve-04",
+        "reserve-05",
+        "reserve-07",
+        "reserve-09",
+        "reserve-10",
+        "reserve-12",
+        "reserve-14"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 16,
+      "cases": [
+        "reserve-01",
+        "reserve-03",
+        "reserve-04",
+        "reserve-06",
+        "reserve-09",
+        "reserve-10",
+        "reserve-12",
+        "reserve-14",
+        "reserve-15"
+      ]
+    },
+    "revisor": {
+      "count": 12,
+      "cases": [
+        "reserve-01",
+        "reserve-02",
+        "reserve-03",
+        "reserve-04",
+        "reserve-07",
+        "reserve-09",
+        "reserve-12",
+        "reserve-14",
+        "reserve-15"
+      ]
+    },
+    "validacion": {
+      "count": 2,
+      "cases": [
+        "reserve-05",
+        "reserve-07"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "reserve-01",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 54.399,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización es una entidad sin fines de lucro que no recibió fondos en el ciclo FY2024, cumpliendo con la elegibilidad establecida.",
+          "citations": [
+            "348608:p6",
+            "exp:applicant_type:1",
+            "exp:wanto_award_fy2024:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado la lista de tres subvenciones previas con contactos y resultados, cumpliendo con el requisito de capacidad programática y la fecha de terminación vigente al 27 de junio de 2025.",
+          "citations": [
+            "348764:p1",
+            "exp:summary:0",
+            "exp:latest_prior_completion:1",
+            "exp:prior_comparable_grants:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante demuestra experiencia en preaprendizaje y cuenta con tres proyectos comparables finalizados antes del 27 de junio de 2025.",
+          "citations": [
+            "348764:p1",
+            "exp:summary:0",
+            "exp:latest_prior_completion:1",
+            "exp:prior_comparable_grants:1",
+            "exp:women_apprenticeship_experience:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de USD 680,000 está dentro del rango de USD 350,000 a USD 750,000. Los servicios de apoyo (USD 97,000) representan el 14.26% del total, cumpliendo con el tope máximo del 15%. No se requiere contrapartida.",
+          "citations": [
+            "348608:p6",
+            "exp:request_usd:1",
+            "exp:supportive_services_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una entidad sin fines de lucro y no fue beneficiario del ciclo FY2024, cumpliendo con la elegibilidad establecida.",
+          "citations": [
+            "348608:p6",
+            "exp:applicant_type:1",
+            "exp:wanto_award_fy2024:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-02",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 36.748,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El solicitante es inelegible por haber sido beneficiario de una subvención WANTO en el ejercicio fiscal 2024.",
+          "citations": [
+            "348608:p6",
+            "exp:summary:0",
+            "exp:wanto_award_fy2024:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-03",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 18.241,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el acuerdo con el patrocinador y la hoja de rubros de finanzas, cumpliendo con los requisitos documentales básicos del inventario.",
+          "citations": [
+            "348608:p19",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad es una organización sin fines de lucro, cuenta con registro SAM activo y no fue beneficiaria de fondos WANTO en el ejercicio fiscal 2024.",
+          "citations": [
+            "348608:p6",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:wanto_award_fy2024:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante demuestra capacidad programática en mantenimiento industrial y cuenta con registro SAM activo, cumpliendo con los requisitos de alcance.",
+          "citations": [
+            "348608:p16",
+            "exp:summary:0",
+            "exp:sam_active:1",
+            "exp:women_apprenticeship_experience:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-04",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 25.482,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La enmienda exime a Categoría A de adjuntar el cuadro. ETA usa los datos de desempeño de PY2022.",
+          "citations": [
+            "338727:p3",
+            "exp:applicant_type:1",
+            "exp:available_py2022_outcomes:1",
+            "exp:prior_nfjp_cst_2020_2023:1",
+            "exp:past_performance_chart_attached:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante califica como Category A al haber sido beneficiario de Career Services and Training de NFJP en el periodo 2020-2023, lo cual le exime de presentar datos de desempeño pasado adicionales, ya que ETA utilizará los datos del PY2022.",
+          "citations": [
+            "338727:p3",
+            "exp:applicant_type:1",
+            "exp:available_py2022_outcomes:1",
+            "exp:prior_nfjp_cst_2020_2023:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la presentación de una solicitud distinta por estado y la descripción de la población objetivo en el área de servicio propuesta.",
+          "citations": [
+            "336391:p9",
+            "exp:area_state_count:1",
+            "exp:field_14_states:1",
+            "exp:participant_enrollment:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria no requiere fondos de contrapartida ni fondos de emparejamiento, por lo que el monto solicitado de 800,000 USD es admisible sin requisitos adicionales de match.",
+          "citations": [
+            "336391:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-05",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 106.082,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "Separar las solicitudes y revisar el formulario de cada territorio antes del cierre.",
+          "citations": [
+            "338727:p2",
+            "exp:summary:0",
+            "exp:area_state_count:1",
+            "exp:field_14_states:1",
+            "exp:separate_application_packages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-06",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 47.75,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La población objetivo propuesta (empleados de almacenes de paquetería) no cumple con el requisito de servir a trabajadores agrícolas migrantes y estacionales elegibles.",
+          "citations": [
+            "336391:p65",
+            "exp:summary:0",
+            "exp:supports_eligible_farmworkers_or_dependents:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-07",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 44.435,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto atiende a la población elegible de 55 años o más en Kentucky y Tennessee, cumpliendo con la intención del programa de servicios a participantes con limitadas perspectivas de empleo.",
+          "citations": [
+            "336502:p17",
+            "exp:summary:0",
+            "exp:national_service_state_count:1",
+            "exp:participants_at_least_55:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La convocatoria exige 10% del costo total del proyecto. La contrapartida mínima es USD 500,000 y el expediente documenta USD 450,000. Finanzas debe acreditar USD 50,000 adicionales.",
+          "citations": [
+            "336502:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1"
+          ],
+          "required_match_usd": 500000,
+          "shortfall_usd": 50000
+        }
+      ]
+    },
+    {
+      "case": "reserve-08",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "descartar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 120.097,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-09",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 30.415,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización es una entidad sin fines de lucro con registro federal activo en Puerto Rico, cumpliendo con la elegibilidad de solicitante.",
+          "citations": [
+            "350186:p1",
+            "exp:applicant_location:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante está exento del requisito de presentar el PDF de StatsAmerica Big Radius Tool conforme a la enmienda para territorios y posesiones de EE. UU.",
+          "citations": [
+            "350186:p1",
+            "exp:statsamerica_pdf:1",
+            "exp:territory_or_possession:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante es un territorio de EE. UU. y está exento de presentar el PDF de StatsAmerica Big Radius Tool, por lo que la ausencia del documento en el inventario F11 no bloquea la solicitud.",
+          "citations": [
+            "350186:p1",
+            "exp:statsamerica_pdf:1",
+            "exp:territory_or_possession:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante opera en Puerto Rico y cumple con el radio de 50 millas continuas al reportar 34 millas, estando exento de la validación mediante StatsAmerica por ser territorio.",
+          "citations": [
+            "350186:p1",
+            "exp:summary:0",
+            "exp:largest_continuous_driving_miles:1",
+            "exp:physical_location_in_service_area:1",
+            "exp:territory_or_possession:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-10",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 56.297,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una entidad sin fines de lucro con sede en Ohio, lo cual es elegible bajo la convocatoria. No califica como territorio o posesión de EE. UU., por lo que no aplica la exención de E10.",
+          "citations": [
+            "350186:p1",
+            "exp:applicant_location:1",
+            "exp:applicant_type:1",
+            "exp:territory_or_possession:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-11",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 13.004,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-12",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 29.272,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se confirma la recepción de cartas de empleadores, plan de evaluación y registro de oferta con créditos, conforme a lo solicitado en la guía PAPPG aplicada por la convocatoria.",
+          "citations": [
+            "24584:p5",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se alinea con el Track 1, incluyendo créditos académicos y participación de empleadores. La restricción previa de siete años ha sido eliminada.",
+          "citations": [
+            "24584:p2",
+            "exp:summary:0",
+            "exp:credit_bearing_courses:1",
+            "exp:prior_ate_award_within_seven_years:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-13",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 28.132,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-14",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 15.871,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Becas puras. USD 930,000 de USD 1,500,000 (62.00%). El mínimo es 60% o USD 900,000.",
+          "citations": [
+            "25514:p9",
+            "exp:summary:0",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La investigadora principal es docente en la disciplina elegible y la institución no presenta becas S-STEM activas en la misma disciplina.",
+          "citations": [
+            "25514:p9",
+            "exp:summary:0",
+            "exp:active_same_discipline_award:1",
+            "exp:pi_teaches_eligible_discipline:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha presentado la carta de la oficina de ayuda financiera y el cálculo de necesidad no cubierta, cumpliendo con los requisitos de justificación de elegibilidad.",
+          "citations": [
+            "25514:p11",
+            "exp:financial_aid_signed_letter:1",
+            "exp:documents:0"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-15",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 32.206,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha presentado la carta de necesidad no cubierta firmada por la oficina de ayuda financiera, cumpliendo con el requisito de justificación de elegibilidad.",
+          "citations": [
+            "25514:p11",
+            "exp:financial_aid_signed_letter:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La investigadora principal enseña la disciplina elegible, cumpliendo con los requisitos de liderazgo para Track 2.",
+          "citations": [
+            "25514:p9",
+            "exp:pi_teaches_eligible_discipline:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se ajusta a la duración máxima de 6 años y el solicitante es una institución elegible.",
+          "citations": [
+            "25514:p5",
+            "exp:project_years:1",
+            "exp:applicant_type:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

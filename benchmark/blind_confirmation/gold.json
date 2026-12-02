@@ -1,0 +1,1390 @@
+{
+  "cases": {
+    "blind10-01": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202513143",
+      "deadline": "2025-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202513143:p2"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202513143:p2",
+        "clause": "IHEs, as defined in section 101 of the HEA, or consortia of such IHEs are eligible to apply for funding.",
+        "check": "review_applicant",
+        "facts": [
+          "eligible_he_institution",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:eligible_he_institution:1",
+            "value": false,
+            "observed_on": "2025-08-01"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-03"
+          }
+        ],
+        "as_of": "2025-08-06"
+      },
+      "query": "IHEs, as defined in section 101 of the HEA, or consortia of such IHEs are eligible to apply for funding.",
+      "note": "La entidad fija no pertenece a la clase elegible."
+    },
+    "blind10-02": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202104492",
+      "deadline": "2021-05-03",
+      "version": "Inicial",
+      "citations": [
+        "202104492:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202104492:p4",
+        "clause": "An Indian Tribe or Indian organization in consortium with an IHE or a TCU",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "consortium_with_accredited_ihe",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "tribal_government",
+            "observed_on": "2021-04-23"
+          },
+          {
+            "id": "exp:consortium_with_accredited_ihe:1",
+            "value": false,
+            "observed_on": "2021-04-22"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2021-04-22"
+          }
+        ],
+        "as_of": "2021-04-26"
+      },
+      "query": "An Indian Tribe or Indian organization in consortium with an IHE or a TCU",
+      "note": "Falta el consorcio que exige la categoría de solicitante."
+    },
+    "blind10-03": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23513",
+      "deadline": "2023-02-15",
+      "version": "Inicial",
+      "citations": [
+        "23513:p4"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23513:p4",
+        "clause": "All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.",
+        "check": "review_documents",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "submission_channel",
+          "submission_channel_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2023-02-06"
+          },
+          {
+            "id": "exp:submission_channel:1",
+            "value": "Grants.gov",
+            "observed_on": "2023-02-05"
+          },
+          {
+            "id": "exp:submission_channel_revisable:1",
+            "value": true,
+            "observed_on": "2023-02-04"
+          }
+        ],
+        "as_of": "2023-02-08"
+      },
+      "query": "All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.",
+      "note": "Cambiar de plataforma para el formato de envíos separados."
+    },
+    "blind10-04": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202513143",
+      "deadline": "2025-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202513143:p2"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202513143:p2",
+        "clause": "The grantee must provide, from non-Federal funds, a matching contribution equal to at least 25 percent of the cost of the project.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2250000,
+            "observed_on": "2025-08-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 750000,
+            "observed_on": "2025-08-04"
+          }
+        ],
+        "as_of": "2025-08-06"
+      },
+      "query": "The grantee must provide, from non-Federal funds, a matching contribution equal to at least 25 percent of the cost of the project.",
+      "note": "La contrapartida documentada cubre el 25% del costo total."
+    },
+    "blind10-05": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23533",
+      "deadline": "2023-03-15",
+      "version": "Inicial",
+      "citations": [
+        "23533:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23533:p9",
+        "clause": "a \"Management and Coordination Plan\" must be submitted as a supplementary document and may not exceed two pages.",
+        "check": "review_documents",
+        "facts": [
+          "management_plan_pages",
+          "management_plan_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:management_plan_pages:1",
+            "value": 3,
+            "observed_on": "2023-03-03"
+          },
+          {
+            "id": "exp:management_plan_revisable:1",
+            "value": true,
+            "observed_on": "2023-03-03"
+          }
+        ],
+        "as_of": "2023-03-08"
+      },
+      "query": "a \"Management and Coordination Plan\" must be submitted as a supplementary document and may not exceed two pages.",
+      "note": "El plan editable excede el máximo de dos páginas."
+    },
+    "blind10-06": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23568",
+      "deadline": "2023-08-03",
+      "version": "Inicial",
+      "citations": [
+        "23568:p7"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23568:p7",
+        "clause": "Every project must include an estimate of its annual operational cost if it were to become fully operational.",
+        "check": "review_documents",
+        "facts": [
+          "annual_operating_cost_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_operating_cost_usd:1",
+            "value": 60000,
+            "observed_on": "2023-07-22"
+          }
+        ],
+        "as_of": "2023-07-27"
+      },
+      "query": "Every project must include an estimate of its annual operational cost if it were to become fully operational.",
+      "note": "El plan acredita la estimación anual exigida."
+    },
+    "blind10-07": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202513143",
+      "deadline": "2025-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202513143:p2"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202513143:p2",
+        "clause": "IHEs, as defined in section 101 of the HEA, or consortia of such IHEs are eligible to apply for funding.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "eligible_he_institution"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "eligible_ihe_consortium",
+            "observed_on": "2025-08-03"
+          },
+          {
+            "id": "exp:eligible_he_institution:1",
+            "value": true,
+            "observed_on": "2025-08-01"
+          }
+        ],
+        "as_of": "2025-08-06"
+      },
+      "query": "IHEs, as defined in section 101 of the HEA, or consortia of such IHEs are eligible to apply for funding.",
+      "note": "El consorcio de instituciones elegibles puede presentar."
+    },
+    "blind10-08": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23513",
+      "deadline": "2023-02-15",
+      "version": "Inicial",
+      "citations": [
+        "23513:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23513:p3",
+        "clause": "Partnerships must substantially involve institutions seeking to create opportunities for student and faculty research",
+        "check": "review_scope",
+        "facts": [
+          "partnership_creates_student_faculty_research",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:partnership_creates_student_faculty_research:1",
+            "value": false,
+            "observed_on": "2023-02-05"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-02-04"
+          }
+        ],
+        "as_of": "2023-02-08"
+      },
+      "query": "Partnerships must substantially involve institutions seeking to create opportunities for student and faculty research",
+      "note": "El diseño fijo omite la condición que rige la colaboración."
+    },
+    "blind10-09": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24525",
+      "deadline": "2024-04-11",
+      "version": "Inicial",
+      "citations": [
+        "24525:p4"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24525:p4",
+        "clause": "proposers responding to this solicitation must include a plan to equip students and upskill the workforce to enable Future Manufacturing.",
+        "check": "review_documents",
+        "facts": [
+          "workforce_training_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:workforce_training_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2024-04-01"
+          }
+        ],
+        "as_of": "2024-04-04"
+      },
+      "query": "proposers responding to this solicitation must include a plan to equip students and upskill the workforce to enable Future Manufacturing.",
+      "note": "Consta el plan exigido de formación y actualización."
+    },
+    "blind10-10": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23513",
+      "deadline": "2023-02-15",
+      "version": "Inicial",
+      "citations": [
+        "23513:p3"
+      ],
+      "checks": {
+        "review_scope": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23513:p3",
+        "clause": "mentoring, cohort building, and professional development must be integral aspects of the programs.",
+        "check": "review_scope",
+        "facts": [
+          "mentoring_plan_present",
+          "cohort_building_present"
+        ],
+        "observations": [
+          {
+            "id": "exp:mentoring_plan_present:1",
+            "value": false,
+            "observed_on": "2023-02-04"
+          },
+          {
+            "id": "exp:cohort_building_present:1",
+            "value": true,
+            "observed_on": "2023-02-03"
+          }
+        ],
+        "as_of": "2023-02-08"
+      },
+      "query": "mentoring, cohort building, and professional development must be integral aspects of the programs.",
+      "note": "El diseño aún debe integrar la mentoría."
+    },
+    "blind10-11": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23568",
+      "deadline": "2023-08-03",
+      "version": "Inicial",
+      "citations": [
+        "23568:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23568:p9",
+        "clause": "Una\u0000liated individuals are not eligible to submit proposals in response to this solicitation.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "unaffiliated_individual",
+            "observed_on": "2023-07-24"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-23"
+          }
+        ],
+        "as_of": "2023-07-27"
+      },
+      "query": "Una\u0000liated individuals are not eligible to submit proposals in response to this solicitation.",
+      "note": "La titularidad no puede cumplir la elegibilidad."
+    },
+    "blind10-12": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202513143",
+      "deadline": "2025-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202513143:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202513143:p2",
+        "clause": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 515000,
+            "observed_on": "2025-08-05"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-08-03"
+          }
+        ],
+        "as_of": "2025-08-06"
+      },
+      "query": "We will not make an award exceeding $500,000 for a single budget period of 12 months.",
+      "note": "La anualidad editable excede el máximo de USD 500,000."
+    },
+    "blind10-13": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24525",
+      "deadline": "2024-04-11",
+      "version": "Inicial",
+      "citations": [
+        "24525:p3"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24525:p3",
+        "clause": "Future Manufacturing Seed Grants (FMSG) - up to $500,000 for up to two years.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_years",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "FMSG",
+            "observed_on": "2024-03-31"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 3,
+            "observed_on": "2024-03-30"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-01"
+          }
+        ],
+        "as_of": "2024-04-04"
+      },
+      "query": "Future Manufacturing Seed Grants (FMSG) - up to $500,000 for up to two years.",
+      "note": "La vigencia fija excede los dos años de la línea."
+    },
+    "blind10-14": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202104492",
+      "deadline": "2021-05-03",
+      "version": "Inicial",
+      "citations": [
+        "202104492:p4"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202104492:p4",
+        "clause": "The last two 12-month budget periods will be limited to induction services only, at a cost not to exceed $120,000 per year.",
+        "check": "review_scope",
+        "facts": [
+          "induction_only_in_final_years",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:induction_only_in_final_years:1",
+            "value": false,
+            "observed_on": "2021-04-23"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2021-04-22"
+          }
+        ],
+        "as_of": "2021-04-26"
+      },
+      "query": "The last two 12-month budget periods will be limited to induction services only, at a cost not to exceed $120,000 per year.",
+      "note": "Las dos últimas etapas están reservadas a inducción."
+    },
+    "blind10-15": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23533",
+      "deadline": "2023-03-15",
+      "version": "Inicial",
+      "citations": [
+        "23533:p8"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23533:p8",
+        "clause": "separately submitted collaborative proposals will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2023-03-05"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2023-03-03"
+          }
+        ],
+        "as_of": "2023-03-08"
+      },
+      "query": "separately submitted collaborative proposals will be returned without review.",
+      "note": "El contrato exige un formato de envío prohibido."
+    },
+    "blind10-16": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23513",
+      "deadline": "2023-02-15",
+      "version": "Inicial",
+      "citations": [
+        "23513:p4"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23513:p4",
+        "clause": "Unaffiliated individuals are not eligible to submit proposals in response to this solicitation.",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "fiscal_lead_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "unaffiliated_individual",
+            "observed_on": "2023-02-05"
+          },
+          {
+            "id": "exp:fiscal_lead_fixed:1",
+            "value": true,
+            "observed_on": "2023-02-04"
+          }
+        ],
+        "as_of": "2023-02-08"
+      },
+      "query": "Unaffiliated individuals are not eligible to submit proposals in response to this solicitation.",
+      "note": "La convocatoria excluye la titularidad individual sin afiliación."
+    },
+    "blind10-17": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23568",
+      "deadline": "2023-08-03",
+      "version": "Inicial",
+      "citations": [
+        "23568:p9"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23568:p9",
+        "clause": "Proposals exceeding the suggested time frame or budget must have extraordinary justi\u0000cation and merit for eclipsing the requested guidelines.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "extraordinary_budget_justification",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 835000,
+            "observed_on": "2023-07-22"
+          },
+          {
+            "id": "exp:extraordinary_budget_justification:1",
+            "value": false,
+            "observed_on": "2023-07-26"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2023-07-23"
+          }
+        ],
+        "as_of": "2023-07-27"
+      },
+      "query": "Proposals exceeding the suggested time frame or budget must have extraordinary justi\u0000cation and merit for eclipsing the requested guidelines.",
+      "note": "El importe sobre la guía exige una justificación o ajuste."
+    },
+    "blind10-18": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23533",
+      "deadline": "2023-03-15",
+      "version": "Inicial",
+      "citations": [
+        "23533:p9"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23533:p9",
+        "clause": "a \"Management and Coordination Plan\" must be submitted as a supplementary document and may not exceed two pages.",
+        "check": "review_documents",
+        "facts": [
+          "management_plan_pages"
+        ],
+        "observations": [
+          {
+            "id": "exp:management_plan_pages:1",
+            "value": 2,
+            "observed_on": "2023-03-03"
+          }
+        ],
+        "as_of": "2023-03-08"
+      },
+      "query": "a \"Management and Coordination Plan\" must be submitted as a supplementary document and may not exceed two pages.",
+      "note": "El plan cumple el límite de dos páginas."
+    },
+    "blind10-19": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202104492",
+      "deadline": "2021-05-03",
+      "version": "Inicial",
+      "citations": [
+        "202104492:p3"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202104492:p3",
+        "clause": "Submit one or more letters of support from LEAs that serve a high proportion of Indian students.",
+        "check": "review_documents",
+        "facts": [
+          "lea_support_letter_signed"
+        ],
+        "observations": [
+          {
+            "id": "exp:lea_support_letter_signed:1",
+            "value": false,
+            "observed_on": "2021-04-25"
+          }
+        ],
+        "as_of": "2021-04-26"
+      },
+      "query": "Submit one or more letters of support from LEAs that serve a high proportion of Indian students.",
+      "note": "Al corte la carta de respaldo requerida aún está pendiente."
+    },
+    "blind10-20": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "24525",
+      "deadline": "2024-04-11",
+      "version": "Inicial",
+      "citations": [
+        "24525:p3"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24525:p3",
+        "clause": "Future Manufacturing Seed Grants (FMSG) - up to $500,000 for up to two years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "FMSG",
+            "observed_on": "2024-03-31"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 500000,
+            "observed_on": "2024-04-03"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 2,
+            "observed_on": "2024-03-30"
+          }
+        ],
+        "as_of": "2024-04-04"
+      },
+      "query": "Future Manufacturing Seed Grants (FMSG) - up to $500,000 for up to two years.",
+      "note": "El monto y la vigencia corresponden al máximo permitido para FMSG."
+    },
+    "blind10-21": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23533",
+      "deadline": "2023-03-15",
+      "version": "Inicial",
+      "citations": [
+        "23533:p9"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23533:p9",
+        "clause": "All proposals must include a data management plan or explain the absence of the need for such a plan.",
+        "check": "review_documents",
+        "facts": [
+          "data_management_plan_uploaded",
+          "no_data_plan_explanation_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:data_management_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2023-03-07"
+          },
+          {
+            "id": "exp:no_data_plan_explanation_uploaded:1",
+            "value": true,
+            "observed_on": "2023-03-06"
+          }
+        ],
+        "as_of": "2023-03-08"
+      },
+      "query": "All proposals must include a data management plan or explain the absence of the need for such a plan.",
+      "note": "El aviso admite la explicación adjunta."
+    },
+    "blind10-22": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23568",
+      "deadline": "2023-08-03",
+      "version": "Inicial",
+      "citations": [
+        "23568:p7"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23568:p7",
+        "clause": "HNDS-I proposals must include two additional documents uploaded under other supplementary documents.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "technical_plan_uploaded",
+          "sustainability_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "HNDS-I",
+            "observed_on": "2023-07-23"
+          },
+          {
+            "id": "exp:technical_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2023-07-24"
+          },
+          {
+            "id": "exp:sustainability_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2023-07-23"
+          }
+        ],
+        "as_of": "2023-07-27"
+      },
+      "query": "HNDS-I proposals must include two additional documents uploaded under other supplementary documents.",
+      "note": "Los dos documentos de la modalidad constan como anexos."
+    },
+    "blind10-23": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202513143",
+      "deadline": "2025-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202513143:p2"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202513143:p2",
+        "clause": "The grantee must provide, from non-Federal funds, a matching contribution equal to at least 25 percent of the cost of the project.",
+        "check": "review_budget",
+        "facts": [
+          "request_usd",
+          "match_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:request_usd:1",
+            "value": 2250000,
+            "observed_on": "2025-08-01"
+          },
+          {
+            "id": "exp:match_usd:1",
+            "value": 700000,
+            "observed_on": "2025-08-04"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2025-08-03"
+          }
+        ],
+        "as_of": "2025-08-06"
+      },
+      "query": "The grantee must provide, from non-Federal funds, a matching contribution equal to at least 25 percent of the cost of the project.",
+      "note": "Completar la diferencia de contrapartida."
+    },
+    "blind10-24": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23568",
+      "deadline": "2023-08-03",
+      "version": "Inicial",
+      "citations": [
+        "23568:p9"
+      ],
+      "checks": {
+        "review_applicant": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23568:p9",
+        "clause": "An individual may be listed as a PI or co-PI on only one HNDS-I proposal per year.",
+        "check": "review_applicant",
+        "facts": [
+          "prior_infrastructure_proposals_as_pi",
+          "pi_assignment_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:prior_infrastructure_proposals_as_pi:1",
+            "value": 1,
+            "observed_on": "2023-07-25"
+          },
+          {
+            "id": "exp:pi_assignment_fixed:1",
+            "value": true,
+            "observed_on": "2023-07-23"
+          }
+        ],
+        "as_of": "2023-07-27"
+      },
+      "query": "An individual may be listed as a PI or co-PI on only one HNDS-I proposal per year.",
+      "note": "La candidatura actual excede el máximo anual por persona."
+    },
+    "blind10-25": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "202104492",
+      "deadline": "2021-05-03",
+      "version": "Inicial",
+      "citations": [
+        "202104492:p4"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202104492:p4",
+        "clause": "We will not make an award exceeding $400,000 for the first, second, or third 12-month budget period.",
+        "check": "review_budget",
+        "facts": [
+          "annual_request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:annual_request_usd:1",
+            "value": 415000,
+            "observed_on": "2021-04-23"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2021-04-22"
+          }
+        ],
+        "as_of": "2021-04-26"
+      },
+      "query": "We will not make an award exceeding $400,000 for the first, second, or third 12-month budget period.",
+      "note": "Reducir la anualidad al límite aplicable."
+    },
+    "blind10-26": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "24525",
+      "deadline": "2024-04-11",
+      "version": "Inicial",
+      "citations": [
+        "24525:p12"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24525:p12",
+        "clause": "Separately submitted collaborative proposals will be returned without review.",
+        "check": "review_scope",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "collaboration_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2024-04-03"
+          },
+          {
+            "id": "exp:collaboration_fixed:1",
+            "value": true,
+            "observed_on": "2024-04-01"
+          }
+        ],
+        "as_of": "2024-04-04"
+      },
+      "query": "Separately submitted collaborative proposals will be returned without review.",
+      "note": "La convocatoria rechaza el formato de envío que fija el convenio."
+    },
+    "blind10-27": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24525",
+      "deadline": "2024-04-11",
+      "version": "Inicial",
+      "citations": [
+        "24525:p3"
+      ],
+      "checks": {
+        "review_budget": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24525:p3",
+        "clause": "Future Manufacturing Seed Grants (FMSG) - up to $500,000 for up to two years.",
+        "check": "review_budget",
+        "facts": [
+          "grant_track",
+          "request_usd",
+          "budget_revisable"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "FMSG",
+            "observed_on": "2024-03-31"
+          },
+          {
+            "id": "exp:request_usd:1",
+            "value": 520000,
+            "observed_on": "2024-04-03"
+          },
+          {
+            "id": "exp:budget_revisable:1",
+            "value": true,
+            "observed_on": "2024-04-01"
+          }
+        ],
+        "as_of": "2024-04-04"
+      },
+      "query": "Future Manufacturing Seed Grants (FMSG) - up to $500,000 for up to two years.",
+      "note": "Reducir el presupuesto editable al techo de FMSG."
+    },
+    "blind10-28": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23513",
+      "deadline": "2023-02-15",
+      "version": "Inicial",
+      "citations": [
+        "23513:p3"
+      ],
+      "checks": {
+        "review_scope": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23513:p3",
+        "clause": "Proposals for fully developed partnership concepts may request up to 5 years of support.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_years"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Fully Developed Partnership",
+            "observed_on": "2023-02-04"
+          },
+          {
+            "id": "exp:project_years:1",
+            "value": 5,
+            "observed_on": "2023-02-07"
+          }
+        ],
+        "as_of": "2023-02-08"
+      },
+      "query": "Proposals for fully developed partnership concepts may request up to 5 years of support.",
+      "note": "La colaboración desarrollada combina plazo y modalidad permitidos."
+    },
+    "blind10-29": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202104492",
+      "deadline": "2021-05-03",
+      "version": "Inicial",
+      "citations": [
+        "202104492:p4"
+      ],
+      "checks": {
+        "review_budget": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202104492:p4",
+        "clause": "This program does not require cost sharing or matching.",
+        "check": "review_budget",
+        "facts": [
+          "match_usd"
+        ],
+        "observations": [
+          {
+            "id": "exp:match_usd:1",
+            "value": 0,
+            "observed_on": "2021-04-21"
+          }
+        ],
+        "as_of": "2021-04-26"
+      },
+      "query": "This program does not require cost sharing or matching.",
+      "note": "La convocatoria permite una solicitud sin contrapartida."
+    },
+    "blind10-30": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "23533",
+      "deadline": "2023-03-15",
+      "version": "Inicial",
+      "citations": [
+        "23533:p1"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23533:p1",
+        "clause": "Planning and conference proposals are no longer accepted by this program.",
+        "check": "review_scope",
+        "facts": [
+          "grant_track",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "Planning and conference",
+            "observed_on": "2023-03-04"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2023-03-03"
+          }
+        ],
+        "as_of": "2023-03-08"
+      },
+      "query": "Planning and conference proposals are no longer accepted by this program.",
+      "note": "El diseño solo cubre las modalidades eliminadas."
+    },
+    "blind10-31": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "202104492",
+      "deadline": "2021-05-03",
+      "version": "Inicial",
+      "citations": [
+        "202104492:p4"
+      ],
+      "checks": {
+        "review_applicant": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202104492:p4",
+        "clause": "An LEA in consortium with an IHE or a TCU",
+        "check": "review_applicant",
+        "facts": [
+          "applicant_type",
+          "consortium_with_accredited_ihe"
+        ],
+        "observations": [
+          {
+            "id": "exp:applicant_type:1",
+            "value": "local_educational_agency",
+            "observed_on": "2021-04-23"
+          },
+          {
+            "id": "exp:consortium_with_accredited_ihe:1",
+            "value": true,
+            "observed_on": "2021-04-22"
+          }
+        ],
+        "as_of": "2021-04-26"
+      },
+      "query": "An LEA in consortium with an IHE or a TCU",
+      "note": "El organismo escolar está habilitado en consorcio con una IHE."
+    },
+    "blind10-32": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "24525",
+      "deadline": "2024-04-11",
+      "version": "Inicial",
+      "citations": [
+        "24525:p4"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "24525:p4",
+        "clause": "proposers responding to this solicitation must include a plan to equip students and upskill the workforce to enable Future Manufacturing.",
+        "check": "review_documents",
+        "facts": [
+          "workforce_training_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:workforce_training_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2024-04-03"
+          }
+        ],
+        "as_of": "2024-04-04"
+      },
+      "query": "proposers responding to this solicitation must include a plan to equip students and upskill the workforce to enable Future Manufacturing.",
+      "note": "La estrategia formativa todavía no está adjunta al corte."
+    },
+    "blind10-33": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23568",
+      "deadline": "2023-08-03",
+      "version": "Inicial",
+      "citations": [
+        "23568:p7"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23568:p7",
+        "clause": "HNDS-I proposals must include two additional documents uploaded under other supplementary documents.",
+        "check": "review_documents",
+        "facts": [
+          "grant_track",
+          "technical_plan_uploaded",
+          "sustainability_plan_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:grant_track:1",
+            "value": "HNDS-I",
+            "observed_on": "2023-07-23"
+          },
+          {
+            "id": "exp:technical_plan_uploaded:1",
+            "value": true,
+            "observed_on": "2023-07-24"
+          },
+          {
+            "id": "exp:sustainability_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2023-07-26"
+          }
+        ],
+        "as_of": "2023-07-27"
+      },
+      "query": "HNDS-I proposals must include two additional documents uploaded under other supplementary documents.",
+      "note": "Al corte falta el anexo de sostenibilidad de la modalidad."
+    },
+    "blind10-34": {
+      "split": "test",
+      "recommendation": "descartar",
+      "notice_id": "202513143",
+      "deadline": "2025-08-13",
+      "version": "Inicial",
+      "citations": [
+        "202513143:p2"
+      ],
+      "checks": {
+        "review_scope": "bloquea"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "202513143:p2",
+        "clause": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+        "check": "review_scope",
+        "facts": [
+          "planned_direct_subgrants",
+          "project_design_fixed"
+        ],
+        "observations": [
+          {
+            "id": "exp:planned_direct_subgrants:1",
+            "value": true,
+            "observed_on": "2025-08-02"
+          },
+          {
+            "id": "exp:project_design_fixed:1",
+            "value": true,
+            "observed_on": "2025-08-03"
+          }
+        ],
+        "as_of": "2025-08-06"
+      },
+      "query": "A grantee under this competition may not award subgrants to entities to directly carry out project activities described in its application.",
+      "note": "El documento de ejecución obliga a subadjudicar una actividad prohibida."
+    },
+    "blind10-35": {
+      "split": "test",
+      "recommendation": "aclarar",
+      "notice_id": "23533",
+      "deadline": "2023-03-15",
+      "version": "Inicial",
+      "citations": [
+        "23533:p9"
+      ],
+      "checks": {
+        "review_documents": "pendiente"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23533:p9",
+        "clause": "All proposals must include a data management plan or explain the absence of the need for such a plan.",
+        "check": "review_documents",
+        "facts": [
+          "data_management_plan_uploaded",
+          "no_data_plan_explanation_uploaded"
+        ],
+        "observations": [
+          {
+            "id": "exp:data_management_plan_uploaded:1",
+            "value": false,
+            "observed_on": "2023-03-07"
+          },
+          {
+            "id": "exp:no_data_plan_explanation_uploaded:1",
+            "value": false,
+            "observed_on": "2023-03-06"
+          }
+        ],
+        "as_of": "2023-03-08"
+      },
+      "query": "All proposals must include a data management plan or explain the absence of the need for such a plan.",
+      "note": "Falta el plan o la explicación permitida."
+    },
+    "blind10-36": {
+      "split": "test",
+      "recommendation": "preparar",
+      "notice_id": "23513",
+      "deadline": "2023-02-15",
+      "version": "Inicial",
+      "citations": [
+        "23513:p4"
+      ],
+      "checks": {
+        "review_documents": "cumple"
+      },
+      "budget": {},
+      "decisive": {
+        "citation": "23513:p4",
+        "clause": "All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.",
+        "check": "review_documents",
+        "facts": [
+          "separately_submitted_partner_proposals",
+          "submission_channel"
+        ],
+        "observations": [
+          {
+            "id": "exp:separately_submitted_partner_proposals:1",
+            "value": true,
+            "observed_on": "2023-02-06"
+          },
+          {
+            "id": "exp:submission_channel:1",
+            "value": "Research.gov",
+            "observed_on": "2023-02-05"
+          }
+        ],
+        "as_of": "2023-02-08"
+      },
+      "query": "All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.",
+      "note": "Los envíos asociados se preparan en Research.gov."
+    }
+  }
+}
