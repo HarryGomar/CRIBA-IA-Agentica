@@ -1,0 +1,467 @@
+{
+ "draft": {
+  "schema_version": 1,
+  "sha256": "c058a45c8bd65b4604f61b99d80f181648c5e790640a3ec0d44311b14c204fe1",
+  "report": {
+   "recommendation": "aclarar",
+   "summary": "Carta del centro de desarrollo pendiente bajo dispensa de entrega posterior autorizada por el oficial.",
+   "findings": [
+    {
+     "detail": "Carta del centro de desarrollo pendiente bajo dispensa de entrega posterior autorizada por el oficial.\nPasaje 202511614:p3 «would conduct iterative development of the products and resources intended to support the implementation of the technology-based tool or approach and produce, by the end of year one, preliminary feasibility and usability data. Applicants must include a letter in Appendix A from at least one site that indicates agreement to serve as a product and resource development site, at a minimum, in year one of the project.»",
+     "citations": [
+      "202511614:p3",
+      "exp:development_site_letter_uploaded:1",
+      "exp:summary:0"
+     ]
+    },
+    {
+     "detail": "El monto comprobado es USD 395,000 frente al máximo de USD 400,000 del periodo aplicable.\nPasaje 202511614:p1 «We will not make an award exceeding $400,000 for a single budget period of 12 months.»",
+     "citations": [
+      "202511614:p1",
+      "exp:annual_request_usd:1",
+      "exp:project_months:1"
+     ]
+    },
+    {
+     "detail": "La vigencia registrada es de 60 meses. El aviso permite hasta 60.\nPasaje 202511614:p1 «Project Period: Up to 60 months.»",
+     "citations": [
+      "202511614:p1",
+      "exp:project_months:1"
+     ]
+    },
+    {
+     "detail": "El aviso fija en cero la contrapartida obligatoria.\nPasaje 202511614:p5 «This program does not require cost sharing or matching.»",
+     "citations": [
+      "202511614:p5",
+      "exp:match_usd:1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "detail": "Universidad pública acreditada elegible según la convocatoria.\nPasaje 202511614:p1 «is appropriate for use in the classroom; and (4) providing accessible educational materials to children with disabilities in a timely manner. Assistance Listing Number (ALN): 84.327S. OMB Control Number: 1820–0028. Eligible Applicants: State educational agencies (SEAs); local educational agencies (LEAs), including public charter schools that operate as LEAs under State law; institutions of higher education (IHEs);»",
+     "citations": [
+      "202511614:p1",
+      "exp:applicant_type:1"
+     ]
+    },
+    {
+     "detail": "Solicitud de 395,000 USD anuales dentro del límite de 400,000 USD.\nPasaje 202511614:p1 «Estimated Available Funds: $2,000,000. Contingent upon the availability of funds and the quality of applications, we may make additional awards in FY 2026 from the list of unfunded applications from this competition. Estimated Range of Awards: $375,000 to $400,000 per year. Estimated Average Size of Awards: $385,000 per year. Maximum Award: We will not make an award exceeding $400,000 for a single budget period of 12 months.»",
+     "citations": [
+      "202511614:p1",
+      "exp:annual_request_usd:1"
+     ]
+    },
+    {
+     "detail": "Cumple con tres sitios piloto incluyendo uno elegible para fondos Título I.\nPasaje 202511614:p3 «one of which must be a site that is eligible for Title I funds under Part A of the Elementary and Secondary Education Act (ESEA). Pilot sites are the sites in which ongoing refinement of the developed products and resources, and the continued collection of feasibility and usability data, will occur. Applicants must describe how they would work with a minimum of three pilot sites no later than year two of the»",
+     "citations": [
+      "202511614:p3",
+      "exp:pilot_sites_count:1",
+      "exp:title_i_pilot_site_confirmed:1"
+     ]
+    }
+   ],
+   "questions": [
+    "Carta del centro de desarrollo pendiente bajo dispensa de entrega posterior autorizada por el oficial."
+   ],
+   "missing_documents": [],
+   "tasks": [],
+   "dossier_id": "blind24-06",
+   "dossier_sha256": "89771edeca2f91fa9795aaaeb117cf88c59d3b3affb1df8de69b540da9c14d76",
+   "organization": "Institución ficticia Carta del centro de desarrollo Sur",
+   "project_title": "Carta del centro de desarrollo con compromisos definitivos",
+   "synthetic": true,
+   "opportunity": "ED-2025-11614",
+   "opportunity_title": "ED Stepping-Up Technology Implementation",
+   "as_of": "2025-07-18",
+   "notice_id": "202511614",
+   "notice_version": "Inicial",
+   "deadline": "2025-07-25",
+   "deadline_time_et": "23:59",
+   "request_usd": 1975000,
+   "match_usd": 0,
+   "required_match_usd": 0,
+   "category": null,
+   "ceiling_usd": null,
+   "checks": [
+    {
+     "id": "deadline",
+     "status": "cumple",
+     "detail": "Plazo vigente a la fecha de evaluación: 2025-07-25.",
+     "citations": [
+      "202511614:p1"
+     ]
+    },
+    {
+     "id": "request_usd",
+     "status": "cumple",
+     "detail": "El expediente documenta el monto federal solicitado",
+     "citations": [
+      "202511614:p1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "id": "review_applicant",
+     "status": "cumple",
+     "detail": "Universidad pública acreditada elegible según la convocatoria.",
+     "citations": [
+      "202511614:p1",
+      "exp:applicant_type:1"
+     ]
+    },
+    {
+     "id": "review_scope",
+     "status": "cumple",
+     "detail": "La vigencia registrada es de 60 meses. El aviso permite hasta 60.",
+     "citations": [
+      "202511614:p1",
+      "exp:project_months:1",
+      "202511614:p3",
+      "exp:pilot_sites_count:1",
+      "exp:title_i_pilot_site_confirmed:1"
+     ]
+    },
+    {
+     "id": "review_budget",
+     "status": "cumple",
+     "detail": "El monto comprobado es USD 395,000 frente al máximo de USD 400,000 del periodo aplicable.",
+     "citations": [
+      "202511614:p1",
+      "exp:annual_request_usd:1",
+      "exp:project_months:1",
+      "202511614:p5",
+      "exp:match_usd:1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "id": "review_documents",
+     "status": "pendiente",
+     "detail": "Carta del centro de desarrollo pendiente bajo dispensa de entrega posterior autorizada por el oficial.",
+     "citations": [
+      "202511614:p3",
+      "exp:development_site_letter_uploaded:1",
+      "exp:summary:0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "202511614:p1",
+     "title": "ED Stepping-Up Technology Implementation",
+     "available_on": "2025-06-25",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-25/pdf/2025-11614.pdf",
+     "version": "Inicial",
+     "pdf_page": 1,
+     "sha256": "61da8f3a85cf4bd6e05a06f98fd39cc8ab467e4b46c79fb5a5d4a3bc3abc2598",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:request_usd:1",
+     "title": "Constancia request usd · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-17",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 1975000
+    },
+    {
+     "id": "exp:applicant_type:1",
+     "title": "Constancia applicant type · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-15",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "accredited_us_public_university"
+    },
+    {
+     "id": "exp:project_months:1",
+     "title": "Constancia project months · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-13",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 60
+    },
+    {
+     "id": "202511614:p3",
+     "title": "ED Stepping-Up Technology Implementation",
+     "available_on": "2025-06-25",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-25/pdf/2025-11614.pdf",
+     "version": "Inicial",
+     "pdf_page": 3,
+     "sha256": "61da8f3a85cf4bd6e05a06f98fd39cc8ab467e4b46c79fb5a5d4a3bc3abc2598",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:pilot_sites_count:1",
+     "title": "Constancia pilot sites count · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-16",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 3
+    },
+    {
+     "id": "exp:title_i_pilot_site_confirmed:1",
+     "title": "Constancia title i pilot site confirmed · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-17",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:annual_request_usd:1",
+     "title": "Constancia annual request usd · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-16",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 395000
+    },
+    {
+     "id": "202511614:p5",
+     "title": "ED Stepping-Up Technology Implementation",
+     "available_on": "2025-06-25",
+     "section": null,
+     "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-25/pdf/2025-11614.pdf",
+     "version": "Inicial",
+     "pdf_page": 5,
+     "sha256": "61da8f3a85cf4bd6e05a06f98fd39cc8ab467e4b46c79fb5a5d4a3bc3abc2598",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:match_usd:1",
+     "title": "Constancia match usd · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-15",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 0
+    },
+    {
+     "id": "exp:development_site_letter_uploaded:1",
+     "title": "Constancia development site letter uploaded · Institución ficticia Carta del centro de desarrollo Sur · simulación",
+     "available_on": "2025-07-17",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": false
+    },
+    {
+     "id": "exp:summary:0",
+     "title": "Descripción del proyecto",
+     "available_on": "2025-07-18",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": null
+    }
+   ]
+  }
+ },
+ "metrics": {
+  "mode": "single",
+  "route": "agent",
+  "model": "gemini-3.1-flash-lite",
+  "agents": [
+   "investigador_unico"
+  ],
+  "tool_calls": [
+   "get_opportunity",
+   "get_dossier",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence"
+  ],
+  "tool_steps": [
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_opportunity",
+    "args": {}
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_dossier",
+    "args": {
+     "keys": [
+      "accessibility_and_evaluation_documented",
+      "all_required_application_forms_uploaded",
+      "annual_request_usd",
+      "applicant_type",
+      "application_evidence_fixed",
+      "development_site_letter_uploaded",
+      "grant_track",
+      "match_usd",
+      "pilot_sites_count",
+      "product_development_and_testing_confirmed",
+      "project_months",
+      "request_usd",
+      "sam_active",
+      "time_zone",
+      "title_i_pilot_site_confirmed"
+     ]
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202511614",
+     "page": 1
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award level track cost sharing award amount funding formula amount limited"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202511614",
+     "page": 5
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "must include external evaluator grantor verification letter attachment required"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "202511614",
+     "page": 3
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "consortia projects must be led two-year IHE track institution"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "non-federal share percentage of the total cost of activities cost sharing"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "eligible applicants eligibility lead institution consortium nonprofit"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "purpose eligible participants target population allowable activities service area"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award award ceiling cost sharing matching total project cost"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "application required documents attachments package checklist"
+    }
+   }
+  ],
+  "retrieved_citations": [
+   "202511614:p1",
+   "202511614:p2",
+   "202511614:p3",
+   "202511614:p4",
+   "202511614:p5",
+   "202511614:p6",
+   "202511614:p7",
+   "exp:accessibility_and_evaluation_documented:1",
+   "exp:all_required_application_forms_uploaded:1",
+   "exp:annual_request_usd:1",
+   "exp:applicant_type:1",
+   "exp:application_evidence_fixed:1",
+   "exp:development_site_letter_uploaded:1",
+   "exp:documents:0",
+   "exp:grant_track:1",
+   "exp:match_usd:1",
+   "exp:pilot_sites_count:1",
+   "exp:product_development_and_testing_confirmed:1",
+   "exp:project_months:1",
+   "exp:request_usd:1",
+   "exp:sam_active:1",
+   "exp:summary:0",
+   "exp:time_zone:1",
+   "exp:title_i_pilot_site_confirmed:1"
+  ],
+  "input_tokens": 4406,
+  "output_tokens": 1367,
+  "usage_by_agent": {
+   "investigador_unico": {
+    "input": 4406,
+    "output": 1367,
+    "calls": 1
+   }
+  },
+  "protocol": "proof_audit",
+  "invalid_citation_ids": [],
+  "seconds": 9.233
+ }
+}

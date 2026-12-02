@@ -1,0 +1,1197 @@
+{
+ "draft": {
+  "schema_version": 1,
+  "sha256": "bf335c8fb00199f2095bfbaca2d3d743bc915563548161b8df82749d2e404bdf",
+  "report": {
+   "recommendation": "descartar",
+   "summary": "El plazo para iniciar va del 2026-06-01 al 2026-08-01. Inicio al corte: 2026-09-01.",
+   "findings": [
+    {
+     "detail": "El plazo para iniciar va del 2026-06-01 al 2026-08-01. Inicio al corte: 2026-09-01.\nPasaje 20250904:p8 «If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026.»",
+     "citations": [
+      "20250904:p8",
+      "exp:project_start_date:1",
+      "exp:project_design_fixed:1"
+     ]
+    },
+    {
+     "detail": "El solicitante es una universidad pública acreditada en EE. UU., cumpliendo con la elegibilidad institucional.\nPasaje 20250904:p3 «20250324-DOI-DOC ii Eligible Applicants • nonprofit organizations recognized as tax- exempt under section 501(c)(3) of the Internal Revenue Code • accredited institutions of higher education (public or nonprofit) • state and local governments and their agencies • federally recognized Native American Tribal governments See C. Eligibility Information for additional information. Program Resource Page Dangers and»",
+     "citations": [
+      "20250904:p3",
+      "exp:applicant_type:1",
+      "exp:sam_active:1"
+     ]
+    },
+    {
+     "detail": "El monto solicitado de $73,000 no excede el límite de $75,000 para proyectos led by a single researcher.\nPasaje 20250904:p2 «partnership awards and 9-12 other awards Award Amounts Up to $75,000 for projects led by a single researcher Up to $150,000 for projects led by a collaborative team Cost Sharing/Match Required No Period of Performance Up to 24 months If you apply to the March 2025 deadline, you may request a period of performance start date between September 1 and November 1, 2025.»",
+     "citations": [
+      "20250904:p2",
+      "exp:request_usd:1",
+      "exp:grant_track:1",
+      "exp:project_months:1",
+      "exp:match_usd:1"
+     ]
+    },
+    {
+     "detail": "El monto solicitado de $73,000 está por debajo del límite de $75,000 para proyectos de investigador único.\nPasaje 20250904:p6 «Applicants. This program will support projects at any research stage. Projects led by a single researcher • Single project directors with an institutional affiliation will lead projects in this category and will set the research agenda. Other personnel, including students, may carry out some activities. • You may request an award of up to $75,000 with a period of performance of up to two years for projects in this category.»",
+     "citations": [
+      "20250904:p6",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "detail": "La documentación requerida, incluyendo formularios y plan de trabajo, está cargada en el sistema.\nPasaje 20250904:p12 «20250324-DOI-DOC 8 Application Component File Name Designation Page limit Grants.gov forms SF-424 Application for Federal Assistance - Short Organizational Required Supplementary Cover Sheet for NEH Grant Programs Required Project/Performance Site(s) Location Form Required Research and Related Budget and Budget Justification Required Attachments Form Required Certification Regarding Lobbying Conditionally required»",
+     "citations": [
+      "20250904:p12",
+      "exp:all_required_application_forms_uploaded:1",
+      "exp:dissemination_plan_uploaded:1",
+      "exp:institutional_assurances_uploaded:1",
+      "exp:documents:0"
+     ]
+    },
+    {
+     "detail": "Proyecto de investigador único con duración de 18 meses, dentro de los límites de dos años permitidos.\nPasaje 20250904:p6 «Applicants. This program will support projects at any research stage. Projects led by a single researcher • Single project directors with an institutional affiliation will lead projects in this category and will set the research agenda. Other personnel, including students, may carry out some activities. • You may request an award of up to $75,000 with a period of performance of up to two years for projects in this category.»",
+     "citations": [
+      "20250904:p6",
+      "exp:grant_track:1",
+      "exp:project_months:1",
+      "exp:single_researcher_project:1"
+     ]
+    },
+    {
+     "detail": "La duración del proyecto de 18 meses está dentro del límite máximo de 24 meses.\nPasaje 20250904:p2 «partnership awards and 9-12 other awards Award Amounts Up to $75,000 for projects led by a single researcher Up to $150,000 for projects led by a collaborative team Cost Sharing/Match Required No Period of Performance Up to 24 months If you apply to the March 2025 deadline, you may request a period of performance start date between September 1 and November 1, 2025.»",
+     "citations": [
+      "20250904:p2",
+      "exp:project_months:1",
+      "exp:grant_track:1"
+     ]
+    },
+    {
+     "detail": "La modalidad 'single researcher' es una categoría válida para el programa DOT.\nPasaje 20250904:p36 «the terms and conditions of the subaward; and achieve their performance goals. You must ensure that your subrecipients track, appropriately use, and report program income generated by the subaward. See 2 CFR § 200.332 for information that you must include in subaward agreements. Learn more about managing subawards. Program income If your NEH-supported activities generate income during the period of performance, you must use it for additional»",
+     "citations": [
+      "20250904:p36",
+      "exp:grant_track:1",
+      "exp:single_researcher_project:1"
+     ]
+    }
+   ],
+   "questions": [],
+   "missing_documents": [],
+   "tasks": [],
+   "dossier_id": "blind24-46",
+   "dossier_sha256": "5a88430223f031b5c8ed032ccc86decaf14d8f4296e48863754cd54b91cf5772",
+   "organization": "Institución ficticia Inicio de la ventana de septiembre Sur",
+   "project_title": "Inicio de la ventana de septiembre con compromisos definitivos",
+   "synthetic": true,
+   "opportunity": "20250904-DOI-DOC",
+   "opportunity_title": "NEH Dangers and Opportunities of Technology",
+   "as_of": "2025-08-26",
+   "notice_id": "20250904",
+   "notice_version": "Inicial",
+   "deadline": "2025-09-04",
+   "deadline_time_et": "23:59",
+   "request_usd": 73000,
+   "match_usd": 0,
+   "required_match_usd": 0,
+   "category": null,
+   "ceiling_usd": 75000,
+   "checks": [
+    {
+     "id": "deadline",
+     "status": "cumple",
+     "detail": "Plazo vigente a la fecha de evaluación: 2025-09-04.",
+     "citations": [
+      "20250904:p1"
+     ]
+    },
+    {
+     "id": "request_usd",
+     "status": "cumple",
+     "detail": "El expediente documenta el monto federal solicitado",
+     "citations": [
+      "20250904:p1",
+      "exp:request_usd:1"
+     ]
+    },
+    {
+     "id": "review_applicant",
+     "status": "cumple",
+     "detail": "El solicitante es una universidad pública acreditada en EE. UU., cumpliendo con la elegibilidad institucional.",
+     "citations": [
+      "20250904:p3",
+      "exp:applicant_type:1",
+      "exp:sam_active:1"
+     ]
+    },
+    {
+     "id": "review_scope",
+     "status": "bloquea",
+     "detail": "El plazo para iniciar va del 2026-06-01 al 2026-08-01. Inicio al corte: 2026-09-01.",
+     "citations": [
+      "20250904:p8",
+      "exp:project_start_date:1",
+      "exp:project_design_fixed:1"
+     ]
+    },
+    {
+     "id": "review_budget",
+     "status": "cumple",
+     "detail": "El monto solicitado de $73,000 no excede el límite de $75,000 para proyectos led by a single researcher.",
+     "citations": [
+      "20250904:p2",
+      "exp:request_usd:1",
+      "exp:grant_track:1",
+      "exp:project_months:1",
+      "exp:match_usd:1",
+      "20250904:p6"
+     ]
+    },
+    {
+     "id": "review_documents",
+     "status": "cumple",
+     "detail": "La documentación requerida, incluyendo formularios y plan de trabajo, está cargada en el sistema.",
+     "citations": [
+      "20250904:p12",
+      "exp:all_required_application_forms_uploaded:1",
+      "exp:dissemination_plan_uploaded:1",
+      "exp:institutional_assurances_uploaded:1",
+      "exp:documents:0"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "20250904:p1",
+     "title": "NEH Dangers and Opportunities of Technology",
+     "available_on": "2025-03-06",
+     "section": null,
+     "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+     "version": "Inicial",
+     "pdf_page": 1,
+     "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:request_usd:1",
+     "title": "Constancia request usd · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-24",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 73000
+    },
+    {
+     "id": "20250904:p3",
+     "title": "NEH Dangers and Opportunities of Technology",
+     "available_on": "2025-03-06",
+     "section": null,
+     "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+     "version": "Inicial",
+     "pdf_page": 3,
+     "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:applicant_type:1",
+     "title": "Constancia applicant type · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-23",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "accredited_us_public_university"
+    },
+    {
+     "id": "exp:sam_active:1",
+     "title": "Constancia sam active · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-25",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "20250904:p8",
+     "title": "NEH Dangers and Opportunities of Technology",
+     "available_on": "2025-03-06",
+     "section": null,
+     "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+     "version": "Inicial",
+     "pdf_page": 8,
+     "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:project_start_date:1",
+     "title": "Constancia project start date · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-25",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "2026-09-01"
+    },
+    {
+     "id": "exp:project_design_fixed:1",
+     "title": "Constancia project design fixed · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-21",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "20250904:p2",
+     "title": "NEH Dangers and Opportunities of Technology",
+     "available_on": "2025-03-06",
+     "section": null,
+     "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+     "version": "Inicial",
+     "pdf_page": 2,
+     "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:grant_track:1",
+     "title": "Constancia grant track · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-22",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": "single researcher"
+    },
+    {
+     "id": "exp:project_months:1",
+     "title": "Constancia project months · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-21",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 18
+    },
+    {
+     "id": "exp:match_usd:1",
+     "title": "Constancia match usd · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-23",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": 0
+    },
+    {
+     "id": "20250904:p6",
+     "title": "NEH Dangers and Opportunities of Technology",
+     "available_on": "2025-03-06",
+     "section": null,
+     "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+     "version": "Inicial",
+     "pdf_page": 6,
+     "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "20250904:p12",
+     "title": "NEH Dangers and Opportunities of Technology",
+     "available_on": "2025-03-06",
+     "section": null,
+     "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+     "version": "Inicial",
+     "pdf_page": 12,
+     "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    },
+    {
+     "id": "exp:all_required_application_forms_uploaded:1",
+     "title": "Constancia all required application forms uploaded · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-22",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:dissemination_plan_uploaded:1",
+     "title": "Constancia dissemination plan uploaded · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-24",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:institutional_assurances_uploaded:1",
+     "title": "Constancia institutional assurances uploaded · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-23",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "exp:documents:0",
+     "title": "Inventario documental del expediente",
+     "available_on": "2025-08-26",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": null
+    },
+    {
+     "id": "exp:single_researcher_project:1",
+     "title": "Constancia single researcher project · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+     "available_on": "2025-08-22",
+     "section": null,
+     "url": null,
+     "version": null,
+     "pdf_page": null,
+     "sha256": null,
+     "retrieved_on": null,
+     "observed_value": true
+    },
+    {
+     "id": "20250904:p36",
+     "title": "NEH Dangers and Opportunities of Technology",
+     "available_on": "2025-03-06",
+     "section": null,
+     "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+     "version": "Inicial",
+     "pdf_page": 36,
+     "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+     "retrieved_on": "2026-11-22",
+     "observed_value": null
+    }
+   ]
+  }
+ },
+ "metrics": {
+  "mode": "team",
+  "route": "agent",
+  "model": "gemini-3.1-flash-lite",
+  "agents": [
+   "elegibilidad",
+   "oportunidades",
+   "revisor"
+  ],
+  "tool_calls": [
+   "get_opportunity",
+   "get_dossier",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "read_page",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "search_evidence",
+   "read_policy_pages",
+   "read_policy_pages"
+  ],
+  "tool_steps": [
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_opportunity",
+    "args": {}
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "get_dossier",
+    "args": {
+     "keys": [
+      "all_required_application_forms_uploaded",
+      "applicant_type",
+      "dissemination_plan_uploaded",
+      "ethics_of_digital_technology_and_humanities_confirmed",
+      "grant_track",
+      "institutional_assurances_uploaded",
+      "match_usd",
+      "project_design_fixed",
+      "project_months",
+      "project_start_date",
+      "request_usd",
+      "sam_active",
+      "single_researcher_project",
+      "time_zone",
+      "uk_ahrc_partnership"
+     ]
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "20250904",
+     "page": 1
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "required signed documentation commitments partner employer workforce development boards"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "20250904",
+     "page": 5
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award level track cost sharing award amount funding formula amount limited"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "20250904",
+     "page": 8
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "consortia projects must be led two-year IHE track institution"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "read_page",
+    "args": {
+     "source_id": "20250904",
+     "page": 6
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "non-federal share percentage of the total cost of activities cost sharing"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "eligible applicants eligibility lead institution consortium nonprofit"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "purpose eligible participants target population allowable activities service area"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "maximum award award ceiling cost sharing matching total project cost"
+    }
+   },
+   {
+    "agent": "consulta_mcp",
+    "tool": "search_evidence",
+    "args": {
+     "query": "application required documents attachments package checklist"
+    }
+   },
+   {
+    "agent": "especialistas_mcp",
+    "tool": "read_policy_pages",
+    "args": {
+     "offset": 0
+    }
+   },
+   {
+    "agent": "especialistas_mcp",
+    "tool": "read_policy_pages",
+    "args": {
+     "offset": 24
+    }
+   }
+  ],
+  "retrieved_citations": [
+   "20250904:p1",
+   "20250904:p10",
+   "20250904:p11",
+   "20250904:p12",
+   "20250904:p17",
+   "20250904:p18",
+   "20250904:p2",
+   "20250904:p22",
+   "20250904:p26",
+   "20250904:p27",
+   "20250904:p28",
+   "20250904:p3",
+   "20250904:p33",
+   "20250904:p36",
+   "20250904:p4",
+   "20250904:p5",
+   "20250904:p6",
+   "20250904:p8",
+   "20250904:p9",
+   "exp:all_required_application_forms_uploaded:1",
+   "exp:applicant_type:1",
+   "exp:dissemination_plan_uploaded:1",
+   "exp:documents:0",
+   "exp:ethics_of_digital_technology_and_humanities_confirmed:1",
+   "exp:grant_track:1",
+   "exp:institutional_assurances_uploaded:1",
+   "exp:match_usd:1",
+   "exp:project_design_fixed:1",
+   "exp:project_months:1",
+   "exp:project_start_date:1",
+   "exp:request_usd:1",
+   "exp:sam_active:1",
+   "exp:single_researcher_project:1",
+   "exp:summary:0",
+   "exp:time_zone:1",
+   "exp:uk_ahrc_partnership:1"
+  ],
+  "input_tokens": 35185,
+  "output_tokens": 5498,
+  "usage_by_agent": {
+   "oportunidades": {
+    "input": 13783,
+    "output": 1316,
+    "calls": 1
+   },
+   "elegibilidad": {
+    "input": 4355,
+    "output": 398,
+    "calls": 1
+   },
+   "revisor": {
+    "input": 17047,
+    "output": 3784,
+    "calls": 1
+   }
+  },
+  "handoffs": {
+   "opportunity_audit": "[\n  {\n    \"topic\": \"budget\",\n    \"clause\": \"P1, P6, P33, P124\",\n    \"field\": \"D11\",\n    \"operation\": \"maximum\",\n    \"threshold\": 75000,\n    \"when\": {\n      \"field\": \"D13\",\n      \"value\": true\n    },\n    \"literal\": \"Up to $75,000 for projects led by a single researcher\"\n  },\n  {\n    \"topic\": \"budget\",\n    \"clause\": \"P1, P6, P33, P124\",\n    \"field\": \"D11\",\n    \"operation\": \"maximum\",\n    \"threshold\": 150000,\n    \"when\": {\n      \"field\": \"D13\",\n      \"value\": false\n    },\n    \"literal\": \"Up to $150,000 for projects led by a collaborative team\"\n  },\n  {\n    \"topic\": \"scope\",\n    \"clause\": \"P1, P33, P46\",\n    \"field\": \"D9\",\n    \"operation\": \"maximum\",\n    \"threshold\": 24,\n    \"literal\": \"Period of Performance Up to 24 months\"\n  },\n  {\n    \"topic\": \"applicant\",\n    \"clause\": \"P10, P53, P71, P78, P83\",\n    \"field\": \"D12\",\n    \"operation\": \"required\",\n    \"literal\": \"If your SAM registration is not active and current at the time of Grants.gov submission, NEH will reject your application.\"\n  },\n  {\n    \"topic\": \"documents\",\n    \"clause\": \"P14, P35, P96, P138\",\n    \"field\": \"D1\",\n    \"operation\": \"required\",\n    \"literal\": \"Application Component File Name Designation Page limit Attachments 1. List of personnel personnel.pdf Required 2: Narrative narrative.pdf Required 4 or 6 pages\"\n  },\n  {\n    \"topic\": \"budget\",\n    \"clause\": \"P1, P33\",\n    \"field\": \"D7\",\n    \"operation\": \"prohibited\",\n    \"literal\": \"Cost Sharing/Match Required No\"\n  },\n  {\n    \"topic\": \"documents\",\n    \"clause\": \"P22, P34, P38\",\n    \"field\": \"D4\",\n    \"operation\": \"required\",\n    \"literal\": \"Peer reviewers must comply with federal ethics rules governing conflicts of ethics of digital technology and humanities confirmed\"\n  },\n  {\n    \"topic\": \"scope\",\n    \"clause\": \"P31, P46, P141\",\n    \"field\": \"D10\",\n    \"operation\": \"exact\",\n    \"selector\": \"D5\",\n    \"selected_value\": \"March 2025\",\n    \"literal\": \"If you apply to the March 2025 deadline, you may request a period of performance start date between September 1 and November 1, 2025.\"\n  }\n]",
+   "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"scope\",\n      \"status\": \"pendiente\",\n      \"detail\": \"La fecha de inicio propuesta (2026-09-01) está fuera del plazo permitido (2026-06-01 al 2026-08-01) para la convocatoria de septiembre de 2025.\",\n      \"clause\": \"P14\",\n      \"fields\": [\n        \"D10\"\n      ],\n      \"replaces\": [],\n      \"revises\": [],\n      \"number\": 1,\n      \"page\": \"20250904:p8\",\n      \"quote\": \"a period of performance up to 24 months. If you apply for the March 2025 deadline, your period of performance must start between November 1, 2025, and January 1, 2026. If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026. The period of performance is the time during which you may incur expenses to carry out the work under the award. It must start on the first day of the month and\",\n      \"dated_citations\": [\n        \"exp:project_start_date:1\",\n        \"exp:project_design_fixed:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La duración del proyecto de 18 meses está dentro del límite máximo de 24 meses.\",\n      \"clause\": \"P1\",\n      \"fields\": [\n        \"D9\"\n      ],\n      \"replaces\": [],\n      \"revises\": [],\n      \"number\": 2,\n      \"page\": \"20250904:p2\",\n      \"quote\": \"partnership awards and 9-12 other awards Award Amounts Up to $75,000 for projects led by a single researcher Up to $150,000 for projects led by a collaborative team Cost Sharing/Match Required No Period of Performance Up to 24 months If you apply to the March 2025 deadline, you may request a period of performance start date between September 1 and November 1, 2025.\",\n      \"dated_citations\": [\n        \"exp:project_months:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"El monto solicitado de $73,000 no excede el límite de $75,000 para proyectos led by a single researcher.\",\n      \"clause\": \"P1\",\n      \"fields\": [\n        \"D11\"\n      ],\n      \"replaces\": [],\n      \"revises\": [],\n      \"budget\": {\n        \"minimum_usd\": null,\n        \"ceiling_usd\": 75000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"number\": 3,\n      \"page\": \"20250904:p2\",\n      \"quote\": \"partnership awards and 9-12 other awards Award Amounts Up to $75,000 for projects led by a single researcher Up to $150,000 for projects led by a collaborative team Cost Sharing/Match Required No Period of Performance Up to 24 months If you apply to the March 2025 deadline, you may request a period of performance start date between September 1 and November 1, 2025.\",\n      \"dated_citations\": [\n        \"exp:request_usd:1\",\n        \"exp:grant_track:1\",\n        \"exp:project_months:1\",\n        \"exp:match_usd:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La duración del proyecto de 18 meses cumple con el requisito de ser inferior a 24 meses.\",\n      \"clause\": \"P1\",\n      \"field\": \"D9\",\n      \"fields\": [\n        \"D9\",\n        \"D9\"\n      ],\n      \"replaces\": [],\n      \"revises\": [],\n      \"number\": 4,\n      \"page\": \"20250904:p2\",\n      \"quote\": \"partnership awards and 9-12 other awards Award Amounts Up to $75,000 for projects led by a single researcher Up to $150,000 for projects led by a collaborative team Cost Sharing/Match Required No Period of Performance Up to 24 months If you apply to the March 2025 deadline, you may request a period of performance start date between September 1 and November 1, 2025.\",\n      \"dated_citations\": [\n        \"exp:project_months:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El periodo de desempeño debe iniciar entre 2026-06-01 y 2026-08-01; la fecha actual es 2026-09-01.\",\n      \"clause\": \"P14\",\n      \"field\": \"D10\",\n      \"fields\": [\n        \"D10\",\n        \"D10\"\n      ],\n      \"replaces\": [],\n      \"revises\": [],\n      \"number\": 5,\n      \"page\": \"20250904:p8\",\n      \"quote\": \"a period of performance up to 24 months. If you apply for the March 2025 deadline, your period of performance must start between November 1, 2025, and January 1, 2026. If you apply for the September 2025 deadline, your period of performance must start between June 1 and August 1, 2026. The period of performance is the time during which you may incur expenses to carry out the work under the award. It must start on the first day of the month and\",\n      \"dated_citations\": [\n        \"exp:project_start_date:1\",\n        \"exp:project_design_fixed:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La modalidad 'single researcher' es una categoría válida para el programa DOT.\",\n      \"clause\": \"P32\",\n      \"field\": \"D5\",\n      \"fields\": [\n        \"D5\",\n        \"D5\",\n        \"D13\"\n      ],\n      \"replaces\": [],\n      \"revises\": [],\n      \"number\": 6,\n      \"page\": \"20250904:p36\",\n      \"quote\": \"the terms and conditions of the subaward; and achieve their performance goals. You must ensure that your subrecipients track, appropriately use, and report program income generated by the subaward. See 2 CFR § 200.332 for information that you must include in subaward agreements. Learn more about managing subawards. Program income If your NEH-supported activities generate income during the period of performance, you must use it for additional\",\n      \"dated_citations\": [\n        \"exp:grant_track:1\",\n        \"exp:single_researcher_project:1\"\n      ]\n    }\n  ],\n  \"rejected\": []\n}"
+  },
+  "protocol": "proof_audit",
+  "paired_baseline": {
+   "draft": {
+    "schema_version": 1,
+    "sha256": "792294148ba9b3a6436e6f7074d625111c347472ad068d7989ff206f471c7a4f",
+    "report": {
+     "recommendation": "preparar",
+     "summary": "El solicitante cumple con los requisitos de elegibilidad y documentación para la convocatoria de septiembre. Se procede con la preparación del envío oficial.",
+     "findings": [
+      {
+       "detail": "El solicitante es una universidad pública acreditada en EE. UU., cumpliendo con la elegibilidad institucional.\nPasaje 20250904:p3 «20250324-DOI-DOC ii Eligible Applicants • nonprofit organizations recognized as tax- exempt under section 501(c)(3) of the Internal Revenue Code • accredited institutions of higher education (public or nonprofit) • state and local governments and their agencies • federally recognized Native American Tribal governments See C. Eligibility Information for additional information. Program Resource Page Dangers and»",
+       "citations": [
+        "20250904:p3",
+        "exp:applicant_type:1",
+        "exp:sam_active:1"
+       ]
+      },
+      {
+       "detail": "Proyecto de investigador único con duración de 18 meses, dentro de los límites de dos años permitidos.\nPasaje 20250904:p6 «Applicants. This program will support projects at any research stage. Projects led by a single researcher • Single project directors with an institutional affiliation will lead projects in this category and will set the research agenda. Other personnel, including students, may carry out some activities. • You may request an award of up to $75,000 with a period of performance of up to two years for projects in this category.»",
+       "citations": [
+        "20250904:p6",
+        "exp:grant_track:1",
+        "exp:project_months:1",
+        "exp:single_researcher_project:1"
+       ]
+      },
+      {
+       "detail": "El monto solicitado de $73,000 está por debajo del límite de $75,000 para proyectos de investigador único.\nPasaje 20250904:p6 «Applicants. This program will support projects at any research stage. Projects led by a single researcher • Single project directors with an institutional affiliation will lead projects in this category and will set the research agenda. Other personnel, including students, may carry out some activities. • You may request an award of up to $75,000 with a period of performance of up to two years for projects in this category.»",
+       "citations": [
+        "20250904:p6",
+        "exp:request_usd:1"
+       ]
+      },
+      {
+       "detail": "La documentación requerida, incluyendo formularios y plan de trabajo, está cargada en el sistema.\nPasaje 20250904:p12 «20250324-DOI-DOC 8 Application Component File Name Designation Page limit Grants.gov forms SF-424 Application for Federal Assistance - Short Organizational Required Supplementary Cover Sheet for NEH Grant Programs Required Project/Performance Site(s) Location Form Required Research and Related Budget and Budget Justification Required Attachments Form Required Certification Regarding Lobbying Conditionally required»",
+       "citations": [
+        "20250904:p12",
+        "exp:all_required_application_forms_uploaded:1",
+        "exp:dissemination_plan_uploaded:1",
+        "exp:institutional_assurances_uploaded:1",
+        "exp:documents:0"
+       ]
+      }
+     ],
+     "questions": [],
+     "missing_documents": [],
+     "tasks": [
+      {
+       "title": "Revisión final de narrativa según límites de página",
+       "owner": "Desarrollo"
+      },
+      {
+       "title": "Cierre y presentación de la solicitud en Grants.gov",
+       "owner": "Cumplimiento"
+      }
+     ],
+     "dossier_id": "blind24-46",
+     "dossier_sha256": "5a88430223f031b5c8ed032ccc86decaf14d8f4296e48863754cd54b91cf5772",
+     "organization": "Institución ficticia Inicio de la ventana de septiembre Sur",
+     "project_title": "Inicio de la ventana de septiembre con compromisos definitivos",
+     "synthetic": true,
+     "opportunity": "20250904-DOI-DOC",
+     "opportunity_title": "NEH Dangers and Opportunities of Technology",
+     "as_of": "2025-08-26",
+     "notice_id": "20250904",
+     "notice_version": "Inicial",
+     "deadline": "2025-09-04",
+     "deadline_time_et": "23:59",
+     "request_usd": 73000,
+     "match_usd": 0,
+     "required_match_usd": 0,
+     "category": null,
+     "ceiling_usd": 75000,
+     "checks": [
+      {
+       "id": "deadline",
+       "status": "cumple",
+       "detail": "Plazo vigente a la fecha de evaluación: 2025-09-04.",
+       "citations": [
+        "20250904:p1"
+       ]
+      },
+      {
+       "id": "request_usd",
+       "status": "cumple",
+       "detail": "El expediente documenta el monto federal solicitado",
+       "citations": [
+        "20250904:p1",
+        "exp:request_usd:1"
+       ]
+      },
+      {
+       "id": "review_applicant",
+       "status": "cumple",
+       "detail": "El solicitante es una universidad pública acreditada en EE. UU., cumpliendo con la elegibilidad institucional.",
+       "citations": [
+        "20250904:p3",
+        "exp:applicant_type:1",
+        "exp:sam_active:1"
+       ]
+      },
+      {
+       "id": "review_scope",
+       "status": "cumple",
+       "detail": "Proyecto de investigador único con duración de 18 meses, dentro de los límites de dos años permitidos.",
+       "citations": [
+        "20250904:p6",
+        "exp:grant_track:1",
+        "exp:project_months:1",
+        "exp:single_researcher_project:1"
+       ]
+      },
+      {
+       "id": "review_budget",
+       "status": "cumple",
+       "detail": "El monto solicitado de $73,000 está por debajo del límite de $75,000 para proyectos de investigador único.",
+       "citations": [
+        "20250904:p6",
+        "exp:request_usd:1",
+        "exp:match_usd:1"
+       ]
+      },
+      {
+       "id": "review_documents",
+       "status": "cumple",
+       "detail": "La documentación requerida, incluyendo formularios y plan de trabajo, está cargada en el sistema.",
+       "citations": [
+        "20250904:p12",
+        "exp:all_required_application_forms_uploaded:1",
+        "exp:dissemination_plan_uploaded:1",
+        "exp:institutional_assurances_uploaded:1",
+        "exp:documents:0"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "id": "20250904:p1",
+       "title": "NEH Dangers and Opportunities of Technology",
+       "available_on": "2025-03-06",
+       "section": null,
+       "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+       "version": "Inicial",
+       "pdf_page": 1,
+       "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+       "retrieved_on": "2026-11-22",
+       "observed_value": null
+      },
+      {
+       "id": "exp:request_usd:1",
+       "title": "Constancia request usd · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-24",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": 73000
+      },
+      {
+       "id": "20250904:p3",
+       "title": "NEH Dangers and Opportunities of Technology",
+       "available_on": "2025-03-06",
+       "section": null,
+       "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+       "version": "Inicial",
+       "pdf_page": 3,
+       "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+       "retrieved_on": "2026-11-22",
+       "observed_value": null
+      },
+      {
+       "id": "exp:applicant_type:1",
+       "title": "Constancia applicant type · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-23",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": "accredited_us_public_university"
+      },
+      {
+       "id": "exp:sam_active:1",
+       "title": "Constancia sam active · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-25",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "20250904:p6",
+       "title": "NEH Dangers and Opportunities of Technology",
+       "available_on": "2025-03-06",
+       "section": null,
+       "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+       "version": "Inicial",
+       "pdf_page": 6,
+       "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+       "retrieved_on": "2026-11-22",
+       "observed_value": null
+      },
+      {
+       "id": "exp:grant_track:1",
+       "title": "Constancia grant track · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-22",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": "single researcher"
+      },
+      {
+       "id": "exp:project_months:1",
+       "title": "Constancia project months · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-21",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": 18
+      },
+      {
+       "id": "exp:single_researcher_project:1",
+       "title": "Constancia single researcher project · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-22",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:match_usd:1",
+       "title": "Constancia match usd · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-23",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": 0
+      },
+      {
+       "id": "20250904:p12",
+       "title": "NEH Dangers and Opportunities of Technology",
+       "available_on": "2025-03-06",
+       "section": null,
+       "url": "https://www.neh.gov/sites/default/files/DOT%20NOFO%20030625.pdf",
+       "version": "Inicial",
+       "pdf_page": 12,
+       "sha256": "85dc37c053c5b094c11de3ef5c3806e2403a1a858876e96d404d6b9b468d55ff",
+       "retrieved_on": "2026-11-22",
+       "observed_value": null
+      },
+      {
+       "id": "exp:all_required_application_forms_uploaded:1",
+       "title": "Constancia all required application forms uploaded · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-22",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:dissemination_plan_uploaded:1",
+       "title": "Constancia dissemination plan uploaded · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-24",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:institutional_assurances_uploaded:1",
+       "title": "Constancia institutional assurances uploaded · Institución ficticia Inicio de la ventana de septiembre Sur · simulación",
+       "available_on": "2025-08-23",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": true
+      },
+      {
+       "id": "exp:documents:0",
+       "title": "Inventario documental del expediente",
+       "available_on": "2025-08-26",
+       "section": null,
+       "url": null,
+       "version": null,
+       "pdf_page": null,
+       "sha256": null,
+       "retrieved_on": null,
+       "observed_value": null
+      }
+     ]
+    }
+   },
+   "metrics": {
+    "model": "gemini-3.1-flash-lite",
+    "route": "agent",
+    "tool_calls": [
+     "get_opportunity",
+     "get_dossier",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "read_page",
+     "search_evidence",
+     "search_evidence",
+     "search_evidence",
+     "search_evidence",
+     "search_evidence"
+    ],
+    "tool_steps": [
+     {
+      "agent": "consulta_mcp",
+      "tool": "get_opportunity",
+      "args": {}
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "get_dossier",
+      "args": {
+       "keys": [
+        "all_required_application_forms_uploaded",
+        "applicant_type",
+        "dissemination_plan_uploaded",
+        "ethics_of_digital_technology_and_humanities_confirmed",
+        "grant_track",
+        "institutional_assurances_uploaded",
+        "match_usd",
+        "project_design_fixed",
+        "project_months",
+        "project_start_date",
+        "request_usd",
+        "sam_active",
+        "single_researcher_project",
+        "time_zone",
+        "uk_ahrc_partnership"
+       ]
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "20250904",
+       "page": 1
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "required signed documentation commitments partner employer workforce development boards"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "20250904",
+       "page": 5
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "maximum award level track cost sharing award amount funding formula amount limited"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "20250904",
+       "page": 8
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "consortia projects must be led two-year IHE track institution"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "read_page",
+      "args": {
+       "source_id": "20250904",
+       "page": 6
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "non-federal share percentage of the total cost of activities cost sharing"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "eligible applicants eligibility lead institution consortium nonprofit"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "purpose eligible participants target population allowable activities service area"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "maximum award award ceiling cost sharing matching total project cost"
+      }
+     },
+     {
+      "agent": "consulta_mcp",
+      "tool": "search_evidence",
+      "args": {
+       "query": "application required documents attachments package checklist"
+      }
+     }
+    ],
+    "retrieved_citations": [
+     "20250904:p1",
+     "20250904:p10",
+     "20250904:p11",
+     "20250904:p12",
+     "20250904:p17",
+     "20250904:p18",
+     "20250904:p2",
+     "20250904:p22",
+     "20250904:p26",
+     "20250904:p27",
+     "20250904:p28",
+     "20250904:p3",
+     "20250904:p33",
+     "20250904:p4",
+     "20250904:p5",
+     "20250904:p6",
+     "20250904:p8",
+     "20250904:p9",
+     "exp:all_required_application_forms_uploaded:1",
+     "exp:applicant_type:1",
+     "exp:dissemination_plan_uploaded:1",
+     "exp:documents:0",
+     "exp:ethics_of_digital_technology_and_humanities_confirmed:1",
+     "exp:grant_track:1",
+     "exp:institutional_assurances_uploaded:1",
+     "exp:match_usd:1",
+     "exp:project_design_fixed:1",
+     "exp:project_months:1",
+     "exp:project_start_date:1",
+     "exp:request_usd:1",
+     "exp:sam_active:1",
+     "exp:single_researcher_project:1",
+     "exp:summary:0",
+     "exp:time_zone:1",
+     "exp:uk_ahrc_partnership:1"
+    ],
+    "protocol": "proof_audit",
+    "mode": "single",
+    "agents": [
+     "elegibilidad"
+    ],
+    "seconds": 26.482,
+    "input_tokens": 4355,
+    "output_tokens": 398,
+    "invalid_citation_ids": [],
+    "origin": "borrador compartido"
+   }
+  },
+  "corrections": [
+   {
+    "agent": "revisor",
+    "topic": "scope",
+    "status": "pendiente",
+    "detail": "La fecha de inicio propuesta (2026-09-01) está fuera del plazo permitido (2026-06-01 al 2026-08-01) para la convocatoria de septiembre de 2025.",
+    "citations": [
+     "20250904:p8",
+     "exp:project_start_date:1",
+     "exp:project_design_fixed:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "scope",
+    "status": "cumple",
+    "detail": "La duración del proyecto de 18 meses está dentro del límite máximo de 24 meses.",
+    "citations": [
+     "20250904:p2",
+     "exp:project_months:1",
+     "exp:grant_track:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "scope",
+    "status": "cumple",
+    "detail": "La modalidad 'single researcher' es una categoría válida para el programa DOT.",
+    "citations": [
+     "20250904:p36",
+     "exp:grant_track:1",
+     "exp:single_researcher_project:1"
+    ]
+   },
+   {
+    "agent": "revisor",
+    "topic": "budget",
+    "status": "cumple",
+    "detail": "El monto solicitado de $73,000 no excede el límite de $75,000 para proyectos led by a single researcher.",
+    "citations": [
+     "20250904:p2",
+     "exp:request_usd:1",
+     "exp:grant_track:1",
+     "exp:project_months:1",
+     "exp:match_usd:1"
+    ]
+   },
+   {
+    "agent": "validacion",
+    "topic": "scope",
+    "status": "bloquea",
+    "detail": "El plazo para iniciar va del 2026-06-01 al 2026-08-01. Inicio al corte: 2026-09-01.",
+    "citations": [
+     "20250904:p8",
+     "exp:project_start_date:1",
+     "exp:project_design_fixed:1"
+    ]
+   }
+  ],
+  "rejected_audits": {
+   "oportunidades": 1
+  },
+  "invalid_citation_ids": [],
+  "seconds": 38.53
+ }
+}
