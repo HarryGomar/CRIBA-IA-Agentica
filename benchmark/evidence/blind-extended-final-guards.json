@@ -1,0 +1,2192 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "case_ids": [
+      "blind2-02",
+      "blind2-23"
+    ],
+    "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 8,
+    "parallel_cases": 2,
+    "revision_sha256": "f186548a61e6efeffbf0d652cdf00e817f05755fee5dbb962b8ce53e086c7ff1",
+    "blind_lock_sha256": "cbffab729290639733478325ecc91ef8691fc9456ec4ec7b33668da4e279a28d",
+    "scoring_sha256": "f5b4d2ab4e736f0939b7c9ad5c8f94f9e93255d6491a7f08b27ae7ae315cf139",
+    "blind_case_count": 36,
+    "blind_dataset": "benchmark/blind_extended",
+    "protocol": "draft_and_audit"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "blind2-02",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "291405:p18"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "opioid_recovery_workforce",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "291405:p18",
+            "291405:p45",
+            "291405:p17",
+            "291405:p8",
+            "291405:p66"
+          ],
+          "retrieval_hit": true,
+          "sha256": "7f64c82680ae03a8cc81846439b3a3b6920072a601ea9970063fdcc48a36010a",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind2-02",
+            "dossier_sha256": "53ec7a66b58a9087daed33898afc1d399835f53808ecdb183bcbce657824ebb7",
+            "organization": "Agencia de Empleo Ficticia Costa Este",
+            "project_title": "Recuperación y colocación laboral",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-20-01",
+            "opportunity_title": "Support to Communities: Fostering Opioid Recovery",
+            "as_of": "2020-01-06",
+            "notice_id": "291405",
+            "notice_version": "Inicial",
+            "deadline": "2020-01-09",
+            "deadline_time_et": "16:00",
+            "request_usd": 1250000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2020-01-09.",
+                "citations": [
+                  "291405:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "291405:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "291405:p1",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1250000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.003
+        },
+        {
+          "id": "blind2-23",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_applicant"
+          ],
+          "missing_citations": [
+            "327137:p11"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "stem_talent_challenge",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "327137:p11",
+            "327137:p12",
+            "327137:p10",
+            "327137:p2",
+            "327137:p1"
+          ],
+          "retrieval_hit": true,
+          "sha256": "2f1aae03355a9c33f48ae9767f288da22f7a953590ad4f89f4b98b1ffdba9590",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind2-23",
+            "dossier_sha256": "4aeefef0a4b23fad2bcf7372e043679b3223a9734b51b4d8516957169f2d142f",
+            "organization": "Condado Ficticio Bahía de Acero",
+            "project_title": "Adjudicación anterior sigue abierta en noviembre",
+            "synthetic": true,
+            "opportunity": "EDA-STEMTALENT-2023",
+            "opportunity_title": "EDA STEM Talent Challenge",
+            "as_of": "2023-06-07",
+            "notice_id": "327137",
+            "notice_version": "Inicial",
+            "deadline": "2023-06-12",
+            "deadline_time_et": "23:59",
+            "request_usd": 400000,
+            "match_usd": 400000,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2023-06-12.",
+                "citations": [
+                  "327137:p2"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "327137:p2",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "327137:p2",
+                "title": "FY 2023 STEM Talent Challenge NOFO",
+                "available_on": "2023-04-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/327137",
+                "version": "Inicial",
+                "pdf_page": 2,
+                "sha256": "b1b2381647519e5d62ef32e23292f78ce15f061e66204243f102e73e150c2278",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 400000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.004
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+        "families": 2,
+        "cases": 2,
+        "completed": 2,
+        "errors": 0,
+        "answered_by_rules": 2,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 2,
+        "deadlines_correct": 2,
+        "deadline_checks": 2,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 2,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 2,
+        "retrieval_queries": 2,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.004,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "blind2-02",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 2,
+          "expected_disposition": "aclarar",
+          "family": "opioid_recovery_workforce",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "291405:p18",
+            "291405:p45",
+            "291405:p17",
+            "291405:p8",
+            "291405:p66"
+          ],
+          "retrieval_hit": true,
+          "sha256": "5df1fad5f6afe58b1366dfbd15477ccb6fe95ed3cdd9b82eae6abb92a1638196",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000.",
+            "findings": [
+              {
+                "detail": "El solicitante es una agencia estatal de fuerza laboral, cumpliendo con el requisito de elegibilidad.\nPasaje 291405:p10 «activities. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS In keeping with the authority provided by Congress under the SUPPORT Act, grants under this program will be awarded to an eligible lead applicant, which must be: a State workforce agency, an outlying area, or a Tribal organization. The lead»",
+                "citations": [
+                  "291405:p10",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "El proyecto atiende a trabajadores personalmente afectados por trastornos por consumo, alineado con la población objetivo.\nPasaje 291405:p20 «below. (1) Workers Personally Affected by the Opioid Crisis Individuals eligible to be served by this grant are workers, including dislocated workers, individuals with barriers to employment, new entrants to the workforce, or incumbent workers, who are personally affected by substance use disorders, defined»",
+                "citations": [
+                  "291405:p20",
+                  "exp:summary:0",
+                  "exp:personally_affected_workers:1"
+                ]
+              },
+              {
+                "detail": "El monto solicitado de USD 1.25 millones está dentro del rango permitido y los servicios de tratamiento representan el 12% del total, ajustado a la regla del 10% para entidades continentales.\nPasaje 291405:p18 «may use up to 10 percent of grant funds for these services. Outlying areas and Tribal organizations serving workers who are personally affected by substance use disorders may propose up to 20 percent of grant funds. These treatment and recovery services must be based on a model that utilizes combined»",
+                "citations": [
+                  "291405:p18",
+                  "exp:summary:0",
+                  "exp:request_usd:1",
+                  "exp:treatment_recovery_usd:1"
+                ]
+              },
+              {
+                "detail": "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000.\nPasaje 291405:p18 «SUPPORT TO COMMUNITIES: FOSTERING OPIOID RECOVERY THROUGH WORKFORCE DEVELOPMENT 18 workers who are personally affected by substance use disorders (as described in Section III.C.3.a(1) Eligible Participants) may use up to 10 percent of grant funds for these services. Outlying areas and Tribal organizations»",
+                "citations": [
+                  "291405:p18",
+                  "exp:request_usd:1",
+                  "exp:treatment_recovery_usd:1",
+                  "exp:applicant_type:1",
+                  "exp:personally_affected_workers:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind2-02",
+            "dossier_sha256": "53ec7a66b58a9087daed33898afc1d399835f53808ecdb183bcbce657824ebb7",
+            "organization": "Agencia de Empleo Ficticia Costa Este",
+            "project_title": "Recuperación y colocación laboral",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-20-01",
+            "opportunity_title": "Support to Communities: Fostering Opioid Recovery",
+            "as_of": "2020-01-06",
+            "notice_id": "291405",
+            "notice_version": "Inicial",
+            "deadline": "2020-01-09",
+            "deadline_time_et": "16:00",
+            "request_usd": 1250000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": 5000000,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2020-01-09.",
+                "citations": [
+                  "291405:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "291405:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es una agencia estatal de fuerza laboral, cumpliendo con el requisito de elegibilidad.",
+                "citations": [
+                  "291405:p10",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "El proyecto atiende a trabajadores personalmente afectados por trastornos por consumo, alineado con la población objetivo.",
+                "citations": [
+                  "291405:p20",
+                  "exp:summary:0",
+                  "exp:personally_affected_workers:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000.",
+                "citations": [
+                  "291405:p18",
+                  "exp:request_usd:1",
+                  "exp:treatment_recovery_usd:1",
+                  "exp:applicant_type:1",
+                  "exp:personally_affected_workers:1",
+                  "exp:summary:0",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "291405:p1",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1250000
+              },
+              {
+                "id": "291405:p10",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 10,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "state_workforce_agency"
+              },
+              {
+                "id": "291405:p20",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 20,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2020-01-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:personally_affected_workers:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "291405:p18",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 18,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:treatment_recovery_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 150000
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              }
+            ]
+          },
+          "model": "gemini-3.1-flash-lite",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "budget_revisable",
+                  "employment_services",
+                  "local_wdb_subgrants",
+                  "match_usd",
+                  "personally_affected_workers",
+                  "recovery_provider_signed",
+                  "request_usd",
+                  "sam_active",
+                  "treatment_recovery_usd"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "291405",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "workers personally affected substance use disorders may use up to percent grant funds"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "291405",
+                "page": 18
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "291405",
+                "page": 24
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "291405:p1",
+            "291405:p10",
+            "291405:p15",
+            "291405:p18",
+            "291405:p19",
+            "291405:p20",
+            "291405:p24",
+            "291405:p25",
+            "291405:p35",
+            "291405:p38",
+            "291405:p4",
+            "291405:p56",
+            "291405:p57",
+            "291405:p7",
+            "exp:applicant_type:1",
+            "exp:budget_revisable:1",
+            "exp:documents:0",
+            "exp:employment_services:1",
+            "exp:local_wdb_subgrants:1",
+            "exp:match_usd:1",
+            "exp:personally_affected_workers:1",
+            "exp:recovery_provider_signed:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:summary:0",
+            "exp:treatment_recovery_usd:1"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 8.195,
+          "input_tokens": 2856,
+          "output_tokens": 566,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        },
+        {
+          "id": "blind2-23",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 2,
+          "expected_disposition": "descartar",
+          "family": "stem_talent_challenge",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "327137:p11",
+            "327137:p12",
+            "327137:p10",
+            "327137:p2",
+            "327137:p1"
+          ],
+          "retrieval_hit": true,
+          "sha256": "dc0a664f0d22fd8bc16f9c5bacf3d4373ead05f61b84a9672df5fd586dd6b3cc",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "El solicitante mantiene una adjudicación activa del programa STEM Talent Challenge que no finalizará antes del cierre de la convocatoria, incumpliendo los requisitos de elegibilidad.",
+            "findings": [
+              {
+                "detail": "El solicitante ejecuta actualmente una adjudicación previa del programa STEM Talent Challenge, lo cual impide su elegibilidad según la normativa vigente.\nPasaje 327137:p11 «or • a consortium of any of the aforementioned entities.8 EDA is not authorized to provide assistance to individuals or other entity types that are not eligible under this NOFO, and such requests will not be considered for funding. If an organization is currently implementing a prior-year EDA STEM Talent»",
+                "citations": [
+                  "327137:p11",
+                  "exp:summary:0",
+                  "exp:prior_stem_award_active:1"
+                ]
+              },
+              {
+                "detail": "La cláusula fija 50% del costo total del proyecto.\nPasaje 327137:p12 «at the time of application a matching non-federal share of at least 50 percent of the total project cost; i.e., for every dollar of federal funds requested, applicants must demonstrate a commitment of at least one dollar of matching share. Matching share greater than the 1:1 requirement will be accepted but»",
+                "citations": [
+                  "327137:p12",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1",
+                  "exp:nonfederal_match_verified:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind2-23",
+            "dossier_sha256": "4aeefef0a4b23fad2bcf7372e043679b3223a9734b51b4d8516957169f2d142f",
+            "organization": "Condado Ficticio Bahía de Acero",
+            "project_title": "Adjudicación anterior sigue abierta en noviembre",
+            "synthetic": true,
+            "opportunity": "EDA-STEMTALENT-2023",
+            "opportunity_title": "EDA STEM Talent Challenge",
+            "as_of": "2023-06-07",
+            "notice_id": "327137",
+            "notice_version": "Inicial",
+            "deadline": "2023-06-12",
+            "deadline_time_et": "23:59",
+            "request_usd": 400000,
+            "match_usd": 400000,
+            "required_match_usd": 400000,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2023-06-12.",
+                "citations": [
+                  "327137:p2"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "327137:p2",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "bloquea",
+                "detail": "El solicitante ejecuta actualmente una adjudicación previa del programa STEM Talent Challenge, lo cual impide su elegibilidad según la normativa vigente.",
+                "citations": [
+                  "327137:p11",
+                  "exp:summary:0",
+                  "exp:prior_stem_award_active:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "La cláusula fija 50% del costo total del proyecto.",
+                "citations": [
+                  "327137:p12",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1",
+                  "exp:nonfederal_match_verified:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "327137:p2",
+                "title": "FY 2023 STEM Talent Challenge NOFO",
+                "available_on": "2023-04-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/327137",
+                "version": "Inicial",
+                "pdf_page": 2,
+                "sha256": "b1b2381647519e5d62ef32e23292f78ce15f061e66204243f102e73e150c2278",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 400000
+              },
+              {
+                "id": "327137:p11",
+                "title": "FY 2023 STEM Talent Challenge NOFO",
+                "available_on": "2023-04-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/327137",
+                "version": "Inicial",
+                "pdf_page": 11,
+                "sha256": "b1b2381647519e5d62ef32e23292f78ce15f061e66204243f102e73e150c2278",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2023-06-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:prior_stem_award_active:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "327137:p12",
+                "title": "FY 2023 STEM Talent Challenge NOFO",
+                "available_on": "2023-04-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/327137",
+                "version": "Inicial",
+                "pdf_page": 12,
+                "sha256": "b1b2381647519e5d62ef32e23292f78ce15f061e66204243f102e73e150c2278",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 400000
+              },
+              {
+                "id": "exp:nonfederal_match_verified:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              }
+            ]
+          },
+          "model": "gemini-3.1-flash-lite",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "employer_training_committed",
+                  "match_usd",
+                  "match_waiver",
+                  "nonfederal_match_verified",
+                  "prior_completion_fixed",
+                  "prior_report_completion",
+                  "prior_stem_award_active",
+                  "request_usd",
+                  "uses_edge_application"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "recipients previous award not eligible to apply"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 32
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "past performance data applicants comparable grants completed reporting years"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 33
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 12
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "327137:p1",
+            "327137:p10",
+            "327137:p11",
+            "327137:p12",
+            "327137:p13",
+            "327137:p14",
+            "327137:p15",
+            "327137:p17",
+            "327137:p18",
+            "327137:p2",
+            "327137:p20",
+            "327137:p32",
+            "327137:p33",
+            "327137:p39",
+            "327137:p5",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:employer_training_committed:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1",
+            "exp:nonfederal_match_verified:1",
+            "exp:prior_completion_fixed:1",
+            "exp:prior_report_completion:1",
+            "exp:prior_stem_award_active:1",
+            "exp:request_usd:1",
+            "exp:summary:0",
+            "exp:uses_edge_application:1"
+          ],
+          "protocol": "draft_and_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 36.595,
+          "input_tokens": 2886,
+          "output_tokens": 400,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+        "families": 2,
+        "cases": 2,
+        "completed": 2,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 2,
+        "passed": 1,
+        "dispositions_correct": 2,
+        "versions_correct": 2,
+        "deadlines_correct": 2,
+        "deadline_checks": 2,
+        "checks_correct": 2,
+        "citation_coverage_correct": 2,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 2,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 2,
+        "retrieval_queries": 2,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 24,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 22.395,
+        "input_tokens": 5742,
+        "output_tokens": 966,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "blind2-02",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 1,
+          "expected_disposition": "aclarar",
+          "family": "opioid_recovery_workforce",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "291405:p18",
+            "291405:p45",
+            "291405:p17",
+            "291405:p8",
+            "291405:p66"
+          ],
+          "retrieval_hit": true,
+          "sha256": "bacb1f5539f797b693154a236eb4b5bce597c7b910a689ed4ec2065a1723e1b9",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000.",
+            "findings": [
+              {
+                "detail": "El solicitante es una agencia estatal de fuerza laboral, cumpliendo con el requisito de elegibilidad.\nPasaje 291405:p10 «activities. III. ELIGIBILITY INFORMATION A. ELIGIBLE APPLICANTS In keeping with the authority provided by Congress under the SUPPORT Act, grants under this program will be awarded to an eligible lead applicant, which must be: a State workforce agency, an outlying area, or a Tribal organization. The lead»",
+                "citations": [
+                  "291405:p10",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "El proyecto atiende a trabajadores personalmente afectados por trastornos por consumo, alineado con la población objetivo.\nPasaje 291405:p20 «below. (1) Workers Personally Affected by the Opioid Crisis Individuals eligible to be served by this grant are workers, including dislocated workers, individuals with barriers to employment, new entrants to the workforce, or incumbent workers, who are personally affected by substance use disorders, defined»",
+                "citations": [
+                  "291405:p20",
+                  "exp:summary:0",
+                  "exp:personally_affected_workers:1"
+                ]
+              },
+              {
+                "detail": "El monto solicitado de USD 1.25 millones está dentro del rango permitido y los servicios de tratamiento representan el 12% del total, ajustado a la regla del 10% para entidades continentales.\nPasaje 291405:p18 «may use up to 10 percent of grant funds for these services. Outlying areas and Tribal organizations serving workers who are personally affected by substance use disorders may propose up to 20 percent of grant funds. These treatment and recovery services must be based on a model that utilizes combined»",
+                "citations": [
+                  "291405:p18",
+                  "exp:summary:0",
+                  "exp:request_usd:1",
+                  "exp:treatment_recovery_usd:1"
+                ]
+              },
+              {
+                "detail": "Se confirma la recepción de los documentos obligatorios según el inventario F11, cumpliendo con la guía de preparación de presupuesto y narrativa.\nPasaje 291405:p24 «to increase stakeholder investment in the project and broaden the impact of the project itself. Each category should include the total cost for the period of performance. Use the following guidance for preparing the Budget Narrative. Personnel: List all staff positions by title (both current and proposed), including the roles and responsibilities.»",
+                "citations": [
+                  "291405:p24",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000.\nPasaje 291405:p18 «SUPPORT TO COMMUNITIES: FOSTERING OPIOID RECOVERY THROUGH WORKFORCE DEVELOPMENT 18 workers who are personally affected by substance use disorders (as described in Section III.C.3.a(1) Eligible Participants) may use up to 10 percent of grant funds for these services. Outlying areas and Tribal organizations»",
+                "citations": [
+                  "291405:p18",
+                  "exp:request_usd:1",
+                  "exp:treatment_recovery_usd:1",
+                  "exp:applicant_type:1",
+                  "exp:personally_affected_workers:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind2-02",
+            "dossier_sha256": "53ec7a66b58a9087daed33898afc1d399835f53808ecdb183bcbce657824ebb7",
+            "organization": "Agencia de Empleo Ficticia Costa Este",
+            "project_title": "Recuperación y colocación laboral",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-20-01",
+            "opportunity_title": "Support to Communities: Fostering Opioid Recovery",
+            "as_of": "2020-01-06",
+            "notice_id": "291405",
+            "notice_version": "Inicial",
+            "deadline": "2020-01-09",
+            "deadline_time_et": "16:00",
+            "request_usd": 1250000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": 5000000,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2020-01-09.",
+                "citations": [
+                  "291405:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "291405:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es una agencia estatal de fuerza laboral, cumpliendo con el requisito de elegibilidad.",
+                "citations": [
+                  "291405:p10",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "El proyecto atiende a trabajadores personalmente afectados por trastornos por consumo, alineado con la población objetivo.",
+                "citations": [
+                  "291405:p20",
+                  "exp:summary:0",
+                  "exp:personally_affected_workers:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Servicios de tratamiento y recuperación. USD 150,000 de USD 1,250,000 (12.00%). El tope es 10% o USD 125,000.",
+                "citations": [
+                  "291405:p18",
+                  "exp:request_usd:1",
+                  "exp:treatment_recovery_usd:1",
+                  "exp:applicant_type:1",
+                  "exp:personally_affected_workers:1",
+                  "exp:summary:0",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "cumple",
+                "detail": "Se confirma la recepción de los documentos obligatorios según el inventario F11, cumpliendo con la guía de preparación de presupuesto y narrativa.",
+                "citations": [
+                  "291405:p24",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "291405:p1",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1250000
+              },
+              {
+                "id": "291405:p10",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 10,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "state_workforce_agency"
+              },
+              {
+                "id": "291405:p20",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 20,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2020-01-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:personally_affected_workers:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "291405:p18",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 18,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:treatment_recovery_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 150000
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Agencia de Empleo Ficticia Costa Este",
+                "available_on": "2020-01-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "291405:p24",
+                "title": "Support to Communities FY20",
+                "available_on": "2019-10-31",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/291405",
+                "version": "Inicial",
+                "pdf_page": 24,
+                "sha256": "fe998ffa1ed89f649cce30e4840cafa57f9ca81ca701b775128348e8b5bab5ca",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2020-01-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-3.1-flash-lite",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "budget_revisable",
+                  "employment_services",
+                  "local_wdb_subgrants",
+                  "match_usd",
+                  "personally_affected_workers",
+                  "recovery_provider_signed",
+                  "request_usd",
+                  "sam_active",
+                  "treatment_recovery_usd"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "291405",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "workers personally affected substance use disorders may use up to percent grant funds"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "291405",
+                "page": 18
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "291405",
+                "page": 24
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "291405:p1",
+            "291405:p10",
+            "291405:p15",
+            "291405:p18",
+            "291405:p19",
+            "291405:p20",
+            "291405:p24",
+            "291405:p25",
+            "291405:p35",
+            "291405:p38",
+            "291405:p4",
+            "291405:p56",
+            "291405:p57",
+            "291405:p7",
+            "exp:applicant_type:1",
+            "exp:budget_revisable:1",
+            "exp:documents:0",
+            "exp:employment_services:1",
+            "exp:local_wdb_subgrants:1",
+            "exp:match_usd:1",
+            "exp:personally_affected_workers:1",
+            "exp:recovery_provider_signed:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:summary:0",
+            "exp:treatment_recovery_usd:1"
+          ],
+          "input_tokens": 7783,
+          "output_tokens": 1155,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante es una agencia estatal de fuerza laboral, lo cual es una entidad elegible bajo la convocatoria.\",\n      \"citations\": [\n        \"F1\"\n      ],\n      \"clause\": \"E13\",\n      \"topic\": \"applicant\"\n    },\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"Se confirma la recepción de los documentos obligatorios según el inventario F11, cumpliendo con la guía de preparación de presupuesto y narrativa.\",\n      \"citations\": [\n        \"F11\"\n      ],\n      \"clause\": \"E8\",\n      \"topic\": \"documents\"\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante ha presentado el inventario requerido, incluyendo el plan de tratamiento y presupuesto desglosado, cumpliendo con la documentación necesaria para la evaluación.\",\n      \"citations\": [\n        \"F11\"\n      ],\n      \"clause\": \"E8\"\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El proyecto atiende a trabajadores personalmente afectados por trastornos por consumo, alineado con la población objetivo.\",\n      \"citations\": [\n        \"F0\",\n        \"F6\"\n      ],\n      \"clause\": \"E6\",\n      \"topic\": \"scope\"\n    },\n    {\n      \"status\": \"bloquea\",\n      \"detail\": \"El gasto en servicios de tratamiento y recuperación es de USD 150,000, lo que representa el 12% del presupuesto total de USD 1.25 millones. La regla E5 limita este gasto al 10% para entidades del territorio continental.\",\n      \"citations\": [\n        \"F0\",\n        \"F8\",\n        \"F10\"\n      ],\n      \"clause\": \"E5\",\n      \"budget\": {\n        \"minimum_usd\": 500000,\n        \"ceiling_usd\": 5000000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"topic\": \"budget\"\n    },\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante es una agencia estatal de fuerza laboral, cumpliendo con el requisito de elegibilidad.\",\n      \"citations\": [\n        \"F1\"\n      ],\n      \"clause\": \"E13\"\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [
+            {
+              "agent": "oportunidades",
+              "topic": "documents",
+              "status": "cumple",
+              "detail": "Se confirma la recepción de los documentos obligatorios según el inventario F11, cumpliendo con la guía de preparación de presupuesto y narrativa.",
+              "citations": [
+                "291405:p24",
+                "exp:documents:0"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 28.002
+        },
+        {
+          "id": "blind2-23",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 1,
+          "expected_disposition": "descartar",
+          "family": "stem_talent_challenge",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "327137:p11",
+            "327137:p12",
+            "327137:p10",
+            "327137:p2",
+            "327137:p1"
+          ],
+          "retrieval_hit": true,
+          "sha256": "42fb123487cdf9df563703bfd7c8815df2c3f10c7c467ff6f62b1a288b958942",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "El solicitante mantiene una adjudicación activa del programa STEM Talent Challenge que no finalizará antes del cierre de la convocatoria, incumpliendo los requisitos de elegibilidad.",
+            "findings": [
+              {
+                "detail": "El solicitante ejecuta actualmente una adjudicación previa del programa STEM Talent Challenge, lo cual impide su elegibilidad según la normativa vigente.\nPasaje 327137:p11 «or • a consortium of any of the aforementioned entities.8 EDA is not authorized to provide assistance to individuals or other entity types that are not eligible under this NOFO, and such requests will not be considered for funding. If an organization is currently implementing a prior-year EDA STEM Talent»",
+                "citations": [
+                  "327137:p11",
+                  "exp:summary:0",
+                  "exp:prior_stem_award_active:1"
+                ]
+              },
+              {
+                "detail": "La cláusula fija 50% del costo total del proyecto.\nPasaje 327137:p12 «at the time of application a matching non-federal share of at least 50 percent of the total project cost; i.e., for every dollar of federal funds requested, applicants must demonstrate a commitment of at least one dollar of matching share. Matching share greater than the 1:1 requirement will be accepted but»",
+                "citations": [
+                  "327137:p12",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1",
+                  "exp:nonfederal_match_verified:1"
+                ]
+              },
+              {
+                "detail": "La entidad solicitante no es elegible debido a que mantiene una adjudicación activa del programa STEM Talent Challenge que no concluye antes del cierre de la convocatoria.\nPasaje 327137:p11 «or • a consortium of any of the aforementioned entities.8 EDA is not authorized to provide assistance to individuals or other entity types that are not eligible under this NOFO, and such requests will not be considered for funding. If an organization is currently implementing a prior-year EDA STEM Talent»",
+                "citations": [
+                  "327137:p11",
+                  "exp:summary:0",
+                  "exp:prior_stem_award_active:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind2-23",
+            "dossier_sha256": "4aeefef0a4b23fad2bcf7372e043679b3223a9734b51b4d8516957169f2d142f",
+            "organization": "Condado Ficticio Bahía de Acero",
+            "project_title": "Adjudicación anterior sigue abierta en noviembre",
+            "synthetic": true,
+            "opportunity": "EDA-STEMTALENT-2023",
+            "opportunity_title": "EDA STEM Talent Challenge",
+            "as_of": "2023-06-07",
+            "notice_id": "327137",
+            "notice_version": "Inicial",
+            "deadline": "2023-06-12",
+            "deadline_time_et": "23:59",
+            "request_usd": 400000,
+            "match_usd": 400000,
+            "required_match_usd": 400000,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2023-06-12.",
+                "citations": [
+                  "327137:p2"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "327137:p2",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "bloquea",
+                "detail": "El solicitante ejecuta actualmente una adjudicación previa del programa STEM Talent Challenge, lo cual impide su elegibilidad según la normativa vigente.",
+                "citations": [
+                  "327137:p11",
+                  "exp:summary:0",
+                  "exp:prior_stem_award_active:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "bloquea",
+                "detail": "La entidad solicitante no es elegible debido a que mantiene una adjudicación activa del programa STEM Talent Challenge que no concluye antes del cierre de la convocatoria.",
+                "citations": [
+                  "327137:p11",
+                  "exp:summary:0",
+                  "exp:prior_stem_award_active:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "La cláusula fija 50% del costo total del proyecto.",
+                "citations": [
+                  "327137:p12",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1",
+                  "exp:nonfederal_match_verified:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "327137:p2",
+                "title": "FY 2023 STEM Talent Challenge NOFO",
+                "available_on": "2023-04-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/327137",
+                "version": "Inicial",
+                "pdf_page": 2,
+                "sha256": "b1b2381647519e5d62ef32e23292f78ce15f061e66204243f102e73e150c2278",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 400000
+              },
+              {
+                "id": "327137:p11",
+                "title": "FY 2023 STEM Talent Challenge NOFO",
+                "available_on": "2023-04-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/327137",
+                "version": "Inicial",
+                "pdf_page": 11,
+                "sha256": "b1b2381647519e5d62ef32e23292f78ce15f061e66204243f102e73e150c2278",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2023-06-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:prior_stem_award_active:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "327137:p12",
+                "title": "FY 2023 STEM Talent Challenge NOFO",
+                "available_on": "2023-04-11",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/327137",
+                "version": "Inicial",
+                "pdf_page": 12,
+                "sha256": "b1b2381647519e5d62ef32e23292f78ce15f061e66204243f102e73e150c2278",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 400000
+              },
+              {
+                "id": "exp:nonfederal_match_verified:1",
+                "title": "Registro de control del expediente · caso sintético · Condado Ficticio Bahía de Acero",
+                "available_on": "2023-06-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-3.1-flash-lite",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "employer_training_committed",
+                  "match_usd",
+                  "match_waiver",
+                  "nonfederal_match_verified",
+                  "prior_completion_fixed",
+                  "prior_report_completion",
+                  "prior_stem_award_active",
+                  "request_usd",
+                  "uses_edge_application"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "recipients previous award not eligible to apply"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 32
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "past performance data applicants comparable grants completed reporting years"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 33
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "327137",
+                "page": 12
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "327137:p1",
+            "327137:p10",
+            "327137:p11",
+            "327137:p12",
+            "327137:p13",
+            "327137:p14",
+            "327137:p15",
+            "327137:p17",
+            "327137:p18",
+            "327137:p2",
+            "327137:p20",
+            "327137:p32",
+            "327137:p33",
+            "327137:p39",
+            "327137:p5",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:employer_training_committed:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1",
+            "exp:nonfederal_match_verified:1",
+            "exp:prior_completion_fixed:1",
+            "exp:prior_report_completion:1",
+            "exp:prior_stem_award_active:1",
+            "exp:request_usd:1",
+            "exp:summary:0",
+            "exp:uses_edge_application:1"
+          ],
+          "input_tokens": 7665,
+          "output_tokens": 1105,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"bloquea\",\n      \"detail\": \"El solicitante es inelegible por mantener una adjudicación previa activa del programa STEM Talent Challenge que no concluye antes del cierre de la convocatoria.\",\n      \"citations\": [\n        \"F0\",\n        \"F8\"\n      ],\n      \"clause\": \"E6\",\n      \"topic\": \"applicant\"\n    },\n    {\n      \"status\": \"bloquea\",\n      \"detail\": \"La documentación presentada (F11) confirma la existencia de una adjudicación activa (F8) con fecha de cierre posterior al límite de la convocatoria, lo cual bloquea la solicitud según la regla E6.\",\n      \"citations\": [\n        \"F0\",\n        \"F7\",\n        \"F8\",\n        \"F11\"\n      ],\n      \"clause\": \"E6\",\n      \"topic\": \"documents\"\n    },\n    {\n      \"topic\": \"documents\",\n      \"status\": \"bloquea\",\n      \"detail\": \"El solicitante no cumple con la elegibilidad debido a que mantiene una adjudicación activa del programa STEM Talent Challenge (F8) cuya fecha de finalización (F7: 2023-12-15) es posterior al cierre de la convocatoria (2023-06-12), contraviniendo la restricción de implementación simultánea.\",\n      \"citations\": [\n        \"F0\",\n        \"F7\",\n        \"F8\",\n        \"F11\"\n      ],\n      \"clause\": \"E6\"\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"status\": \"bloquea\",\n      \"detail\": \"La entidad solicitante no es elegible debido a que mantiene una adjudicación activa del programa STEM Talent Challenge que no concluye antes del cierre de la convocatoria.\",\n      \"citations\": [\n        \"F0\",\n        \"F8\"\n      ],\n      \"clause\": \"E6\",\n      \"topic\": \"scope\"\n    },\n    {\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante demuestra una contrapartida de 400,000 USD para una solicitud de 400,000 USD, cumpliendo con el requisito mínimo del 50% del costo total del proyecto (1:1).\",\n      \"citations\": [\n        \"F3\",\n        \"F5\",\n        \"F9\"\n      ],\n      \"clause\": \"E12\",\n      \"budget\": {\n        \"match_basis_points\": 5000,\n        \"match_basis\": \"total\"\n      },\n      \"topic\": \"budget\"\n    },\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"bloquea\",\n      \"detail\": \"El solicitante mantiene una adjudicación activa del programa STEM Talent Challenge, lo cual incumple la restricción de elegibilidad para organizaciones que actualmente implementan una adjudicación de un año anterior.\",\n      \"citations\": [\n        \"F0\",\n        \"F8\"\n      ],\n      \"clause\": \"E6\"\n    }\n  ]\n}"
+          },
+          "protocol": "draft_and_audit",
+          "corrections": [
+            {
+              "agent": "revisor",
+              "topic": "scope",
+              "status": "bloquea",
+              "detail": "La entidad solicitante no es elegible debido a que mantiene una adjudicación activa del programa STEM Talent Challenge que no concluye antes del cierre de la convocatoria.",
+              "citations": [
+                "327137:p11",
+                "exp:summary:0",
+                "exp:prior_stem_award_active:1"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 51.793
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "e755d563e184c708db3588c63d555c2e85925034fcd5c574f9ed01d2754513b4",
+        "families": 2,
+        "cases": 2,
+        "completed": 2,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 2,
+        "passed": 1,
+        "dispositions_correct": 2,
+        "versions_correct": 2,
+        "deadlines_correct": 2,
+        "deadline_checks": 2,
+        "checks_correct": 2,
+        "citation_coverage_correct": 2,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 2,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 2,
+        "retrieval_queries": 2,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 24,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 39.898,
+        "input_tokens": 15448,
+        "output_tokens": 2260,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": null
+}

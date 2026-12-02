@@ -1,0 +1,267 @@
+{
+  "corpus_sha256": "f5b7e25025babe73aa6409fe210b1508d3bde6907f524075ad231daec8bedf93",
+  "cases": 15,
+  "clauses_in_packet": 15,
+  "rows": [
+    {
+      "id": "reserve-01",
+      "expected_page": "348764:p1",
+      "matches": [
+        {
+          "handle": "E6",
+          "citation": "348764:p1",
+          "excerpt": 3
+        }
+      ],
+      "policy_characters": 15935,
+      "dossier_characters": 1184,
+      "mcp_calls": 16
+    },
+    {
+      "id": "reserve-02",
+      "expected_page": "348608:p6",
+      "matches": [
+        {
+          "handle": "E10",
+          "citation": "348608:p6",
+          "excerpt": 1
+        },
+        {
+          "handle": "E11",
+          "citation": "348608:p6",
+          "excerpt": 2
+        }
+      ],
+      "policy_characters": 15935,
+      "dossier_characters": 854,
+      "mcp_calls": 16
+    },
+    {
+      "id": "reserve-03",
+      "expected_page": "348608:p6",
+      "matches": [
+        {
+          "handle": "E19",
+          "citation": "348608:p6",
+          "excerpt": 4
+        }
+      ],
+      "policy_characters": 15935,
+      "dossier_characters": 816,
+      "mcp_calls": 16
+    },
+    {
+      "id": "reserve-04",
+      "expected_page": "338727:p3",
+      "matches": [
+        {
+          "handle": "E9",
+          "citation": "338727:p3",
+          "excerpt": 2
+        }
+      ],
+      "policy_characters": 19481,
+      "dossier_characters": 1215,
+      "mcp_calls": 21
+    },
+    {
+      "id": "reserve-05",
+      "expected_page": "338727:p2",
+      "matches": [
+        {
+          "handle": "E4",
+          "citation": "338727:p2",
+          "excerpt": 1
+        },
+        {
+          "handle": "E30",
+          "citation": "336391:p9",
+          "excerpt": 1
+        }
+      ],
+      "policy_characters": 14241,
+      "dossier_characters": 874,
+      "mcp_calls": 15
+    },
+    {
+      "id": "reserve-06",
+      "expected_page": "336391:p11",
+      "matches": [
+        {
+          "handle": "E23",
+          "citation": "336391:p11",
+          "excerpt": 1
+        },
+        {
+          "handle": "E32",
+          "citation": "336391:p20",
+          "excerpt": 1
+        },
+        {
+          "handle": "E34",
+          "citation": "336391:p65",
+          "excerpt": 2
+        }
+      ],
+      "policy_characters": 16442,
+      "dossier_characters": 846,
+      "mcp_calls": 17
+    },
+    {
+      "id": "reserve-07",
+      "expected_page": "336502:p15",
+      "matches": [
+        {
+          "handle": "E13",
+          "citation": "336502:p15",
+          "excerpt": 1
+        },
+        {
+          "handle": "E14",
+          "citation": "336502:p15",
+          "excerpt": 2
+        },
+        {
+          "handle": "E15",
+          "citation": "336502:p15",
+          "excerpt": 3
+        },
+        {
+          "handle": "E23",
+          "citation": "336502:p15",
+          "excerpt": 4
+        }
+      ],
+      "policy_characters": 11848,
+      "dossier_characters": 909,
+      "mcp_calls": 13
+    },
+    {
+      "id": "reserve-08",
+      "expected_page": "336502:p1",
+      "matches": [
+        {
+          "handle": "E2",
+          "citation": "336502:p1",
+          "excerpt": 2
+        }
+      ],
+      "policy_characters": 10084,
+      "dossier_characters": 681,
+      "mcp_calls": 11
+    },
+    {
+      "id": "reserve-09",
+      "expected_page": "350186:p1",
+      "matches": [
+        {
+          "handle": "E12",
+          "citation": "350186:p1",
+          "excerpt": 5
+        }
+      ],
+      "policy_characters": 13387,
+      "dossier_characters": 1180,
+      "mcp_calls": 14
+    },
+    {
+      "id": "reserve-10",
+      "expected_page": "350186:p1",
+      "matches": [
+        {
+          "handle": "E8",
+          "citation": "350186:p1",
+          "excerpt": 3
+        }
+      ],
+      "policy_characters": 13387,
+      "dossier_characters": 1028,
+      "mcp_calls": 14
+    },
+    {
+      "id": "reserve-11",
+      "expected_page": "350066:p6",
+      "matches": [
+        {
+          "handle": "E15",
+          "citation": "350066:p6",
+          "excerpt": 1
+        }
+      ],
+      "policy_characters": 13939,
+      "dossier_characters": 955,
+      "mcp_calls": 15
+    },
+    {
+      "id": "reserve-12",
+      "expected_page": "24584:p2",
+      "matches": [
+        {
+          "handle": "E12",
+          "citation": "24584:p2",
+          "excerpt": 1
+        }
+      ],
+      "policy_characters": 12361,
+      "dossier_characters": 949,
+      "mcp_calls": 15
+    },
+    {
+      "id": "reserve-13",
+      "expected_page": "24584:p14",
+      "matches": [
+        {
+          "handle": "E4",
+          "citation": "24584:p14",
+          "excerpt": 1
+        },
+        {
+          "handle": "E5",
+          "citation": "24584:p14",
+          "excerpt": 2
+        }
+      ],
+      "policy_characters": 8396,
+      "dossier_characters": 838,
+      "mcp_calls": 11
+    },
+    {
+      "id": "reserve-14",
+      "expected_page": "25514:p9",
+      "matches": [
+        {
+          "handle": "E4",
+          "citation": "25514:p9",
+          "excerpt": 1
+        },
+        {
+          "handle": "E7",
+          "citation": "25514:p10",
+          "excerpt": 1
+        }
+      ],
+      "policy_characters": 11365,
+      "dossier_characters": 1209,
+      "mcp_calls": 13
+    },
+    {
+      "id": "reserve-15",
+      "expected_page": "25514:p9",
+      "matches": [
+        {
+          "handle": "E4",
+          "citation": "25514:p9",
+          "excerpt": 1
+        },
+        {
+          "handle": "E7",
+          "citation": "25514:p10",
+          "excerpt": 1
+        }
+      ],
+      "policy_characters": 11365,
+      "dossier_characters": 1081,
+      "mcp_calls": 13
+    }
+  ]
+}

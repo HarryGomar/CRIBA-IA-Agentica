@@ -1,0 +1,1447 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "case_ids": [
+      "blind5-46"
+    ],
+    "corpus_sha256": "7fc0da50a6b8b11e734a50377142b44774ab98f596da4ac59c36e173f896db02",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 10,
+    "parallel_cases": 1,
+    "revision_sha256": "7cff419919d43f72aca1b0e4625ca766b8090867a1629508494b2d75fefd2fa8",
+    "blind_lock_sha256": "fff740a080892c5957fadedc9c83eab4c5707b01f3c47de3215ea29741559167",
+    "scoring_sha256": "c9a8f5e3432d8a818ab0b8468c2b554e7d10ffe8f5c038755c096f2d0a4b7903",
+    "blind_case_count": 48,
+    "blind_dataset": "benchmark/blind_followup",
+    "protocol": "proof_audit"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "blind5-46",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_scope"
+          ],
+          "missing_citations": [
+            "24601:p13"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "nsf_advancing_informal_stem_learning",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "24601:p13",
+            "24601:p17",
+            "24601:p2",
+            "24601:p16",
+            "24601:p4"
+          ],
+          "retrieval_hit": true,
+          "sha256": "218492097ad20a187f7c6c406373e342f26b0455b1cc4ba32260959a00c0ae5d",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind5-46",
+            "dossier_sha256": "aaa9f805a3873875f8ac4633413919281e765dcbdde695493a6a35b1a898351c",
+            "organization": "Entidad Ficticia Colectivo Arena",
+            "project_title": "Propuestas separadas fijadas por sendos convenios",
+            "synthetic": true,
+            "opportunity": "24-601",
+            "opportunity_title": "NSF Advancing Informal STEM Learning",
+            "as_of": "2024-12-31",
+            "notice_id": "24601",
+            "notice_version": "Inicial",
+            "deadline": "2025-01-08",
+            "deadline_time_et": "17:00",
+            "request_usd": 130000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-01-08.",
+                "citations": [
+                  "24601:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24601:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "24601:p1",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-27",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 130000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "7fc0da50a6b8b11e734a50377142b44774ab98f596da4ac59c36e173f896db02",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 1,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.002,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "blind5-46",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "24601:p13"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 1,
+          "expected_disposition": "descartar",
+          "family": "nsf_advancing_informal_stem_learning",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "24601:p13",
+            "24601:p17",
+            "24601:p2",
+            "24601:p16",
+            "24601:p4"
+          ],
+          "retrieval_hit": true,
+          "sha256": "626a621640e8b7655fe3cca4a1b62324d5779de52cb65e9f253b7f7e784a4440",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "El solicitante es una organización sin fines de lucro, pero la convocatoria exige ser una Institución de Educación Superior (IHE).",
+            "findings": [
+              {
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.\nPasaje 24601:p5 «Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited.»",
+                "citations": [
+                  "24601:p5",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "El solicitante es una organización sin fines de lucro, pero la convocatoria exige ser una Institución de Educación Superior (IHE).\nPasaje 24601:p15 «Public Engagement with STEM projects: $1,000,000 to $3,500,000 with a duration of two to \u0000ve years. IV. Eligibility Information Who May Submit Proposals: Proposals may only be submitted by the following: Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions»",
+                "citations": [
+                  "24601:p15",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "La duración del proyecto es de 1 año, mientras que el tipo de proyecto seleccionado requiere una duración mínima de 2 años.\nPasaje 24601:p15 «Public Engagement with STEM projects: $1,000,000 to $3,500,000 with a duration of two to \u0000ve years. IV. Eligibility Information Who May Submit Proposals: Proposals may only be submitted by the following: Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions»",
+                "citations": [
+                  "24601:p15",
+                  "exp:grant_track:1",
+                  "exp:project_years:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind5-46",
+            "dossier_sha256": "aaa9f805a3873875f8ac4633413919281e765dcbdde695493a6a35b1a898351c",
+            "organization": "Entidad Ficticia Colectivo Arena",
+            "project_title": "Propuestas separadas fijadas por sendos convenios",
+            "synthetic": true,
+            "opportunity": "24-601",
+            "opportunity_title": "NSF Advancing Informal STEM Learning",
+            "as_of": "2024-12-31",
+            "notice_id": "24601",
+            "notice_version": "Inicial",
+            "deadline": "2025-01-08",
+            "deadline_time_et": "17:00",
+            "request_usd": 130000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-01-08.",
+                "citations": [
+                  "24601:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24601:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "bloquea",
+                "detail": "El solicitante es una organización sin fines de lucro, pero la convocatoria exige ser una Institución de Educación Superior (IHE).",
+                "citations": [
+                  "24601:p15",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "bloquea",
+                "detail": "La duración del proyecto es de 1 año, mientras que el tipo de proyecto seleccionado requiere una duración mínima de 2 años.",
+                "citations": [
+                  "24601:p15",
+                  "exp:grant_track:1",
+                  "exp:project_years:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+                "citations": [
+                  "24601:p5",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "24601:p1",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-27",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 130000
+              },
+              {
+                "id": "24601:p15",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 15,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Constancia applicant type · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-29",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "us_nonprofit_museum"
+              },
+              {
+                "id": "exp:grant_track:1",
+                "title": "Constancia grant track · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-28",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Type 3"
+              },
+              {
+                "id": "exp:project_years:1",
+                "title": "Constancia project years · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1
+              },
+              {
+                "id": "24601:p5",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 5,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Constancia match usd · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-26",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              }
+            ]
+          },
+          "model": "gemini-3.1-flash-lite",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "budget_revisable",
+                  "collaboration_as_subawards",
+                  "collaboration_fixed",
+                  "community_and_research_partnership_signed",
+                  "description_pages",
+                  "formal_instruction_only",
+                  "grant_track",
+                  "informal_steam_focus",
+                  "match_usd",
+                  "pi_project_type",
+                  "project_years",
+                  "request_usd",
+                  "sam_active",
+                  "separately_submitted_partner_proposals",
+                  "time_zone"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "required signed documentation commitments partner employer workforce development boards"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 25
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "participants must be years old not currently enrolled summer weeks eligible population"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 19
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award level track cost sharing award amount funding formula amount limited"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 5
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "consortia projects must be led two-year IHE track institution"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 15
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "24601:p1",
+            "24601:p13",
+            "24601:p14",
+            "24601:p15",
+            "24601:p16",
+            "24601:p19",
+            "24601:p20",
+            "24601:p21",
+            "24601:p22",
+            "24601:p25",
+            "24601:p3",
+            "24601:p4",
+            "24601:p5",
+            "24601:p7",
+            "exp:applicant_type:1",
+            "exp:budget_revisable:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:community_and_research_partnership_signed:1",
+            "exp:description_pages:1",
+            "exp:documents:0",
+            "exp:formal_instruction_only:1",
+            "exp:grant_track:1",
+            "exp:informal_steam_focus:1",
+            "exp:match_usd:1",
+            "exp:pi_project_type:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:summary:0",
+            "exp:time_zone:1"
+          ],
+          "protocol": "proof_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 5.126,
+          "input_tokens": 4160,
+          "output_tokens": 488,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "7fc0da50a6b8b11e734a50377142b44774ab98f596da4ac59c36e173f896db02",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 16,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 5.126,
+        "input_tokens": 4160,
+        "output_tokens": 488,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "blind5-46",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 0,
+          "expected_disposition": "descartar",
+          "family": "nsf_advancing_informal_stem_learning",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "24601:p13",
+            "24601:p17",
+            "24601:p2",
+            "24601:p16",
+            "24601:p4"
+          ],
+          "retrieval_hit": true,
+          "sha256": "ac574e7ae11a508a0f580bd644edb79d8448fe56db5558ae19587df8ad743bad",
+          "report": {
+            "recommendation": "descartar",
+            "summary": "El solicitante es una organización sin fines de lucro, pero la convocatoria exige ser una Institución de Educación Superior (IHE).",
+            "findings": [
+              {
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.\nPasaje 24601:p5 «Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited.»",
+                "citations": [
+                  "24601:p5",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU.\nPasaje 24601:p4 «Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S.»",
+                "citations": [
+                  "24601:p4",
+                  "exp:applicant_type:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "detail": "El expediente registra 8 páginas. La cláusula fija un máximo de 8.\nPasaje 24601:p13 «The Project Description is limited to 8 pages. Submissions that exceed this limit will be returned.»",
+                "citations": [
+                  "24601:p13",
+                  "exp:description_pages:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "detail": "Las constancias fijan dos envíos separados y el aviso exige subadjudicaciones.\nPasaje 24601:p13 «Funding of partnering organizations must be requested via sub-awards Separately submitted collaborative proposals will not be accepted.»",
+                "citations": [
+                  "24601:p13",
+                  "exp:separately_submitted_partner_proposals:1",
+                  "exp:collaboration_as_subawards:1",
+                  "exp:collaboration_fixed:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "detail": "La modalidad Type 3 admite de 1 a 1.5 años. El expediente registra 1.\nPasaje 24601:p12 «Project Type 3: Partnership Development and Planning Budget: Range from $50,000 to $150,000 Number of years: Range from 1 to 1.5 years in duration»",
+                "citations": [
+                  "24601:p12",
+                  "exp:grant_track:1",
+                  "exp:project_years:1"
+                ]
+              },
+              {
+                "detail": "El alcance registrado es de aprendizaje informal.\nPasaje 24601:p6 «The AISL Program does not support activities primarily focused on formal educational systems or outcomes.»",
+                "citations": [
+                  "24601:p6",
+                  "exp:formal_instruction_only:1"
+                ]
+              },
+              {
+                "detail": "El solicitante es una organización sin fines de lucro, pero la convocatoria exige ser una Institución de Educación Superior (IHE).\nPasaje 24601:p15 «Public Engagement with STEM projects: $1,000,000 to $3,500,000 with a duration of two to \u0000ve years. IV. Eligibility Information Who May Submit Proposals: Proposals may only be submitted by the following: Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions»",
+                "citations": [
+                  "24601:p15",
+                  "exp:applicant_type:1"
+                ]
+              }
+            ],
+            "questions": [],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind5-46",
+            "dossier_sha256": "aaa9f805a3873875f8ac4633413919281e765dcbdde695493a6a35b1a898351c",
+            "organization": "Entidad Ficticia Colectivo Arena",
+            "project_title": "Propuestas separadas fijadas por sendos convenios",
+            "synthetic": true,
+            "opportunity": "24-601",
+            "opportunity_title": "NSF Advancing Informal STEM Learning",
+            "as_of": "2024-12-31",
+            "notice_id": "24601",
+            "notice_version": "Inicial",
+            "deadline": "2025-01-08",
+            "deadline_time_et": "17:00",
+            "request_usd": 130000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-01-08.",
+                "citations": [
+                  "24601:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24601:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "bloquea",
+                "detail": "El solicitante es una organización sin fines de lucro, pero la convocatoria exige ser una Institución de Educación Superior (IHE).",
+                "citations": [
+                  "24601:p15",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "bloquea",
+                "detail": "Las constancias fijan dos envíos separados y el aviso exige subadjudicaciones.",
+                "citations": [
+                  "24601:p13",
+                  "exp:separately_submitted_partner_proposals:1",
+                  "exp:collaboration_as_subawards:1",
+                  "exp:collaboration_fixed:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+                "citations": [
+                  "24601:p5",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "cumple",
+                "detail": "El expediente registra 8 páginas. La cláusula fija un máximo de 8.",
+                "citations": [
+                  "24601:p13",
+                  "exp:description_pages:1",
+                  "exp:grant_track:1"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "24601:p1",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-27",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 130000
+              },
+              {
+                "id": "24601:p15",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 15,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Constancia applicant type · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-29",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "us_nonprofit_museum"
+              },
+              {
+                "id": "24601:p13",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 13,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:separately_submitted_partner_proposals:1",
+                "title": "Constancia separately submitted partner proposals · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-26",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:collaboration_as_subawards:1",
+                "title": "Constancia collaboration as subawards · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-27",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              },
+              {
+                "id": "exp:collaboration_fixed:1",
+                "title": "Constancia collaboration fixed · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-26",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:grant_track:1",
+                "title": "Constancia grant track · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-28",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Type 3"
+              },
+              {
+                "id": "24601:p5",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 5,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Constancia match usd · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-26",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "exp:description_pages:1",
+                "title": "Constancia description pages · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-28",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 8
+              },
+              {
+                "id": "24601:p4",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 4,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "24601:p12",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 12,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:project_years:1",
+                "title": "Constancia project years · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 1
+              },
+              {
+                "id": "24601:p6",
+                "title": "NSF Advancing Informal STEM Learning",
+                "available_on": "2024-08-28",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/files/nsf24601.pdf?VersionId=5vDynaG78qGEHMh05skb2WMYeMIOzyjB",
+                "version": "Inicial",
+                "pdf_page": 6,
+                "sha256": "4a58fb1f96bb704d3fbfc63484c8b5c11fb403457a962a6131608abda2eb3593",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:formal_instruction_only:1",
+                "title": "Constancia formal instruction only · Entidad Ficticia Colectivo Arena · simulación",
+                "available_on": "2024-12-30",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-3.1-flash-lite",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "read_policy_pages"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "budget_revisable",
+                  "collaboration_as_subawards",
+                  "collaboration_fixed",
+                  "community_and_research_partnership_signed",
+                  "description_pages",
+                  "formal_instruction_only",
+                  "grant_track",
+                  "informal_steam_focus",
+                  "match_usd",
+                  "pi_project_type",
+                  "project_years",
+                  "request_usd",
+                  "sam_active",
+                  "separately_submitted_partner_proposals",
+                  "time_zone"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "required signed documentation commitments partner employer workforce development boards"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 25
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "participants must be years old not currently enrolled summer weeks eligible population"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 19
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award level track cost sharing award amount funding formula amount limited"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 5
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "consortia projects must be led two-year IHE track institution"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "24601",
+                "page": 15
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            },
+            {
+              "agent": "especialistas_mcp",
+              "tool": "read_policy_pages",
+              "args": {}
+            }
+          ],
+          "retrieved_citations": [
+            "24601:p1",
+            "24601:p12",
+            "24601:p13",
+            "24601:p14",
+            "24601:p15",
+            "24601:p16",
+            "24601:p19",
+            "24601:p20",
+            "24601:p21",
+            "24601:p22",
+            "24601:p25",
+            "24601:p3",
+            "24601:p4",
+            "24601:p5",
+            "24601:p6",
+            "24601:p7",
+            "exp:applicant_type:1",
+            "exp:budget_revisable:1",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1",
+            "exp:community_and_research_partnership_signed:1",
+            "exp:description_pages:1",
+            "exp:documents:0",
+            "exp:formal_instruction_only:1",
+            "exp:grant_track:1",
+            "exp:informal_steam_focus:1",
+            "exp:match_usd:1",
+            "exp:pi_project_type:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:summary:0",
+            "exp:time_zone:1"
+          ],
+          "input_tokens": 36527,
+          "output_tokens": 1346,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [],\n  \"rejected\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"cumple\",\n      \"detail\": \"El expediente registra 8 páginas de descripción del proyecto, cumpliendo con el límite máximo establecido para la modalidad Type 3.\",\n      \"clause\": \"24601:p13\",\n      \"fields\": [\n        \"D6\"\n      ],\n      \"replaces\": [\n        1\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"bloquea\",\n      \"detail\": \"La convocatoria prohíbe propuestas colaborativas presentadas por separado. El expediente registra dos propuestas independientes para una misma colaboración.\",\n      \"clause\": \"24601:p13\",\n      \"fields\": [\n        \"D15\",\n        \"D3\"\n      ],\n      \"replaces\": [\n        2\n      ]\n    },\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"cumple\",\n      \"detail\": \"El solicitante es un museo sin fines de lucro, categoría elegible bajo la convocatoria AISL.\",\n      \"clause\": \"24601:p4\",\n      \"fields\": [\n        \"D1\"\n      ],\n      \"replaces\": [\n        1\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La duración de 1 año es admisible para la modalidad Type 3 (rango de 1 a 1.5 años).\",\n      \"clause\": \"24601:p49\",\n      \"fields\": [\n        \"D8\",\n        \"D12\"\n      ],\n      \"replaces\": [\n        2\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"El monto solicitado de $130,000 se encuentra dentro del rango permitido para Type 3 ($50,000 a $150,000).\",\n      \"clause\": \"24601:p49\",\n      \"fields\": [\n        \"D8\",\n        \"D13\"\n      ],\n      \"replaces\": [\n        3\n      ]\n    }\n  ]\n}",
+            "review_audit": "{\n  \"findings\": [],\n  \"rejected\": [\n    {\n      \"topic\": \"scope\",\n      \"status\": \"bloquea\",\n      \"detail\": \"La modalidad Type 3 (Partnership Development and Planning) no permite propuestas colaborativas presentadas por separado; el aviso exige que la colaboración se gestione mediante subadjudicaciones.\",\n      \"clause\": \"24601:p3\",\n      \"fields\": [\n        \"D8\",\n        \"D15\"\n      ],\n      \"replaces\": [\n        1,\n        2,\n        3\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"El monto solicitado de 130,000 USD se encuentra dentro del rango permitido para la modalidad Type 3 (50,000 a 150,000 USD).\",\n      \"clause\": \"24601:p56\",\n      \"budget\": {\n        \"minimum_usd\": 50000,\n        \"ceiling_usd\": 150000,\n        \"match_basis_points\": 0,\n        \"match_basis\": \"total\"\n      },\n      \"fields\": [\n        \"D8\",\n        \"D13\"\n      ],\n      \"replaces\": [\n        3\n      ]\n    }\n  ]\n}"
+          },
+          "protocol": "proof_audit",
+          "corrections": [
+            {
+              "agent": "validacion",
+              "topic": "budget",
+              "status": "cumple",
+              "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+              "citations": [
+                "24601:p5",
+                "exp:request_usd:1",
+                "exp:match_usd:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "applicant",
+              "status": "cumple",
+              "detail": "La lista de solicitantes incluye al museo sin fines de lucro de EE. UU.",
+              "citations": [
+                "24601:p4",
+                "exp:applicant_type:1",
+                "exp:grant_track:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "documents",
+              "status": "cumple",
+              "detail": "El expediente registra 8 páginas. La cláusula fija un máximo de 8.",
+              "citations": [
+                "24601:p13",
+                "exp:description_pages:1",
+                "exp:grant_track:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "scope",
+              "status": "bloquea",
+              "detail": "Las constancias fijan dos envíos separados y el aviso exige subadjudicaciones.",
+              "citations": [
+                "24601:p13",
+                "exp:separately_submitted_partner_proposals:1",
+                "exp:collaboration_as_subawards:1",
+                "exp:collaboration_fixed:1",
+                "exp:grant_track:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "scope",
+              "status": "cumple",
+              "detail": "La modalidad Type 3 admite de 1 a 1.5 años. El expediente registra 1.",
+              "citations": [
+                "24601:p12",
+                "exp:grant_track:1",
+                "exp:project_years:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "scope",
+              "status": "cumple",
+              "detail": "El alcance registrado es de aprendizaje informal.",
+              "citations": [
+                "24601:p6",
+                "exp:formal_instruction_only:1"
+              ]
+            }
+          ],
+          "rejected_audits": {
+            "oportunidades": 5,
+            "revisor": 2
+          },
+          "invalid_citation_ids": [],
+          "seconds": 19.515
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "7fc0da50a6b8b11e734a50377142b44774ab98f596da4ac59c36e173f896db02",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 1,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 17,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 1,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 19.515,
+        "input_tokens": 36527,
+        "output_tokens": 1346,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": null
+}

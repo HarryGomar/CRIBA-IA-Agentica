@@ -1,0 +1,459 @@
+{
+  "draft": {
+    "schema_version": 1,
+    "sha256": "25d038ae23c1b3fe175c9da3328811088b4665f71d5a5437e0acd9db73551ef1",
+    "report": {
+      "recommendation": "aclarar",
+      "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+      "findings": [
+        {
+          "detail": "La convocatoria cierra el 04/15/2024 y se encuentra dentro del plazo válido al 2024-04-12.\nPasaje 335898:p1 «The closing date for receipt of applications under this Announcement is 04/15/2024. We must receive applications no later than 11:59 pm Eastern Time.»",
+          "citations": [
+            "335898:p1"
+          ]
+        },
+        {
+          "detail": "El proyecto tiene un alcance local o estatal y requiere a la SAA como socia. Conforme a la Enmienda 1, se permite presentar la carta de la SAA o una carta explicativa firmada por el representante autorizado.\nPasaje 337925:p1 «SAA Letter, or a letter from the Authorized Representative of the applicant with an explanation of efforts made to obtain the SAA Letter, and why the letter cannot be obtained (if applicable)»",
+          "citations": [
+            "335898:p22",
+            "337925:p1"
+          ]
+        }
+      ],
+      "questions": [
+        "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+        "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+        "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+        "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+        "¿Se obtendrá la firma del representante autorizado en la carta explicativa antes del cierre de la convocatoria el 2024-04-15?",
+        "Revisar las afirmaciones que llegaron sin citas recuperadas y verificables."
+      ],
+      "missing_documents": [
+        "Carta explicativa de la SAA firmada por el representante autorizado"
+      ],
+      "tasks": [],
+      "dossier_id": "aba2-unsigned-explanation",
+      "dossier_sha256": "328a8d1a1f85e70b4114c6c629c5571af2018cb4332d64ddf19da3d45a713752",
+      "organization": "Red Ficticia Formación Estatal",
+      "project_title": "Aprendizaje TI registrado",
+      "synthetic": true,
+      "opportunity": "FOA-ETA-24-04",
+      "opportunity_title": "Apprenticeship Building America, Round 2",
+      "as_of": "2024-04-12",
+      "notice_id": "335898",
+      "notice_version": "Inicial + Enmienda 1",
+      "deadline": "2024-04-15",
+      "deadline_time_et": "23:59",
+      "request_usd": 2311000,
+      "match_usd": null,
+      "required_match_usd": null,
+      "category": null,
+      "ceiling_usd": null,
+      "checks": [
+        {
+          "id": "deadline",
+          "status": "cumple",
+          "detail": "Plazo vigente a la fecha de evaluación: 2024-04-15.",
+          "citations": [
+            "335898:p1"
+          ]
+        },
+        {
+          "id": "request_usd",
+          "status": "cumple",
+          "detail": "El expediente documenta el monto federal solicitado",
+          "citations": [
+            "335898:p1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "pendiente",
+          "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_scope",
+          "status": "pendiente",
+          "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_budget",
+          "status": "pendiente",
+          "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+          "citations": []
+        },
+        {
+          "id": "review_documents",
+          "status": "pendiente",
+          "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+          "citations": []
+        }
+      ],
+      "sources": [
+        {
+          "id": "335898:p1",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": "Submission deadline",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 1,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "exp:request_usd:1",
+          "title": "Expediente ficticio aba2-unsigned-explanation · request_usd",
+          "available_on": "2024-04-09",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": 2311000
+        },
+        {
+          "id": "335898:p22",
+          "title": "ABA2 FOA-ETA-24-04",
+          "available_on": "2024-02-21",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335898",
+          "version": "Inicial",
+          "pdf_page": 22,
+          "sha256": "51a626ecb16f1db298199e2f6bc0051c4026b1bdc5d45f273d1afa66fc5aff65",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "337925:p1",
+          "title": "FOA-ETA-24-04 Amendment One 4-9-2024",
+          "available_on": "2024-04-09",
+          "section": "Enmienda 1",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/337925",
+          "version": "Enmienda 1",
+          "pdf_page": 1,
+          "sha256": "e90f3178a09650cc1a4d7989179a147319990483b350a2fdfe4e4ad6b67e9c4b",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "mode": "team",
+    "seconds": 190.314,
+    "input_tokens": 131142,
+    "output_tokens": 3944,
+    "tool_steps": [
+      {
+        "agent": "oportunidades",
+        "tool": "find_opportunities",
+        "args": {
+          "query": "FOA-ETA-24-04"
+        }
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "find_opportunities",
+        "args": {
+          "query": "FOA-ETA-24-04"
+        }
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "get_dossier",
+        "args": {
+          "keys": null
+        }
+      },
+      {
+        "agent": "oportunidades",
+        "tool": "get_opportunity",
+        "args": {}
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "get_opportunity",
+        "args": {}
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "search_evidence",
+        "args": {
+          "query": "eligibility",
+          "source_id": null
+        }
+      },
+      {
+        "agent": "oportunidades",
+        "tool": "search_evidence",
+        "args": {
+          "query": "Apprenticeship Building America"
+        }
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "search_evidence",
+        "args": {
+          "source_id": "335898",
+          "query": "eligible applicants"
+        }
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "search_evidence",
+        "args": {
+          "query": "SAA",
+          "source_id": "335898"
+        }
+      },
+      {
+        "agent": "oportunidades",
+        "tool": "search_evidence",
+        "args": {
+          "query": "aba2-unsigned-explanation"
+        }
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "verify_conditions",
+        "args": {}
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "verify_budget",
+        "args": {
+          "match_basis_points": 0,
+          "match_basis": "total project cost",
+          "ceiling_usd": 4000000,
+          "minimum_usd": null
+        }
+      },
+      {
+        "agent": "elegibilidad",
+        "tool": "search_evidence",
+        "args": {
+          "query": "cost sharing",
+          "source_id": "335898"
+        }
+      },
+      {
+        "agent": "revisor",
+        "tool": "set_model_response",
+        "args": {
+          "questions": [
+            "¿Se obtendrá la firma del representante autorizado en la carta explicativa antes del cierre del 2024-04-15?"
+          ],
+          "recommendation": "aclarar",
+          "tasks": [
+            {
+              "title": "Recabar la firma del representante autorizado en la carta explicativa de la SAA",
+              "owner": "Desarrollo"
+            }
+          ],
+          "summary": "La propuesta se encuentra dentro del plazo y no requiere contrapartida, pero el expediente presenta un documento pendiente (la firma del representante autorizado en la explicación por la ausencia de la carta de la SAA), por lo que se recomienda aclarar y gestionar la firma antes de postular.",
+          "findings": [
+            {
+              "budget": null,
+              "citations": [
+                "335898:p1"
+              ],
+              "detail": "La convocatoria cierra el 2024-04-15 a las 23:59 ET, por lo que la propuesta se encuentra dentro del plazo al 2024-04-12.",
+              "status": "cumple",
+              "quote": {
+                "citation": "335898:p1",
+                "text": "CLOSING DATE: 04/15/2024"
+              },
+              "topic": "applicant"
+            },
+            {
+              "quote": {
+                "text": "SAA Letter, or a letter from the Authorized Representative of the applicant with an explanation of efforts made to obtain the SAA Letter, and why the letter cannot be obtained (if applicable)",
+                "citation": "337925:p1"
+              },
+              "topic": "scope",
+              "detail": "El proyecto requiere a la SAA como socia y la normativa exige la carta de la SAA o una explicación firmada por el representante autorizado si no se puede obtener. En el expediente aba2-unsigned-explanation la explicación aún no cuenta con la firma requerida.",
+              "status": "pendiente",
+              "citations": [
+                "335898:p20",
+                "335898:p42",
+                "337925:p1"
+              ],
+              "budget": null
+            },
+            {
+              "status": "cumple",
+              "quote": {
+                "text": "There is no matching requirement for this grant opportunity.",
+                "citation": "335898:p22"
+              },
+              "topic": "budget",
+              "detail": "El programa no exige fondos de contrapartida (match basis points 0).",
+              "budget": {
+                "minimum_usd": null,
+                "ceiling_usd": null,
+                "match_basis": "federal",
+                "match_basis_points": 0
+              },
+              "citations": [
+                "335898:p22"
+              ]
+            },
+            {
+              "detail": "El borrador de explicación por la falta de la carta de la SAA carece de la firma del representante autorizado.",
+              "status": "pendiente",
+              "budget": null,
+              "quote": {
+                "text": "representative_explanation_signed is missing",
+                "citation": "exp:summary:0"
+              },
+              "topic": "documents",
+              "citations": [
+                "exp:summary:0"
+              ]
+            }
+          ],
+          "missing_documents": [
+            "Carta de la SAA o explicación firmada por el representante autorizado"
+          ]
+        }
+      },
+      {
+        "agent": "revisor",
+        "tool": "get_dossier",
+        "args": {
+          "keys": [
+            "representative_explanation_signed",
+            "summary"
+          ]
+        }
+      },
+      {
+        "agent": "revisor",
+        "tool": "read_page",
+        "args": {
+          "page": 1,
+          "source_id": "335898"
+        }
+      },
+      {
+        "agent": "revisor",
+        "tool": "read_page",
+        "args": {
+          "source_id": "335898",
+          "page": 22
+        }
+      },
+      {
+        "agent": "revisor",
+        "tool": "verify_budget",
+        "args": {
+          "minimum_usd": null,
+          "match_basis": "federal",
+          "ceiling_usd": null,
+          "match_basis_points": 0
+        }
+      },
+      {
+        "agent": "revisor",
+        "tool": "get_opportunity",
+        "args": {}
+      },
+      {
+        "agent": "revisor",
+        "tool": "verify_conditions",
+        "args": {}
+      },
+      {
+        "agent": "revisor",
+        "tool": "set_model_response",
+        "args": {
+          "summary": "La convocatoria cumple con el plazo y no requiere contrapartida. El alcance y la elegibilidad están cubiertos al aplicar la opción de la Enmienda 1 (explicación alternativa si no se obtiene la carta de la SAA), pero queda pendiente recabar la firma formal del representante autorizado en dicho documento. Se recomienda preparar la propuesta internamente gestionando de inmediato dicha firma.",
+          "missing_documents": [
+            "Carta explicativa de la SAA firmada por el representante autorizado"
+          ],
+          "tasks": [
+            {
+              "owner": "Desarrollo",
+              "title": "Obtener la firma del representante autorizado en la carta explicativa de la SAA"
+            }
+          ],
+          "recommendation": "preparar",
+          "findings": [
+            {
+              "status": "cumple",
+              "citations": [
+                "335898:p1"
+              ],
+              "detail": "La convocatoria cierra el 04/15/2024 y se encuentra dentro del plazo válido al 2024-04-12.",
+              "budget": null,
+              "quote": {
+                "citation": "335898:p1",
+                "text": "The closing date for receipt of applications under this Announcement is 04/15/2024. We must receive applications no later than 11:59 pm Eastern Time."
+              },
+              "topic": "applicant"
+            },
+            {
+              "topic": "scope",
+              "quote": {
+                "text": "SAA Letter, or a letter from the Authorized Representative of the applicant with an explanation of efforts made to obtain the SAA Letter, and why the letter cannot be obtained (if applicable)",
+                "citation": "337925:p1"
+              },
+              "citations": [
+                "335898:p22",
+                "337925:p1"
+              ],
+              "status": "cumple",
+              "budget": null,
+              "detail": "El proyecto tiene un alcance local o estatal y requiere a la SAA como socia. Conforme a la Enmienda 1, se permite presentar la carta de la SAA o una carta explicativa firmada por el representante autorizado."
+            },
+            {
+              "status": "cumple",
+              "citations": [
+                "335898:p22"
+              ],
+              "budget": {
+                "match_basis_points": 0,
+                "match_basis": "federal",
+                "minimum_usd": null,
+                "ceiling_usd": null
+              },
+              "detail": "El programa no exige fondos de contrapartida (match basis points 0).",
+              "topic": "budget",
+              "quote": {
+                "citation": "335898:p22",
+                "text": "There is no matching requirement for this grant opportunity."
+              }
+            },
+            {
+              "citations": [
+                "exp:representative_explanation_signed:1"
+              ],
+              "status": "pendiente",
+              "quote": {
+                "text": "representative_explanation_signed: false",
+                "citation": "exp:representative_explanation_signed:1"
+              },
+              "budget": null,
+              "detail": "El borrador de explicación por la falta de la carta de la SAA aún no cuenta con la firma del representante autorizado.",
+              "topic": "documents"
+            }
+          ],
+          "questions": [
+            "¿Se obtendrá la firma del representante autorizado en la carta explicativa antes del cierre de la convocatoria el 2024-04-15?"
+          ]
+        }
+      }
+    ],
+    "invalid_citation_ids": [
+      "335898:p22",
+      "exp:representative_explanation_signed:1"
+    ],
+    "model": "gemini-3.5-flash-lite"
+  }
+}

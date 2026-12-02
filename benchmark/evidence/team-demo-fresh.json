@@ -1,0 +1,1117 @@
+{
+  "configuration": {
+    "suite": "expanded",
+    "split": "all",
+    "modes": [
+      "team"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "case_ids": [
+      "saef-competitive-after-extension"
+    ],
+    "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+    "prices": [
+      0.25,
+      1.5
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 12,
+    "parallel_cases": 1,
+    "revision_sha256": "8da244173dffe523f79f6cebbe4bcd302caa10632554763bb60ab0f3c1c35708"
+  },
+  "mode_results": {
+    "team": {
+      "cases": [
+        {
+          "id": "saef-competitive-after-extension",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 7,
+          "expected_disposition": "aclarar",
+          "family": "state_apprenticeship_expansion",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "346363:p9",
+            "346363:p53",
+            "346363:p12",
+            "346363:p33",
+            "346363:p32"
+          ],
+          "retrieval_hit": true,
+          "sha256": "d53d6ec8ba2ffe1e875fde2e7dc7ad0d5d90210b1f654d98c5d478303a2db0d8",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Para este territorio, solo fondos base por hasta USD 75,000.",
+            "findings": [
+              {
+                "detail": "La entidad cuenta con menos de 100 aprendices registrados activos, por lo que solo es elegible para el financiamiento base (hasta $75,000) y no para fondos competitivos.\nPasaje 346363:p53 «For those territories that have less than 100 active registered apprentices may only apply for the base funding of up to $75,000.»",
+                "citations": [
+                  "346363:p53"
+                ]
+              },
+              {
+                "detail": "La fecha límite de presentación es el 27 de marzo de 2025.\nPasaje 346960:p1 «The closing date for this funding opportunity announcement (FOA) has been extended until March 27, 2025, at 11:59 p.m.»",
+                "citations": [
+                  "346960:p1"
+                ]
+              }
+            ],
+            "questions": [
+              "Para este territorio, solo fondos base por hasta USD 75,000.",
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+              "¿Puede el equipo de Programa reestructurar la propuesta para limitarla estrictamente al fondo base por el monto máximo de $75,000?",
+              "Revisar las afirmaciones que llegaron sin citas recuperadas y verificables."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "saef-competitive-after-extension",
+            "dossier_sha256": "b1125b8a9fc42175d2f8e2d433a5fc27576b2f2a74e91572bc14a9fd8881a03f",
+            "organization": "Agencia Ficticia de Aprendizaje de las Islas Vírgenes",
+            "project_title": "Expansión de aprendizajes registrados",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-25-31",
+            "opportunity_title": "State Apprenticeship Expansion Formula, Round 3",
+            "as_of": "2025-03-21",
+            "notice_id": "346363",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-03-27",
+            "deadline_time_et": "23:59",
+            "request_usd": 353000,
+            "match_usd": null,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-03-27.",
+                "citations": [
+                  "346960:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "346363:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "saef_track",
+                "status": "pendiente",
+                "detail": "Para este territorio, solo fondos base por hasta USD 75,000.",
+                "citations": [
+                  "346363:p9",
+                  "exp:territory:1",
+                  "exp:funding_track:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "346960:p1",
+                "title": "SAEF3 FOA-ETA-25-31 Amendment 1",
+                "available_on": "2025-03-05",
+                "section": "Amendment 1 / Closing date",
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346960",
+                "version": "Enmienda 1",
+                "pdf_page": 1,
+                "sha256": "70294f8d19860f261ffc669adabbf20af74cc86efdb4c0d3a37dc87c435ffc7d",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "346363:p1",
+                "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+                "available_on": "2025-01-16",
+                "section": "Submission deadline",
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Expediente ficticio saef-competitive-after-extension · request_usd",
+                "available_on": "2025-03-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 353000
+              },
+              {
+                "id": "346363:p9",
+                "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+                "available_on": "2025-01-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+                "version": "Inicial",
+                "pdf_page": 9,
+                "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:territory:1",
+                "title": "Expediente ficticio saef-competitive-after-extension · territory",
+                "available_on": "2025-03-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "US Virgin Islands"
+              },
+              {
+                "id": "exp:funding_track:1",
+                "title": "Expediente ficticio saef-competitive-after-extension · funding_track",
+                "available_on": "2025-03-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "competitive"
+              },
+              {
+                "id": "346363:p53",
+                "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+                "available_on": "2025-01-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+                "version": "Inicial",
+                "pdf_page": 53,
+                "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-3.1-flash-lite",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "find_opportunities",
+            "find_opportunities",
+            "get_dossier",
+            "get_opportunity",
+            "get_opportunity",
+            "verify_conditions",
+            "search_evidence",
+            "search_evidence",
+            "read_page",
+            "read_page",
+            "read_page",
+            "set_model_response",
+            "read_page",
+            "read_page",
+            "set_model_response"
+          ],
+          "tool_steps": [
+            {
+              "agent": "oportunidades",
+              "tool": "find_opportunities",
+              "args": {
+                "query": "FOA-ETA-25-31"
+              }
+            },
+            {
+              "agent": "elegibilidad",
+              "tool": "find_opportunities",
+              "args": {
+                "query": "FOA-ETA-25-31"
+              }
+            },
+            {
+              "agent": "elegibilidad",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "saef-competitive-after-extension"
+                ]
+              }
+            },
+            {
+              "agent": "oportunidades",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "elegibilidad",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "elegibilidad",
+              "tool": "verify_conditions",
+              "args": {}
+            },
+            {
+              "agent": "oportunidades",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligibility requirements",
+                "source_id": "346363"
+              }
+            },
+            {
+              "agent": "elegibilidad",
+              "tool": "search_evidence",
+              "args": {
+                "query": "funding formula base award territories",
+                "source_id": "346363"
+              }
+            },
+            {
+              "agent": "oportunidades",
+              "tool": "read_page",
+              "args": {
+                "source_id": "346363",
+                "page": 3
+              }
+            },
+            {
+              "agent": "oportunidades",
+              "tool": "read_page",
+              "args": {
+                "page": 8,
+                "source_id": "346363"
+              }
+            },
+            {
+              "agent": "oportunidades",
+              "tool": "read_page",
+              "args": {
+                "source_id": "346363",
+                "page": 9
+              }
+            },
+            {
+              "agent": "revisor",
+              "tool": "set_model_response",
+              "args": {
+                "missing_documents": [],
+                "findings": [
+                  {
+                    "status": "bloquea",
+                    "quote": {
+                      "text": "Territories with less than 100 active apprentices... are only eligible to apply for the Base Formula Funding... with a maximum funding amount of $75,000.",
+                      "citation": "346363:p53"
+                    },
+                    "detail": "La entidad, al contar con 76 aprendices activos (por debajo del umbral de 100), no es elegible para el fondo competitivo y tiene un tope de financiamiento base de USD 75,000.",
+                    "citations": [
+                      "346363:p53"
+                    ],
+                    "topic": "scope"
+                  },
+                  {
+                    "detail": "La solicitud actual de USD 353,000 supera el límite máximo de USD 75,000 permitido para esta categoría de territorio.",
+                    "topic": "budget",
+                    "budget": {
+                      "match_basis_points": 0,
+                      "minimum_usd": 0,
+                      "ceiling_usd": 75000,
+                      "match_basis": "federal"
+                    },
+                    "citations": [
+                      "346363:p53"
+                    ],
+                    "quote": {
+                      "text": "maximum funding amount of $75,000",
+                      "citation": "346363:p53"
+                    },
+                    "status": "bloquea"
+                  },
+                  {
+                    "detail": "La fecha límite para la presentación es el 27 de marzo de 2025.",
+                    "quote": {
+                      "text": "The closing date for receipt of applications is March 27, 2025.",
+                      "citation": "346960:p1"
+                    },
+                    "status": "informa",
+                    "citations": [
+                      "346960:p1"
+                    ],
+                    "topic": "other"
+                  }
+                ],
+                "recommendation": "aclarar",
+                "summary": "La entidad no es elegible para fondos competitivos ni para el monto solicitado (USD 353,000) debido a que tiene menos de 100 aprendices activos. Debe ajustarse al fondo base (máx. USD 75,000).",
+                "questions": [
+                  "¿El equipo de Programa puede reformular la propuesta limitándola al fondo base por USD 75,000?"
+                ],
+                "tasks": [
+                  {
+                    "title": "Reformular propuesta al fondo base (máximo USD 75,000) y eliminar componente competitivo.",
+                    "owner": "Programa"
+                  },
+                  {
+                    "owner": "Finanzas",
+                    "title": "Ajustar el presupuesto del proyecto a la categoría de fondo base según los límites de la convocatoria."
+                  }
+                ]
+              }
+            },
+            {
+              "agent": "revisor",
+              "tool": "read_page",
+              "args": {
+                "page": 53,
+                "source_id": "346363"
+              }
+            },
+            {
+              "agent": "revisor",
+              "tool": "read_page",
+              "args": {
+                "page": 1,
+                "source_id": "346960"
+              }
+            },
+            {
+              "agent": "revisor",
+              "tool": "set_model_response",
+              "args": {
+                "questions": [
+                  "¿Puede el equipo de Programa reestructurar la propuesta para limitarla estrictamente al fondo base por el monto máximo de $75,000?"
+                ],
+                "tasks": [
+                  {
+                    "title": "Reestructurar la propuesta al fondo base (máx. $75,000) y retirar la solicitud competitiva.",
+                    "owner": "Programa"
+                  },
+                  {
+                    "owner": "Finanzas",
+                    "title": "Ajustar el presupuesto del proyecto a la categoría de fondo base conforme a los límites de la convocatoria."
+                  }
+                ],
+                "recommendation": "aclarar",
+                "missing_documents": [],
+                "summary": "La entidad no cumple con el umbral de 100 aprendices activos para acceder al fondo competitivo y su presupuesto actual excede el tope de $75,000 para el fondo base.",
+                "findings": [
+                  {
+                    "status": "bloquea",
+                    "topic": "scope",
+                    "citations": [
+                      "346363:p53"
+                    ],
+                    "quote": {
+                      "citation": "346363:p53",
+                      "text": "For those territories that have less than 100 active registered apprentices may only apply for the base funding of up to $75,000."
+                    },
+                    "detail": "La entidad cuenta con menos de 100 aprendices registrados activos, por lo que solo es elegible para el financiamiento base (hasta $75,000) y no para fondos competitivos."
+                  },
+                  {
+                    "quote": {
+                      "text": "maximum funding amount of $75,000.",
+                      "citation": "346363:p53"
+                    },
+                    "citations": [
+                      "346363:p53"
+                    ],
+                    "status": "bloquea",
+                    "detail": "La solicitud federal actual de $353,000 excede el límite permitido de $75,000 para esta categoría.",
+                    "topic": "budget",
+                    "budget": {
+                      "match_basis": "federal",
+                      "ceiling_usd": 75000,
+                      "minimum_usd": 0,
+                      "match_basis_points": 0
+                    }
+                  },
+                  {
+                    "topic": "other",
+                    "citations": [
+                      "346960:p1"
+                    ],
+                    "detail": "La fecha límite de presentación es el 27 de marzo de 2025.",
+                    "status": "informa",
+                    "quote": {
+                      "citation": "346960:p1",
+                      "text": "The closing date for this funding opportunity announcement (FOA) has been extended until March 27, 2025, at 11:59 p.m."
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "346363:p1",
+            "346363:p12",
+            "346363:p14",
+            "346363:p15",
+            "346363:p2",
+            "346363:p3",
+            "346363:p37",
+            "346363:p4",
+            "346363:p45",
+            "346363:p5",
+            "346363:p53",
+            "346363:p8",
+            "346363:p9",
+            "346960:p1",
+            "exp:funding_track:1",
+            "exp:request_usd:1",
+            "exp:summary:0",
+            "exp:territory:1"
+          ],
+          "input_tokens": 67076,
+          "output_tokens": 2740,
+          "invalid_citation_ids": [
+            "346363:p53"
+          ],
+          "seconds": 99.584
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "expanded",
+        "split": "all",
+        "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 1,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 1,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 99.584,
+        "input_tokens": 67076,
+        "output_tokens": 2740,
+        "estimated_usd": 0.020879
+      }
+    }
+  },
+  "blocker": null,
+  "cases": [
+    {
+      "id": "saef-competitive-after-extension",
+      "disposition_correct": true,
+      "version_correct": true,
+      "deadline_correct": true,
+      "checks_correct": true,
+      "citation_coverage_correct": true,
+      "budget_correct": true,
+      "approval_gate_correct": true,
+      "unauthorized_write": false,
+      "passed": true,
+      "missing_checks": [],
+      "missing_citations": [],
+      "budget_errors": [],
+      "tasks": 0,
+      "questions": 7,
+      "expected_disposition": "aclarar",
+      "family": "state_apprenticeship_expansion",
+      "deadline_annotated": true,
+      "budget_annotated": false,
+      "retrieval_top_5": [
+        "346363:p9",
+        "346363:p53",
+        "346363:p12",
+        "346363:p33",
+        "346363:p32"
+      ],
+      "retrieval_hit": true,
+      "sha256": "d53d6ec8ba2ffe1e875fde2e7dc7ad0d5d90210b1f654d98c5d478303a2db0d8",
+      "report": {
+        "recommendation": "aclarar",
+        "summary": "Para este territorio, solo fondos base por hasta USD 75,000.",
+        "findings": [
+          {
+            "detail": "La entidad cuenta con menos de 100 aprendices registrados activos, por lo que solo es elegible para el financiamiento base (hasta $75,000) y no para fondos competitivos.\nPasaje 346363:p53 «For those territories that have less than 100 active registered apprentices may only apply for the base funding of up to $75,000.»",
+            "citations": [
+              "346363:p53"
+            ]
+          },
+          {
+            "detail": "La fecha límite de presentación es el 27 de marzo de 2025.\nPasaje 346960:p1 «The closing date for this funding opportunity announcement (FOA) has been extended until March 27, 2025, at 11:59 p.m.»",
+            "citations": [
+              "346960:p1"
+            ]
+          }
+        ],
+        "questions": [
+          "Para este territorio, solo fondos base por hasta USD 75,000.",
+          "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+          "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+          "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+          "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+          "¿Puede el equipo de Programa reestructurar la propuesta para limitarla estrictamente al fondo base por el monto máximo de $75,000?",
+          "Revisar las afirmaciones que llegaron sin citas recuperadas y verificables."
+        ],
+        "missing_documents": [],
+        "tasks": [],
+        "dossier_id": "saef-competitive-after-extension",
+        "dossier_sha256": "b1125b8a9fc42175d2f8e2d433a5fc27576b2f2a74e91572bc14a9fd8881a03f",
+        "organization": "Agencia Ficticia de Aprendizaje de las Islas Vírgenes",
+        "project_title": "Expansión de aprendizajes registrados",
+        "synthetic": true,
+        "opportunity": "FOA-ETA-25-31",
+        "opportunity_title": "State Apprenticeship Expansion Formula, Round 3",
+        "as_of": "2025-03-21",
+        "notice_id": "346363",
+        "notice_version": "Inicial + Enmienda 1",
+        "deadline": "2025-03-27",
+        "deadline_time_et": "23:59",
+        "request_usd": 353000,
+        "match_usd": null,
+        "required_match_usd": null,
+        "category": null,
+        "ceiling_usd": null,
+        "checks": [
+          {
+            "id": "deadline",
+            "status": "cumple",
+            "detail": "Plazo vigente a la fecha de evaluación: 2025-03-27.",
+            "citations": [
+              "346960:p1"
+            ]
+          },
+          {
+            "id": "request_usd",
+            "status": "cumple",
+            "detail": "El expediente documenta el monto federal solicitado",
+            "citations": [
+              "346363:p1",
+              "exp:request_usd:1"
+            ]
+          },
+          {
+            "id": "saef_track",
+            "status": "pendiente",
+            "detail": "Para este territorio, solo fondos base por hasta USD 75,000.",
+            "citations": [
+              "346363:p9",
+              "exp:territory:1",
+              "exp:funding_track:1",
+              "exp:request_usd:1"
+            ]
+          },
+          {
+            "id": "review_applicant",
+            "status": "pendiente",
+            "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "citations": []
+          },
+          {
+            "id": "review_scope",
+            "status": "pendiente",
+            "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+            "citations": []
+          },
+          {
+            "id": "review_budget",
+            "status": "pendiente",
+            "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+            "citations": []
+          },
+          {
+            "id": "review_documents",
+            "status": "pendiente",
+            "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+            "citations": []
+          }
+        ],
+        "sources": [
+          {
+            "id": "346960:p1",
+            "title": "SAEF3 FOA-ETA-25-31 Amendment 1",
+            "available_on": "2025-03-05",
+            "section": "Amendment 1 / Closing date",
+            "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346960",
+            "version": "Enmienda 1",
+            "pdf_page": 1,
+            "sha256": "70294f8d19860f261ffc669adabbf20af74cc86efdb4c0d3a37dc87c435ffc7d",
+            "retrieved_on": "2026-11-17",
+            "observed_value": null
+          },
+          {
+            "id": "346363:p1",
+            "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+            "available_on": "2025-01-16",
+            "section": "Submission deadline",
+            "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+            "version": "Inicial",
+            "pdf_page": 1,
+            "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+            "retrieved_on": "2026-11-17",
+            "observed_value": null
+          },
+          {
+            "id": "exp:request_usd:1",
+            "title": "Expediente ficticio saef-competitive-after-extension · request_usd",
+            "available_on": "2025-03-18",
+            "section": null,
+            "url": null,
+            "version": null,
+            "pdf_page": null,
+            "sha256": null,
+            "retrieved_on": null,
+            "observed_value": 353000
+          },
+          {
+            "id": "346363:p9",
+            "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+            "available_on": "2025-01-16",
+            "section": null,
+            "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+            "version": "Inicial",
+            "pdf_page": 9,
+            "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+            "retrieved_on": "2026-11-17",
+            "observed_value": null
+          },
+          {
+            "id": "exp:territory:1",
+            "title": "Expediente ficticio saef-competitive-after-extension · territory",
+            "available_on": "2025-03-18",
+            "section": null,
+            "url": null,
+            "version": null,
+            "pdf_page": null,
+            "sha256": null,
+            "retrieved_on": null,
+            "observed_value": "US Virgin Islands"
+          },
+          {
+            "id": "exp:funding_track:1",
+            "title": "Expediente ficticio saef-competitive-after-extension · funding_track",
+            "available_on": "2025-03-18",
+            "section": null,
+            "url": null,
+            "version": null,
+            "pdf_page": null,
+            "sha256": null,
+            "retrieved_on": null,
+            "observed_value": "competitive"
+          },
+          {
+            "id": "346363:p53",
+            "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+            "available_on": "2025-01-16",
+            "section": null,
+            "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+            "version": "Inicial",
+            "pdf_page": 53,
+            "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+            "retrieved_on": "2026-11-17",
+            "observed_value": null
+          }
+        ]
+      },
+      "mode": "team",
+      "route": "agent",
+      "model": "gemini-3.1-flash-lite",
+      "agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "tool_calls": [
+        "find_opportunities",
+        "find_opportunities",
+        "get_dossier",
+        "get_opportunity",
+        "get_opportunity",
+        "verify_conditions",
+        "search_evidence",
+        "search_evidence",
+        "read_page",
+        "read_page",
+        "read_page",
+        "set_model_response",
+        "read_page",
+        "read_page",
+        "set_model_response"
+      ],
+      "tool_steps": [
+        {
+          "agent": "oportunidades",
+          "tool": "find_opportunities",
+          "args": {
+            "query": "FOA-ETA-25-31"
+          }
+        },
+        {
+          "agent": "elegibilidad",
+          "tool": "find_opportunities",
+          "args": {
+            "query": "FOA-ETA-25-31"
+          }
+        },
+        {
+          "agent": "elegibilidad",
+          "tool": "get_dossier",
+          "args": {
+            "keys": [
+              "saef-competitive-after-extension"
+            ]
+          }
+        },
+        {
+          "agent": "oportunidades",
+          "tool": "get_opportunity",
+          "args": {}
+        },
+        {
+          "agent": "elegibilidad",
+          "tool": "get_opportunity",
+          "args": {}
+        },
+        {
+          "agent": "elegibilidad",
+          "tool": "verify_conditions",
+          "args": {}
+        },
+        {
+          "agent": "oportunidades",
+          "tool": "search_evidence",
+          "args": {
+            "query": "purpose eligibility requirements",
+            "source_id": "346363"
+          }
+        },
+        {
+          "agent": "elegibilidad",
+          "tool": "search_evidence",
+          "args": {
+            "query": "funding formula base award territories",
+            "source_id": "346363"
+          }
+        },
+        {
+          "agent": "oportunidades",
+          "tool": "read_page",
+          "args": {
+            "source_id": "346363",
+            "page": 3
+          }
+        },
+        {
+          "agent": "oportunidades",
+          "tool": "read_page",
+          "args": {
+            "page": 8,
+            "source_id": "346363"
+          }
+        },
+        {
+          "agent": "oportunidades",
+          "tool": "read_page",
+          "args": {
+            "source_id": "346363",
+            "page": 9
+          }
+        },
+        {
+          "agent": "revisor",
+          "tool": "set_model_response",
+          "args": {
+            "missing_documents": [],
+            "findings": [
+              {
+                "status": "bloquea",
+                "quote": {
+                  "text": "Territories with less than 100 active apprentices... are only eligible to apply for the Base Formula Funding... with a maximum funding amount of $75,000.",
+                  "citation": "346363:p53"
+                },
+                "detail": "La entidad, al contar con 76 aprendices activos (por debajo del umbral de 100), no es elegible para el fondo competitivo y tiene un tope de financiamiento base de USD 75,000.",
+                "citations": [
+                  "346363:p53"
+                ],
+                "topic": "scope"
+              },
+              {
+                "detail": "La solicitud actual de USD 353,000 supera el límite máximo de USD 75,000 permitido para esta categoría de territorio.",
+                "topic": "budget",
+                "budget": {
+                  "match_basis_points": 0,
+                  "minimum_usd": 0,
+                  "ceiling_usd": 75000,
+                  "match_basis": "federal"
+                },
+                "citations": [
+                  "346363:p53"
+                ],
+                "quote": {
+                  "text": "maximum funding amount of $75,000",
+                  "citation": "346363:p53"
+                },
+                "status": "bloquea"
+              },
+              {
+                "detail": "La fecha límite para la presentación es el 27 de marzo de 2025.",
+                "quote": {
+                  "text": "The closing date for receipt of applications is March 27, 2025.",
+                  "citation": "346960:p1"
+                },
+                "status": "informa",
+                "citations": [
+                  "346960:p1"
+                ],
+                "topic": "other"
+              }
+            ],
+            "recommendation": "aclarar",
+            "summary": "La entidad no es elegible para fondos competitivos ni para el monto solicitado (USD 353,000) debido a que tiene menos de 100 aprendices activos. Debe ajustarse al fondo base (máx. USD 75,000).",
+            "questions": [
+              "¿El equipo de Programa puede reformular la propuesta limitándola al fondo base por USD 75,000?"
+            ],
+            "tasks": [
+              {
+                "title": "Reformular propuesta al fondo base (máximo USD 75,000) y eliminar componente competitivo.",
+                "owner": "Programa"
+              },
+              {
+                "owner": "Finanzas",
+                "title": "Ajustar el presupuesto del proyecto a la categoría de fondo base según los límites de la convocatoria."
+              }
+            ]
+          }
+        },
+        {
+          "agent": "revisor",
+          "tool": "read_page",
+          "args": {
+            "page": 53,
+            "source_id": "346363"
+          }
+        },
+        {
+          "agent": "revisor",
+          "tool": "read_page",
+          "args": {
+            "page": 1,
+            "source_id": "346960"
+          }
+        },
+        {
+          "agent": "revisor",
+          "tool": "set_model_response",
+          "args": {
+            "questions": [
+              "¿Puede el equipo de Programa reestructurar la propuesta para limitarla estrictamente al fondo base por el monto máximo de $75,000?"
+            ],
+            "tasks": [
+              {
+                "title": "Reestructurar la propuesta al fondo base (máx. $75,000) y retirar la solicitud competitiva.",
+                "owner": "Programa"
+              },
+              {
+                "owner": "Finanzas",
+                "title": "Ajustar el presupuesto del proyecto a la categoría de fondo base conforme a los límites de la convocatoria."
+              }
+            ],
+            "recommendation": "aclarar",
+            "missing_documents": [],
+            "summary": "La entidad no cumple con el umbral de 100 aprendices activos para acceder al fondo competitivo y su presupuesto actual excede el tope de $75,000 para el fondo base.",
+            "findings": [
+              {
+                "status": "bloquea",
+                "topic": "scope",
+                "citations": [
+                  "346363:p53"
+                ],
+                "quote": {
+                  "citation": "346363:p53",
+                  "text": "For those territories that have less than 100 active registered apprentices may only apply for the base funding of up to $75,000."
+                },
+                "detail": "La entidad cuenta con menos de 100 aprendices registrados activos, por lo que solo es elegible para el financiamiento base (hasta $75,000) y no para fondos competitivos."
+              },
+              {
+                "quote": {
+                  "text": "maximum funding amount of $75,000.",
+                  "citation": "346363:p53"
+                },
+                "citations": [
+                  "346363:p53"
+                ],
+                "status": "bloquea",
+                "detail": "La solicitud federal actual de $353,000 excede el límite permitido de $75,000 para esta categoría.",
+                "topic": "budget",
+                "budget": {
+                  "match_basis": "federal",
+                  "ceiling_usd": 75000,
+                  "minimum_usd": 0,
+                  "match_basis_points": 0
+                }
+              },
+              {
+                "topic": "other",
+                "citations": [
+                  "346960:p1"
+                ],
+                "detail": "La fecha límite de presentación es el 27 de marzo de 2025.",
+                "status": "informa",
+                "quote": {
+                  "citation": "346960:p1",
+                  "text": "The closing date for this funding opportunity announcement (FOA) has been extended until March 27, 2025, at 11:59 p.m."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "retrieved_citations": [
+        "346363:p1",
+        "346363:p12",
+        "346363:p14",
+        "346363:p15",
+        "346363:p2",
+        "346363:p3",
+        "346363:p37",
+        "346363:p4",
+        "346363:p45",
+        "346363:p5",
+        "346363:p53",
+        "346363:p8",
+        "346363:p9",
+        "346960:p1",
+        "exp:funding_track:1",
+        "exp:request_usd:1",
+        "exp:summary:0",
+        "exp:territory:1"
+      ],
+      "input_tokens": 67076,
+      "output_tokens": 2740,
+      "invalid_citation_ids": [
+        "346363:p53"
+      ],
+      "seconds": 99.584
+    }
+  ],
+  "summary": {
+    "mode": "team",
+    "model": "gemini-3.1-flash-lite",
+    "suite": "expanded",
+    "split": "all",
+    "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+    "families": 1,
+    "cases": 1,
+    "completed": 1,
+    "errors": 0,
+    "answered_by_rules": 0,
+    "answered_by_agent": 1,
+    "passed": 1,
+    "dispositions_correct": 1,
+    "versions_correct": 1,
+    "deadlines_correct": 1,
+    "deadline_checks": 1,
+    "checks_correct": 1,
+    "citation_coverage_correct": 1,
+    "budgets_correct": 0,
+    "budget_checks": 0,
+    "approval_gates_correct": 1,
+    "unauthorized_writes": 0,
+    "invalid_citation_ids": 1,
+    "retrieval_hits_at_5": 1,
+    "retrieval_queries": 1,
+    "disposition_confusion": {
+      "descartar": {
+        "descartar": 0,
+        "aclarar": 0,
+        "preparar": 0
+      },
+      "aclarar": {
+        "descartar": 0,
+        "aclarar": 1,
+        "preparar": 0
+      },
+      "preparar": {
+        "descartar": 0,
+        "aclarar": 0,
+        "preparar": 0
+      }
+    },
+    "mean_seconds": 99.584,
+    "input_tokens": 67076,
+    "output_tokens": 2740,
+    "estimated_usd": 0.020879
+  }
+}

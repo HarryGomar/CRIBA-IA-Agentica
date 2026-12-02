@@ -1,0 +1,425 @@
+{
+  "source": "blind-original-team.json",
+  "model": "gemma-4-e4b-it-qat-q4_0",
+  "connection": "llama_cpp_local",
+  "protocol": "compact_packet",
+  "revision_sha256": "792b9e54ac396298e182447c8c1c2802391b3b480545c1d342d353b1366fb020",
+  "cohort": 15,
+  "matched": [
+    "reserve-01",
+    "reserve-02",
+    "reserve-03",
+    "reserve-04",
+    "reserve-05",
+    "reserve-06",
+    "reserve-07",
+    "reserve-08",
+    "reserve-09",
+    "reserve-10",
+    "reserve-11",
+    "reserve-12",
+    "reserve-13",
+    "reserve-14",
+    "reserve-15"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 6,
+      "checks_correct": 6,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.003,
+      "median_seconds": 0.003,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 9,
+      "checks_correct": 10,
+      "decisive_page_correct": 15,
+      "decisive_clause_correct": 13,
+      "decisive_facts_correct": 6,
+      "passed": 5,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 56104,
+      "output_tokens": 11084,
+      "mean_seconds": 56.594,
+      "median_seconds": 53.804,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 8,
+      "checks_correct": 7,
+      "decisive_page_correct": 14,
+      "decisive_clause_correct": 12,
+      "decisive_facts_correct": 5,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "input_tokens": 113141,
+      "output_tokens": 18139,
+      "mean_seconds": 99.113,
+      "median_seconds": 79.089,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": [
+        "reserve-05"
+      ]
+    },
+    "decisive_clause_correct": {
+      "team_only": [],
+      "single_only": [
+        "reserve-02"
+      ]
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "reserve-01"
+      ],
+      "single_only": [
+        "reserve-03",
+        "reserve-06"
+      ]
+    },
+    "passed": {
+      "team_only": [],
+      "single_only": [
+        "reserve-02",
+        "reserve-03",
+        "reserve-05",
+        "reserve-06"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "reserve-01",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 21.933,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-02",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "decisive_clause_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 23.071,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-03",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 25.17,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-04",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 39.997,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-05",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_extra_seconds": 14.584,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-06",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_extra_seconds": -8.013,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-07",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 6.805,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-08",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "descartar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 15.46,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-09",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 41.363,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-10",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": -7.395,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-11",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 28.164,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-12",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 29.527,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-13",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 168.82,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-14",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 105.524,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-15",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 132.765,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    }
+  ]
+}

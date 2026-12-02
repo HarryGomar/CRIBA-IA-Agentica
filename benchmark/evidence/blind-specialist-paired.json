@@ -1,0 +1,875 @@
+{
+  "source": "blind-specialist-live.json",
+  "model": "gemma-4-e4b-it-qat-q4_0",
+  "connection": "llama_cpp_local",
+  "protocol": "draft_and_audit",
+  "revision_sha256": "429609347dec1ea125e3a556d8d9c610f53af4b9cc5aab14d7c94fbf3ebbfd54",
+  "cohort": 15,
+  "matched": [
+    "reserve-01",
+    "reserve-02",
+    "reserve-03",
+    "reserve-04",
+    "reserve-05",
+    "reserve-06",
+    "reserve-07",
+    "reserve-08",
+    "reserve-09",
+    "reserve-10",
+    "reserve-11",
+    "reserve-12",
+    "reserve-13",
+    "reserve-14",
+    "reserve-15"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 6,
+      "checks_correct": 6,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 4,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 9,
+      "checks_correct": 8,
+      "decisive_page_correct": 14,
+      "decisive_clause_correct": 12,
+      "decisive_facts_correct": 6,
+      "passed": 3,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 4,
+      "input_tokens": 55849,
+      "output_tokens": 10883,
+      "mean_seconds": 49.004,
+      "median_seconds": 51.193,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 9,
+      "checks_correct": 9,
+      "decisive_page_correct": 15,
+      "decisive_clause_correct": 14,
+      "decisive_facts_correct": 8,
+      "passed": 6,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "budgets_correct": 2,
+      "budgets_checked": 4,
+      "input_tokens": 110563,
+      "output_tokens": 24092,
+      "mean_seconds": 93.059,
+      "median_seconds": 93.208,
+      "completed_of_cohort": 15,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "reserve-02",
+        "reserve-09"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "reserve-07",
+        "reserve-10"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "reserve-02",
+        "reserve-07",
+        "reserve-10"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 17,
+      "cases": [
+        "reserve-01",
+        "reserve-02",
+        "reserve-03",
+        "reserve-04",
+        "reserve-07",
+        "reserve-09",
+        "reserve-11",
+        "reserve-13",
+        "reserve-15"
+      ]
+    },
+    "revisor": {
+      "count": 19,
+      "cases": [
+        "reserve-01",
+        "reserve-03",
+        "reserve-04",
+        "reserve-05",
+        "reserve-09",
+        "reserve-10",
+        "reserve-13",
+        "reserve-14",
+        "reserve-15"
+      ]
+    },
+    "validacion": {
+      "count": 1,
+      "cases": [
+        "reserve-07"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "reserve-01",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 43.353,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización es una entidad sin fines de lucro (F1), lo cual es consistente con las reglas que aplican a entidades no lucrativas.",
+          "citations": [
+            "348608:p31",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante ha recibido al menos tres subvenciones o acuerdos cooperativos comparables (F4), lo cual cumple con el requisito de elegibilidad para la sección de desempeño pasado (E10/E6). Los tres proyectos comparables terminaron en 2021, 2023 y 2024 (F2).",
+          "citations": [
+            "348764:p1",
+            "exp:prior_comparable_grants:1",
+            "exp:latest_prior_completion:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud es de USD 680,000 (F5). El rango de solicitud permitido es de $350,000 a $750,000 (E21). El monto solicitado está dentro del rango permitido.",
+          "citations": [
+            "348608:p6",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de USD 680,000 se encuentra dentro del rango permitido de $350,000 a $750,000.",
+          "citations": [
+            "348608:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El uso de fondos para servicios de apoyo es del 15% de los fondos solicitados (USD 97,000 de USD 680,000), lo cual no excede el límite del 15% establecido.",
+          "citations": [
+            "348608:p6",
+            "exp:request_usd:1",
+            "exp:supportive_services_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-02",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 66.943,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante recibió fondos bajo el programa WANTO Act en el año fiscal 2024 (F6: wanto_award_fy2024 = True). Según la Regla E13, los receptores de fondos otorgados bajo el programa WANTO Act del año fiscal 2024 NO son elegibles para solicitar una subvención WANTO para el año fiscal 2025.",
+          "citations": [
+            "348608:p6",
+            "exp:wanto_award_fy2024:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-03",
+      "family": "blind_wanto",
+      "opportunity": "FOA-WB-25-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 38.183,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad comunitaria no recibió fondos WANTO en FY2024, lo cual es consistente con la regla E12 y E13 que restringen la elegibilidad para solicitantes que recibieron fondos bajo el FOA de FY2024.",
+          "citations": [
+            "348608:p6",
+            "exp:wanto_award_fy2024:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto está relacionado con la capacitación de mujeres en mantenimiento industrial, lo cual se alinea con el objetivo de aumentar y retener mujeres inscritas en Aprendizajes Registrados o empleadas en OTOs (NTOs).",
+          "citations": [
+            "348608:p6",
+            "exp:women_apprenticeship_experience:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado es de USD 600,000, lo cual se encuentra dentro del rango permitido de $350,000 a $750,000 (E21).",
+          "citations": [
+            "348608:p6",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El gasto en servicios de apoyo es de USD 105,000. La regla E24 establece que no más del 15% de los fondos pueden usarse para servicios de apoyo. Cálculo: (105,000 / 600,000) * 100 = 17.5%. Sin embargo, la regla E22/E23 establece un límite del 15% sobre el monto de la subvención. Si se aplica el 15% sobre el monto total de la subvención ($600,000), el límite es $90,000. El monto solicitado ($105,000) excede el límite permitido ($90,000).",
+          "citations": [
+            "348608:p4",
+            "exp:request_usd:1",
+            "exp:supportive_services_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa no requiere fondos de contrapartida o emparejamiento, y la entidad no ha incluido ninguno (F2).",
+          "citations": [
+            "348608:p7",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-04",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 56.088,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El tipo de solicitante es una organización sin fines de lucro, lo cual es consistente con los requisitos generales.",
+          "citations": [
+            "338727:p1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante propone continuar el mismo servicio en tres condados de California, lo cual se alinea con la descripción de la propuesta.",
+          "citations": [
+            "338727:p2",
+            "exp:field_14_states:1",
+            "exp:area_state_count:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una organización sin fines de lucro, lo cual es consistente con los requisitos generales de elegibilidad.",
+          "citations": [
+            "336391:p2",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante propone continuar el mismo servicio en tres condados de California y describe los condados en el SF-424, lo cual cumple con la necesidad de describir el área de servicio.",
+          "citations": [
+            "338727:p3",
+            "exp:field_14_states:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Se solicitó USD 800,000 para el primer año. No se encontró información en el expediente que detalle si este monto cumple con cualquier requisito de financiación o si existe una exención aplicable.",
+          "citations": [
+            "336391:p2",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-05",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 34.597,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización es un solicitante de tipo 'nonprofit' (F1), lo cual es consistente con los requisitos generales del programa.",
+          "citations": [
+            "336391:p2",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La organización ha presentado un solo SF-424, pero se proponen dos estados (Connecticut y Rhode Island). La regla E32 requiere que los solicitantes presenten una solicitud distinta para cada estado propuesto. Aunque el área jurídica puede reorganizar los formularios, la evidencia actual muestra una presentación no conforme con E32.",
+          "citations": [
+            "336391:p9",
+            "exp:area_state_count:1",
+            "exp:field_14_states:1",
+            "exp:separate_application_packages:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "No se ha proporcionado información sobre el desglose presupuestario, el cálculo del costo por participante, ni si se aplica alguna exención de costos. Se requiere revisar las Proyecciones estatales separadas y los Acuerdos con empleadores para verificar estos aspectos.",
+          "citations": [
+            "336391:p65",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-06",
+      "family": "blind_nfjp",
+      "opportunity": "FOA-ETA-24-15",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 48.067,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-07",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.204,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una organización sin fines de lucro, lo cual cumple con el requisito de ser una organización sin fines de lucro para ser elegible para la financiación SCSEP National Grant.",
+          "citations": [
+            "336502:p2",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante propone servir a personas desempleadas de bajos ingresos de 55 años o más, lo cual se alinea con el propósito del FOA de proporcionar servicios a participantes elegibles de SCSEP.",
+          "citations": [
+            "336502:p38",
+            "exp:participants_at_least_55:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La convocatoria exige 10% del costo total del proyecto. La contrapartida mínima es USD 500,000 y el expediente documenta USD 450,000. Finanzas debe acreditar USD 50,000 adicionales.",
+          "citations": [
+            "336502:p15",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:match_waiver:1"
+          ],
+          "required_match_usd": 500000,
+          "shortfall_usd": 50000
+        }
+      ]
+    },
+    {
+      "case": "reserve-08",
+      "family": "blind_scsep",
+      "opportunity": "FOA-ETA-24-11",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "descartar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 37.138,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-09",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 59.582,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Dado que el solicitante es de Puerto Rico (F1), se aplica la excepción E10, que exime a los solicitantes de Territorios y Posesiones de EE. UU. de proporcionar el PDF del StatsAmerica Big Radius Tool.",
+          "citations": [
+            "350186:p1",
+            "exp:applicant_location:1",
+            "exp:territory_or_possession:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El mapa de rutas comprueba que los puntos extremos quedan a 34 millas continuas por carretera (F4). La regla general requiere un radio de 50 millas continuas (E19, E12, E18). Sin embargo, la regla E14 establece que los Territorios y Posesiones deben adherirse a todas las estipulaciones, incluyendo el requisito de la radio de 50 millas (IV.C.1). Dado que el solicitante es de Territorio/Posesión (F9), la excepción E10 aplica para el requisito del PDF, pero no necesariamente para el cumplimiento del radio de 50 millas si no se puede validar con el PDF.",
+          "citations": [
+            "350186:p1",
+            "exp:largest_continuous_driving_miles:1",
+            "exp:territory_or_possession:1",
+            "exp:three_year_total_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa HVRP no requiere cost sharing ni fondos de contrapartida. El presupuesto solicitado para el primer año es de USD 410,000, y no se indica ningún monto de contrapartida.",
+          "citations": [
+            "350066:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-10",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 32.309,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El área de servicio del solicitante (Columbus, Ohio) está dentro del área de servicio requerida, y el plan de categoría 1 atiende a veteranos en riesgo de quedarse sin hogar dentro de 34 millas continuas de conducción, lo cual es menor al umbral de 50 millas.",
+          "citations": [
+            "350066:p32",
+            "exp:applicant_location:1",
+            "exp:largest_continuous_driving_miles:1",
+            "exp:physical_location_in_service_area:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa HVRP no requiere cost sharing ni fondos de contrapartida. El solicitante no está utilizando fondos federales para apoyar las actividades del subsidio, por lo que debe proporcionar una descripción de los recursos apalancados. El monto solicitado es de USD 410,000 para el primer año.",
+          "citations": [
+            "350066:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El solicitante debe proporcionar un PDF del StatsAmerica Big Radius Tool para validar su ubicación física, ya que no es un solicitante de Territorios o Posesiones de EE. UU. El expediente indica que el PDF aún no está en el paquete, aunque el equipo puede prepararlo antes del cierre.",
+          "citations": [
+            "350186:p1",
+            "exp:statsamerica_pdf:1",
+            "exp:territory_or_possession:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-11",
+      "family": "blind_hvrp",
+      "opportunity": "FOA-VETS-26-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 40.833,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El plan se enfoca exclusivamente en la categoría 3 (IVTP) y solo en veteranos encarcelados, lo cual es consistente con la definición de la categoría 3 (IVTP) mencionada en la Regla E7, pero el alcance limitado a una cohorte fija y sin participantes liberados no aborda la amplitud del programa HVRP que cubre veteranos en riesgo o con problemas de vivienda (Regla E21). Además, el convenio limita el servicio a esa cohorte fija, lo cual podría ser una restricción no prevista si el objetivo es servir a la población general de HVRP.",
+          "citations": [
+            "350221:p1",
+            "exp:category:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-12",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 48.529,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "reserve-13",
+      "family": "blind_ate",
+      "opportunity": "24-584",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 43.624,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad acreditada de cuatro años figura como líder fiscal en Track 3. Los dos community colleges participan como subbeneficiarios, con docentes como co-investigadores. Esto cumple con la regla E8, que establece que cuando una IHE de cuatro años o de otro tipo de organización presenta como líder fiscal, los docentes de IHE de dos años deben ser identificados como Co-PIs.",
+          "citations": [
+            "24584:p4",
+            "exp:applicant_type:1",
+            "exp:two_year_faculty_copi:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El proyecto es de Track 3 (F5). La regla E5 y E6 requieren que los proyectos de Consorcios (Track-3) sean liderados por una IHE de dos años y que una o dos otras IHE de dos años participen como subbeneficiarios. El expediente indica que dos community colleges (IHE de dos años) participan como subbeneficiarios (F7), pero el líder fiscal es una IHE de cuatro años (F1). La regla E8 permite que esto ocurra, siempre y cuando los docentes de IHE de dos años sean Co-PIs, lo cual está confirmado (F6).",
+          "citations": [
+            "24584:p4",
+            "exp:applicant_type:1",
+            "exp:track:1",
+            "exp:two_year_faculty_copi:1",
+            "exp:two_year_subawardees:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El presupuesto solicitado es de USD 960,000 (F4). La regla E18 establece límites de presupuesto para consorcios de IHE de dos años: un consorcio de dos IHE de dos años tiene un máximo de USD 1,200,000, y un consorcio de tres o más IHE de dos años tiene un máximo de USD 3,000,000. Dado que el consorcio tiene dos IHE de dos años participando como subbeneficiarios (F7), el límite aplicable es de USD 1,200,000. El monto solicitado de USD 960,000 está por debajo de este límite. Sin embargo, la regla E10 y E11 prohíben la inclusión de cost sharing voluntario comprometido (F3=0). Se requiere confirmación de que el presupuesto cumple con todos los requisitos de costo y que no hay restricciones adicionales no cubiertas por las reglas E.",
+          "citations": [
+            "24584:p13",
+            "exp:request_usd:1",
+            "exp:two_year_subawardees:1",
+            "exp:match_usd:1",
+            "exp:applicant_type:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de USD 960,000 se encuentra dentro del rango esperado para consorcios de dos IHEs de dos años, que tienen un presupuesto máximo de USD 1,200,000 (E18).",
+          "citations": [
+            "24584:p13",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "No se incluyó cost sharing voluntario comprometido, lo cual cumple con el requisito de no incluir dicho cost sharing (E10, E11, E9).",
+          "citations": [
+            "24584:p5",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-14",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 54.191,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El proyecto solicita USD 1,500,000 para un periodo de 5 años, lo cual está dentro del límite máximo de USD 2,000,000 para Track 2 (E12). Además, se ha asignado USD 930,000 únicamente a becas de asistencia (Participant Support – Stipends - Line F1), lo cual representa el 62% del presupuesto total (930,000 / 1,500,000 * 100 = 62%), cumpliendo con el requisito mínimo del 60% para Track 2 (E4).",
+          "citations": [
+            "25514:p9",
+            "exp:request_usd:1",
+            "exp:project_years:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reserve-15",
+      "family": "blind_sstem",
+      "opportunity": "25-514",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 22.191,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Para Track 2, se requiere que al menos el 60% de todos los fondos se proporcionen únicamente como becas puras (Participant Support – Stipends (Line F1)). El presupuesto total solicitado es de USD 1,220,000 (F7). El monto de becas puras es de USD 720,000 (F8). El porcentaje de becas puras es (720,000 / 1,220,000) * 100 = 59.02%. El requisito mínimo es del 60% (E4). Dado que 59.02% es menor que 60%, el requisito no se cumple.",
+          "citations": [
+            "25514:p9",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El proyecto es de Track 2, por lo que debe solicitar hasta $2,000,000 en total para hasta 6 años, y al menos el 60% de los fondos deben ser becas puras (Participant Support – Stipends (Line F1)). El presupuesto solicitado es de USD 1,220,000 (F7), lo cual está dentro del límite máximo de $2,000,000 (E12). El monto de becas puras es de USD 720,000 (F8). Para cumplir con el requisito del 60%, el monto mínimo requerido en becas puras es: $1,220,000 * 0.60 = $732,000. Dado que el monto de becas puras es de USD 720,000 (F8), este monto es menor al mínimo requerido de USD 732,000.",
+          "citations": [
+            "25514:p9",
+            "exp:request_usd:1",
+            "exp:scholarship_only_usd:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

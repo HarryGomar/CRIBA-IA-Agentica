@@ -1,0 +1,564 @@
+{
+  "configuration": {
+    "suite": "expanded",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemma-4-26b-a4b-it",
+    "case_ids": [
+      "saef-competitive-after-extension",
+      "worc-rural-consortium"
+    ],
+    "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 20,
+    "parallel_cases": 2,
+    "revision_sha256": "86d2ec9855b4b5a47c9b88507841854be3ea15ccb8d9b9f079f3063cf7266c6d"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "saef-competitive-after-extension",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 5,
+          "expected_disposition": "aclarar",
+          "family": "state_apprenticeship_expansion",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "346363:p9",
+            "346363:p53",
+            "346363:p12",
+            "346363:p33",
+            "346363:p32"
+          ],
+          "retrieval_hit": true,
+          "sha256": "7000fd0a2ae9de6ae163eae2db484adb200bca4fae2f19342250ab071a70a39d",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Para este territorio, solo fondos base por hasta USD 75,000.",
+            "findings": [],
+            "questions": [
+              "Para este territorio, solo fondos base por hasta USD 75,000.",
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "saef-competitive-after-extension",
+            "dossier_sha256": "b1125b8a9fc42175d2f8e2d433a5fc27576b2f2a74e91572bc14a9fd8881a03f",
+            "organization": "Agencia Ficticia de Aprendizaje de las Islas Vírgenes",
+            "project_title": "Expansión de aprendizajes registrados",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-25-31",
+            "opportunity_title": "State Apprenticeship Expansion Formula, Round 3",
+            "as_of": "2025-03-21",
+            "notice_id": "346363",
+            "notice_version": "Inicial + Enmienda 1",
+            "deadline": "2025-03-27",
+            "deadline_time_et": "23:59",
+            "request_usd": 353000,
+            "match_usd": null,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2025-03-27.",
+                "citations": [
+                  "346960:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "346363:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "saef_track",
+                "status": "pendiente",
+                "detail": "Para este territorio, solo fondos base por hasta USD 75,000.",
+                "citations": [
+                  "346363:p9",
+                  "exp:territory:1",
+                  "exp:funding_track:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "346960:p1",
+                "title": "SAEF3 FOA-ETA-25-31 Amendment 1",
+                "available_on": "2025-03-05",
+                "section": "Amendment 1 / Closing date",
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346960",
+                "version": "Enmienda 1",
+                "pdf_page": 1,
+                "sha256": "70294f8d19860f261ffc669adabbf20af74cc86efdb4c0d3a37dc87c435ffc7d",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "346363:p1",
+                "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+                "available_on": "2025-01-16",
+                "section": "Submission deadline",
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Expediente ficticio saef-competitive-after-extension · request_usd",
+                "available_on": "2025-03-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 353000
+              },
+              {
+                "id": "346363:p9",
+                "title": "State Apprenticeship Expansion Formula 3_FOA-ETA-25-31",
+                "available_on": "2025-01-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/346363",
+                "version": "Inicial",
+                "pdf_page": 9,
+                "sha256": "99723741ea96b2341a2152ca2912d746fa47394f8d8044f91ec7d7cfe360bd36",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:territory:1",
+                "title": "Expediente ficticio saef-competitive-after-extension · territory",
+                "available_on": "2025-03-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "US Virgin Islands"
+              },
+              {
+                "id": "exp:funding_track:1",
+                "title": "Expediente ficticio saef-competitive-after-extension · funding_track",
+                "available_on": "2025-03-18",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "competitive"
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.009
+        },
+        {
+          "id": "worc-rural-consortium",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_applicant"
+          ],
+          "missing_citations": [
+            "352898:p4"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "preparar",
+          "family": "worc",
+          "deadline_annotated": false,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "352898:p4",
+            "352993:p3",
+            "352898:p3",
+            "352898:p12",
+            "352898:p7"
+          ],
+          "retrieval_hit": true,
+          "sha256": "986f951c5ea69ff4aa505f7269721e332803489fdf1d65c9ee31337a55bce412",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "worc-rural-consortium",
+            "dossier_sha256": "a33ff56ab3dcbeecc8683527b9bff4692d338a5fc143882456daa41908df12bc",
+            "organization": "Centro Ficticio de Tecnología Rural",
+            "project_title": "Corredor rural de redes y soporte",
+            "synthetic": true,
+            "opportunity": "FOA-ETA-26-23",
+            "opportunity_title": "Workforce Opportunity for Rural Communities, Round 7",
+            "as_of": "2026-06-29",
+            "notice_id": "352898",
+            "notice_version": "Inicial",
+            "deadline": "2026-07-23",
+            "deadline_time_et": "23:59",
+            "request_usd": 2607000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2026-07-23.",
+                "citations": [
+                  "352898:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "352898:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "352898:p1",
+                "title": "WORC7 FOA-ETA-26-23",
+                "available_on": "2026-06-10",
+                "section": "Submission deadline",
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+                "retrieved_on": "2026-11-17",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Expediente ficticio worc-rural-consortium · request_usd",
+                "available_on": "2026-06-26",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 2607000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.004
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "expanded",
+        "split": "all",
+        "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+        "families": 2,
+        "cases": 2,
+        "completed": 2,
+        "errors": 0,
+        "answered_by_rules": 2,
+        "answered_by_agent": 0,
+        "passed": 1,
+        "dispositions_correct": 1,
+        "versions_correct": 2,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 2,
+        "retrieval_queries": 2,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.006,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "saef-competitive-after-extension",
+          "family": "state_apprenticeship_expansion",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+          "service_status": 429,
+          "retry_after_seconds": 31.0,
+          "quota_limits": {
+            "tokens_per_minute": 16000
+          },
+          "retryable": true,
+          "seconds": 29.167,
+          "failure_path": [
+            "cli.py:40 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "agents.py:343 research_with_adk"
+          ]
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemma-4-26b-a4b-it",
+        "suite": "expanded",
+        "split": "all",
+        "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+        "families": 1,
+        "cases": 2,
+        "completed": 0,
+        "errors": 1,
+        "answered_by_rules": 0,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 0,
+        "deadlines_correct": 0,
+        "deadline_checks": 0,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 0,
+        "retrieval_queries": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "saef-competitive-after-extension",
+          "family": "state_apprenticeship_expansion",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+          "service_status": 429,
+          "retry_after_seconds": 34.0,
+          "quota_limits": {
+            "tokens_per_minute": 16000
+          },
+          "retryable": true,
+          "seconds": 26.258,
+          "failure_path": [
+            "cli.py:40 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "agents.py:343 research_with_adk"
+          ]
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemma-4-26b-a4b-it",
+        "suite": "expanded",
+        "split": "all",
+        "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+        "families": 1,
+        "cases": 2,
+        "completed": 0,
+        "errors": 1,
+        "answered_by_rules": 0,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 0,
+        "deadlines_correct": 0,
+        "deadline_checks": 0,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 0,
+        "retrieval_queries": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto."
+}

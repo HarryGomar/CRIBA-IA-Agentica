@@ -1,0 +1,1237 @@
+{
+  "source": "blind-extended-proof-31-partial.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "51334a3bd0e327f5346383e3332bf8fd22a39a12a8b429531179ff35927fafab",
+  "cohort": 36,
+  "scheduled_cases": 36,
+  "matched": [
+    "blind2-01",
+    "blind2-02",
+    "blind2-03",
+    "blind2-04",
+    "blind2-05",
+    "blind2-06",
+    "blind2-07",
+    "blind2-08",
+    "blind2-09",
+    "blind2-10",
+    "blind2-11",
+    "blind2-13",
+    "blind2-15"
+  ],
+  "completed_full_comparison": false,
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 4,
+      "checks_correct": 5,
+      "decisive_page_correct": 1,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 5,
+      "budgets_correct": 0,
+      "budgets_checked": 3,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.007,
+      "median_seconds": 0.007,
+      "completed_of_cohort": 36,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 10,
+      "checks_correct": 12,
+      "decisive_page_correct": 9,
+      "decisive_clause_correct": 9,
+      "decisive_facts_correct": 9,
+      "passed": 7,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 4,
+      "eligible_cases": 5,
+      "budgets_correct": 3,
+      "budgets_checked": 3,
+      "input_tokens": 69635,
+      "output_tokens": 7759,
+      "mean_seconds": 31.108,
+      "median_seconds": 23.603,
+      "completed_of_cohort": 13,
+      "unreturned": [
+        "blind2-12",
+        "blind2-14",
+        "blind2-16",
+        "blind2-17",
+        "blind2-18",
+        "blind2-19",
+        "blind2-20",
+        "blind2-21",
+        "blind2-22",
+        "blind2-23",
+        "blind2-24",
+        "blind2-25",
+        "blind2-26",
+        "blind2-27",
+        "blind2-28",
+        "blind2-29",
+        "blind2-30",
+        "blind2-31",
+        "blind2-32",
+        "blind2-33",
+        "blind2-34",
+        "blind2-35",
+        "blind2-36"
+      ]
+    },
+    "team": {
+      "disposition_correct": 11,
+      "checks_correct": 13,
+      "decisive_page_correct": 13,
+      "decisive_clause_correct": 13,
+      "decisive_facts_correct": 13,
+      "passed": 11,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 4,
+      "eligible_cases": 5,
+      "budgets_correct": 3,
+      "budgets_checked": 3,
+      "input_tokens": 513756,
+      "output_tokens": 21197,
+      "mean_seconds": 77.759,
+      "median_seconds": 64.391,
+      "completed_of_cohort": 13,
+      "unreturned": [
+        "blind2-12",
+        "blind2-14",
+        "blind2-16",
+        "blind2-17",
+        "blind2-18",
+        "blind2-19",
+        "blind2-20",
+        "blind2-21",
+        "blind2-22",
+        "blind2-23",
+        "blind2-24",
+        "blind2-25",
+        "blind2-26",
+        "blind2-27",
+        "blind2-28",
+        "blind2-29",
+        "blind2-30",
+        "blind2-31",
+        "blind2-32",
+        "blind2-33",
+        "blind2-34",
+        "blind2-35",
+        "blind2-36"
+      ]
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind2-15"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind2-01",
+        "blind2-03",
+        "blind2-08",
+        "blind2-15"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind2-01",
+        "blind2-03",
+        "blind2-08",
+        "blind2-15"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind2-01",
+        "blind2-03",
+        "blind2-08",
+        "blind2-15"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 20,
+      "cases": [
+        "blind2-01",
+        "blind2-02",
+        "blind2-03",
+        "blind2-04",
+        "blind2-05",
+        "blind2-06",
+        "blind2-07",
+        "blind2-08",
+        "blind2-09",
+        "blind2-10",
+        "blind2-11",
+        "blind2-13",
+        "blind2-15"
+      ]
+    },
+    "revisor": {
+      "count": 22,
+      "cases": [
+        "blind2-01",
+        "blind2-02",
+        "blind2-03",
+        "blind2-04",
+        "blind2-05",
+        "blind2-06",
+        "blind2-07",
+        "blind2-08",
+        "blind2-09",
+        "blind2-10",
+        "blind2-11",
+        "blind2-13",
+        "blind2-15"
+      ]
+    },
+    "validacion": {
+      "count": 22,
+      "cases": [
+        "blind2-01",
+        "blind2-02",
+        "blind2-03",
+        "blind2-04",
+        "blind2-05",
+        "blind2-06",
+        "blind2-07",
+        "blind2-08",
+        "blind2-09",
+        "blind2-10",
+        "blind2-11",
+        "blind2-13",
+        "blind2-15"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind2-01",
+      "family": "opioid_recovery_workforce",
+      "opportunity": "FOA-ETA-20-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 26.032,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La agencia estatal de fuerza laboral es un solicitante elegible bajo la autoridad del SUPPORT Act.",
+          "citations": [
+            "291405:p10",
+            "exp:applicant_type:1",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado la documentación de compromiso requerida para las juntas locales de desarrollo laboral, cumpliendo con el requisito de elegibilidad para agencias estatales.",
+          "citations": [
+            "291405:p37",
+            "exp:documents:0",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La agencia estatal ha formalizado subadjudicaciones con dos juntas locales WIOA para la gestión de servicios, cumpliendo con la obligatoriedad de subadjudicar a entidades locales para la implementación del programa.",
+          "citations": [
+            "291405:p13",
+            "exp:summary:0",
+            "exp:local_wdb_subgrants:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1.25 millones de dólares se encuentra dentro del rango permitido (500k a 5M) y no requiere contrapartida. Se confirma que el programa no exige fondos de contrapartida.",
+          "citations": [
+            "291405:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La agencia estatal documentó 2 juntas locales como subadjudicatarias.",
+          "citations": [
+            "291405:p11",
+            "exp:applicant_type:1",
+            "exp:local_wdb_subgrants:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria permite contrapartida de USD 0. El expediente registra USD 0.",
+          "citations": [
+            "291405:p18",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-02",
+      "family": "opioid_recovery_workforce",
+      "opportunity": "FOA-ETA-20-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 45.338,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una agencia estatal de fuerza laboral, cumpliendo con el requisito de lead applicant.",
+          "citations": [
+            "291405:p10",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto atiende a trabajadores personalmente afectados por trastornos por consumo, alineado con la población objetivo.",
+          "citations": [
+            "291405:p20",
+            "exp:summary:0",
+            "exp:personally_affected_workers:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El presupuesto asignado a servicios de tratamiento y recuperación (USD 150,000) excede el tope del 10% permitido para entidades continentales (USD 125,000).",
+          "citations": [
+            "291405:p45",
+            "exp:request_usd:1",
+            "exp:treatment_recovery_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La agencia estatal documentó 2 juntas locales como subadjudicatarias.",
+          "citations": [
+            "291405:p11",
+            "exp:applicant_type:1",
+            "exp:local_wdb_subgrants:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria permite contrapartida de USD 0. El expediente registra USD 0.",
+          "citations": [
+            "291405:p18",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La partida documenta USD 150,000 de USD 1,250,000. El tope aplicable a la agencia estatal es 10%.",
+          "citations": [
+            "291405:p18",
+            "exp:request_usd:1",
+            "exp:treatment_recovery_usd:1",
+            "exp:applicant_type:1",
+            "exp:personally_affected_workers:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-03",
+      "family": "opioid_recovery_workforce",
+      "opportunity": "FOA-ETA-20-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 89.106,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante es una organización benéfica privada, lo cual incumple el requisito de ser agencia estatal, área periférica u organización tribal.",
+          "citations": [
+            "291405:p10",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La agencia estatal no actúa como solicitante principal ni se han establecido los subacuerdos obligatorios con juntas locales de desarrollo laboral.",
+          "citations": [
+            "291405:p13",
+            "exp:summary:0",
+            "exp:local_wdb_subgrants:1",
+            "exp:state_agency_only_supporter:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,250,000 USD se encuentra dentro del rango permitido de 500,000 a 5,000,000 USD. La contrapartida es opcional y no se requiere.",
+          "citations": [
+            "291405:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La entidad líder registrada es private_nonprofit. El expediente confirma si puede modificarse esa designación: True.",
+          "citations": [
+            "291405:p3",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria permite contrapartida de USD 0. El expediente registra USD 0.",
+          "citations": [
+            "291405:p18",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-04",
+      "family": "opioid_recovery_workforce",
+      "opportunity": "FOA-ETA-20-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 91.036,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La agencia estatal de fuerza laboral es un solicitante elegible bajo la autoridad del SUPPORT Act.",
+          "citations": [
+            "291405:p10",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante estatal cumple con la obligación de subcontratar a juntas locales de desarrollo laboral.",
+          "citations": [
+            "291405:p13",
+            "exp:summary:0",
+            "exp:local_wdb_subgrants:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Se debe verificar que el gasto en servicios de tratamiento y recuperación no exceda el 10 por ciento de los fondos del subgrant.",
+          "citations": [
+            "291405:p45",
+            "exp:treatment_recovery_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La agencia estatal documentó 2 juntas locales como subadjudicatarias.",
+          "citations": [
+            "291405:p11",
+            "exp:applicant_type:1",
+            "exp:local_wdb_subgrants:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La convocatoria permite contrapartida de USD 0. El expediente registra USD 0.",
+          "citations": [
+            "291405:p18",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-05",
+      "family": "rural_healthcare_training",
+      "opportunity": "FOA-ETA-20-12",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 61.175,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado la documentación de compromiso de los socios requeridos (empleadores, educación y WIOA) mediante memorandos de entendimiento, cumpliendo con el requisito de la enmienda.",
+          "citations": [
+            "301847:p2",
+            "exp:summary:0",
+            "exp:education_partner_signed:1",
+            "exp:hiring_employer_signatures:1",
+            "exp:wioa_partner_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la definición de ruralidad de HRSA y la edad mínima de los participantes.",
+          "citations": [
+            "301847:p1",
+            "exp:summary:0",
+            "exp:enrolled_in_secondary_school:1",
+            "exp:rural_hrsa_eligible:1",
+            "exp:youngest_age:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida es opcional y no se requiere para esta categoría, por lo que se registran 0 puntos base.",
+          "citations": [
+            "301362:p18",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se acreditaron 2 compromisos de contratación firmados.",
+          "citations": [
+            "301362:p17",
+            "exp:hiring_employer_signatures:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-06",
+      "family": "rural_healthcare_training",
+      "opportunity": "FOA-ETA-20-12",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 27.826,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante no cumple con el requisito de contar con al menos dos empleadores comprometidos, ya que solo uno ha firmado y el segundo documento es un borrador.",
+          "citations": [
+            "301847:p2",
+            "exp:summary:0",
+            "exp:hiring_employer_signatures:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La documentación de compromiso del segundo empleador es un borrador y debe ser sustituida por una versión firmada antes del cierre de la convocatoria.",
+          "citations": [
+            "301847:p3",
+            "exp:summary:0",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa no exige contrapartida obligatoria. El solicitante no ha incluido fondos de contrapartida, lo cual es conforme a la normativa.",
+          "citations": [
+            "301362:p18",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente acredita 1 compromisos de empleadores. Asociación que cubre dos: False.",
+          "citations": [
+            "301362:p17",
+            "exp:hiring_employer_signatures:1",
+            "exp:employer_association_represents_two:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-07",
+      "family": "rural_healthcare_training",
+      "opportunity": "FOA-ETA-20-12",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 24.435,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una entidad sin fines de lucro afiliada a hospital y cuenta con los socios requeridos, cumpliendo con la estructura de asociación público-privada.",
+          "citations": [
+            "301847:p2",
+            "exp:applicant_type:1",
+            "exp:education_partner_signed:1",
+            "exp:hiring_employer_signatures:1",
+            "exp:wioa_partner_signed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el inventario de documentos requerido, incluyendo el convenio del distrito, registro de edades y lista de estudiantes, cumpliendo con la obligación de documentar la asociación y los participantes.",
+          "citations": [
+            "301847:p3",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Los participantes tienen 16 años y están matriculados en secundaria, incumpliendo el requisito mínimo de 17 años y no estar en secundaria.",
+          "citations": [
+            "301362:p20",
+            "exp:summary:0",
+            "exp:enrolled_in_secondary_school:1",
+            "exp:oldest_age:1",
+            "exp:youngest_age:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa no requiere contrapartida y el presupuesto solicitado de 900,000 USD se encuentra dentro del rango permitido de 500,000 a 2,500,000 USD.",
+          "citations": [
+            "301362:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se acreditaron 2 compromisos de contratación firmados.",
+          "citations": [
+            "301362:p17",
+            "exp:hiring_employer_signatures:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La mayor edad registrada es 16. Matrícula en secundaria: True. Cohorte fija: True.",
+          "citations": [
+            "301362:p6",
+            "exp:oldest_age:1",
+            "exp:enrolled_in_secondary_school:1",
+            "exp:fixed_participant_population:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-08",
+      "family": "rural_healthcare_training",
+      "opportunity": "FOA-ETA-20-12",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 107.981,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una entidad elegible (nonprofit healthcare affiliated hospital) y cumple con los requisitos de edad y estatus de los participantes.",
+          "citations": [
+            "301362:p15",
+            "exp:applicant_type:1",
+            "exp:enrolled_in_secondary_school:1",
+            "exp:youngest_age:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El acuerdo de asociación con la SAA no está firmado, siendo un requisito obligatorio para propuestas de RAP en estados con SAA reconocida. La falta de este documento impactará la puntuación según la sección IV.B.4.b.",
+          "citations": [
+            "301847:p2",
+            "exp:summary:0",
+            "exp:proposes_rap:1",
+            "exp:recognized_saa_state:1",
+            "exp:saa_mou_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El programa no requiere contrapartida y el solicitante no ha incluido fondos de contrapartida en su propuesta.",
+          "citations": [
+            "301362:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se acreditaron 2 compromisos de contratación firmados.",
+          "citations": [
+            "301362:p17",
+            "exp:hiring_employer_signatures:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La propuesta de aprendizaje registrado requiere acreditar a la agencia estatal asociada. Convenio firmado: False.",
+          "citations": [
+            "301362:p6",
+            "exp:proposes_rap:1",
+            "exp:recognized_saa_state:1",
+            "exp:saa_mou_signed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-09",
+      "family": "nursing_expansion",
+      "opportunity": "FOA-ETA-22-16",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 23.884,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El solicitante no ha adjuntado el Project Work Plan, documento obligatorio según la enmienda 1, ni el Abstract con el formato requerido.",
+          "citations": [
+            "322103:p2",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se limita a un solo track de capacitación, cumpliendo con la restricción de la convocatoria.",
+          "citations": [
+            "321369:p4",
+            "exp:summary:0",
+            "exp:nursing_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de USD 400,000 cumple con el 20% del total de la solicitud de USD 2 millones.",
+          "citations": [
+            "321369:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida es 20% de USD 2,000,000 federales. Las constancias acreditan USD 400,000.",
+          "citations": [
+            "321369:p27",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-10",
+      "family": "nursing_expansion",
+      "opportunity": "FOA-ETA-22-16",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 56.604,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El solicitante debe adjuntar el Project Work Plan como anexo obligatorio, según lo establecido en la Enmienda 1.",
+          "citations": [
+            "322103:p2",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se enfoca exclusivamente en el track de Nursing Career Pathways, cumpliendo con la restricción de track único.",
+          "citations": [
+            "321369:p4",
+            "exp:nursing_track:1",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La contrapartida actual de USD 375,000 es inferior al 20% requerido (USD 400,000) sobre el total de USD 2,000,000.",
+          "citations": [
+            "321369:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La contrapartida es 20% de USD 2,000,000 federales. Las constancias acreditan USD 375,000.",
+          "citations": [
+            "321369:p27",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-11",
+      "family": "nursing_expansion",
+      "opportunity": "FOA-ETA-22-16",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 24.48,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El solicitante no ha adjuntado el Plan de Trabajo del Proyecto (Project Work Plan) requerido por la enmienda 1.",
+          "citations": [
+            "322103:p2",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de 400,000 USD sobre una solicitud de 2,000,000 USD cumple con el requisito del 20% del total de la participación federal.",
+          "citations": [
+            "321369:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida es 20% de USD 2,000,000 federales. Las constancias acreditan USD 400,000.",
+          "citations": [
+            "321369:p27",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El aviso admite organizaciones de salud sin fines de lucro como líderes. El operador aquí es un holding de inversión.",
+          "citations": [
+            "322103:p1",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-13",
+      "family": "infrastructure_job_pathways",
+      "opportunity": "FOA-ETA-23-31",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 14.027,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno local, entidad explícitamente elegible según la enmienda vigente de la convocatoria.",
+          "citations": [
+            "329876:p3",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado la documentación de compromiso firmada por los cuatro tipos de socios requeridos (empleadores, educación, fuerza laboral y sindicatos/organizaciones laborales), cumpliendo con la exigencia de la convocatoria para el Development Track.",
+          "citations": [
+            "339332:p31",
+            "exp:education_partner_signed:1",
+            "exp:employer_count_signed:1",
+            "exp:worker_org_signed:1",
+            "exp:workforce_partner_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enmarca en el Development Track, el cual no requiere contrapartida financiera.",
+          "citations": [
+            "339332:p33",
+            "exp:infrastructure_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de USD 1.1 millones se encuentra dentro del rango permitido de USD 500,000 a USD 2,000,000 para el Development Track.",
+          "citations": [
+            "339332:p27",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Development admite USD 0 de contrapartida obligatoria. El expediente registra USD 0.",
+          "citations": [
+            "339332:p33",
+            "exp:infrastructure_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-15",
+      "family": "infrastructure_job_pathways",
+      "opportunity": "FOA-ETA-23-31",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 14.542,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno local elegible y mantiene su registro activo en SAM, cumpliendo con los requisitos de elegibilidad para la segunda ronda.",
+          "citations": [
+            "329876:p3",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:submission_round:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha documentado la participación de los socios requeridos (empleadores, educación, fuerza laboral y organizaciones de trabajadores) mediante acuerdos firmados, cumpliendo con la exigencia de la convocatoria.",
+          "citations": [
+            "339332:p31",
+            "exp:education_partner_signed:1",
+            "exp:employer_count_signed:1",
+            "exp:worker_org_signed:1",
+            "exp:workforce_partner_signed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El solicitante fue líder en la primera ronda, lo cual lo inhabilita para aplicar como líder en la segunda ronda según la normativa vigente.",
+          "citations": [
+            "339332:p28",
+            "exp:round_one_lead_award:1",
+            "exp:submission_round:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La vía de desarrollo (Development Track) no requiere contrapartida financiera, permitiendo un monto de contrapartida de 0 puntos base.",
+          "citations": [
+            "339332:p33",
+            "exp:infrastructure_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Development admite USD 0 de contrapartida obligatoria. El expediente registra USD 0.",
+          "citations": [
+            "339332:p33",
+            "exp:infrastructure_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La entidad recibió la subvención como líder en la primera ronda y busca liderar la segunda.",
+          "citations": [
+            "339332:p28",
+            "exp:round_one_lead_award:1",
+            "exp:submission_round:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "registered_at_utc": "2026-11-18T23:37:03+00:00",
+  "seal_sha256": "ce06097d9d56bfd5fe6ef7f30ac1e496dc31772e5f6051cf2e317768d6c277ba",
+  "previous_model": "gemini-3.5-flash-lite",
+  "live_model": "gemini-3-flash-preview",
+  "failed_file": "blind-audit-gemini35-quota.json",
+  "failed_run_sha256": "3c2927fa83dea6f7a2675f94ca1e9ccc5a739736d4bce0b379b5f42ed3dc273c",
+  "development_probe_sha256": "c7509dc85d6926d0c2a624e9c8a34012223f25e2ab7636b153cb4a4335073bc2",
+  "reason": "Gemini 3.5 Flash-Lite alcanzó el límite diario antes de entregar dictámenes. Gemini 4 Hydrogen se detuvo tras tres pares por un límite de 20 solicitudes al día. Gemini 3 Flash Preview completó la prueba de desarrollo. La comparación completa vuelve a ejecutar todos los expedientes en ambos modos.",
+  "modes": [
+    "fixed",
+    "single",
+    "team"
+  ],
+  "development_probe_file": "audit-gemini3-preview-preflight.json",
+  "prior_blocked_run": {
+    "file": "blind-audit-gemini4-quota.json",
+    "sha256": "c781dcf85314aefd36a09ae5b1cc0acbd92bbc180509ccd3d6149651a812b860"
+  }
+}

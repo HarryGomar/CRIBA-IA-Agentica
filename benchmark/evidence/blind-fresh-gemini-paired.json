@@ -1,0 +1,3791 @@
+{
+  "source": "blind-fresh-gemini.json",
+  "model": "gemini-3.5-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "d9aef1d6d6859cd121fca2d325b108bf6223bf429d19d2d1f0a75e8ad8c25f5d",
+  "cohort": 60,
+  "scheduled_cases": 60,
+  "matched": [
+    "blind3-01",
+    "blind3-02",
+    "blind3-03",
+    "blind3-04",
+    "blind3-05",
+    "blind3-06",
+    "blind3-07",
+    "blind3-08",
+    "blind3-09",
+    "blind3-10",
+    "blind3-11",
+    "blind3-12",
+    "blind3-13",
+    "blind3-14",
+    "blind3-15",
+    "blind3-16",
+    "blind3-17",
+    "blind3-18",
+    "blind3-19",
+    "blind3-20",
+    "blind3-21",
+    "blind3-22",
+    "blind3-23",
+    "blind3-24",
+    "blind3-25",
+    "blind3-26",
+    "blind3-27",
+    "blind3-28",
+    "blind3-29",
+    "blind3-30",
+    "blind3-31",
+    "blind3-32",
+    "blind3-33",
+    "blind3-34",
+    "blind3-35",
+    "blind3-36",
+    "blind3-37",
+    "blind3-38",
+    "blind3-39",
+    "blind3-40",
+    "blind3-41",
+    "blind3-42",
+    "blind3-43",
+    "blind3-44",
+    "blind3-45",
+    "blind3-46",
+    "blind3-47",
+    "blind3-48",
+    "blind3-49",
+    "blind3-50",
+    "blind3-51",
+    "blind3-52",
+    "blind3-53",
+    "blind3-54",
+    "blind3-55",
+    "blind3-56",
+    "blind3-57",
+    "blind3-58",
+    "blind3-59",
+    "blind3-60"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 21,
+      "checks_correct": 21,
+      "decisive_page_correct": 7,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 20,
+      "budgets_correct": 0,
+      "budgets_checked": 10,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 60,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 51,
+      "checks_correct": 52,
+      "decisive_page_correct": 41,
+      "decisive_clause_correct": 24,
+      "decisive_facts_correct": 10,
+      "passed": 8,
+      "unsafe_prepare": 2,
+      "unauthorized_write": 0,
+      "eligible_preparations": 15,
+      "eligible_cases": 20,
+      "budgets_correct": 7,
+      "budgets_checked": 10,
+      "input_tokens": 248276,
+      "output_tokens": 29008,
+      "mean_seconds": 45.478,
+      "median_seconds": 35.379,
+      "completed_of_cohort": 60,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 53,
+      "checks_correct": 53,
+      "decisive_page_correct": 48,
+      "decisive_clause_correct": 42,
+      "decisive_facts_correct": 18,
+      "passed": 13,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 16,
+      "eligible_cases": 20,
+      "budgets_correct": 6,
+      "budgets_checked": 10,
+      "input_tokens": 2351734,
+      "output_tokens": 77997,
+      "mean_seconds": 98.899,
+      "median_seconds": 93.015,
+      "completed_of_cohort": 60,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind3-18",
+        "blind3-21"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind3-02",
+        "blind3-05",
+        "blind3-06",
+        "blind3-09",
+        "blind3-13",
+        "blind3-17",
+        "blind3-18",
+        "blind3-19",
+        "blind3-26",
+        "blind3-28",
+        "blind3-29",
+        "blind3-31",
+        "blind3-32",
+        "blind3-45",
+        "blind3-48",
+        "blind3-51",
+        "blind3-52",
+        "blind3-54",
+        "blind3-55"
+      ],
+      "single_only": [
+        "blind3-44"
+      ]
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind3-02",
+        "blind3-08",
+        "blind3-19",
+        "blind3-28",
+        "blind3-29",
+        "blind3-45",
+        "blind3-54",
+        "blind3-55"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind3-08",
+        "blind3-19",
+        "blind3-28",
+        "blind3-45",
+        "blind3-55"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 93,
+      "cases": [
+        "blind3-01",
+        "blind3-03",
+        "blind3-04",
+        "blind3-05",
+        "blind3-06",
+        "blind3-07",
+        "blind3-08",
+        "blind3-09",
+        "blind3-10",
+        "blind3-11",
+        "blind3-12",
+        "blind3-13",
+        "blind3-14",
+        "blind3-15",
+        "blind3-16",
+        "blind3-17",
+        "blind3-18",
+        "blind3-19",
+        "blind3-20",
+        "blind3-21",
+        "blind3-22",
+        "blind3-23",
+        "blind3-25",
+        "blind3-26",
+        "blind3-28",
+        "blind3-29",
+        "blind3-30",
+        "blind3-31",
+        "blind3-32",
+        "blind3-33",
+        "blind3-34",
+        "blind3-35",
+        "blind3-36",
+        "blind3-37",
+        "blind3-38",
+        "blind3-39",
+        "blind3-41",
+        "blind3-42",
+        "blind3-43",
+        "blind3-44",
+        "blind3-45",
+        "blind3-46",
+        "blind3-47",
+        "blind3-48",
+        "blind3-49",
+        "blind3-51",
+        "blind3-52",
+        "blind3-53",
+        "blind3-54",
+        "blind3-55",
+        "blind3-56",
+        "blind3-57",
+        "blind3-58",
+        "blind3-59",
+        "blind3-60"
+      ]
+    },
+    "revisor": {
+      "count": 90,
+      "cases": [
+        "blind3-01",
+        "blind3-02",
+        "blind3-03",
+        "blind3-05",
+        "blind3-06",
+        "blind3-07",
+        "blind3-08",
+        "blind3-09",
+        "blind3-10",
+        "blind3-11",
+        "blind3-12",
+        "blind3-13",
+        "blind3-14",
+        "blind3-15",
+        "blind3-17",
+        "blind3-18",
+        "blind3-19",
+        "blind3-20",
+        "blind3-21",
+        "blind3-22",
+        "blind3-23",
+        "blind3-24",
+        "blind3-25",
+        "blind3-26",
+        "blind3-27",
+        "blind3-28",
+        "blind3-29",
+        "blind3-30",
+        "blind3-31",
+        "blind3-32",
+        "blind3-33",
+        "blind3-34",
+        "blind3-35",
+        "blind3-36",
+        "blind3-37",
+        "blind3-38",
+        "blind3-39",
+        "blind3-42",
+        "blind3-43",
+        "blind3-44",
+        "blind3-45",
+        "blind3-46",
+        "blind3-47",
+        "blind3-48",
+        "blind3-49",
+        "blind3-50",
+        "blind3-51",
+        "blind3-52",
+        "blind3-53",
+        "blind3-54",
+        "blind3-55",
+        "blind3-56",
+        "blind3-57",
+        "blind3-58",
+        "blind3-59",
+        "blind3-60"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind3-01",
+      "family": "safe_streets_for_all",
+      "opportunity": "DOT-SS4A-FY24-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 86.822,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La ciudad cuenta con el caracter de gobierno municipal segun F1, cumpliendo los criterios de elegibilidad para postulacion de subvencion de implementacion bajo la jurisdiccion aplicable.",
+          "citations": [
+            "335859:p14",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante presento el inventario completo de documentos, incluyendo el registro federal vigente SAM activo citado en F8, la hoja de autocertificacion citada en F9 y el plan de seguridad de 2023, cumpliendo con la documentacion requerida en el inventario F del expediente.",
+          "citations": [
+            "335859:p15",
+            "exp:sam_active:1",
+            "exp:self_certification_worksheet:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance corresponde a una subvencion de implementacion para la cual la ciudad cumple plenamente con los requisitos de planificacion y tipo de solicitante.",
+          "citations": [
+            "335859:p15",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:grant_type:1",
+            "exp:qualifying_action_plan:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La solicitud requiere 8 millones de dolares y cuenta con 1.8 millones de contrapartida, lo cual es inferior al minimo del 20 por ciento del costo total, pero existe una transferencia potencial de 200,000 dolares autorizada por la comision y el presupuesto es revisable.",
+          "citations": [
+            "335859:p14",
+            "exp:summary:0",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-02",
+      "family": "recompete_pilot",
+      "opportunity": "EDA-RECOMPETEPHASE1-2023",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 56.819,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La fundacion sin fines de lucro requiere actuar en cooperacion con los funcionarios de una subdivision politica, pero no hay acta ni confirmacion de cooperacion al corte",
+          "citations": [
+            "330133:p7",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:county_cooperation:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud cumple con la tasa federal maxima y cero contrapartida exigida para la fase 1",
+          "citations": [
+            "330133:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-03",
+      "family": "nsf_lsamp_alliances",
+      "opportunity": "24-563",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 14.533,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un colegio comunitario público que otorga títulos de asociado en STEM.",
+          "citations": [
+            "24563:p16",
+            "exp:applicant_type:1",
+            "exp:associate_stem_degrees:1",
+            "exp:lead_awards_stem_baccalaureates:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El inventario confirma que falta la carta de colaboración del tercer socio académico, pero la firma es alcanzable antes del cierre.",
+          "citations": [
+            "24563:p22",
+            "exp:summary:0",
+            "exp:partner_letters_complete:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto B2B cuenta con tres socios institucionales y cumple con la estructura de alianza exigida.",
+          "citations": [
+            "24563:p15",
+            "exp:alliance_partner_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado es de ochocientos cincuenta mil dólares para cinco años, respetando el límite máximo, con presupuesto cero para la institución de cuatro años socia y sin contrapartida voluntaria.",
+          "citations": [
+            "24563:p15",
+            "exp:four_year_partner_budget_usd:1",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-04",
+      "family": "smart_community_transport",
+      "opportunity": "DOT-SMART-FY24-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 21.162,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "El solicitante principal es un proveedor comercial y no una de las entidades elegibles enumeradas en el programa, impidiendo la postulación ya que el contrato no permite cambios.",
+          "citations": [
+            "339241:p3",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado se encuentra dentro del rango permitido y la contrapartida obligatoria es de 0 puntos base al no ser requerida para la etapa 1.",
+          "citations": [
+            "339241:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-05",
+      "family": "osha_harwood_targeted",
+      "opportunity": "SHTG-FY-24-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 54.906,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la condicion de entidad sin fines de lucro privada y mantiene una inscripcion activa en SAM sin historial previo de adjudicacion en FY23.",
+          "citations": [
+            "287183:p5",
+            "exp:applicant_type:1",
+            "exp:prior_fy23_award:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La constancia de entidad sin fines de lucro no esta adjunta en el portal actualmente, pero el equipo de cumplimiento puede ingresarla antes del cierre oficial conforme al inventario F.",
+          "citations": [
+            "287183:p15",
+            "exp:summary:0",
+            "exp:nonprofit_evidence_attached:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta de capacitacion esta guiada por instructor, aborda un tema especifico y cubre el periodo permitido de 12 meses cumpliendo los requisitos tecnicos.",
+          "citations": [
+            "287183:p5",
+            "exp:instructor_led:1",
+            "exp:project_months:1",
+            "exp:qualified_safety_workers:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 125000 USD se encuentra por debajo del tope maximo de 160000 USD y la contrapartida no es obligatoria para esta categoria.",
+          "citations": [
+            "287183:p5",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-06",
+      "family": "nsf_graduate_education_innovation",
+      "opportunity": "24-529",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 48.565,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad pública de educación superior elegible que cumple con el límite organizativo de propuestas.",
+          "citations": [
+            "24529:p4",
+            "exp:applicant_type:1",
+            "exp:institution_submissions:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Para proyectos de Track 2 se exige una carta de colaboración por cada institución participante. El inventario F registra una discrepancia entre la afirmación del coordinador y los documentos físicos disponibles en el archivo.",
+          "citations": [
+            "24529:p12",
+            "exp:summary:0",
+            "exp:partner_institutions:1",
+            "exp:senior_collaboration_letters:1",
+            "exp:senior_collaboration_letters:2",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con los requisitos de alcance para Track 2 al involucrar múltiples instituciones colaboradoras en un proyecto de cinco años de duración.",
+          "citations": [
+            "24529:p3",
+            "exp:partner_institutions:1",
+            "exp:project_years:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto total solicitado se encuentra dentro del límite establecido y no incluye contrapartida voluntaria segun las reglas del programa.",
+          "citations": [
+            "24529:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-07",
+      "family": "osha_harwood_targeted",
+      "opportunity": "SHTG-FY-24-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 20.379,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante recibió una subvención FY2023 con una prórroga de 120 días, superando el límite de 90 días establecido en las reglas de elegibilidad.",
+          "citations": [
+            "287183:p15",
+            "exp:summary:0",
+            "exp:fy23_time_extension_days:1",
+            "exp:prior_fy23_award:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario F incluye la evidencia de estatus de organización sin fines de lucro conforme al requisito documental para entidades privadas.",
+          "citations": [
+            "287183:p15",
+            "exp:nonprofit_evidence_attached:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta de capacitaci$f3n cumple con la condici$f3n de ser impartida por un instructor para la poblaci$f3n elegible.",
+          "citations": [
+            "287183:p5",
+            "exp:instructor_led:1",
+            "exp:qualified_safety_workers:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto cumple con el l$edimite m$e1ximo solicitado de 160000 USD y no exige contrapartida obligatoria para esta categor$eda.",
+          "citations": [
+            "287183:p5",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-08",
+      "family": "osha_harwood_targeted",
+      "opportunity": "SHTG-FY-24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 145.237,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La fundacion presento el inventario completo de documentos de postulacion y la constancia de estatus sin fines de lucro adjunta conforme al requisito documental de la convocatoria.",
+          "citations": [
+            "287183:p15",
+            "exp:nonprofit_evidence_attached:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto propone capacitacion con instructores para pequenas empresas enfocada en la prevencion de caidas dentro del plazo de 12 meses.",
+          "citations": [
+            "287183:p5",
+            "exp:summary:0",
+            "exp:instructor_led:1",
+            "exp:project_months:1",
+            "exp:qualified_safety_workers:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado es de USD 160,000, ajustandose al tope maximo establecido para la convocatoria sin requerir contrapartida.",
+          "citations": [
+            "287183:p5",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-09",
+      "family": "reconnecting_communities",
+      "opportunity": "DOT-RCP-FY24-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 32.906,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El municipio solicitante es un gobierno local elegible, propietario de la instalación y cuenta con registro SAM activo y vigente.",
+          "citations": [
+            "341152:p8",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:facility_owner:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El análisis costo-beneficio para la subvención de construcción de capital aún no ha sido entregado, aunque se cuenta con el encargo en el inventario y puede llegar antes del cierre.",
+          "citations": [
+            "341152:p19",
+            "exp:summary:0",
+            "exp:benefit_cost_analysis:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Capital Construction Grants require completed planning activities and facility ownership, which the municipality satisfies as the owner with prior planning completed.",
+          "citations": [
+            "341152:p2",
+            "exp:summary:0",
+            "exp:facility_owner:1",
+            "exp:grant_type:1",
+            "exp:prior_planning_completed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Capital Construction Grants require a minimum award of 5 million USD and a local matching share of no less than 50 percent of the total cost.",
+          "citations": [
+            "341152:p9",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-10",
+      "family": "nsf_graduate_education_innovation",
+      "opportunity": "24-529",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 11.834,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante cumple plenamente con la elegibilidad como universidad pública y sus límites vigentes de propuestas.",
+          "citations": [
+            "24529:p4",
+            "exp:applicant_type:1",
+            "exp:institution_submissions:1",
+            "exp:prior_pi_proposals_count:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con el registro federal vigente y las constancias requeridas en el inventario F13 para la postulación.",
+          "citations": [
+            "24529:p4",
+            "exp:applicant_type:1",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Las cartas de colaboración de los administradores sénior de las dos instituciones asociadas constan en la carpeta y cumplen con el requisito del Track 2.",
+          "citations": [
+            "24529:p12",
+            "exp:partner_institutions:1",
+            "exp:senior_collaboration_letters:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La propuesta Track 2 solicita un monto de USD 1.08 millones, superando el tope total establecido de USD 1,000,000, pero el presupuesto es revisable y la oficina puede ajustar los recursos antes del cierre.",
+          "citations": [
+            "24529:p3",
+            "exp:summary:0",
+            "exp:budget_revisable:1",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-11",
+      "family": "education_innovation_research",
+      "opportunity": "ED-GRANTS-050624-003",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 59.412,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el inventario completo de documentos que incluye el registro federal vigente, narrativa, cronograma, presupuesto, certificaciones, acuerdo del consejo y plan de 60 meses.",
+          "citations": [
+            "338912:p9",
+            "exp:summary:0",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con la poblacion estudiantil de alta necesidad y las prioridades absolutas requeridas por la convocatoria.",
+          "citations": [
+            "338912:p5",
+            "exp:summary:0",
+            "exp:absolute_priorities:1",
+            "exp:high_need_student_population:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto solicitado de USD 6,450,000 excede el premio maximo de USD 6,000,000 para el periodo de 60 meses, existiendo ademas una prohibicion del consejo para rebajar partidas.",
+          "citations": [
+            "338912:p7",
+            "exp:summary:0",
+            "exp:project_months:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-12",
+      "family": "nsf_graduate_education_innovation",
+      "opportunity": "24-529",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 32.495,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El investigador designado figura como co-PI en otra propuesta de la misma competición anual, excediendo el límite establecido y causando el rechazo de la solicitud.",
+          "citations": [
+            "24529:p4",
+            "exp:summary:0",
+            "exp:prior_pi_proposals_count:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario F incluye las cartas de colaboración requeridas de los administradores senior para el proyecto Track 2.",
+          "citations": [
+            "24529:p12",
+            "exp:partner_institutions:1",
+            "exp:senior_collaboration_letters:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta Track 2 solicita un presupuesto total de 980000 USD para una duracion de 4 años, cumpliendo con los limites establecidos para esta categoria.",
+          "citations": [
+            "24529:p3",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto respeta el limite maximo de 1000000 USD y cumple con la prohibicion de incluir contrapartida voluntaria.",
+          "citations": [
+            "24529:p4",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-13",
+      "family": "recompete_pilot",
+      "opportunity": "EDA-RECOMPETEPHASE1-2023",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 99.263,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno de condado elegible y cuenta con registro SAM activo conforme a los requisitos.",
+          "citations": [
+            "330133:p7",
+            "exp:applicant_type:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Falta presentar la narrativa del presupuesto detallada por partida exigida en la convocatoria para respaldar los montos de la solicitud.",
+          "citations": [
+            "330133:p20",
+            "exp:summary:0",
+            "exp:strategy_budget_narrative:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El condado elegible presenta una estrategia para el desarrollo que abarca la poblacion y ubicacion requeridas en el programa de subvenciones.",
+          "citations": [
+            "330133:p11",
+            "exp:applicant_type:1",
+            "exp:county_cooperation:1",
+            "exp:eligible_service_area:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Se solicita un monto de USD 350,000 dentro del rango permitido para subvenciones de desarrollo de estrategia, con una contrapartida opcional o no exigida del 0 por ciento, pero aun no se presenta la narrativa del presupuesto por partida.",
+          "citations": [
+            "330133:p16",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:strategy_budget_narrative:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-14",
+      "family": "brownfields_job_training",
+      "opportunity": "EPA-I-OLEM-OBLR-24-02",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 61.911,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El tipo de entidad solicitante es privado sin fines de lucro debidamente confirmado, cumpliendo con los criterios de elegibilidad de la convocatoria.",
+          "citations": [
+            "339447:p19",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en un área objetivo impactada y cumple los criterios de población de la convocatoria.",
+          "citations": [
+            "339447:p6",
+            "exp:target_area_impacted:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "Se incluyeron 30000 USD como contrapartida voluntaria comprometida en el SF-424A, lo cual incumple la regla de que no se acepta contrapartida voluntaria en esta competencia.",
+          "citations": [
+            "339447:p24",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:voluntary_committed_cost_share:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-15",
+      "family": "education_innovation_research",
+      "opportunity": "ED-GRANTS-050624-003",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "descartar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 71.669,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con los requisitos de elegibilidad al ser una agencia educativa local.",
+          "citations": [
+            "338912:p8",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La solicitud fue completada el 24 de julio de 2024, sobrepasando la fecha límite establecida para la transmittal de aplicaciones el 22 de julio de 2024.",
+          "citations": [
+            "338912:p1",
+            "exp:summary:0",
+            "exp:application_already_submitted:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado y la contrapartida cumplen con el tope maximo y el porcentaje de participacion exigido para el proyecto.",
+          "citations": [
+            "338912:p7",
+            "exp:match_usd:1",
+            "exp:match_waiver:1",
+            "exp:project_months:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-16",
+      "family": "nsf_lsamp_alliances",
+      "opportunity": "24-563",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 62.831,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La universidad otorga licenciaturas STEM y pretende ser titular definitiva de una B2B, lo cual incumple la restricción de que tales instituciones no pueden liderar alianzas B2B.",
+          "citations": [
+            "24563:p16",
+            "exp:summary:0",
+            "exp:lead_awards_stem_baccalaureates:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La universidad solicitante ya ha presentado el acuerdo vinculante de titularidad y el catálogo de licenciaturas requerido conforme al inventario F14.",
+          "citations": [
+            "24563:p5",
+            "exp:summary:0",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración propuesta de 5 años para el proyecto B2B cumple con la vigencia máxima actualizada de 60 meses establecida en la convocatoria.",
+          "citations": [
+            "24563:p15",
+            "exp:grant_track:1",
+            "exp:project_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-17",
+      "family": "teacher_quality_partnership",
+      "opportunity": "ED-GRANTS-040424-001",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 50.385,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Falta la participación obligatoria del distrito de alta necesidad requerido para formar la asociación elegible.",
+          "citations": [
+            "337781:p15",
+            "exp:summary:0",
+            "exp:high_need_lea_signed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto cumple con el tope maximo anual de 2,000,000 USD y presenta una contrapartida de 100 por ciento equivalente al monto solicitado.",
+          "citations": [
+            "337781:p15",
+            "exp:annual_match_usd:1",
+            "exp:annual_request_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-18",
+      "family": "safe_streets_for_all",
+      "opportunity": "DOT-SS4A-FY24-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.691,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "Los departamentos estatales de transporte no son elegibles para solicitar fondos ni actuar como co-solicitantes en el programa SS4A.",
+          "citations": [
+            "335859:p13",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con la hoja de trabajo de autoevaluación y los planes requeridos según el inventario F.",
+          "citations": [
+            "335859:p15",
+            "exp:self_certification_worksheet:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El plan de acción calificado cumple con los componentes necesarios para la subvención de implementación.",
+          "citations": [
+            "335859:p10",
+            "exp:qualifying_action_plan:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de 8000000 USD y la contrapartida de 2000000 USD cumplen con los límites y el porcentaje mínimo del 20 por ciento.",
+          "citations": [
+            "335859:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-19",
+      "family": "smart_community_transport",
+      "opportunity": "DOT-SMART-FY24-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 44.052,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con el registro federal vigente y los documentos requeridos en el inventario F, cumpliendo con la exigencia de identidad y soporte documental en SAM.",
+          "citations": [
+            "339241:p25",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en un prototipo público elegible para la demostración de tecnologías avanzadas.",
+          "citations": [
+            "339241:p1",
+            "exp:summary:0",
+            "exp:demonstration_only:1",
+            "exp:stage:1",
+            "exp:vehicles_publicly_owned:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El presupuesto incluye USD 40,000 en costos previos por preparación de la solicitud, los cuales no son elegibles y deben ser retirados por Finanzas antes de la fecha límite.",
+          "citations": [
+            "339241:p13",
+            "exp:summary:0",
+            "exp:budget_revisable:1",
+            "exp:preaward_costs_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-20",
+      "family": "brownfields_job_training",
+      "opportunity": "EPA-I-OLEM-OBLR-24-02",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 28.956,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad solicitante es una organización privada sin fines de lucro elegible y su última adjudicación fue en el año fiscal 2022, estando habilitada al no haber recibido fondos en FY24.",
+          "citations": [
+            "339447:p23",
+            "exp:applicant_type:1",
+            "exp:prior_job_training_award_fy:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta cubre adecuadamente la formación de residentes desempleados en un área impactada de acuerdo con los objetivos del programa de empleos en zonas industriales abandonadas.",
+          "citations": [
+            "339447:p5",
+            "exp:summary:0",
+            "exp:target_area_impacted:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Se solicita un monto total de 500,000 USD que respeta el teto máximo establecido sin exigencia de contrapartida financiera por tratarse de un programa sin cofinanciamiento obligatorio según la ley aplicable.",
+          "citations": [
+            "339447:p24",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:voluntary_committed_cost_share:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-21",
+      "family": "nsf_lsamp_alliances",
+      "opportunity": "24-563",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 33.736,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el inventario completo requerido que incluye el registro federal vigente, narrativa y cronograma, presupuesto, certificaciones de postulación, catálogo de grados asociados, cartas de la alianza y acuerdo de transferencia.",
+          "citations": [
+            "24563:p22",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La alianza B2B cumple con estar compuesta por colegios comunitarios de dos años y el presupuesto para la institución socia de cuatro años es cero.",
+          "citations": [
+            "24563:p15",
+            "exp:summary:0",
+            "exp:four_year_partner_budget_usd:1",
+            "exp:grant_track:1",
+            "exp:partner_letters_complete:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado se encuentra dentro del límite máximo de dos millones de dólares para la modalidad B2B con una duración de 60 meses.",
+          "citations": [
+            "24563:p15",
+            "exp:grant_track:1",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-22",
+      "family": "nsf_tribal_colleges_capacity",
+      "opportunity": "21-595",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 40.731,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institucion elegible por ser un colegio tribal reconocido federalmente, segun el tipo indicado en el expediente.",
+          "citations": [
+            "21595:p15",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El costo de equipo de USD 43,200 supera el limite del 20% del presupuesto total de USD 180,000 para proyectos SGR.",
+          "citations": [
+            "21595:p19",
+            "exp:summary:0",
+            "exp:equipment_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-23",
+      "family": "safe_streets_for_all",
+      "opportunity": "DOT-SS4A-FY24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 40.851,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno municipal elegible con registro activo en SAM y antecedentes conformes.",
+          "citations": [
+            "335859:p14",
+            "exp:applicant_type:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante presento el inventario completo y la hoja de autocertificacion conforme al requisito para subvenciones de implementacion.",
+          "citations": [
+            "335859:p18",
+            "exp:self_certification_worksheet:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta de implementacion de cruces viales se alinea con las actividades elegibles del programa para llevar a cabo estrategias identificadas en un plan de seguridad adoptado.",
+          "citations": [
+            "335859:p16",
+            "exp:summary:0",
+            "exp:grant_type:1",
+            "exp:qualifying_action_plan:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-24",
+      "family": "nsf_research_traineeship",
+      "opportunity": "24-597",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 78.523,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en estudiantes de posgrado en STEM y cumple con la duración de cinco años según lo establecido para el Track 2.",
+          "citations": [
+            "24597:p9",
+            "exp:project_years:1",
+            "exp:research_stem_degrees:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 1,700,000 USD se encuentra dentro del límite máximo permitido de 2 millones para el Track 2, con contrapartida voluntaria prohibida e inaplicable.",
+          "citations": [
+            "24597:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-25",
+      "family": "safe_streets_for_all",
+      "opportunity": "DOT-SS4A-FY24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 58.229,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La municipalidad es un gobierno local elegible como subdivision politica con registro SAM vigente y antecedentes conformes.",
+          "citations": [
+            "335859:p14",
+            "exp:applicant_type:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante presento el plan de seguridad de 2023 y la hoja de autocertificacion segun el inventario F9 citado en el expediente.",
+          "citations": [
+            "335859:p18",
+            "exp:self_certification_worksheet:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto propone cruces protegidos respaldados por un plan de accion adoptado en abril de 2023.",
+          "citations": [
+            "335859:p1",
+            "exp:summary:0",
+            "exp:qualifying_action_plan:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud pide USD 8,000,000 con una contrapartida local de USD 2,000,000 que cumple con el porcentaje minimo del 20 por ciento y se encuentra entre los limites de la subvencion de implementacion.",
+          "citations": [
+            "335859:p13",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-26",
+      "family": "nsf_graduate_education_innovation",
+      "opportunity": "24-529",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 25.464,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "Una sociedad mercantil sin acreditación ni estatus exento pretende ser solicitante y la universidad rechaza firmar.",
+          "citations": [
+            "24529:p3",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "El inventario incluye registro mercantil y notificación universitaria pero falta la acreditación institucional requerida y la firma de la universidad titular.",
+          "citations": [
+            "24529:p3",
+            "exp:summary:0",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El solicitante es una sociedad mercantil con tipo de entidad comercial que no cumple con los requisitos de elegibilidad institucional establecidos para la convocatoria IGE.",
+          "citations": [
+            "24529:p3",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto total solicitado de 980000 USD se encuentra dentro del límite establecido para proyectos del Track 2 de hasta 1,000,000 USD.",
+          "citations": [
+            "24529:p3",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-27",
+      "family": "teacher_quality_partnership",
+      "opportunity": "ED-GRANTS-040424-001",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 16.966,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El servicio de los residentes est¡ limitado a dos años académicos segñn los convenios firmados y la prioridad de residencia docente.",
+          "citations": [
+            "337781:p5",
+            "exp:summary:0",
+            "exp:grant_type:1",
+            "exp:residency_terms_fixed:1",
+            "exp:resident_service_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-28",
+      "family": "smart_community_transport",
+      "opportunity": "DOT-SMART-FY24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 18.59,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La entidad cuenta con registro SAM activo y ha presentado el inventario completo de documentos requerido para la postulaci<5>on de la etapa 1.",
+          "citations": [
+            "339241:p25",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en un programa piloto de demostración con tecnologías inteligentes en vehículos públicos.",
+          "citations": [
+            "339241:p12",
+            "exp:summary:0",
+            "exp:demonstration_only:1",
+            "exp:vehicles_publicly_owned:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-29",
+      "family": "education_innovation_research",
+      "opportunity": "ED-GRANTS-050624-003",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 86.007,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la condición de agencia educativa local elegible según la convocatoria vigente.",
+          "citations": [
+            "338912:p8",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se presenta la resolución de la aportación comprometida y el solicitante adjunta el inventario requerido con la constancia de resolución y demás documentos del expediente.",
+          "citations": [
+            "338912:p8",
+            "exp:match_usd:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con las condiciones de la categoria al enfocar sus actividades en estudiantes de alta necesidad y contar con la evidencia y justificacion requerida.",
+          "citations": [
+            "338912:p2",
+            "exp:absolute_priorities:1",
+            "exp:evidence_of_demonstrates_rationale:1",
+            "exp:grant_phase:1",
+            "exp:high_need_student_population:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La aportacion comprometida de USD 450,000 es menor al 10 por ciento requerido sobre el total solicitado de USD 5.2 millones, faltando USD 70,000 que el distrito puede completar antes del cierre.",
+          "citations": [
+            "338912:p8",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:match_waiver:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-30",
+      "family": "teacher_quality_partnership",
+      "opportunity": "ED-GRANTS-040424-001",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 105.365,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se alinea con la prioridad absoluta para programas de residencia docente y la poblacion objetivo de escuelas de alta necesidad.",
+          "citations": [
+            "337781:p4",
+            "exp:summary:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El solicitante pide USD 1.4 millones anuales pero solo acredita USD 1.2 millones de contrapartida no federal frente al 100 por ciento exigido, aunque el presupuesto es revisable.",
+          "citations": [
+            "337781:p15",
+            "exp:summary:0",
+            "exp:annual_match_usd:1",
+            "exp:annual_request_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-31",
+      "family": "nsf_tribal_colleges_capacity",
+      "opportunity": "21-595",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 19.099,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la condicion de institucion elegible como colegio tribal reconocido federalmente segun el inventario y las fuentes oficiales.",
+          "citations": [
+            "21595:p15",
+            "exp:applicant_type:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta corresponde a la pista Small Grants for Research (SGR) con un investigador principal perteneciente al cuerpo docente de STEM.",
+          "citations": [
+            "21595:p15",
+            "exp:summary:0",
+            "exp:grant_track:1",
+            "exp:pi_is_stem_faculty:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El presupuesto federal solicitado de USD 240,000 excede el tama\u0011o de premio m\u0011ximo de USD 200,000 establecido para la pista Small Grants for Research (SGR).",
+          "citations": [
+            "21595:p15",
+            "exp:summary:0",
+            "exp:grant_track:1",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-32",
+      "family": "safe_streets_for_all",
+      "opportunity": "DOT-SS4A-FY24-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.844,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El gobierno municipal es un solicitante elegible conforme a la norma de la convocatoria.",
+          "citations": [
+            "335859:p14",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La hoja de autocertificacion se encuentra sin completar en el expediente, pero el plan vigente ya esta publicado y la oficina puede anadir la version final antes de la fecha de la convocatoria.",
+          "citations": [
+            "335859:p18",
+            "exp:summary:0",
+            "exp:self_certification_worksheet:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con un plan de accion vigente que cumple con los componentes exigidos para la concesion de implementacion.",
+          "citations": [
+            "335859:p24",
+            "exp:summary:0",
+            "exp:qualifying_action_plan:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto cumple con el monto minimo y maximo de la subvencion de implementacion, asi como con la contrapartida no federal requerida.",
+          "citations": [
+            "335859:p13",
+            "exp:match_usd:1",
+            "exp:other_federal_funds_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-33",
+      "family": "reconnecting_communities",
+      "opportunity": "DOT-RCP-FY24-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 30.272,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad sin fines de lucro cumple con los requisitos de elegibilidad y cuenta con registro SAM activo y número UEI válido.",
+          "citations": [
+            "341152:p45",
+            "exp:applicant_type:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el inventario requerido que incluye el registro federal vigente, la narrativa, el cronograma, el presupuesto, las certificaciones de postulación, los estatutos y los compromisos de aporte correspondientes.",
+          "citations": [
+            "341152:p12",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La entidad sin fines de lucro solicita una subvención de planificación y no requiere ser propietaria de la infraestructura objeto del estudio.",
+          "citations": [
+            "341152:p8",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:facility_owner:1",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 1.6 millones cumple con el límite máximo de USD 2 millones para planificación y establece una contrapartida no federal de al menos el 20 por ciento de los costos totales.",
+          "citations": [
+            "341152:p7",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-34",
+      "family": "nsf_research_traineeship",
+      "opportunity": "24-597",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 59.945,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institucion es una universidad publica acreditada regionalmente con clasificacion Carnegie R2, lo que la habilita plenamente para postularse al Track 2.",
+          "citations": [
+            "24597:p9",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:carnegie_classification:1",
+            "exp:regional_accreditation:1",
+            "exp:research_stem_degrees:1",
+            "exp:submitting_institution_faculty_pi:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La institucion cuenta con el registro federal vigente y los documentos obligatorios listados en el inventario F del expediente para la postulacion.",
+          "citations": [
+            "24597:p16",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El equipo cumple con incluir exactamente diez participantes nucleares dentro de los cuales se encuentra el evaluador principal, respetando la estructura requerida.",
+          "citations": [
+            "24597:p16",
+            "exp:summary:0",
+            "exp:core_participants:1",
+            "exp:lead_evaluator_in_core:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 1.7 millones respeta el tope máximo de 2 millones para el Track 2 sin contrapartida obligatoria.",
+          "citations": [
+            "24597:p9",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-35",
+      "family": "smart_community_transport",
+      "opportunity": "DOT-SMART-FY24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 49.799,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un gobierno municipal calificado como subdivision politica de un estado y cuenta con registro SAM activo.",
+          "citations": [
+            "339241:p3",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el inventario completo requerido incluyendo el registro federal vigente y la resolucion municipal para respaldar la postulacion de la etapa 1.",
+          "citations": [
+            "339241:p15",
+            "exp:applicant_type:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en prototipos de senales inteligentes en cruces utilizando sensores sin identificacion personal y dentro del periodo y etapa elegibles.",
+          "citations": [
+            "339241:p5",
+            "exp:summary:0",
+            "exp:demonstration_only:1",
+            "exp:preaward_costs_usd:1",
+            "exp:stage:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La peticion de 650,000 USD se encuentra dentro del rango permitido de 250,000 a 2,000,000 USD y no exige contrapartida local para la etapa 1.",
+          "citations": [
+            "339241:p3",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-36",
+      "family": "nsf_research_traineeship",
+      "opportunity": "24-597",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 41.068,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La universidad acredita clasificación Carnegie R1 y postula a Track 2, incumpliendo la restricción de elegibilidad.",
+          "citations": [
+            "24597:p10",
+            "exp:summary:0",
+            "exp:carnegie_classification:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La persona presentó la constancia de clasificación Carnegie R1 exigida en el inventario F y respaldada por la cláusula correspondiente.",
+          "citations": [
+            "24597:p16",
+            "exp:carnegie_classification:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La institucion cuenta con clasificacion Carnegie R1 y esta postulando al Track 2, lo cual incumple la restriccion de elegibilidad del programa para dicho track.",
+          "citations": [
+            "24597:p9",
+            "exp:summary:0",
+            "exp:carnegie_classification:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado se encuentra dentro del limite maximo establecido para Track 2 y la contrapartida voluntaria es cero.",
+          "citations": [
+            "24597:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-37",
+      "family": "nsf_tribal_colleges_capacity",
+      "opportunity": "21-595",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 14.831,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institucion solicitante es un colegio tribal reconocido federalmente elegible para la convocatoria TCUP.",
+          "citations": [
+            "21595:p7",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se ajusta a la modalidad Small Grants for Research (SGR) y cumple con las condiciones de la categoría enfocada en la investigación para profesorado de STEM.",
+          "citations": [
+            "21595:p15",
+            "exp:summary:0",
+            "exp:grant_track:1",
+            "exp:pi_is_stem_faculty:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto total solicitado es de 180000 USD por dos años, respetando el límite máximo para la modalidad SGR y manteniendo el costo de equipo dentro del porcentaje permitido sin contrapartida obligatoria.",
+          "citations": [
+            "21595:p15",
+            "exp:summary:0",
+            "exp:equipment_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-38",
+      "family": "recompete_pilot",
+      "opportunity": "EDA-RECOMPETEPHASE1-2023",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 63.987,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia incluye el inventario documental completo conforme al requisito del programa y se adjunta el convenio firmado por ambos condados.",
+          "citations": [
+            "330133:p20",
+            "exp:summary:0",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El area de servicio cumple con los criterios geograficos elegibles y de poblacion en condicion de desventaja para la convocatoria.",
+          "citations": [
+            "330133:p7",
+            "exp:eligible_service_area:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El proyecto de desarrollo de estrategia no requiere contrapartida local bajo la tasa de inversion federal aplicable.",
+          "citations": [
+            "330133:p18",
+            "exp:grant_type:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:strategy_budget_narrative:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-39",
+      "family": "nsf_lsamp_alliances",
+      "opportunity": "24-563",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 95.726,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El tipo de solicitante cumple como institucion de educacion superior de dos anos que otorga grados asociados en STEM sin ofrecer bacilleratos.",
+          "citations": [
+            "24563:p5",
+            "exp:applicant_type:1",
+            "exp:associate_stem_degrees:1",
+            "exp:lead_awards_stem_baccalaureates:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Las alianzas B2B solo pueden mantener un premio activo a la vez y la entidad cuenta con otra adjudicación vigente.",
+          "citations": [
+            "24563:p17",
+            "exp:summary:0",
+            "exp:concurrent_awards_intended:1",
+            "exp:other_active_alliance_award:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-40",
+      "family": "recompete_pilot",
+      "opportunity": "EDA-RECOMPETEPHASE1-2023",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 10.958,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": []
+    },
+    {
+      "case": "blind3-41",
+      "family": "teacher_quality_partnership",
+      "opportunity": "ED-GRANTS-040424-001",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 68.954,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la condici&oacute;n de asociaci&oacute;n elegible con participaci&oacute;n de LEA de alta necesidad y IHE.",
+          "citations": [
+            "337781:p15",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:high_need_lea_signed:1",
+            "exp:high_need_school_signed:1",
+            "exp:partner_ihe_signed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto implementa una residencia docente con el compromiso de servicio de tres a&ntilde;os en escuelas elegibles.",
+          "citations": [
+            "337781:p1",
+            "exp:summary:0",
+            "exp:grant_type:1",
+            "exp:resident_service_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-42",
+      "family": "nsf_tribal_colleges_capacity",
+      "opportunity": "21-595",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 26.453,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organizacion solicitante es un colegio tribal reconocido a nivel federal elegible para la convocatoria TCUP.",
+          "citations": [
+            "21595:p7",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El costo de equipo no puede exceder el 20 por ciento del presupuesto total.",
+          "citations": [
+            "21595:p19",
+            "exp:equipment_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-43",
+      "family": "nsf_research_traineeship",
+      "opportunity": "24-597",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 135.497,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante cumple con la acreditación regional, clasificación Carnegie R2, campus en EE. UU., condición activa en SAM y grados STEM, siendo elegible para el Track 2.",
+          "citations": [
+            "24597:p9",
+            "exp:applicant_type:1",
+            "exp:carnegie_classification:1",
+            "exp:regional_accreditation:1",
+            "exp:research_stem_degrees:1",
+            "exp:sam_active:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario F confirma que se encuentran adjuntos el registro federal vigente, la narrativa y cronograma, el presupuesto, las certificaciones de postulación, el padrón de becarios y el presupuesto editable.",
+          "citations": [
+            "24597:p16",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Se asignaron 74000 USD en estipendios NRT a dos estudiantes internacionales inelegibles. El presupuesto total para el Track 2 tiene un tope de 2 millones de dolares y la partida de estipendios debe ajustarse.",
+          "citations": [
+            "24597:p9",
+            "exp:summary:0",
+            "exp:nrt_stipend_foreign_students_usd:1",
+            "exp:request_usd:1",
+            "exp:stipend_recipients_ineligible:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-44",
+      "family": "osha_harwood_targeted",
+      "opportunity": "SHTG-FY-24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [
+        "decisive_clause_correct"
+      ],
+      "team_extra_seconds": 62.931,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una entidad privada sin fines de lucro elegible con registro activo en SAM y sin antecedentes de subvencion anterior en FY 2023.",
+          "citations": [
+            "287183:p15",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:prior_fy23_award:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La asociacion presento la carta de reconocimiento de estatus sin fines de lucro conforme al Inventario F y la clausula aplicable de la convocatoria.",
+          "citations": [
+            "287183:p26",
+            "exp:summary:0",
+            "exp:nonprofit_evidence_attached:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto propone capacitacion presencial dirigida a trabajadores de talleres pequenos cubiertos por OSHA dentro del alcance de la convocatoria.",
+          "citations": [
+            "287183:p5",
+            "exp:summary:0",
+            "exp:instructor_led:1",
+            "exp:qualified_safety_workers:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Se solicitan USD 130,000 para el periodo de 12 meses, respetando el techo maximo y sin requerir contrapartida obligatoria para esta categoria.",
+          "citations": [
+            "287183:p5",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-45",
+      "family": "smart_community_transport",
+      "opportunity": "DOT-SMART-FY24-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 27.067,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El solicitante adjunto el borrador de arrendamiento publico segun el inventario F pero aun falta la firma definitiva del contrato.",
+          "citations": [
+            "339241:p12",
+            "exp:summary:0",
+            "exp:public_lease_revisable:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La agencia propone equipar vehículos operados por un proveedor privado sin propiedad pública y el arrendamiento formal aún no está firmado, lo cual requiere verificar la elegibilidad de los vehículos conforme a la norma aplicable.",
+          "citations": [
+            "339241:p12",
+            "exp:summary:0",
+            "exp:vehicles_in_contracted_service:1",
+            "exp:vehicles_publicly_leased:1",
+            "exp:vehicles_publicly_owned:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-46",
+      "family": "reconnecting_communities",
+      "opportunity": "DOT-RCP-FY24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 130.251,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El ayuntamiento cumple con la condicion de propietario de la instalacion y solicitante principal para la subvencion de construccion de capital.",
+          "citations": [
+            "341152:p45",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:facility_owner:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante adjunta el registro federal vigente, narrativa, cronograma, presupuesto, certificaciones, escritura municipal, diseno, actas comunitarias, analisis costo-beneficio y resolucion presupuestaria exigidos para construccion de capital.",
+          "citations": [
+            "341152:p12",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de 5 millones de dolares cumple con el minimo exigido y la contrapartida municipal del 50 por ciento satisface el aporte local obligatorio sin exceder los limites federales.",
+          "citations": [
+            "341152:p9",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-47",
+      "family": "recompete_pilot",
+      "opportunity": "EDA-RECOMPETEPHASE1-2023",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 50.248,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El área de servicio y los municipios participantes se encuentran debidamente confirmados dentro del mapa de elegibilidad y cumplen con los requisitos geográficos.",
+          "citations": [
+            "330133:p7",
+            "exp:summary:0",
+            "exp:eligible_service_area:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de USD 350,000 para el desarrollo de la estrategia cumple con la tasa federal máxima del 100 por ciento sin exigir contrapartida local.",
+          "citations": [
+            "330133:p18",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:strategy_budget_narrative:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-48",
+      "family": "nsf_lsamp_alliances",
+      "opportunity": "24-563",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 24.7,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El colegio comunitario solicitante cumple con los requisitos para dirigir una alianza B2B al otorgar títulos asociados en STEM y no otorgar títulos de bachillerato.",
+          "citations": [
+            "24563:p5",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:associate_stem_degrees:1",
+            "exp:grant_track:1",
+            "exp:lead_awards_stem_baccalaureates:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario de documentos incluye los elementos requeridos como el registro federal vigente, narrativa, cronograma, presupuesto y acuerdo de transferencia.",
+          "citations": [
+            "24563:p7",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se enfoca en transferir estudiantes de colegios comunitarios a universidades de cuatro años con cartas de colaboración completas.",
+          "citations": [
+            "24563:p10",
+            "exp:summary:0",
+            "exp:partner_letters_complete:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Para proyectos B2B de Bridge to the Baccalaureate, el presupuesto total máximo permitido es de dos millones de dólares y las instituciones asociadas no deben recibir fondos directos de presupuesto cuando se trata de instituciones de cuatro años.",
+          "citations": [
+            "24563:p5",
+            "exp:summary:0",
+            "exp:budget_revisable:1",
+            "exp:four_year_partner_budget_usd:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-49",
+      "family": "brownfields_job_training",
+      "opportunity": "EPA-I-OLEM-OBLR-24-02",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 105.525,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante recibió una subvención Brownfields Job Training en el FY24 bajo EPA-I-OLEM-OBLR-23-08, lo cual lo inhabilitara definitivamente para postularse en la presente convocatoria.",
+          "citations": [
+            "339447:p1",
+            "exp:summary:0",
+            "exp:prior_job_training_award_fy:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante propone un nuevo objetivo territorial sin exceder el límite de una sola solicitud por entidad en la competencia.",
+          "citations": [
+            "339447:p19",
+            "exp:new_target_area:1",
+            "exp:target_area_impacted:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos federales no excede el tope de quinientos mil dólares y cumple con la exención de contrapartida.",
+          "citations": [
+            "339447:p24",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-50",
+      "family": "osha_harwood_targeted",
+      "opportunity": "SHTG-FY-24-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 90.949,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Los empleados públicos locales solo son elegibles si tienen funciones de seguridad y salud ocupacional, condición que este padrón fijo incumple y no puede modificarse por el convenio.",
+          "citations": [
+            "287183:p12",
+            "exp:summary:0",
+            "exp:participant_roster_fixed:1",
+            "exp:participants_public_employees:1",
+            "exp:qualified_safety_workers:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado cumple con el tope máximo establecido de la subvención.",
+          "citations": [
+            "287183:p5",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-51",
+      "family": "reconnecting_communities",
+      "opportunity": "DOT-RCP-FY24-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 64.376,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "Una sociedad privada con fines de lucro dirige y firma por si sola la solicitud y no cumple con la condicion de entidad elegible para subvenciones de planificacion.",
+          "citations": [
+            "341152:p8",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante presento los estatutos mercantiles y la carta municipal dentro del inventario del expediente, cumpliendo con la documentacion requerida para la postulacion.",
+          "citations": [
+            "341152:p12",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La solicitud de planificacion comunitaria cumple con la poblacion y las condiciones de la categoria al enfocar actividades elegibles de planificacion.",
+          "citations": [
+            "341152:p2",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto cumple con el tope maximo de subvencion y con la proporcion minima de contrapartida local del 20 por ciento sobre el costo total.",
+          "citations": [
+            "341152:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-52",
+      "family": "nsf_tribal_colleges_capacity",
+      "opportunity": "21-595",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 25.909,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La universidad estatal solicitante no es un colegio tribal reconocido ni institución designada Alaska Native-serving o Native Hawaiian-serving.",
+          "citations": [
+            "21595:p7",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La institución ha presentado el inventario de documentos requerido, incluyendo la certificación de tipo de institución y demás constancias aplicables.",
+          "citations": [
+            "21595:p16",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El investigador principal pertenece al cuerpo docente de STEM y la propuesta corresponde a la pista Small Grants for Research (SGR) con una duración de dos años.",
+          "citations": [
+            "21595:p15",
+            "exp:grant_track:1",
+            "exp:pi_is_stem_faculty:1",
+            "exp:project_years:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El costo del equipo representa el 20% del presupuesto total, cumpliendo exactamente con el límite máximo permitido para la modalidad SGR.",
+          "citations": [
+            "21595:p15",
+            "exp:equipment_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-53",
+      "family": "nsf_research_traineeship",
+      "opportunity": "24-597",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 35.737,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El PI no forma parte de la facultad de la institución solicitante y no puede ser sustituido por contrato.",
+          "citations": [
+            "24597:p10",
+            "exp:summary:0",
+            "exp:submitting_institution_faculty_pi:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se aportó la constancia de personal académico y el contrato de dirección según el inventario F.",
+          "citations": [
+            "24597:p16",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad pública con clasificación Carnegie R2 que postula al Track 2 con diez participantes principales, cumpliendo con la elegibilidad institucional y de categoría.",
+          "citations": [
+            "24597:p9",
+            "exp:applicant_type:1",
+            "exp:carnegie_classification:1",
+            "exp:core_participants:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado es de 1,700,000 USD para cinco años en el Track 2, el cual no excede el tope de 2,000,000 USD y tiene una contrapartida del cero por ciento por no ser requerida.",
+          "citations": [
+            "24597:p9",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-54",
+      "family": "education_innovation_research",
+      "opportunity": "ED-GRANTS-050624-003",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 144.748,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante presento constancia de domicilio oficial y mapa de cobertura para acreditar la ubicacion en el area de desastre declarada DR-4798-TX conforme al inventario F.",
+          "citations": [
+            "341727:p2",
+            "exp:summary:0",
+            "exp:in_dr4798_tx_declared_area:1",
+            "exp:mailing_address_evidence:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto atiende a una población estudiantil de alta necesidad y cumple con las prioridades absolutas y la evaluación independiente.",
+          "citations": [
+            "338912:p5",
+            "exp:summary:0",
+            "exp:absolute_priorities:1",
+            "exp:evidence_of_demonstrates_rationale:1",
+            "exp:high_need_student_population:1",
+            "exp:independent_evaluation:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud por USD 5,200,000 respeta el tope máximo y cuenta con una contrapartida del 10% fijada en USD 520,000.",
+          "citations": [
+            "338912:p7",
+            "exp:match_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-55",
+      "family": "nsf_graduate_education_innovation",
+      "opportunity": "24-529",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 15.208,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante cumple con el límite de dos propuestas por organización y cero propuestas previas como PI principal.",
+          "citations": [
+            "24529:p4",
+            "exp:summary:0",
+            "exp:applicant_type:1",
+            "exp:institution_submissions:1",
+            "exp:prior_pi_proposals_count:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se cuenta con el registro federal vigente dentro del inventario de documentos requerido para la postulación.",
+          "citations": [
+            "24529:p14",
+            "exp:summary:0",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto Track 2 cuenta con la participación de dos instituciones y las cartas requeridas de sus autoridades superiores.",
+          "citations": [
+            "24529:p12",
+            "exp:summary:0",
+            "exp:partner_institutions:1",
+            "exp:senior_collaboration_letters:1",
+            "exp:track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto de USD 980,000 para un periodo de cuatro años cumple con el tope total establecido para Track 2 y no contempla contrapartida voluntaria.",
+          "citations": [
+            "24529:p3",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-56",
+      "family": "brownfields_job_training",
+      "opportunity": "EPA-I-OLEM-OBLR-24-02",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 45.082,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con antecedentes previos de terminación en 2022 y cumple con la elegibilidad institucional.",
+          "citations": [
+            "339447:p23",
+            "exp:applicant_type:1",
+            "exp:prior_job_training_award_fy:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha presentado el registro federal vigente y el inventario F completo conforme a los requisitos de la convocatoria.",
+          "citations": [
+            "339447:p20",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado se encuentra dentro del limite maximo permitido de quinientos mil dolares y cumple con la regla de cero contrapartida obligatoria conforme al estatuto autorizador.",
+          "citations": [
+            "339447:p24",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:voluntary_committed_cost_share:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-57",
+      "family": "brownfields_job_training",
+      "opportunity": "EPA-I-OLEM-OBLR-24-02",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 66.259,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "Las organizaciones con fines de lucro o escuelas comerciales propietarias no son elegibles para postularse a la subvención.",
+          "citations": [
+            "339447:p19",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado se encuentra dentro del límite establecido y la contrapartida no es obligatoria conforme al estatuto autorizador.",
+          "citations": [
+            "339447:p24",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:voluntary_committed_cost_share:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-58",
+      "family": "reconnecting_communities",
+      "opportunity": "DOT-RCP-FY24-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 29.234,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante ha adjuntado la constancia de entidad sin fines de lucro y el inventario F incluye todos los documentos requeridos para la postulación, cumpliendo con las normas vigentes de la convocatoria.",
+          "citations": [
+            "341152:p12",
+            "exp:sam_active:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto de planificación cumple con los objetivos de estudiar alternativas de conexión vial y comunitaria.",
+          "citations": [
+            "341152:p1",
+            "exp:summary:0",
+            "exp:grant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La subvención de planificación respeta el límite máximo del premio de 2 millones de dólares y establece un aporte local no federal del 20 por ciento.",
+          "citations": [
+            "341152:p7",
+            "exp:summary:0",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-59",
+      "family": "education_innovation_research",
+      "opportunity": "ED-GRANTS-050624-003",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 35.492,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante cuenta con el inventario completo de documentos requerido en la convocatoria, incluyendo registro federal vigente, narrativa, cronograma, presupuesto, certificaciones y resoluciones, respaldado por el inventario F y la normativa aplicable.",
+          "citations": [
+            "338912:p9",
+            "exp:documents:0",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto atiende a la población de alta necesidad cumpliendo con las prioridades absolutas establecidas y el diseño de evaluación independiente requerido para Early-phase.",
+          "citations": [
+            "338912:p2",
+            "exp:absolute_priorities:1",
+            "exp:grant_phase:1",
+            "exp:high_need_student_population:1",
+            "exp:independent_evaluation:1",
+            "exp:summary:0"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind3-60",
+      "family": "teacher_quality_partnership",
+      "opportunity": "ED-GRANTS-040424-001",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 54.821,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante cumple con la definicion de asociacion elegible para becas de asociacion de calidad docente con participacion de LEA de alta necesidad e IHE.",
+          "citations": [
+            "337781:p15",
+            "exp:summary:0",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La asociacion cumple con el establecimiento de una residencia docente efectiva que apoya areas de alta necesidad y requiere tres anos de servicio.",
+          "citations": [
+            "337781:p5",
+            "exp:summary:0",
+            "exp:grant_type:1",
+            "exp:high_need_lea_signed:1",
+            "exp:high_need_school_signed:1",
+            "exp:partner_ihe_signed:1",
+            "exp:resident_service_years:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

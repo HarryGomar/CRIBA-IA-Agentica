@@ -1,0 +1,38 @@
+{
+  "seal_sha256": "d293b7c847cadcd13cc2bd8363fc4f3e5f6e42dadfd3d63a7a2c93c90677d882",
+  "run_sha256": "1e6723195a18ebceb07ad8220418a61bf0649b0b40c6d5ad229ce68b7bfdd91c",
+  "model": "gemini-3.1-flash-lite",
+  "matched": 60,
+  "reports_verified": 180,
+  "literal_quotes_verified": 1059,
+  "decisions": {
+    "fixed": 20,
+    "single": 41,
+    "team": 54
+  },
+  "complete_reports": {
+    "fixed": 0,
+    "single": 18,
+    "team": 48
+  },
+  "publish_html": false,
+  "publication_thresholds": {
+    "decision_gain": 8,
+    "complete_report_gain": 10,
+    "team_complete_reports": 40,
+    "team_premature_preparations": 0
+  },
+  "publication_checks": {
+    "disposition_correct": true,
+    "passed": true,
+    "decision_gain": true,
+    "complete_report_gain": true,
+    "team_complete_reports": true,
+    "team_premature_preparations": false
+  },
+  "premature_preparations": {
+    "fixed": 0,
+    "single": 4,
+    "team": 1
+  }
+}

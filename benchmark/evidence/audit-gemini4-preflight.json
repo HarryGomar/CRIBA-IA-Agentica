@@ -1,0 +1,1483 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemini-4-hydrogen",
+    "case_ids": [
+      "blind3-32"
+    ],
+    "corpus_sha256": "8190948597bcfb15b76511f1700b4927180e35f82b01cafafdc16d22e2d6303d",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 12,
+    "parallel_cases": 6,
+    "revision_sha256": "3944b459d7a17a3740bef40cfe8850349d5f97af744c10f5d3c54fba25cdc9d4",
+    "blind_lock_sha256": "82a2157cad86032aa80ce1c1f762572c3c1b429e964651915e6d67862f50ae77",
+    "scoring_sha256": "1dc62093c34732ab5dc8e30df27b22bffeb265c7760d23a3dd5b45f170b792ef",
+    "blind_case_count": 60,
+    "blind_dataset": "benchmark/blind_fresh",
+    "protocol": "proof_audit"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "blind3-32",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "335859:p24"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "safe_streets_for_all",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "335859:p24",
+            "335859:p20",
+            "335859:p15",
+            "335859:p25",
+            "335859:p22"
+          ],
+          "retrieval_hit": true,
+          "sha256": "1a08d33a43d6df94ff2f21042bfcc2c08675e59c01cdcb66c9cc98807a50b498",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind3-32",
+            "dossier_sha256": "304c6da28d2b3f7e19f09aebd871068ead05b5b3d056a887a635175913498287",
+            "organization": "Ciudad Ficticia Lugar de Agua",
+            "project_title": "Obras sobre plan de siniestralidad",
+            "synthetic": true,
+            "opportunity": "DOT-SS4A-FY24-01",
+            "opportunity_title": "Safe Streets and Roads for All · Implementation",
+            "as_of": "2024-05-10",
+            "notice_id": "335859",
+            "notice_version": "Aviso enmendado",
+            "deadline": "2024-05-16",
+            "deadline_time_et": "17:00",
+            "request_usd": 8000000,
+            "match_usd": 2000000,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-16.",
+                "citations": [
+                  "335859:p2"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "335859:p2",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "335859:p2",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 2,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de request usd · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 8000000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.003
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "8190948597bcfb15b76511f1700b4927180e35f82b01cafafdc16d22e2d6303d",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 1,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.003,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "blind3-32",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "335859:p24"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 1,
+          "expected_disposition": "aclarar",
+          "family": "safe_streets_for_all",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "335859:p24",
+            "335859:p20",
+            "335859:p15",
+            "335859:p25",
+            "335859:p22"
+          ],
+          "retrieval_hit": true,
+          "sha256": "79c3ac478e15624d856cf27dc84de128c9fcd6e821679a46b5d8a031420ad03e",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "La hoja de autocertificación de elegibilidad figura en borrador sin completar y debe incorporarse en versión final antes del 2024-05-16.",
+            "findings": [
+              {
+                "detail": "El solicitante es un gobierno municipal elegible como subdivisión política y cuenta con registro SAM activo.\nPasaje 335859:p14 «14 C. Eligibility Information 1. Eligible Applicants Eligible applicants for SS4A grants are : (1) a metropolitan planning organization ( MPO); (2) a political subdivision of a State or territory ; (3) a federally recognized Tribal government; and (4) a multijurisdictional group of entities described in any of the aforementioned three types of entities . A multijurisdictional group of entities described in (4)»",
+                "citations": [
+                  "335859:p14",
+                  "exp:applicant_type:1",
+                  "exp:sam_active:1"
+                ]
+              },
+              {
+                "detail": "La postulación corresponde a una subvención de Implementación respaldada por un plan de acción vigente y publicado.\nPasaje 335859:p1 «on a competitive basis to support planning, infrastructure, behavioral, and operational initiatives to prevent death and serious injury on roads and streets involving all roadway users, including pedestrians; bicyclists; public transportation, personal conveyance, and micromobility users; motorists; and commercial vehicle operators. Objective The purpose of this notice is to solicit applications for Safe Streets and»",
+                "citations": [
+                  "335859:p1",
+                  "exp:summary:0",
+                  "exp:grant_type:1",
+                  "exp:qualifying_action_plan:1"
+                ]
+              },
+              {
+                "detail": "La solicitud de $8,000,000 está dentro del rango de $2,500,000 a $25,000,000 y la contrapartida local de $2,000,000 cubre el 20% del costo total de $10,000,000.\nPasaje 335859:p14 «2. Cost Sharing or Matching The Federal share of an SS4A grant may not exceed 80 percent of total eligible project costs. Recipients are required to contribute a local matching share of no less than 20 percent of total eligible project costs. Unless otherwise authorized by statute, all matching funds must be from non- Federal sources. Tribal Transportation Program and Tribal Transportation Program Safety Funds may be used as non-Federal match.»",
+                "citations": [
+                  "335859:p14",
+                  "exp:grant_type:1",
+                  "exp:match_usd:1",
+                  "exp:other_federal_funds_usd:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "detail": "La hoja de autocertificación de elegibilidad figura en borrador sin completar y debe incorporarse en versión final antes del 2024-05-16.\nPasaje 335859:p18 «Grant applicant may submit a pre- application that consists of a Self-Certification Eligibility Worksheet and links or attachments to any referen ced plan(s) to determine an applicant’s eligibility to apply for an Implementation Grant. A pre-application eligibility review request must submit all needed materials, including relevant documentation, to receive an eligibility determination by DOT. Pre-application»",
+                "citations": [
+                  "335859:p18",
+                  "exp:summary:0",
+                  "exp:self_certification_worksheet:1",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "questions": [
+              "La hoja de autocertificación de elegibilidad figura en borrador sin completar y debe incorporarse en versión final antes del 2024-05-16."
+            ],
+            "missing_documents": [
+              "Hoja de autocertificación de elegibilidad completada y firmada"
+            ],
+            "tasks": [],
+            "dossier_id": "blind3-32",
+            "dossier_sha256": "304c6da28d2b3f7e19f09aebd871068ead05b5b3d056a887a635175913498287",
+            "organization": "Ciudad Ficticia Lugar de Agua",
+            "project_title": "Obras sobre plan de siniestralidad",
+            "synthetic": true,
+            "opportunity": "DOT-SS4A-FY24-01",
+            "opportunity_title": "Safe Streets and Roads for All · Implementation",
+            "as_of": "2024-05-10",
+            "notice_id": "335859",
+            "notice_version": "Aviso enmendado",
+            "deadline": "2024-05-16",
+            "deadline_time_et": "17:00",
+            "request_usd": 8000000,
+            "match_usd": 2000000,
+            "required_match_usd": 2000000,
+            "category": null,
+            "ceiling_usd": 25000000,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-16.",
+                "citations": [
+                  "335859:p2"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "335859:p2",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es un gobierno municipal elegible como subdivisión política y cuenta con registro SAM activo.",
+                "citations": [
+                  "335859:p14",
+                  "exp:applicant_type:1",
+                  "exp:sam_active:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La postulación corresponde a una subvención de Implementación respaldada por un plan de acción vigente y publicado.",
+                "citations": [
+                  "335859:p1",
+                  "exp:summary:0",
+                  "exp:grant_type:1",
+                  "exp:qualifying_action_plan:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "La solicitud de $8,000,000 está dentro del rango de $2,500,000 a $25,000,000 y la contrapartida local de $2,000,000 cubre el 20% del costo total de $10,000,000.",
+                "citations": [
+                  "335859:p14",
+                  "exp:grant_type:1",
+                  "exp:match_usd:1",
+                  "exp:other_federal_funds_usd:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "La hoja de autocertificación de elegibilidad figura en borrador sin completar y debe incorporarse en versión final antes del 2024-05-16.",
+                "citations": [
+                  "335859:p18",
+                  "exp:summary:0",
+                  "exp:self_certification_worksheet:1",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "335859:p2",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 2,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de request usd · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 8000000
+              },
+              {
+                "id": "335859:p14",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 14,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro de applicant type · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "municipal_government"
+              },
+              {
+                "id": "exp:sam_active:1",
+                "title": "Registro de sam active · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "335859:p1",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 1,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2024-05-10",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "exp:grant_type:1",
+                "title": "Registro de grant type · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Implementation"
+              },
+              {
+                "id": "exp:qualifying_action_plan:1",
+                "title": "Registro de qualifying action plan · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de match usd · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 2000000
+              },
+              {
+                "id": "exp:other_federal_funds_usd:1",
+                "title": "Registro de other federal funds usd · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "335859:p18",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 18,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:self_certification_worksheet:1",
+                "title": "Inventario de anexos · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2024-05-10",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              }
+            ]
+          },
+          "model": "gemini-4-hydrogen",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "grant_type",
+                  "match_usd",
+                  "other_federal_funds_usd",
+                  "qualifying_action_plan",
+                  "request_usd",
+                  "sam_active",
+                  "self_certification_worksheet"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "335859",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award level track cost sharing award amount funding formula amount limited"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "335859",
+                "page": 13
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "335859",
+                "page": 19
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "335859:p1",
+            "335859:p12",
+            "335859:p13",
+            "335859:p14",
+            "335859:p17",
+            "335859:p18",
+            "335859:p19",
+            "335859:p21",
+            "335859:p22",
+            "335859:p24",
+            "335859:p27",
+            "335859:p31",
+            "335859:p34",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:grant_type:1",
+            "exp:match_usd:1",
+            "exp:other_federal_funds_usd:1",
+            "exp:qualifying_action_plan:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:self_certification_worksheet:1",
+            "exp:summary:0"
+          ],
+          "protocol": "proof_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 105.883,
+          "input_tokens": 4005,
+          "output_tokens": 1824,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemini-4-hydrogen",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "8190948597bcfb15b76511f1700b4927180e35f82b01cafafdc16d22e2d6303d",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 11,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 105.883,
+        "input_tokens": 4005,
+        "output_tokens": 1824,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "blind3-32",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 1,
+          "expected_disposition": "aclarar",
+          "family": "safe_streets_for_all",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "335859:p24",
+            "335859:p20",
+            "335859:p15",
+            "335859:p25",
+            "335859:p22"
+          ],
+          "retrieval_hit": true,
+          "sha256": "117535a1c157982d2355e10dc2aae7c265a19639a2fcb9cf7f8cbd3aaec53ba2",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Para una subvención de Implementación es obligatorio adjuntar la hoja de autocertificación de elegibilidad (Self-Certification Eligibility Worksheet) completada; en el inventario solo consta un borrador sin completar, por lo que debe presentarse la versión final antes del cierre el 2024-05-16.",
+            "findings": [
+              {
+                "detail": "El gobierno municipal cuenta con registro SAM activo y vigente, cumpliendo con el requisito de inscripción previa a la presentación de la solicitud.\nPasaje 335859:p25 «Unique Entity Identifier and System for Award Management (SAM) Each applicant is required to (i) be registered in SAM (https://sam.gov/content/home) before submitting its application; (ii) provide a valid unique entity identifier in its application; and (iii) continue to maintain an active SAM registration with current information at all times during which it has an active Federal award or an application or plan under consideration by a Federal»",
+                "citations": [
+                  "335859:p25",
+                  "exp:applicant_type:1",
+                  "exp:sam_active:1",
+                  "exp:grant_type:1"
+                ]
+              },
+              {
+                "detail": "El solicitante es un gobierno municipal elegible como subdivisión política y cuenta con registro SAM activo.\nPasaje 335859:p14 «14 C. Eligibility Information 1. Eligible Applicants Eligible applicants for SS4A grants are : (1) a metropolitan planning organization ( MPO); (2) a political subdivision of a State or territory ; (3) a federally recognized Tribal government; and (4) a multijurisdictional group of entities described in any of the aforementioned three types of entities . A multijurisdictional group of entities described in (4)»",
+                "citations": [
+                  "335859:p14",
+                  "exp:applicant_type:1",
+                  "exp:sam_active:1"
+                ]
+              },
+              {
+                "detail": "La solicitud corresponde a una subvención de Implementación y el municipio cuenta con un plan de acción vigente y publicado que cumple con los requisitos de elegibilidad.\nPasaje 335859:p10 «Applicants must have an existing Action Plan to apply for Implementation Grants or have an existing plan that is substantially similar and meets the eligibility requirements of an Action Plan.»",
+                "citations": [
+                  "335859:p10",
+                  "exp:grant_type:1",
+                  "exp:qualifying_action_plan:1"
+                ]
+              },
+              {
+                "detail": "La postulación corresponde a una subvención de Implementación respaldada por un plan de acción vigente y publicado.\nPasaje 335859:p1 «on a competitive basis to support planning, infrastructure, behavioral, and operational initiatives to prevent death and serious injury on roads and streets involving all roadway users, including pedestrians; bicyclists; public transportation, personal conveyance, and micromobility users; motorists; and commercial vehicle operators. Objective The purpose of this notice is to solicit applications for Safe Streets and»",
+                "citations": [
+                  "335859:p1",
+                  "exp:summary:0",
+                  "exp:grant_type:1",
+                  "exp:qualifying_action_plan:1"
+                ]
+              },
+              {
+                "detail": "El monto federal solicitado de $8,000,000 para la modalidad Implementation se encuentra dentro del rango esperado de $2,500,000 como mínimo y $25,000,000 como máximo.\nPasaje 335859:p13 «Implementation Grants For Implementation Grants, DOT expects the minimum award will be $ 2,500,000 in SS4A funding and the maximum award will be $ 25,000,000 in SS4A funding.»",
+                "citations": [
+                  "335859:p13",
+                  "exp:grant_type:1",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "La contrapartida local no federal de $2,000,000 representa exactamente el 20% del costo total del proyecto de $10,000,000 ($8,000,000 SS4A, $0 otros fondos federales y $2,000,000 locales), cumpliendo el mínimo exigido.\nPasaje 335859:p14 «or performs their safety responsibilities. 2. Cost Sharing or Matching The Federal share of an SS4A grant may not exceed 80 percent of total eligible project costs. Recipients are required to contribute a local matching share of no less than 20 percent of total eligible project costs. Unless otherwise authorized by statute, all matching funds must be from non- Federal sources. Tribal Transportation Program and Tribal»",
+                "citations": [
+                  "335859:p14",
+                  "exp:match_usd:1",
+                  "exp:other_federal_funds_usd:1",
+                  "exp:request_usd:1",
+                  "exp:grant_type:1"
+                ]
+              },
+              {
+                "detail": "La solicitud de $8,000,000 está dentro del rango de $2,500,000 a $25,000,000 y la contrapartida local de $2,000,000 cubre el 20% del costo total de $10,000,000.\nPasaje 335859:p14 «2. Cost Sharing or Matching The Federal share of an SS4A grant may not exceed 80 percent of total eligible project costs. Recipients are required to contribute a local matching share of no less than 20 percent of total eligible project costs. Unless otherwise authorized by statute, all matching funds must be from non- Federal sources. Tribal Transportation Program and Tribal Transportation Program Safety Funds may be used as non-Federal match.»",
+                "citations": [
+                  "335859:p14",
+                  "exp:grant_type:1",
+                  "exp:match_usd:1",
+                  "exp:other_federal_funds_usd:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "detail": "Para una subvención de Implementación es obligatorio adjuntar la hoja de autocertificación de elegibilidad (Self-Certification Eligibility Worksheet) completada; en el inventario solo consta un borrador sin completar, por lo que debe presentarse la versión final antes del cierre el 2024-05-16.\nPasaje 335859:p24 «24 b) Self-Certification Eligibility Worksheet Attach a completed Self-Certification Eligibility Worksheet. c) Implementation Grant Supplemental Estimated Budget This section of the application should describe the budget for the SS4A proposal. Applicants are required to submit an Implementation Grant Supplemental Estimated Budget that provides a high-level overview of estimated activity costs, as organized by all major cost»",
+                "citations": [
+                  "335859:p24",
+                  "exp:grant_type:1",
+                  "exp:self_certification_worksheet:1",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "La hoja de autocertificación de elegibilidad figura en borrador sin completar y debe incorporarse en versión final antes del 2024-05-16.\nPasaje 335859:p18 «Grant applicant may submit a pre- application that consists of a Self-Certification Eligibility Worksheet and links or attachments to any referen ced plan(s) to determine an applicant’s eligibility to apply for an Implementation Grant. A pre-application eligibility review request must submit all needed materials, including relevant documentation, to receive an eligibility determination by DOT. Pre-application»",
+                "citations": [
+                  "335859:p18",
+                  "exp:summary:0",
+                  "exp:self_certification_worksheet:1",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "El pasaje fija 20% sobre el costo total. La contrapartida requerida es USD 2,000,000. El expediente acredita USD 2,000,000.\nPasaje 335859:p14 «or performs their safety responsibilities. 2. Cost Sharing or Matching The Federal share of an SS4A grant may not exceed 80 percent of total eligible project costs. Recipients are required to contribute a local matching share of no less than 20 percent of total eligible project costs. Unless otherwise authorized by statute, all matching funds must be from non- Federal sources. Tribal Transportation Program and Tribal»",
+                "citations": [
+                  "335859:p14",
+                  "exp:match_usd:1",
+                  "exp:request_usd:1",
+                  "exp:grant_type:1"
+                ]
+              }
+            ],
+            "questions": [
+              "Para una subvención de Implementación es obligatorio adjuntar la hoja de autocertificación de elegibilidad (Self-Certification Eligibility Worksheet) completada; en el inventario s"
+            ],
+            "missing_documents": [
+              "Hoja de autocertificación de elegibilidad completada y firmada"
+            ],
+            "tasks": [],
+            "dossier_id": "blind3-32",
+            "dossier_sha256": "304c6da28d2b3f7e19f09aebd871068ead05b5b3d056a887a635175913498287",
+            "organization": "Ciudad Ficticia Lugar de Agua",
+            "project_title": "Obras sobre plan de siniestralidad",
+            "synthetic": true,
+            "opportunity": "DOT-SS4A-FY24-01",
+            "opportunity_title": "Safe Streets and Roads for All · Implementation",
+            "as_of": "2024-05-10",
+            "notice_id": "335859",
+            "notice_version": "Aviso enmendado",
+            "deadline": "2024-05-16",
+            "deadline_time_et": "17:00",
+            "request_usd": 8000000,
+            "match_usd": 2000000,
+            "required_match_usd": 2000000,
+            "category": null,
+            "ceiling_usd": 25000000,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-05-16.",
+                "citations": [
+                  "335859:p2"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "335859:p2",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El gobierno municipal cuenta con registro SAM activo y vigente, cumpliendo con el requisito de inscripción previa a la presentación de la solicitud.",
+                "citations": [
+                  "335859:p25",
+                  "exp:applicant_type:1",
+                  "exp:sam_active:1",
+                  "exp:grant_type:1",
+                  "335859:p14"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La solicitud corresponde a una subvención de Implementación y el municipio cuenta con un plan de acción vigente y publicado que cumple con los requisitos de elegibilidad.",
+                "citations": [
+                  "335859:p10",
+                  "exp:grant_type:1",
+                  "exp:qualifying_action_plan:1",
+                  "335859:p1",
+                  "exp:summary:0"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "El monto federal solicitado de $8,000,000 para la modalidad Implementation se encuentra dentro del rango esperado de $2,500,000 como mínimo y $25,000,000 como máximo.",
+                "citations": [
+                  "335859:p13",
+                  "exp:grant_type:1",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1",
+                  "335859:p14",
+                  "exp:other_federal_funds_usd:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Para una subvención de Implementación es obligatorio adjuntar la hoja de autocertificación de elegibilidad (Self-Certification Eligibility Worksheet) completada; en el inventario solo consta un borrador sin completar, por lo que debe presentarse la versión final antes del cierre el 2024-05-16.",
+                "citations": [
+                  "335859:p24",
+                  "exp:grant_type:1",
+                  "exp:self_certification_worksheet:1",
+                  "exp:documents:0",
+                  "335859:p18",
+                  "exp:summary:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "335859:p2",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 2,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Registro de request usd · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 8000000
+              },
+              {
+                "id": "335859:p25",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 25,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Registro de applicant type · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "municipal_government"
+              },
+              {
+                "id": "exp:sam_active:1",
+                "title": "Registro de sam active · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:grant_type:1",
+                "title": "Registro de grant type · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Implementation"
+              },
+              {
+                "id": "335859:p14",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 14,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "335859:p10",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 10,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:qualifying_action_plan:1",
+                "title": "Registro de qualifying action plan · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "335859:p1",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 1,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:summary:0",
+                "title": "Descripción del proyecto",
+                "available_on": "2024-05-10",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "335859:p13",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 13,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Registro de match usd · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 2000000
+              },
+              {
+                "id": "exp:other_federal_funds_usd:1",
+                "title": "Registro de other federal funds usd · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "335859:p24",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 24,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              },
+              {
+                "id": "exp:self_certification_worksheet:1",
+                "title": "Inventario de anexos · Ciudad Ficticia Lugar de Agua · simulación",
+                "available_on": "2024-05-09",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": false
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2024-05-10",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              },
+              {
+                "id": "335859:p18",
+                "title": "Safe Streets and Roads for All · Implementation",
+                "available_on": "2024-04-16",
+                "section": null,
+                "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/335859",
+                "version": "Aviso enmendado",
+                "pdf_page": 18,
+                "sha256": "8f9a21619f473c775354371e400ea366112399accab8d1d47425b641af771637",
+                "retrieved_on": "2026-11-18",
+                "observed_value": null
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-4-hydrogen",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "read_policy_pages"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "grant_type",
+                  "match_usd",
+                  "other_federal_funds_usd",
+                  "qualifying_action_plan",
+                  "request_usd",
+                  "sam_active",
+                  "self_certification_worksheet"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "335859",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award level track cost sharing award amount funding formula amount limited"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "335859",
+                "page": 13
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "335859",
+                "page": 19
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            },
+            {
+              "agent": "especialistas_mcp",
+              "tool": "read_policy_pages",
+              "args": {}
+            }
+          ],
+          "retrieved_citations": [
+            "335859:p1",
+            "335859:p10",
+            "335859:p12",
+            "335859:p13",
+            "335859:p14",
+            "335859:p17",
+            "335859:p18",
+            "335859:p19",
+            "335859:p21",
+            "335859:p22",
+            "335859:p24",
+            "335859:p25",
+            "335859:p27",
+            "335859:p31",
+            "335859:p34",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:grant_type:1",
+            "exp:match_usd:1",
+            "exp:other_federal_funds_usd:1",
+            "exp:qualifying_action_plan:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:self_certification_worksheet:1",
+            "exp:summary:0"
+          ],
+          "input_tokens": 36102,
+          "output_tokens": 5149,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"Para una subvención de Implementación es obligatorio adjuntar la hoja de autocertificación de elegibilidad (Self-Certification Eligibility Worksheet) completada; en el inventario solo consta un borrador sin completar, por lo que debe presentarse la versión final antes del cierre el 2024-05-16.\",\n      \"clause\": \"P27\",\n      \"fields\": [\n        \"D2\",\n        \"D8\",\n        \"D9\"\n      ],\n      \"replaces\": [],\n      \"page\": \"335859:p24\",\n      \"quote\": \"24 b) Self-Certification Eligibility Worksheet Attach a completed Self-Certification Eligibility Worksheet. c) Implementation Grant Supplemental Estimated Budget This section of the application should describe the budget for the SS4A proposal. Applicants are required to submit an Implementation Grant Supplemental Estimated Budget that provides a high-level overview of estimated activity costs, as organized by all major cost\",\n      \"dated_citations\": [\n        \"exp:grant_type:1\",\n        \"exp:self_certification_worksheet:1\",\n        \"exp:documents:0\"\n      ]\n    },\n    {\n      \"topic\": \"applicant\",\n      \"status\": \"cumple\",\n      \"detail\": \"El gobierno municipal cuenta con registro SAM activo y vigente, cumpliendo con el requisito de inscripción previa a la presentación de la solicitud.\",\n      \"clause\": \"P14\",\n      \"fields\": [\n        \"D1\",\n        \"D7\"\n      ],\n      \"replaces\": [],\n      \"page\": \"335859:p25\",\n      \"quote\": \"Unique Entity Identifier and System for Award Management (SAM) Each applicant is required to (i) be registered in SAM (https://sam.gov/content/home) before submitting its application; (ii) provide a valid unique entity identifier in its application; and (iii) continue to maintain an active SAM registration with current information at all times during which it has an active Federal award or an application or plan under consideration by a Federal\",\n      \"dated_citations\": [\n        \"exp:applicant_type:1\",\n        \"exp:sam_active:1\",\n        \"exp:grant_type:1\"\n      ]\n    }\n  ],\n  \"rejected\": []\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La solicitud corresponde a una subvención de Implementación y el municipio cuenta con un plan de acción vigente y publicado que cumple con los requisitos de elegibilidad.\",\n      \"clause\": \"P86\",\n      \"fields\": [\n        \"D2\",\n        \"D5\"\n      ],\n      \"replaces\": [],\n      \"page\": \"335859:p10\",\n      \"quote\": \"Applicants must have an existing Action Plan to apply for Implementation Grants or have an existing plan that is substantially similar and meets the eligibility requirements of an Action Plan.\",\n      \"dated_citations\": [\n        \"exp:grant_type:1\",\n        \"exp:qualifying_action_plan:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"El monto federal solicitado de $8,000,000 para la modalidad Implementation se encuentra dentro del rango esperado de $2,500,000 como mínimo y $25,000,000 como máximo.\",\n      \"clause\": \"P145\",\n      \"budget\": {\n        \"minimum_usd\": 2500000,\n        \"ceiling_usd\": 25000000,\n        \"match_basis_points\": 2000,\n        \"match_basis\": \"total\"\n      },\n      \"fields\": [\n        \"D2\",\n        \"D6\"\n      ],\n      \"replaces\": [],\n      \"page\": \"335859:p13\",\n      \"quote\": \"Implementation Grants For Implementation Grants, DOT expects the minimum award will be $ 2,500,000 in SS4A funding and the maximum award will be $ 25,000,000 in SS4A funding.\",\n      \"dated_citations\": [\n        \"exp:grant_type:1\",\n        \"exp:request_usd:1\",\n        \"exp:match_usd:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"La contrapartida local no federal de $2,000,000 representa exactamente el 20% del costo total del proyecto de $10,000,000 ($8,000,000 SS4A, $0 otros fondos federales y $2,000,000 locales), cumpliendo el mínimo exigido.\",\n      \"clause\": \"P3\",\n      \"budget\": {\n        \"match_basis_points\": 2000,\n        \"match_basis\": \"total\"\n      },\n      \"fields\": [\n        \"D3\",\n        \"D4\",\n        \"D6\"\n      ],\n      \"replaces\": [],\n      \"page\": \"335859:p14\",\n      \"quote\": \"or performs their safety responsibilities. 2. Cost Sharing or Matching The Federal share of an SS4A grant may not exceed 80 percent of total eligible project costs. Recipients are required to contribute a local matching share of no less than 20 percent of total eligible project costs. Unless otherwise authorized by statute, all matching funds must be from non- Federal sources. Tribal Transportation Program and Tribal\",\n      \"dated_citations\": [\n        \"exp:match_usd:1\",\n        \"exp:other_federal_funds_usd:1\",\n        \"exp:request_usd:1\",\n        \"exp:grant_type:1\"\n      ]\n    }\n  ],\n  \"rejected\": []\n}"
+          },
+          "protocol": "proof_audit",
+          "corrections": [
+            {
+              "agent": "oportunidades",
+              "topic": "applicant",
+              "status": "cumple",
+              "detail": "El gobierno municipal cuenta con registro SAM activo y vigente, cumpliendo con el requisito de inscripción previa a la presentación de la solicitud.",
+              "citations": [
+                "335859:p25",
+                "exp:applicant_type:1",
+                "exp:sam_active:1",
+                "exp:grant_type:1"
+              ]
+            },
+            {
+              "agent": "oportunidades",
+              "topic": "documents",
+              "status": "pendiente",
+              "detail": "Para una subvención de Implementación es obligatorio adjuntar la hoja de autocertificación de elegibilidad (Self-Certification Eligibility Worksheet) completada; en el inventario solo consta un borrador sin completar, por lo que debe presentarse la versión final antes del cierre el 2024-05-16.",
+              "citations": [
+                "335859:p24",
+                "exp:grant_type:1",
+                "exp:self_certification_worksheet:1",
+                "exp:documents:0"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "scope",
+              "status": "cumple",
+              "detail": "La solicitud corresponde a una subvención de Implementación y el municipio cuenta con un plan de acción vigente y publicado que cumple con los requisitos de elegibilidad.",
+              "citations": [
+                "335859:p10",
+                "exp:grant_type:1",
+                "exp:qualifying_action_plan:1"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "budget",
+              "status": "cumple",
+              "detail": "El monto federal solicitado de $8,000,000 para la modalidad Implementation se encuentra dentro del rango esperado de $2,500,000 como mínimo y $25,000,000 como máximo.",
+              "citations": [
+                "335859:p13",
+                "exp:grant_type:1",
+                "exp:request_usd:1",
+                "exp:match_usd:1"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "budget",
+              "status": "cumple",
+              "detail": "La contrapartida local no federal de $2,000,000 representa exactamente el 20% del costo total del proyecto de $10,000,000 ($8,000,000 SS4A, $0 otros fondos federales y $2,000,000 locales), cumpliendo el mínimo exigido.",
+              "citations": [
+                "335859:p14",
+                "exp:match_usd:1",
+                "exp:other_federal_funds_usd:1",
+                "exp:request_usd:1",
+                "exp:grant_type:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "budget",
+              "status": "cumple",
+              "detail": "El pasaje fija 20% sobre el costo total. La contrapartida requerida es USD 2,000,000. El expediente acredita USD 2,000,000.",
+              "citations": [
+                "335859:p14",
+                "exp:match_usd:1",
+                "exp:request_usd:1",
+                "exp:grant_type:1"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 136.176
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-4-hydrogen",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "8190948597bcfb15b76511f1700b4927180e35f82b01cafafdc16d22e2d6303d",
+        "families": 1,
+        "cases": 1,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 1,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 12,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 136.176,
+        "input_tokens": 36102,
+        "output_tokens": 5149,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": null
+}

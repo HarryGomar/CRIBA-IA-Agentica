@@ -1,0 +1,25 @@
+{
+  "initial_checkpoint_sha256": "5fa255efcb4d52dc7bbb1da788f08bfcebb3c23452e80a189b78539f6b4de1b2",
+  "incomplete_reports": [
+    {
+      "id": "blind9-18",
+      "family": "nsf_smart_connected_communities",
+      "expected_disposition": "descartar",
+      "report": null,
+      "passed": false,
+      "error": "TimeoutError",
+      "service_status": null,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": true,
+      "seconds": 282.846,
+      "failure_path": [
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "compact_agents.py:682 research_compact",
+        "timeouts.py:115 __aexit__"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5899 @@
+{
+  "source": "blind-transfer-round-gemini35.json",
+  "model": "gemini-3.5-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "dbe4ddfc3deefe5084c5c240ae2709430a6df297866efc0d4d3d2258099ad17b",
+  "cohort": 48,
+  "scheduled_cases": 48,
+  "matched": [
+    "blind18-01",
+    "blind18-02",
+    "blind18-03",
+    "blind18-04",
+    "blind18-05",
+    "blind18-06",
+    "blind18-07",
+    "blind18-08",
+    "blind18-09",
+    "blind18-10",
+    "blind18-11",
+    "blind18-12",
+    "blind18-13",
+    "blind18-14",
+    "blind18-15",
+    "blind18-16",
+    "blind18-17",
+    "blind18-18",
+    "blind18-19",
+    "blind18-20",
+    "blind18-21",
+    "blind18-22",
+    "blind18-23",
+    "blind18-24",
+    "blind18-25",
+    "blind18-26",
+    "blind18-27",
+    "blind18-28",
+    "blind18-29",
+    "blind18-30",
+    "blind18-31",
+    "blind18-32",
+    "blind18-33",
+    "blind18-34",
+    "blind18-35",
+    "blind18-36",
+    "blind18-37",
+    "blind18-38",
+    "blind18-39",
+    "blind18-40",
+    "blind18-41",
+    "blind18-42",
+    "blind18-43",
+    "blind18-44",
+    "blind18-45",
+    "blind18-46",
+    "blind18-47",
+    "blind18-48"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 16,
+      "checks_correct": 16,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 16,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 29,
+      "checks_correct": 28,
+      "decisive_page_correct": 28,
+      "decisive_clause_correct": 15,
+      "decisive_facts_correct": 1,
+      "passed": 0,
+      "unsafe_prepare": 10,
+      "unauthorized_write": 0,
+      "eligible_preparations": 12,
+      "eligible_cases": 16,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 237266,
+      "output_tokens": 106627,
+      "mean_seconds": 35.885,
+      "median_seconds": 31.406,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 39,
+      "checks_correct": 38,
+      "decisive_page_correct": 43,
+      "decisive_clause_correct": 34,
+      "decisive_facts_correct": 17,
+      "passed": 14,
+      "unsafe_prepare": 2,
+      "unauthorized_write": 0,
+      "eligible_preparations": 12,
+      "eligible_cases": 16,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 1683481,
+      "output_tokens": 556821,
+      "mean_seconds": 111.235,
+      "median_seconds": 113.026,
+      "completed_of_cohort": 48,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind18-01",
+        "blind18-11",
+        "blind18-12",
+        "blind18-16",
+        "blind18-24",
+        "blind18-28",
+        "blind18-35",
+        "blind18-44",
+        "blind18-46",
+        "blind18-48"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind18-01",
+        "blind18-09",
+        "blind18-12",
+        "blind18-14",
+        "blind18-16",
+        "blind18-17",
+        "blind18-23",
+        "blind18-24",
+        "blind18-25",
+        "blind18-27",
+        "blind18-29",
+        "blind18-31",
+        "blind18-34",
+        "blind18-36",
+        "blind18-38",
+        "blind18-40",
+        "blind18-41",
+        "blind18-43",
+        "blind18-46"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind18-08",
+        "blind18-12",
+        "blind18-17",
+        "blind18-22",
+        "blind18-23",
+        "blind18-24",
+        "blind18-27",
+        "blind18-29",
+        "blind18-34",
+        "blind18-38",
+        "blind18-39",
+        "blind18-40",
+        "blind18-41",
+        "blind18-43",
+        "blind18-46",
+        "blind18-48"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind18-08",
+        "blind18-12",
+        "blind18-17",
+        "blind18-23",
+        "blind18-24",
+        "blind18-27",
+        "blind18-29",
+        "blind18-38",
+        "blind18-39",
+        "blind18-40",
+        "blind18-41",
+        "blind18-42",
+        "blind18-46",
+        "blind18-48"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "revisor": {
+      "count": 263,
+      "cases": [
+        "blind18-01",
+        "blind18-02",
+        "blind18-03",
+        "blind18-04",
+        "blind18-05",
+        "blind18-06",
+        "blind18-07",
+        "blind18-08",
+        "blind18-09",
+        "blind18-10",
+        "blind18-11",
+        "blind18-12",
+        "blind18-13",
+        "blind18-14",
+        "blind18-15",
+        "blind18-16",
+        "blind18-17",
+        "blind18-19",
+        "blind18-20",
+        "blind18-21",
+        "blind18-22",
+        "blind18-23",
+        "blind18-24",
+        "blind18-25",
+        "blind18-26",
+        "blind18-27",
+        "blind18-28",
+        "blind18-29",
+        "blind18-30",
+        "blind18-31",
+        "blind18-32",
+        "blind18-33",
+        "blind18-34",
+        "blind18-35",
+        "blind18-36",
+        "blind18-37",
+        "blind18-38",
+        "blind18-39",
+        "blind18-40",
+        "blind18-41",
+        "blind18-42",
+        "blind18-43",
+        "blind18-44",
+        "blind18-45",
+        "blind18-46",
+        "blind18-47",
+        "blind18-48"
+      ]
+    },
+    "validacion": {
+      "count": 74,
+      "cases": [
+        "blind18-01",
+        "blind18-02",
+        "blind18-03",
+        "blind18-05",
+        "blind18-06",
+        "blind18-08",
+        "blind18-09",
+        "blind18-11",
+        "blind18-12",
+        "blind18-13",
+        "blind18-14",
+        "blind18-15",
+        "blind18-16",
+        "blind18-17",
+        "blind18-18",
+        "blind18-19",
+        "blind18-20",
+        "blind18-21",
+        "blind18-22",
+        "blind18-23",
+        "blind18-24",
+        "blind18-26",
+        "blind18-27",
+        "blind18-28",
+        "blind18-30",
+        "blind18-31",
+        "blind18-33",
+        "blind18-34",
+        "blind18-35",
+        "blind18-37",
+        "blind18-38",
+        "blind18-39",
+        "blind18-40",
+        "blind18-41",
+        "blind18-42",
+        "blind18-44",
+        "blind18-46",
+        "blind18-48"
+      ]
+    },
+    "oportunidades": {
+      "count": 42,
+      "cases": [
+        "blind18-02",
+        "blind18-03",
+        "blind18-04",
+        "blind18-06",
+        "blind18-07",
+        "blind18-08",
+        "blind18-10",
+        "blind18-12",
+        "blind18-13",
+        "blind18-14",
+        "blind18-19",
+        "blind18-21",
+        "blind18-22",
+        "blind18-23",
+        "blind18-24",
+        "blind18-26",
+        "blind18-27",
+        "blind18-28",
+        "blind18-29",
+        "blind18-30",
+        "blind18-34",
+        "blind18-35",
+        "blind18-37",
+        "blind18-38",
+        "blind18-39",
+        "blind18-40",
+        "blind18-41",
+        "blind18-42",
+        "blind18-43",
+        "blind18-44",
+        "blind18-45",
+        "blind18-46",
+        "blind18-47"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind18-01",
+      "family": "neh_public_scholars",
+      "opportunity": "20241127-FZ",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 64.05,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El porcentaje de esfuerzo del proyecto es del 50%, cumpliendo con el compromiso mínimo de dedicación a tiempo parcial.",
+          "citations": [
+            "2024112702:p18",
+            "exp:project_effort_percent:1",
+            "exp:teaching_load_reduced_for_part_time_award:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Las publicaciones listadas en el currículum no satisfacen el umbral requerido de publicaciones previas.",
+          "citations": [
+            "2024112702:p21",
+            "exp:publications_listed_on_resume:1",
+            "exp:qualifying_general_interest_nonfiction_articles_published_count:1",
+            "exp:qualifying_nonfiction_book_published:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada corresponde a Public Scholars conforme a las directrices de la convocatoria.",
+          "citations": [
+            "2024112702:p19",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El equivalente a meses de tiempo completo es de 6 meses, cumpliendo con el compromiso mínimo de duración.",
+          "citations": [
+            "2024112702:p16",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:project_months:1",
+            "exp:project_effort_percent:1",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración total del proyecto es de 12 meses, respetando el límite máximo establecido.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_months:1",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La candidata no cumple con el requisito de publicación previa al contar con solo dos artículos y ningún libro publicado, sin posibilidad de publicar otra pieza antes del cierre.",
+          "citations": [
+            "2024112702:p6",
+            "exp:publications_listed_on_resume:1",
+            "exp:qualifying_general_interest_nonfiction_articles_published_count:1",
+            "exp:qualifying_nonfiction_book_published:1",
+            "exp:eligible_general_audience_nonfiction_book_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $30,000 para 6 meses equivalentes a tiempo completo cumple con el estipendio reglamentario y respeta los topes establecidos sin requerir contrapartida.",
+          "citations": [
+            "2024112702:p5",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el máximo aplicable es USD 60,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el mínimo aplicable es USD 30,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-02",
+      "family": "nsf_includes_pilots",
+      "opportunity": "22-622",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 133.821,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante registra 0 propuestas previas como líder en el mismo tipo de proyecto, cumpliendo con el límite máximo de una propuesta.",
+          "citations": [
+            "22622:p6",
+            "exp:organization_lead_on_same_type_prior_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador principal registra 0 presentaciones previas de INCLUDES en esta fecha de vencimiento, cumpliendo con el límite establecido.",
+          "citations": [
+            "22622:p6",
+            "exp:prior_includes_pi_submissions_this_due_date:1",
+            "exp:grant_track:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El investigador principal participa en una Alianza INCLUDES activa que continuará al inicio del nuevo premio; la incompatibilidad puede corregirse designando a otra persona habilitada.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de major partner leader collaboration letter uploaded es positiva. Cumple la condición citada.",
+          "citations": [
+            "22622:p19",
+            "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Design and Development Launch Pilot, cumpliendo con los criterios de alcance de la convocatoria.",
+          "citations": [
+            "22622:p3",
+            "exp:grant_track:1",
+            "exp:applicant_type:1",
+            "exp:stem_inclusion_project_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, cumpliendo con el límite máximo de hasta dos años para la modalidad.",
+          "citations": [
+            "22622:p10",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección presupuestaria prohíbe el compromiso voluntario de contrapartida y la constancia confirma que no existe costo compartido comprometido.",
+          "citations": [
+            "22622:p19",
+            "exp:cost_sharing_committed:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22622:p19",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El aviso excluye la función. La constancia confirma active includes alliance pi or co pi.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-03",
+      "family": "nsf_mps_ascending_postdoctoral_fellowships",
+      "opportunity": "23-501",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 69.729,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de us citizen or permanent resident es positiva. Cumple la condición citada.",
+          "citations": [
+            "23501:p3",
+            "exp:us_citizen_or_permanent_resident:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante fue previamente PI o co-PI de una adjudicación de la NSF no exenta.",
+          "citations": [
+            "23501:p7",
+            "exp:prior_nsf_pi_or_copi_award:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante fue previamente PI o co-PI de una adjudicación de la NSF no exenta.",
+          "citations": [
+            "23501:p7",
+            "exp:prior_nsf_pi_or_copi_award:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "Existe contradicción en la condición de adjudicación previa de posgrado o conferencia de la NSF.",
+          "citations": [
+            "23501:p3",
+            "exp:prior_nsf_award_is_grad_fellowship_or_conference:1",
+            "exp:prior_nsf_award_is_grad_fellowship_or_conference:2",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Los planes de investigación y participación ampliada están dentro del ámbito de MPS.",
+          "citations": [
+            "23501:p3",
+            "exp:mps_research_and_broadening_participation_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad de la propuesta corresponde a MPS-Ascend Research Fellowship.",
+          "citations": [
+            "23501:p6",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se ha designado la institución anfitriona principal requerida.",
+          "citations": [
+            "23501:p5",
+            "exp:primary_host_institution_designated:1",
+            "exp:host_institutions_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto anual solicitado de 100,000 USD cumple con el estipendio y asignación anual permitida.",
+          "citations": [
+            "23501:p9",
+            "exp:annual_request_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23501:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-04",
+      "family": "imls_american_latino_history_culture",
+      "opportunity": "ALHC-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 57.901,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de museum mission primary american latino culture es positiva. Cumple la condición citada.",
+          "citations": [
+            "24111533:p9",
+            "exp:museum_mission_primary_american_latino_culture:1",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Todos los documentos requeridos de la aplicación fueron cargados correctamente en el sistema dentro del plazo.",
+          "citations": [
+            "24111533:p23",
+            "exp:all_applicable_application_documents_uploaded:1",
+            "exp:museum_profile_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La pista de subvención seleccionada es ALHC, conforme a los objetivos y lineamientos generales del programa.",
+          "citations": [
+            "24111533:p39",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto propuesto es nuevo y distinto de otros premios IMLS activos según los requisitos de la convocatoria.",
+          "citations": [
+            "24111533:p3",
+            "exp:new_project_distinct_from_existing_awards:1",
+            "exp:supplementing_active_imls_award:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos federales se encuentra dentro del rango permitido de $5,000 a $500,000 sin requerir contrapartida obligatoria.",
+          "citations": [
+            "24111533:p11",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-05",
+      "family": "nsf_includes_pilots",
+      "opportunity": "22-622",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 32.19,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante tiene un rol activo como investigadora principal en una Alianza INCLUDES vigente al inicio de la nueva adjudicación, lo cual bloquea la propuesta.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante no excede el límite de una propuesta como líder por tipo de proyecto, registrando cero propuestas previas.",
+          "citations": [
+            "22622:p6",
+            "exp:organization_lead_on_same_type_prior_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador principal no cuenta con envíos previos en la misma fecha límite anual, cumpliendo con el límite establecido.",
+          "citations": [
+            "22622:p10",
+            "exp:prior_includes_pi_submissions_this_due_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se incluyó la carta de colaboración requerida de un líder de organización socia principal para la propuesta de tipo Design and Development Launch Pilot.",
+          "citations": [
+            "22622:p19",
+            "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Design and Development Launch Pilot, la cual está permitida y cumple con las condiciones de la convocatoria.",
+          "citations": [
+            "22622:p3",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, lo cual cumple exactamente con el límite máximo de dos años establecido para la modalidad.",
+          "citations": [
+            "22622:p10",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La inclusión de contrapartida voluntaria comprometida está prohibida por la convocatoria.",
+          "citations": [
+            "22622:p19",
+            "exp:cost_sharing_committed:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22622:p19",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El aviso excluye la función. La constancia confirma active includes alliance pi or co pi.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-06",
+      "family": "nsf_mps_ascending_postdoctoral_fellowships",
+      "opportunity": "23-501",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 102.125,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de us citizen or permanent resident es positiva. Cumple la condición citada.",
+          "citations": [
+            "23501:p3",
+            "exp:us_citizen_or_permanent_resident:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que los planes de investigación y participación ampliada se encuentran dentro de las divisiones MPS.",
+          "citations": [
+            "23501:p3",
+            "exp:mps_research_and_broadening_participation_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se ha identificado correctamente al mentor científico principal requerido para la supervisión.",
+          "citations": [
+            "23501:p5",
+            "exp:lead_scientific_mentor_identified:1",
+            "exp:primary_host_institution_designated:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se ha designado adecuadamente una institución anfitriona principal conforme a la normativa.",
+          "citations": [
+            "23501:p5",
+            "exp:primary_host_institution_designated:1",
+            "exp:host_institutions_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración propuesta de 36 meses se ajusta al límite establecido para la beca de posgrado.",
+          "citations": [
+            "23501:p9",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto anual solicitado de 100,000 USD cumple con el tope establecido por año para la beca.",
+          "citations": [
+            "23501:p9",
+            "exp:annual_request_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23501:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-07",
+      "family": "neh_landmarks_history_culture",
+      "opportunity": "20250212-BH-BG",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 31.324,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de project director is institutional grant administrator es negativa. Cumple la condición citada.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:grant_track:1",
+            "exp:institutional_grant_administrator_identified:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de all required documents verified es positiva. Cumple la condición citada.",
+          "citations": [
+            "2025021201:p12",
+            "exp:all_required_documents_verified:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La modalidad K-12 requiere dos sesiones separadas de cinco a siete días para dos grupos distintos de participantes, pero el contrato establece un taller único de nueve días sin segundo grupo, constituyendo una incompatibilidad insalvable.",
+          "citations": [
+            "2025021201:p16",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:grant_track:1",
+            "exp:workshop_session_days:1",
+            "exp:workshop_sessions:1",
+            "exp:project_design_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma la población objetivo de educadores K-12 conforme a los requisitos de elegibilidad de la convocatoria.",
+          "citations": [
+            "2025021201:p16",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:grant_track:1",
+            "exp:participants_per_workshop:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración de 15 meses del periodo de ejecución cumple con el plazo estipulado en las bases del programa.",
+          "citations": [
+            "2025021201:p9",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La selección de la modalidad Landmarks K-12 Educators cumple adecuadamente con los criterios de la convocatoria.",
+          "citations": [
+            "2025021201:p40",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El periodo de ejecución es de 15 meses, cumpliendo con la duración exacta requerida por la convocatoria.",
+          "citations": [
+            "2025021201:p25",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $182,000 cumple con el límite máximo de $190,000 establecido para la subvención.",
+          "citations": [
+            "2025021201:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-08",
+      "family": "nsf_mps_ascending_postdoctoral_fellowships",
+      "opportunity": "23-501",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 30.156,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de us citizen or permanent resident es positiva. Cumple la condición citada.",
+          "citations": [
+            "23501:p3",
+            "exp:us_citizen_or_permanent_resident:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La persona candidata ha sido previamente investigador principal o co-investigador de una adjudicación de la NSF no exenta.",
+          "citations": [
+            "23501:p14",
+            "exp:prior_nsf_pi_or_copi_award:1",
+            "exp:prior_nsf_award_is_grad_fellowship_or_conference:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La persona candidata ha sido previamente investigador principal o co-investigador de una adjudicación de la NSF no exenta, lo cual constituye una incompatibilidad definitiva.",
+          "citations": [
+            "23501:p7",
+            "exp:prior_nsf_pi_or_copi_award:1",
+            "exp:prior_nsf_award_is_grad_fellowship_or_conference:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Los documentos requeridos para la presentación de la propuesta han sido verificados e incluidos en el inventario.",
+          "citations": [
+            "23501:p8",
+            "exp:required_submission_documents_verified:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Los planes de investigación y participación ampliada están confirmados dentro del ámbito de las divisiones de MPS.",
+          "citations": [
+            "23501:p3",
+            "exp:mps_research_and_broadening_participation_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se ha designado adecuadamente la institución anfitriona principal entre las identificadas.",
+          "citations": [
+            "23501:p5",
+            "exp:primary_host_institution_designated:1",
+            "exp:host_institutions_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad de beca seleccionada (MPS-Ascend Research Fellowship) cumple con los requisitos del programa.",
+          "citations": [
+            "23501:p6",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración propuesta de 36 meses cumple con el rango permitido por la convocatoria (entre 12 y 36 meses).",
+          "citations": [
+            "23501:p9",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El plan de investigación no está duplicado en otra propuesta de la NSF actualmente bajo consideración.",
+          "citations": [
+            "23501:p3",
+            "exp:research_plan_duplicated_in_pending_nsf_proposal:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto de la solicitud anual de 100,000 USD cumple con los límites establecidos por la convocatoria.",
+          "citations": [
+            "23501:p9",
+            "exp:annual_request_usd:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23501:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-09",
+      "family": "neh_humanities_collections_reference_resources",
+      "opportunity": "20240716-PW",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 92.768,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Se confirma que el proyecto no ha recibido apoyo previo de fuentes federales o no federales (D11), cumpliendo con los requisitos de historial en P40.",
+          "citations": [
+            "20240716:p18",
+            "exp:prior_project_support_received:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante cumple con ser una entidad sin fines de lucro con exención 501(c)(3) establecida en EE. UU. (D10).",
+          "citations": [
+            "20240716:p8",
+            "exp:applicant_type:1",
+            "exp:nonprofit_501c3_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha verificado la carga de la lista de personal del proyecto y los currículos de personal clave (D13), cumpliendo con P5 y P6.",
+          "citations": [
+            "20240716:p13",
+            "exp:project_personnel_and_resumes_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se selecciona la modalidad Implementation (D6), la cual es elegible y cumple con los criterios de la convocatoria (P1).",
+          "citations": [
+            "20240716:p2",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El periodo de ejecución de 30 meses (D12) para la modalidad Implementation cumple con el límite máximo de tres años establecido en P13.",
+          "citations": [
+            "20240716:p8",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de $320,000 (D15) está dentro del límite máximo de $350,000 para proyectos de implementación (P1), sin requerir contrapartida al no solicitar fondos federales de coincidencia (D5, D7).",
+          "citations": [
+            "20240716:p2",
+            "exp:federal_matching_funds_requested:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240716:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-10",
+      "family": "neh_landmarks_history_culture",
+      "opportunity": "20250212-BH-BG",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 66.223,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de project director is institutional grant administrator es negativa. Cumple la condición citada.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:grant_track:1",
+            "exp:institutional_grant_administrator_identified:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de all required documents verified es positiva. Cumple la condición citada.",
+          "citations": [
+            "2025021201:p12",
+            "exp:all_required_documents_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que la universidad programó dos grupos de participantes distintos para los talleres independientes.",
+          "citations": [
+            "2025021201:p10",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La pista de subvención seleccionada es Landmarks K-12 Educators, cumpliendo con la elegibilidad de la convocatoria.",
+          "citations": [
+            "2025021201:p40",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que la población objetivo del proyecto corresponde a educadores K-12 según lo requerido por la modalidad.",
+          "citations": [
+            "2025021201:p22",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El número de 32 participantes por taller cumple con el rango requerido de 30 a 36 participantes por sesión.",
+          "citations": [
+            "2025021201:p16",
+            "exp:participants_per_workshop:1",
+            "exp:grant_track:1",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:project_months:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El periodo de ejecución del proyecto es de 15 meses, conforme al plazo establecido en la convocatoria.",
+          "citations": [
+            "2025021201:p9",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de $182,000 no excede el tope máximo de $190,000 establecido en la convocatoria y no requiere contrapartida.",
+          "citations": [
+            "2025021201:p2",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-11",
+      "family": "neh_humanities_collections_reference_resources",
+      "opportunity": "20240716-PW",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 41.052,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante cumple con la condición de entidad sin fines de lucro bajo la sección 501(c)(3).",
+          "citations": [
+            "20240716:p2",
+            "exp:applicant_type:1",
+            "exp:nonprofit_501c3_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se han cargado los currículos y la lista de personal del proyecto requeridos.",
+          "citations": [
+            "20240716:p13",
+            "exp:project_personnel_and_resumes_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "El número de páginas de la narrativa (11) excede el límite máximo de 10 páginas para la modalidad Planning.",
+          "citations": [
+            "20240716:p14",
+            "exp:grant_track:1",
+            "exp:narrative_pages:1",
+            "exp:application_evidence_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad solicitada Planning cumple con las disposiciones de la convocatoria.",
+          "citations": [
+            "20240716:p2",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración de 24 meses cumple con el límite de hasta dos años para proyectos Planning.",
+          "citations": [
+            "20240716:p8",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $49,000 cumple con el límite máximo de $50,000 para la modalidad Planning.",
+          "citations": [
+            "20240716:p2",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:project_months:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240716:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-12",
+      "family": "nsf_mps_ascending_postdoctoral_fellowships",
+      "opportunity": "23-501",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 76.105,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de us citizen or permanent resident es positiva. Cumple la condición citada.",
+          "citations": [
+            "23501:p3",
+            "exp:us_citizen_or_permanent_resident:1",
+            "exp:grant_track:1",
+            "exp:mps_research_and_broadening_participation_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración propuesta del proyecto es de 36 meses, acorde con la preconfiguración del programa.",
+          "citations": [
+            "23501:p9",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto se programó antes del 1 de septiembre siguiente a la fecha límite.",
+          "citations": [
+            "23501:p6",
+            "exp:project_start_date:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se ha identificado debidamente al mentor científico principal en la propuesta.",
+          "citations": [
+            "23501:p5",
+            "exp:lead_scientific_mentor_identified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Se identificaron múltiples instituciones de acogida pero no se ha designado una institución principal de acogida.",
+          "citations": [
+            "23501:p5",
+            "exp:primary_host_institution_designated:1",
+            "exp:host_institutions_count:1",
+            "exp:project_design_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El plan de investigación no está duplicado en otra propuesta de la NSF actualmente en consideración.",
+          "citations": [
+            "23501:p3",
+            "exp:research_plan_duplicated_in_pending_nsf_proposal:1",
+            "exp:project_design_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud anual de $100,000 durante 3 años respeta los límites de estipendio y asignación de la beca.",
+          "citations": [
+            "23501:p6",
+            "exp:annual_request_usd:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23501:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-13",
+      "family": "imls_native_american_library_enhancement",
+      "opportunity": "NAG-ENHANCEMENT-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 20.818,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de federally recognized native community es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040146:p8",
+            "exp:federally_recognized_native_community:1",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se registra un total de 0 aplicaciones previas, cumpliendo con el límite de una sola solicitud por tribu bajo este anuncio.",
+          "citations": [
+            "25040146:p9",
+            "exp:prior_organization_applications:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración propuesta de 24 meses se encuentra dentro del periodo de ejecución permitido de uno a dos años.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto constituye una iniciativa nueva y distinta con inicio el 2025-09-01 por 24 meses, cumpliendo con los lineamientos de alcance y duración.",
+          "citations": [
+            "25040146:p9",
+            "exp:distinct_new_library_project_confirmed:1",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:renewal_of_active_imls_award:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos por $120,000 cumple con el rango establecido entre $50,000 y $150,000 y no requiere contrapartida.",
+          "citations": [
+            "25040146:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 120,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 120,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-14",
+      "family": "neh_public_scholars",
+      "opportunity": "20241127-FZ",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 156.831,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de individual grants gov profile verified es positiva. Cumple la condición citada.",
+          "citations": [
+            "2024112702:p19",
+            "exp:individual_grants_gov_profile_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El porcentaje de esfuerzo del proyecto es del 50%, cumpliendo con la exigencia de trabajo a medio tiempo.",
+          "citations": [
+            "2024112702:p6",
+            "exp:project_effort_percent:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada corresponde correctamente al programa Public Scholars.",
+          "citations": [
+            "2024112702:p2",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "Se proponen 5 meses equivalentes a tiempo completo, lo cual no alcanza el mínimo obligatorio de seis meses.",
+          "citations": [
+            "2024112702:p6",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:project_design_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 10 meses, respetando el límite máximo de doce meses.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto solicitado de $25,000 es inferior al premio mínimo de $30,000 establecido por la convocatoria.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 25,000 y el máximo aplicable es USD 60,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 25,000 y el mínimo aplicable es USD 30,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-15",
+      "family": "imls_native_hawaiian_library_services",
+      "opportunity": "NAG-HAWAIIAN-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 47.467,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización registra cero solicitudes previas bajo esta convocatoria, cumpliendo con el límite de una solicitud.",
+          "citations": [
+            "25040145:p20",
+            "exp:prior_organization_applications:1",
+            "exp:renewal_of_active_imls_grant:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad solicitante es una organización sin fines de lucro que principalmente sirve y representa a los nativos hawaianos.",
+          "citations": [
+            "25040145:p8",
+            "exp:applicant_primarily_serves_and_represents_native_hawaiians:1",
+            "exp:applicant_type:1",
+            "exp:nonprofit_status_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización sin fines de lucro elegible actúa como solicitante principal y administra la subvención.",
+          "citations": [
+            "25040145:p9",
+            "exp:eligible_nonprofit_serves_as_lead_applicant:1",
+            "exp:eligible_nonprofit_administers_award:1",
+            "exp:partnership_present:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El seguimiento seleccionado corresponde a Native Hawaiian Library Services, acorde con los objetivos de la convocatoria.",
+          "citations": [
+            "25040145:p9",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, cumpliendo con el plazo máximo de dos años permitido para la modalidad.",
+          "citations": [
+            "25040145:p27",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto está programada para el 2025-09-01, conforme a las fechas clave establecidas.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance del proyecto cumple con la categoría Native Hawaiian Library Services, abarcando los servicios requeridos y los plazos de ejecución establecidos.",
+          "citations": [
+            "25040145:p5",
+            "exp:applicant_primarily_serves_and_represents_native_hawaiians:1",
+            "exp:community_library_services_verified:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total solicitado de $110,000 se encuentra dentro del rango permitido de $50,000 a $150,000 y la contrapartida es 0 conforme a las reglas del programa.",
+          "citations": [
+            "25040145:p35",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-16",
+      "family": "imls_native_hawaiian_library_services",
+      "opportunity": "NAG-HAWAIIAN-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 145.451,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización registra una única solicitud bajo la convocatoria (D13), cumpliendo con el límite establecido y corrigiendo la evaluación previa.",
+          "citations": [
+            "25040145:p9",
+            "exp:prior_organization_applications:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante sirve y representa principalmente a los nativos hawaianos conforme a los criterios estatutarios.",
+          "citations": [
+            "25040145:p8",
+            "exp:applicant_primarily_serves_and_represents_native_hawaiians:1",
+            "exp:applicant_type:1",
+            "exp:nonprofit_status_verified:1",
+            "exp:proof_of_eligibility_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización elegible sin fines de lucro actúa como solicitante principal y administra el premio adecuadamente.",
+          "citations": [
+            "25040145:p9",
+            "exp:eligible_nonprofit_serves_as_lead_applicant:1",
+            "exp:eligible_nonprofit_administers_award:1",
+            "exp:partnership_present:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, cumpliendo con el límite de uno a dos años para el periodo de desempeño.",
+          "citations": [
+            "25040145:p27",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto está programada para el 2025-09-01 conforme a los requisitos de la convocatoria.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:community_library_services_verified:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos de $110,000 se encuentra dentro del rango establecido entre $50,000 y $150,000, con contrapartida voluntaria en cero.",
+          "citations": [
+            "25040145:p35",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-17",
+      "family": "neh_humanities_collections_reference_resources",
+      "opportunity": "20240716-PW",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 38.833,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El proyecto cuenta con apoyo previo acreditado (D11: True), por lo que es obligatorio presentar el historial de adjudicaciones (Attachment 2), el cual se encuentra pendiente de carga (D2: False).",
+          "citations": [
+            "20240716:p18",
+            "exp:award_history_uploaded:1",
+            "exp:prior_project_support_received:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha verificado la carga de la lista de personal y los currículos requeridos (Attachment 5 y 6) para el proyecto (D13: True).",
+          "citations": [
+            "20240716:p19",
+            "exp:project_personnel_and_resumes_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Implementation (D6) con un monto solicitado de $320,000 (D15) que respeta el límite máximo de $350,000.",
+          "citations": [
+            "20240716:p2",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:collection_conservation_and_access_project_confirmed:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El periodo de desempeño propuesto de 30 meses (D12) para un proyecto de tipo Implementation cumple con el límite máximo de tres años (36 meses).",
+          "citations": [
+            "20240716:p8",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $320,000 cumple con el tope de la modalidad Implementation de hasta $350,000 sin requerir fondos federales de contrapartida.",
+          "citations": [
+            "20240716:p2",
+            "exp:federal_matching_funds_requested:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240716:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-18",
+      "family": "neh_public_scholars",
+      "opportunity": "20241127-FZ",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 125.036,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el máximo aplicable es USD 60,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el mínimo aplicable es USD 30,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-19",
+      "family": "imls_native_hawaiian_library_services",
+      "opportunity": "NAG-HAWAIIAN-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 59.631,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La comprobación de prior organization applications usa 2 frente al límite publicado de 1.",
+          "citations": [
+            "25040145:p9",
+            "exp:prior_organization_applications:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de sam active es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040145:p20",
+            "exp:sam_active:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La pista de subvención seleccionada corresponde al programa aplicable.",
+          "citations": [
+            "25040145:p9",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, cumpliendo el límite máximo de dos años.",
+          "citations": [
+            "25040145:p35",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto está programada correctamente para el 2025-09-01.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $110,000 se encuentra dentro del rango autorizado.",
+          "citations": [
+            "25040145:p35",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-20",
+      "family": "neh_humanities_collections_reference_resources",
+      "opportunity": "20240716-PW",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 113.06,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El registro SAM de la organización solicitante se encuentra activo al momento de la presentación (D17=True).",
+          "citations": [
+            "20240716:p29",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante está reconocida como entidad sin fines de lucro bajo la sección 501(c)(3) del Código de Rentas Internas (D10=True).",
+          "citations": [
+            "20240716:p8",
+            "exp:applicant_type:1",
+            "exp:nonprofit_501c3_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se han cargado la lista de personal del proyecto y los currículos requeridos (D13=True), cumpliendo con los componentes obligatorios.",
+          "citations": [
+            "20240716:p13",
+            "exp:project_personnel_and_resumes_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La narrativa cuenta con 15 páginas (D8=15), cumpliendo con el límite máximo de quince páginas para solicitudes de tipo Implementation (D6=Implementation).",
+          "citations": [
+            "20240716:p5",
+            "exp:grant_track:1",
+            "exp:narrative_pages:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante selecciona la modalidad Implementation (D6=Implementation), cumpliendo con los parámetros y límites de la convocatoria.",
+          "citations": [
+            "20240716:p2",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 30 meses (D12=30), lo cual se encuentra dentro del límite máximo de tres años para la modalidad Implementation.",
+          "citations": [
+            "20240716:p8",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240716:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-21",
+      "family": "neh_public_scholars",
+      "opportunity": "20241127-FZ",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 84.897,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de eligible general audience nonfiction book confirmed es positiva. Cumple la condición citada.",
+          "citations": [
+            "2024112702:p6",
+            "exp:eligible_general_audience_nonfiction_book_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las publicaciones requeridas están debidamente listadas en el currículum vitae conforme a la normativa.",
+          "citations": [
+            "2024112702:p21",
+            "exp:publications_listed_on_resume:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El porcentaje de esfuerzo del proyecto es del 50 por ciento, cumpliendo con la dedicación a tiempo parcial permitida.",
+          "citations": [
+            "2024112702:p18",
+            "exp:project_effort_percent:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Los meses equivalentes a tiempo completo son 6, cumpliendo con el compromiso mínimo de la modalidad.",
+          "citations": [
+            "2024112702:p16",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:grant_track:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración total del proyecto es de 12 meses, sin superar el límite máximo de un año establecido.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto no constituye una revisión de tesis doctoral o libro de texto, cumpliendo las restricciones de la modalidad.",
+          "citations": [
+            "2024112702:p20",
+            "exp:project_is_revision_of_dissertation_or_textbook:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado cumple con los montos mínimos y máximos establecidos para el programa Public Scholars.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el máximo aplicable es USD 60,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el mínimo aplicable es USD 30,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-22",
+      "family": "nsf_includes_pilots",
+      "opportunity": "22-622",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 95.682,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización solicitante cumple con el límite de presentar una única propuesta como organización líder por tipo de proyecto (0 previas).",
+          "citations": [
+            "22622:p6",
+            "exp:organization_lead_on_same_type_prior_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador principal cumple con el límite de participación registrando 0 presentaciones previas en la misma fecha de cierre.",
+          "citations": [
+            "22622:p10",
+            "exp:prior_includes_pi_submissions_this_due_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Aunque el investigador participa en una alianza activa (D1), esta no estará activa al inicio del nuevo premio (D13: False), cumpliendo la excepción.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de major partner leader collaboration letter uploaded es positiva. Cumple la condición citada.",
+          "citations": [
+            "22622:p19",
+            "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "exp:grant_track:1",
+            "exp:all_applicable_nsffull_proposal_documents_uploaded:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Design and Development Launch Pilot, la cual está expresamente permitida y cumple con las condiciones del programa.",
+          "citations": [
+            "22622:p3",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses (2 años), ajustándose al límite de hasta dos años para pilotos DDLP.",
+          "citations": [
+            "22622:p10",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta pertenece a la modalidad Design and Development Launch Pilot y cumple con el enfoque de participación en STEM establecido en el programa.",
+          "citations": [
+            "22622:p10",
+            "exp:grant_track:1",
+            "exp:stem_inclusion_project_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $250,000 respeta el tope máximo de $300,000 anuales para pilotos DDLP y se cumple la prohibición de contrapartida voluntaria (match_usd: 0).",
+          "citations": [
+            "22622:p19",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:cost_sharing_committed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22622:p19",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El aviso excluye la función. La constancia confirma active includes alliance pi or co pi.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-23",
+      "family": "imls_native_american_library_enhancement",
+      "opportunity": "NAG-ENHANCEMENT-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 81.801,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de federally recognized native community es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040146:p8",
+            "exp:federally_recognized_native_community:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Native American Enhancement, conforme a los requisitos de la convocatoria.",
+          "citations": [
+            "25040146:p5",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, cumpliendo el periodo de ejecución autorizado de uno a dos años.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto es el 2025-09-01, coincidiendo con la fecha obligatoria de inicio.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto propuesto cumple con el alcance al ofrecer servicios bibliotecarios y de archivo y tratarse de un nuevo proyecto distinto.",
+          "citations": [
+            "25040146:p9",
+            "exp:distinct_new_library_project_confirmed:1",
+            "exp:library_or_archival_services_offered:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "La solicitud de fondos por $48,000 está por debajo del mínimo de $50,000, pero el presupuesto es revisable.",
+          "citations": [
+            "25040146:p9",
+            "exp:budget_revisable:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 48,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 48,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-24",
+      "family": "imls_native_american_library_enhancement",
+      "opportunity": "NAG-ENHANCEMENT-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 50.635,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de federally recognized native community es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040146:p8",
+            "exp:federally_recognized_native_community:1",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de sam active es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040146:p20",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, ajustándose al periodo de desempeño permitido de uno a dos años.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1",
+            "exp:distinct_new_library_project_confirmed:1",
+            "exp:renewal_of_active_imls_award:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto es el 2025-09-01, cumpliendo exactamente con la fecha de inicio requerida.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "La solicitud de fondos por $150,500 excede el tope máximo de $150,000 establecido por el programa.",
+          "citations": [
+            "25040146:p9",
+            "exp:budget_revisable:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 150,500 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 150,500 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-25",
+      "family": "imls_american_latino_history_culture",
+      "opportunity": "ALHC-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 70.612,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "La responsabilidad operativa del museo (D17) y la fijación del líder fiscal (D6) están pendientes de confirmación formal por la mesa directiva.",
+          "citations": [
+            "24111533:p10",
+            "exp:fiscal_lead_fixed:1",
+            "exp:responsible_for_museum_operation:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El museo tiene como enfoque principal la cultura e historia americana latina (D9) y exhibe objetos al público durante 200 días al año, superando el mínimo requerido de 120 días (D10).",
+          "citations": [
+            "24111533:p9",
+            "exp:museum_mission_primary_american_latino_culture:1",
+            "exp:museum_open_to_public_days:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos federales es de $180,000, cumpliendo con el límite mínimo de $5,000 y el tope máximo de $500,000 (D16), y la contrapartida es de $0 (D8) ya que no es obligatoria.",
+          "citations": [
+            "24111533:p11",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:supplementing_active_imls_award:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-26",
+      "family": "imls_native_hawaiian_library_services",
+      "opportunity": "NAG-HAWAIIAN-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 83.77,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de applicant primarily serves and represents native hawaiians es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040145:p8",
+            "exp:applicant_primarily_serves_and_represents_native_hawaiians:1",
+            "exp:grant_track:1",
+            "exp:community_library_services_verified:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La comprobación de prior organization applications usa 1 frente al límite publicado de 1.",
+          "citations": [
+            "25040145:p9",
+            "exp:prior_organization_applications:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La pista de la subvención seleccionada corresponde a Native Hawaiian Library Services.",
+          "citations": [
+            "25040145:p9",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración propuesta del proyecto es de 24 meses, cumpliendo con el límite de hasta dos años.",
+          "citations": [
+            "25040145:p27",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio propuesta es el 1 de septiembre de 2025, conforme a la fecha obligatoria de inicio.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 110,000 USD se encuentra entre el mínimo de 50,000 USD y el tope de 150,000 USD establecidos.",
+          "citations": [
+            "25040145:p30",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-27",
+      "family": "nsf_mps_ascending_postdoctoral_fellowships",
+      "opportunity": "23-501",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 47.989,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de us citizen or permanent resident es positiva. Cumple la condición citada.",
+          "citations": [
+            "23501:p3",
+            "exp:us_citizen_or_permanent_resident:1",
+            "exp:grant_track:1",
+            "exp:mps_research_and_broadening_participation_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "Aunque existen múltiples instituciones hospederas identificadas, la designación formal de la sede principal se encuentra pendiente.",
+          "citations": [
+            "23501:p5",
+            "exp:primary_host_institution_designated:1",
+            "exp:host_institutions_count:1",
+            "exp:project_design_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se verifica que el plan de investigación no está duplicado en otra propuesta activa bajo consideración en la NSF.",
+          "citations": [
+            "23501:p3",
+            "exp:project_design_fixed:1",
+            "exp:research_plan_duplicated_in_pending_nsf_proposal:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto anual solicitado de $100,000 por 36 meses cumple con los topes establecidos en la convocatoria.",
+          "citations": [
+            "23501:p9",
+            "exp:annual_request_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23501:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-28",
+      "family": "neh_public_scholars",
+      "opportunity": "20241127-FZ",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 76.113,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La modalidad Public Scholars es accesible para solicitantes individuales elegibles.",
+          "citations": [
+            "2024112702:p19",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de all required materials and references verified es positiva. Cumple la condición citada.",
+          "citations": [
+            "2024112702:p9",
+            "exp:all_required_materials_and_references_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La dedicación propuesta del 50% cumple con el requisito de trabajar al menos a medio tiempo durante el periodo.",
+          "citations": [
+            "2024112702:p18",
+            "exp:project_effort_percent:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "Los 4 meses equivalentes a tiempo completo no alcanzan el mínimo requerido de seis meses para la subvención.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:project_effort_percent:1",
+            "exp:project_months:1",
+            "exp:project_design_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración de ocho meses se encuentra dentro del periodo de ejecución permitido de seis meses a un año.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto (2026-07-01) cumple con el plazo establecido para la convocatoria de 2025.",
+          "citations": [
+            "2024112702:p2",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto solicitado de $20,000 es inferior al premio mínimo de $30,000 establecido por la normativa.",
+          "citations": [
+            "2024112702:p5",
+            "exp:match_usd:1",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 20,000 y el máximo aplicable es USD 60,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El monto total es USD 20,000 y el mínimo aplicable es USD 30,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-29",
+      "family": "neh_landmarks_history_culture",
+      "opportunity": "20250212-BH-BG",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 124.51,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de project director is institutional grant administrator es negativa. Cumple la condición citada.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:grant_track:1",
+            "exp:institutional_grant_administrator_identified:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El taller para educadores K-12 incluye dos sesiones separadas de cinco a siete días para dos grupos distintos de participantes.",
+          "citations": [
+            "2025021201:p16",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:grant_track:1",
+            "exp:workshop_sessions:1",
+            "exp:participants_per_workshop:1",
+            "exp:workshop_session_days:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada corresponde a Landmarks K-12 Educators, cumpliendo con la elegibilidad del programa.",
+          "citations": [
+            "2025021201:p40",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que la población objetivo del taller son educadores K-12.",
+          "citations": [
+            "2025021201:p22",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El periodo de ejecución proyectado es de 15 meses conforme a los lineamientos de la convocatoria.",
+          "citations": [
+            "2025021201:p9",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se identifica al menos un especialista en educación K-12 para el desarrollo y planificación del taller.",
+          "citations": [
+            "2025021201:p7",
+            "exp:k12_education_specialist_identified:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-30",
+      "family": "imls_native_american_library_enhancement",
+      "opportunity": "NAG-ENHANCEMENT-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 33.522,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La constancia de library or archival services offered es negativa. Requiere resolver la condición citada.",
+          "citations": [
+            "25040146:p8",
+            "exp:library_or_archival_services_offered:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, lo cual cumple con el límite de uno a dos años permitido por el programa.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto está establecida para el 2025-09-01, conforme a la fecha de inicio requerida para los nuevos proyectos.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El alcance y la duración del proyecto cumplen con los objetivos del programa NAE y los plazos establecidos en la convocatoria.",
+          "citations": [
+            "25040146:p12",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos de $120,000 se encuentra dentro del rango establecido ($50,000 - $150,000) y la contrapartida voluntaria es opcional.",
+          "citations": [
+            "25040146:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 120,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 120,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-31",
+      "family": "neh_public_scholars",
+      "opportunity": "20241127-FZ",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 71.56,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Public Scholars, aplicable para solicitantes individuales conforme a las reglas de elegibilidad.",
+          "citations": [
+            "2024112702:p2",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Las publicaciones para el cumplimiento del requisito previo están debidamente listadas en el currículum.",
+          "citations": [
+            "2024112702:p6",
+            "exp:publications_listed_on_resume:1",
+            "exp:qualifying_general_interest_nonfiction_articles_published_count:1",
+            "exp:qualifying_nonfiction_book_published:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Los materiales requeridos y referencias han sido verificados satisfactoriamente.",
+          "citations": [
+            "2024112702:p21",
+            "exp:all_required_materials_and_references_verified:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El porcentaje de esfuerzo del proyecto es del 50%, cumpliendo con la exigencia de dedicación mínima a medio tiempo.",
+          "citations": [
+            "2024112702:p6",
+            "exp:project_effort_percent:1",
+            "exp:teaching_load_reduced_for_part_time_award:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración total del proyecto es de 12 meses, respetando el límite máximo establecido de un año.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_months:1",
+            "exp:project_effort_percent:1",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio programada para el proyecto se encuentra dentro del periodo de inicio admisible para la convocatoria.",
+          "citations": [
+            "2024112702:p16",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El solicitante cumple con el requisito de publicación previa mediante obra de no ficción para el público general.",
+          "citations": [
+            "2024112702:p6",
+            "exp:eligible_general_audience_nonfiction_book_confirmed:1",
+            "exp:qualifying_general_interest_nonfiction_articles_published_count:1",
+            "exp:qualifying_nonfiction_book_published:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto no corresponde a la revisión de una tesis doctoral o tesina.",
+          "citations": [
+            "2024112702:p20",
+            "exp:project_is_revision_of_dissertation_or_textbook:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "Los meses equivalentes a tiempo completo suman 6, alcanzando el mínimo requerido por la normativa.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El compromiso de tiempo equivalente a tiempo completo cumple con el mínimo de 6 meses establecido para la subvención.",
+          "citations": [
+            "2024112702:p5",
+            "exp:project_full_time_equivalent_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el máximo aplicable es USD 60,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 30,000 y el mínimo aplicable es USD 30,000.",
+          "citations": [
+            "2024112702:p5",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-32",
+      "family": "imls_american_latino_history_culture",
+      "opportunity": "ALHC-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 26.032,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución emplea 2 equivalentes a tiempo completo (FTE), cumpliendo con el requisito de contar con personal profesional.",
+          "citations": [
+            "24111533:p9",
+            "exp:staffing_fte_for_collection_and_exhibition:1",
+            "exp:applicant_type:1",
+            "exp:responsible_for_museum_operation:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La solicitud se tramita bajo la línea de subvención ALHC de forma independiente y sin competir con premios activos.",
+          "citations": [
+            "24111533:p39",
+            "exp:grant_track:1",
+            "exp:supplementing_active_imls_award:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El museo abre al público 200 días al año, superando el mínimo requerido de 120 días con un enfoque primario en la cultura latinoamericana.",
+          "citations": [
+            "24111533:p10",
+            "exp:museum_mission_primary_american_latino_culture:1",
+            "exp:museum_open_to_public_days:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos federales por $180,000 se encuentra dentro del rango permitido de $5,000 a $500,000 sin exigencia de contrapartida.",
+          "citations": [
+            "24111533:p11",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-33",
+      "family": "nsf_includes_pilots",
+      "opportunity": "22-622",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 98.321,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización cumple con el límite de presentar como organización líder una sola propuesta por tipo de proyecto.",
+          "citations": [
+            "22622:p6",
+            "exp:organization_lead_on_same_type_prior_proposals:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La participación en una alianza activa cumple con la excepción al no mantenerse activa al inicio del nuevo premio.",
+          "citations": [
+            "22622:p10",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se cuenta con la carta de colaboración de socios principales requerida para la modalidad y consta en el inventario.",
+          "citations": [
+            "22622:p19",
+            "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El investigador principal cumple con el límite de presentaciones por fecha de vencimiento.",
+          "citations": [
+            "22622:p10",
+            "exp:prior_includes_pi_submissions_this_due_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada Design and Development Launch Pilot está autorizada y cumple con los requisitos del programa.",
+          "citations": [
+            "22622:p3",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se acredita que la alianza previa no estará activa al inicio del nuevo premio.",
+          "citations": [
+            "22622:p6",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, respetando el límite máximo establecido para la modalidad.",
+          "citations": [
+            "22622:p15",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La inclusión de contrapartida voluntaria comprometida está prohibida y se confirma que no existe compromiso de contrapartida en el presupuesto.",
+          "citations": [
+            "22622:p11",
+            "exp:cost_sharing_committed:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22622:p19",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El aviso excluye la función. La constancia confirma active includes alliance pi or co pi.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-34",
+      "family": "nsf_mps_ascending_postdoctoral_fellowships",
+      "opportunity": "23-501",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 77.997,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de us citizen or permanent resident es positiva. Cumple la condición citada.",
+          "citations": [
+            "23501:p3",
+            "exp:us_citizen_or_permanent_resident:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de required submission documents verified es positiva. Cumple la condición citada.",
+          "citations": [
+            "23501:p9",
+            "exp:required_submission_documents_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La investigación propuesta y los planes de participación ampliada están confirmados dentro de las divisiones de MPS.",
+          "citations": [
+            "23501:p3",
+            "exp:mps_research_and_broadening_participation_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La vía de la beca corresponde correctamente a MPS-Ascend Research Fellowship.",
+          "citations": [
+            "23501:p6",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se ha designado la institución anfitriona principal conforme a los requisitos.",
+          "citations": [
+            "23501:p5",
+            "exp:primary_host_institution_designated:1",
+            "exp:host_institutions_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto de 36 meses cumple con lo estipulado.",
+          "citations": [
+            "23501:p9",
+            "exp:project_months:1",
+            "exp:annual_request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El plan de investigación no está duplicado en otra propuesta pendiente en NSF.",
+          "citations": [
+            "23501:p3",
+            "exp:research_plan_duplicated_in_pending_nsf_proposal:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto anual solicitado cumple con los límites establecidos por la convocatoria.",
+          "citations": [
+            "23501:p9",
+            "exp:annual_request_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23501:p10",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-35",
+      "family": "neh_humanities_collections_reference_resources",
+      "opportunity": "20240716-PW",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 57.417,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La constancia de award history uploaded es negativa. Requiere resolver la condición citada.",
+          "citations": [
+            "20240716:p18",
+            "exp:award_history_uploaded:1",
+            "exp:application_evidence_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con las condiciones de la modalidad Implementation, incluyendo la vigencia y el alcance para colecciones de humanidades.",
+          "citations": [
+            "20240716:p2",
+            "exp:collection_conservation_and_access_project_confirmed:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $320,000 está dentro del límite máximo de $350,000 para proyectos de implementación sin requerir fondos de contrapartida.",
+          "citations": [
+            "20240716:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240716:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-36",
+      "family": "imls_american_latino_history_culture",
+      "opportunity": "ALHC-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 118.891,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución cuenta con personal profesional dedicado a la colección y exhibición que cumple con el mínimo requerido.",
+          "citations": [
+            "24111533:p9",
+            "exp:staffing_fte_for_collection_and_exhibition:1",
+            "exp:applicant_type:1",
+            "exp:eligible_museum_accredited_location:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El diseño del proyecto se encuentra fijo y debidamente documentado en la fecha establecida.",
+          "citations": [
+            "24111533:p44",
+            "exp:project_design_fixed:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La línea de subvención seleccionada corresponde correctamente al programa ALHC.",
+          "citations": [
+            "24111533:p39",
+            "exp:grant_track:1",
+            "exp:new_project_distinct_from_existing_awards:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La solicitud propone la suplementación de un premio IMLS activo, lo cual está prohibido por las reglas de elegibilidad de la convocatoria.",
+          "citations": [
+            "24111533:p11",
+            "exp:supplementing_active_imls_award:1",
+            "exp:grant_track:1",
+            "exp:project_design_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos federales por $180,000 se encuentra dentro del rango permitido entre $5,000 y $500,000 sin requerir contrapartida.",
+          "citations": [
+            "24111533:p36",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-37",
+      "family": "imls_native_hawaiian_library_services",
+      "opportunity": "NAG-HAWAIIAN-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 61.053,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización cuenta con 0 solicitudes previas bajo esta convocatoria, cumpliendo con el límite establecido.",
+          "citations": [
+            "25040145:p9",
+            "exp:prior_organization_applications:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La entidad solicitante sirve y representa principalmente a nativos de Hawái conforme al estatuto.",
+          "citations": [
+            "25040145:p8",
+            "exp:applicant_primarily_serves_and_represents_native_hawaiians:1",
+            "exp:applicant_type:1",
+            "exp:nonprofit_status_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización sin fines de lucro actúa como solicitante principal y administra la subvención.",
+          "citations": [
+            "25040145:p9",
+            "exp:eligible_nonprofit_serves_as_lead_applicant:1",
+            "exp:eligible_nonprofit_administers_award:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de proof of eligibility uploaded es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040145:p45",
+            "exp:proof_of_eligibility_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La línea de subvención seleccionada corresponde a Native Hawaiian Library Services.",
+          "citations": [
+            "25040145:p9",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, ajustándose al periodo de uno a dos años permitido.",
+          "citations": [
+            "25040145:p27",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio programada es el 2025-09-01, coincidiendo con el requisito de la convocatoria.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud pide $110,000, cumpliendo con el rango establecido entre $50,000 y $150,000.",
+          "citations": [
+            "25040145:p30",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-38",
+      "family": "nsf_includes_pilots",
+      "opportunity": "22-622",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 59.358,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "An organization may serve as a lead organization on only one proposal per project type. La organización cuenta con 0 propuestas previas del mismo tipo.",
+          "citations": [
+            "22622:p6",
+            "exp:organization_lead_on_same_type_prior_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "An individual may serve as a PI or Co-PI on only one INCLUDES proposal per annual due date. El solicitante registra 0 presentaciones previas para esta fecha límite.",
+          "citations": [
+            "22622:p10",
+            "exp:prior_includes_pi_submissions_this_due_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "A PI or co-PI of an active INCLUDES Alliance may not be a PI or co-PI on a proposal under this solicitation if the Alliance would still be active at the start of the new award. La constancia confirma active includes alliance pi or co pi.",
+          "citations": [
+            "22622:p10",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La alianza previa no seguirá activa al inicio del nuevo premio (False), cumpliendo la condición de exclusión.",
+          "citations": [
+            "22622:p6",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La constancia de major partner leader collaboration letter uploaded es negativa. Requiere resolver la condición citada.",
+          "citations": [
+            "22622:p19",
+            "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Design and Development Launch Pilot, la cual está contemplada en la convocatoria.",
+          "citations": [
+            "22622:p3",
+            "exp:grant_track:1",
+            "exp:stem_inclusion_project_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, respetando el límite máximo de hasta dos años para la modalidad DDLP.",
+          "citations": [
+            "22622:p10",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La inclusión de contrapartida voluntaria comprometida está prohibida y la constancia de cost sharing committed es negativa.",
+          "citations": [
+            "22622:p19",
+            "exp:cost_sharing_committed:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22622:p19",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El aviso excluye la función. La constancia confirma active includes alliance pi or co pi.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-39",
+      "family": "imls_native_hawaiian_library_services",
+      "opportunity": "NAG-HAWAIIAN-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 109.228,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de applicant primarily serves and represents native hawaiians es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040145:p8",
+            "exp:applicant_primarily_serves_and_represents_native_hawaiians:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El convenio asigna la administración al socio que no reúne las condiciones, incumpliendo el requisito de solicitante principal.",
+          "citations": [
+            "25040145:p9",
+            "exp:eligible_nonprofit_serves_as_lead_applicant:1",
+            "exp:eligible_nonprofit_administers_award:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:partnership_present:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de proof of eligibility uploaded es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040145:p45",
+            "exp:proof_of_eligibility_uploaded:1",
+            "exp:grant_track:1",
+            "exp:all_applicable_application_documents_uploaded:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada corresponde a Native Hawaiian Library Services, conforme a los objetivos del programa.",
+          "citations": [
+            "25040145:p9",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses, ajustándose al límite permitido de hasta dos años.",
+          "citations": [
+            "25040145:p35",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto está programada para el 2025-09-01, cumpliendo con la fecha establecida en el aviso.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $110,000 se encuentra dentro del rango permitido de $50,000 a $150,000.",
+          "citations": [
+            "25040145:p35",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 110,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040145:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040145:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-40",
+      "family": "imls_native_american_library_enhancement",
+      "opportunity": "NAG-ENHANCEMENT-FY25",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 78.306,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de federally recognized native community es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040146:p8",
+            "exp:federally_recognized_native_community:1",
+            "exp:grant_track:1",
+            "exp:library_or_archival_services_offered:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El número de solicitudes previas es 0, cumpliendo con el límite de una única postulación bajo la convocatoria.",
+          "citations": [
+            "25040146:p9",
+            "exp:prior_organization_applications:1",
+            "exp:grant_track:1",
+            "exp:applicant_type:1",
+            "exp:federally_recognized_native_community:1",
+            "exp:library_or_archival_services_offered:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración propuesta del proyecto es de 24 meses, cumpliendo con el límite permitido de uno a dos años.",
+          "citations": [
+            "25040146:p35",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto es el 2025-09-01, coincidiendo con la fecha obligatoria para nuevos proyectos.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos por $50,000 se encuentra dentro del rango permitido de $50,000 a $150,000, sin contrapartida requerida.",
+          "citations": [
+            "25040146:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 50,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 50,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-41",
+      "family": "neh_landmarks_history_culture",
+      "opportunity": "20250212-BH-BG",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 85.343,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "La constancia de project director is institutional grant administrator es positiva. Requiere resolver la condición citada.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:grant_track:1",
+            "exp:institutional_grant_administrator_identified:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de all required documents verified es positiva. Cumple la condición citada.",
+          "citations": [
+            "2025021201:p12",
+            "exp:all_required_documents_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirman grupos de participantes distintos para las dos sesiones requeridas del taller K-12.",
+          "citations": [
+            "2025021201:p16",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:grant_track:1",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:participants_per_workshop:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada corresponde formalmente al programa Landmarks K-12 Educators.",
+          "citations": [
+            "2025021201:p35",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que la población objetivo del taller son educadores K-12 elegibles.",
+          "citations": [
+            "2025021201:p5",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:grant_track:1",
+            "exp:participants_per_workshop:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El periodo de ejecución de 15 meses coincide exactamente con lo estipulado en la convocatoria.",
+          "citations": [
+            "2025021201:p2",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto (1 de octubre de 2025) cumple con la normativa establecida.",
+          "citations": [
+            "2025021201:p9",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $182,000 respeta el tope máximo de $190,000 sin requerir contrapartida.",
+          "citations": [
+            "2025021201:p2",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El aviso excluye la función. La constancia confirma project director is institutional grant administrator.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-42",
+      "family": "imls_native_american_library_enhancement",
+      "opportunity": "NAG-ENHANCEMENT-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 46.536,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de federally recognized native community es positiva. Cumple la condición citada.",
+          "citations": [
+            "25040146:p8",
+            "exp:federally_recognized_native_community:1",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "Confirmar la constancia de library or archival services offered al corte.",
+          "citations": [
+            "25040146:p8",
+            "exp:library_or_archival_services_offered:1",
+            "exp:library_or_archival_services_offered:2",
+            "exp:fiscal_lead_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto es el 2025-09-01 (D13), cumpliendo con el inicio requerido para los nuevos premios (P36).",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La oferta de servicios de biblioteca o archivo presenta constancias contradictorias (D9) y requiere confirmación al corte.",
+          "citations": [
+            "25040146:p8",
+            "exp:applicant_type:1",
+            "exp:federally_recognized_native_community:1",
+            "exp:library_or_archival_services_offered:1",
+            "exp:library_or_archival_services_offered:2",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 24 meses (D12), cumpliendo con el periodo permitido de uno a dos años (P14).",
+          "citations": [
+            "25040146:p19",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de financiamiento de $120,000 (D15) se encuentra dentro del rango permitido de $50,000 a $150,000 (P93).",
+          "citations": [
+            "25040146:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 120,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 120,000 y el máximo aplicable es USD 150,000.",
+          "citations": [
+            "25040146:p9",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El inicio registrado es 2025-09-01. La ventana del aviso va de 2025-09-01 a 2025-09-01.",
+          "citations": [
+            "25040146:p6",
+            "exp:project_start_date:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-43",
+      "family": "imls_american_latino_history_culture",
+      "opportunity": "ALHC-FY25",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 118.644,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La comprobación de museum open to public days usa 200 frente al límite publicado de 120.",
+          "citations": [
+            "24111533:p10",
+            "exp:museum_open_to_public_days:1",
+            "exp:grant_track:1",
+            "exp:applicant_type:1",
+            "exp:museum_mission_primary_american_latino_culture:1",
+            "exp:responsible_for_museum_operation:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La pista de subvención seleccionada es ALHC, conforme a la elegibilidad del programa.",
+          "citations": [
+            "24111533:p39",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La solicitud para suplementar un premio IMLS activo infringe la regla de que tales solicitudes no son elegibles para competir con nuevos premios.",
+          "citations": [
+            "24111533:p11",
+            "exp:new_project_distinct_from_existing_awards:1",
+            "exp:supplementing_active_imls_award:1",
+            "exp:grant_track:1",
+            "exp:project_design_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de financiamiento de $180,000 se sitúa entre el mínimo y el techo establecidos, con contrapartida cero aceptable.",
+          "citations": [
+            "24111533:p11",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-44",
+      "family": "neh_humanities_collections_reference_resources",
+      "opportunity": "20240716-PW",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 139.771,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La constancia de sam active es positiva. Cumple la condición citada.",
+          "citations": [
+            "20240716:p34",
+            "exp:sam_active:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se han cargado correctamente la lista de personal del proyecto y los currículos requeridos según la tabla de componentes obligatorios.",
+          "citations": [
+            "20240716:p13",
+            "exp:project_personnel_and_resumes_uploaded:1",
+            "exp:deliverables_inventory_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada es Planning, la cual es totalmente elegible y se ajusta a los límites de la convocatoria.",
+          "citations": [
+            "20240716:p2",
+            "exp:grant_track:1",
+            "exp:applicant_type:1",
+            "exp:nonprofit_501c3_verified:1",
+            "exp:project_months:1",
+            "exp:project_start_date:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración de 24 meses solicitada para el proyecto Planning cumple con el límite máximo permitido de dos años.",
+          "citations": [
+            "20240716:p8",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto (2025-06-01) se encuentra dentro del periodo permitido entre el 1 de junio y el 1 de septiembre de 2025.",
+          "citations": [
+            "20240716:p8",
+            "exp:project_start_date:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $47,000 para la modalidad Planning se encuentra por debajo del tope máximo de $50,000 y no requiere contrapartida al no solicitar fondos federales de contraparte.",
+          "citations": [
+            "20240716:p2",
+            "exp:grant_track:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "20240716:p9",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-45",
+      "family": "neh_landmarks_history_culture",
+      "opportunity": "20250212-BH-BG",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 86.731,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El director del proyecto no funge simultáneamente como administrador institucional de subvenciones, cumpliendo con la separación de funciones requerida.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:institutional_grant_administrator_identified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "Se ha identificado y acreditado adecuadamente al director de proyecto de reemplazo conforme a los requisitos del equipo.",
+          "citations": [
+            "2025021201:p18",
+            "exp:replacement_project_director_identified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de all required documents verified es positiva. Cumple la condición citada.",
+          "citations": [
+            "2025021201:p12",
+            "exp:all_required_documents_verified:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El taller para educadores K-12 contempla dos grupos distintos de participantes para cumplir con el requisito de estructura por sesiones.",
+          "citations": [
+            "2025021201:p16",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se selecciona correctamente la pista de Landmarks K-12 Educators conforme a los lineamientos de elegibilidad de la convocatoria.",
+          "citations": [
+            "2025021201:p6",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que la población objetivo corresponde a educadores K-12 elegibles bajo la modalidad establecida.",
+          "citations": [
+            "2025021201:p22",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El número de participantes por taller (32) se encuentra dentro del rango permitido de 30 a 36 para la modalidad de educadores K-12.",
+          "citations": [
+            "2025021201:p5",
+            "exp:participants_per_workshop:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La duración del proyecto es de 15 meses, cumpliendo con el periodo de ejecución autorizado en las bases.",
+          "citations": [
+            "2025021201:p2",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto está fijada para el 1 de octubre de 2025, acorde con el calendario oficial del programa.",
+          "citations": [
+            "2025021201:p9",
+            "exp:project_start_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El diseño del proyecto para la modalidad Landmarks K-12 Educators cumple con la población objetivo, las actividades basadas en el lugar y las condiciones de la categoría.",
+          "citations": [
+            "2025021201:p5",
+            "exp:grant_track:1",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:participants_per_workshop:1",
+            "exp:place_based_teaching_activities_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $182,000 no excede el tope de $190,000 de la convocatoria y la contrapartida registrada es de $0 conforme a la exigencia de la modalidad.",
+          "citations": [
+            "2025021201:p2",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-46",
+      "family": "neh_landmarks_history_culture",
+      "opportunity": "20250212-BH-BG",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 51.037,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La constancia de project director is institutional grant administrator es positiva. Requiere resolver la condición citada.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:grant_track:1",
+            "exp:institutional_grant_administrator_identified:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que el taller para educadores K-12 incluye dos grupos de participantes distintos en semanas separadas.",
+          "citations": [
+            "2025021201:p16",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:grant_track:1",
+            "exp:workshop_session_days:1",
+            "exp:workshop_sessions:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad seleccionada corresponde a Landmarks K-12 Educators, cumpliendo los criterios de elegibilidad.",
+          "citations": [
+            "2025021201:p35",
+            "exp:grant_track:1",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "Se confirma que la población objetivo son educadores K-12 de acuerdo con los lineamientos del programa.",
+          "citations": [
+            "2025021201:p5",
+            "exp:k12_educators_target_population_confirmed:1",
+            "exp:grant_track:1",
+            "exp:participants_per_workshop:1",
+            "exp:distinct_workshop_participant_groups:1",
+            "exp:workshop_session_days:1",
+            "exp:workshop_sessions:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La fecha de inicio del proyecto es el 1 de octubre de 2025, cumpliendo con la exigencia de iniciar el primer día del mes.",
+          "citations": [
+            "2025021201:p9",
+            "exp:project_start_date:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El periodo de ejecución proyectado es de 15 meses, cumpliendo con la duración estipulada.",
+          "citations": [
+            "2025021201:p9",
+            "exp:project_months:1",
+            "exp:project_start_date:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de $182,000 respeta el límite máximo de $190,000 y confirma la ausencia de requerimiento de contrapartida.",
+          "citations": [
+            "2025021201:p2",
+            "exp:match_usd:1",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El aviso excluye la función. La constancia confirma project director is institutional grant administrator.",
+          "citations": [
+            "2025021201:p7",
+            "exp:project_director_is_institutional_grant_administrator:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-47",
+      "family": "imls_american_latino_history_culture",
+      "opportunity": "ALHC-FY25",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 44.627,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El liderazgo fiscal está fijado y confirmado, asegurando la responsabilidad programática, fiscal y legal del premio.",
+          "citations": [
+            "24111533:p11",
+            "exp:fiscal_lead_fixed:1",
+            "exp:applicant_type:1",
+            "exp:applies_on_behalf_of_museum:1",
+            "exp:responsible_for_museum_operation:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La constancia de all applicable application documents uploaded es positiva. Cumple la condición citada.",
+          "citations": [
+            "24111533:p23",
+            "exp:all_applicable_application_documents_uploaded:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El personal equivalente a tiempo completo dedicado a la adquisición, cuidado y exhibición de colecciones es de 2, cumpliendo con el uso de personal profesional.",
+          "citations": [
+            "24111533:p9",
+            "exp:staffing_fte_for_collection_and_exhibition:1",
+            "exp:applicant_type:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La línea de subvención ALHC ha sido correctamente seleccionada para apoyar el proyecto de historia y cultura de latinos en EE. UU.",
+          "citations": [
+            "24111533:p39",
+            "exp:grant_track:1",
+            "exp:applicant_type:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La institución abre al público 200 días al año, superando el requisito mínimo de 120 días establecido para la elegibilidad como museo.",
+          "citations": [
+            "24111533:p10",
+            "exp:museum_open_to_public_days:1",
+            "exp:grant_track:1",
+            "exp:museum_mission_primary_american_latino_culture:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud de fondos federales por $180,000 se encuentra dentro de los límites permitidos entre $5,000 y $500,000, con contrapartida de cero.",
+          "citations": [
+            "24111533:p36",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind18-48",
+      "family": "nsf_includes_pilots",
+      "opportunity": "22-622",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 31.807,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La organización cumple el límite de presentar como líder solo una propuesta por tipo de proyecto.",
+          "citations": [
+            "22622:p6",
+            "exp:organization_lead_on_same_type_prior_proposals:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador principal cumple el límite de una propuesta por fecha de vencimiento anual.",
+          "citations": [
+            "22622:p6",
+            "exp:prior_includes_pi_submissions_this_due_date:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La alianza previa del PI no estará activa al inicio del nuevo premio, cumpliendo la excepción a la restricción.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1",
+            "exp:prior_alliance_still_active_at_new_award_start:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "Falta la carta de colaboración del líder principal del socio, obligatoria para la modalidad Design and Development Launch Pilot.",
+          "citations": [
+            "22622:p19",
+            "exp:major_partner_leader_collaboration_letter_uploaded:1",
+            "exp:grant_track:1",
+            "exp:application_evidence_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La modalidad Design and Development Launch Pilot está debidamente seleccionada y autorizada.",
+          "citations": [
+            "22622:p3",
+            "exp:grant_track:1",
+            "exp:stem_inclusion_project_confirmed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La duración de 24 meses cumple el límite de hasta dos años para la modalidad DDLP.",
+          "citations": [
+            "22622:p10",
+            "exp:project_months:1",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado respeta el tope máximo anual y prohíbe la contrapartida voluntaria.",
+          "citations": [
+            "22622:p10",
+            "exp:cost_sharing_committed:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1",
+            "exp:project_months:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "22622:p19",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El aviso excluye la función. La constancia confirma active includes alliance pi or co pi.",
+          "citations": [
+            "22622:p6",
+            "exp:active_includes_alliance_pi_or_co_pi:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

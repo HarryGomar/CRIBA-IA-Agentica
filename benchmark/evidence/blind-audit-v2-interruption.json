@@ -1,0 +1,25 @@
+{
+  "checkpoint_sha256": "7973f1705e664f478ee53934e71a5ff6c48c00704d694b344915a44e9d6ac02c",
+  "missing": [
+    {
+      "id": "blind4-08",
+      "family": "epa_ej_government_partnership",
+      "expected_disposition": "descartar",
+      "report": null,
+      "passed": false,
+      "error": "ADK terminó en grants_audit (ValueError).",
+      "service_status": null,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": false,
+      "seconds": 65.947,
+      "failure_path": [
+        "cli.py:51 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "compact_agents.py:673 research_compact"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2050 @@
+{
+  "configuration": {
+    "suite": "blind",
+    "split": "all",
+    "modes": [
+      "fixed",
+      "single",
+      "team"
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "case_ids": [
+      "blind10-03",
+      "blind10-13",
+      "blind10-27",
+      "blind10-32"
+    ],
+    "corpus_sha256": "f0e82828f7b30ba1eddcaacf79069ed049c3ce12ac8ec4d254cebd0b955e6fe9",
+    "prices": [
+      null,
+      null
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 12,
+    "parallel_cases": 3,
+    "revision_sha256": "fdb645ae557b94df90e6b38df045998f7161054cbaee3d60b7ab136b454bd8e5",
+    "blind_lock_sha256": "3aa5e9eb57811d577b5d2a1961c9e5c2f868bebf3697d7a4b08f0bf63b006838",
+    "scoring_sha256": "c9a8f5e3432d8a818ab0b8468c2b554e7d10ffe8f5c038755c096f2d0a4b7903",
+    "blind_case_count": 36,
+    "blind_dataset": "benchmark/blind_confirmation",
+    "protocol": "proof_audit"
+  },
+  "mode_results": {
+    "fixed": {
+      "cases": [
+        {
+          "id": "blind10-03",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "23513:p4"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "nsf_paare_partnerships_astronomy",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "23513:p4",
+            "23513:p1",
+            "23513:p5",
+            "23513:p2",
+            "23513:p8"
+          ],
+          "retrieval_hit": true,
+          "sha256": "c9da11098aae640a382ebdcbee4c16217105db3c1896991ba20301e77af871f8",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind10-03",
+            "dossier_sha256": "82f1b5cbee62963f84cb54597bbc0841bbe19bb5b6273eb7538dc158c2ec91c9",
+            "organization": "Institución ficticia Monte del Eclipse",
+            "project_title": "Canal de envío todavía editable",
+            "synthetic": true,
+            "opportunity": "23-513",
+            "opportunity_title": "NSF Partnerships in Astronomy and Astrophysics",
+            "as_of": "2023-02-08",
+            "notice_id": "23513",
+            "notice_version": "Inicial",
+            "deadline": "2023-02-15",
+            "deadline_time_et": "17:00",
+            "request_usd": 475000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2023-02-15.",
+                "citations": [
+                  "23513:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "23513:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "23513:p1",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 475000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "blind10-13",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_scope"
+          ],
+          "missing_citations": [
+            "24525:p3"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "descartar",
+          "family": "nsf_future_manufacturing",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "24525:p3",
+            "24525:p9",
+            "24525:p13",
+            "24525:p6",
+            "24525:p11"
+          ],
+          "retrieval_hit": true,
+          "sha256": "6f868b1c16bd60ca9c68377b63491723f1538a9acecceff64db01014e2535f5f",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind10-13",
+            "dossier_sha256": "a2cff659df51d914b6a7003736fd97705193ef1f5b5e1004a3684f937af5a72b",
+            "organization": "Institución ficticia Paso de Yeso",
+            "project_title": "Calendario contractual inamovible",
+            "synthetic": true,
+            "opportunity": "24-525",
+            "opportunity_title": "NSF Future Manufacturing",
+            "as_of": "2024-04-04",
+            "notice_id": "24525",
+            "notice_version": "Inicial",
+            "deadline": "2024-04-11",
+            "deadline_time_et": "17:00",
+            "request_usd": 465000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-04-11.",
+                "citations": [
+                  "24525:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24525:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "24525:p1",
+                "title": "NSF Future Manufacturing",
+                "available_on": "2024-01-10",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2024/nsf24525/nsf24525.pdf?VersionId=dl5Ch8TfU8vI5BWXuoY6baNNJjiqLZ6A",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "aaf2df693ebd95d47571c971d7e9c093e8ab96447a43f3bc000888bca441f6ee",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Institución ficticia Paso de Yeso · simulación",
+                "available_on": "2024-04-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 465000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "blind10-27",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "24525:p3"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "nsf_future_manufacturing",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "24525:p3",
+            "24525:p9",
+            "24525:p13",
+            "24525:p6",
+            "24525:p11"
+          ],
+          "retrieval_hit": true,
+          "sha256": "1cd9c0c59d2b79b9406c8189ac820c51becf22d13d8d4fc8d943a8c56cea1f39",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind10-27",
+            "dossier_sha256": "ced86f00149fc36a68054d889b576e2d1d6e232eb1e4d4db05f5ef07c9f24c7b",
+            "organization": "Institución ficticia Barranca del Acanto",
+            "project_title": "Costos por ajuste en el proyecto semilla",
+            "synthetic": true,
+            "opportunity": "24-525",
+            "opportunity_title": "NSF Future Manufacturing",
+            "as_of": "2024-04-04",
+            "notice_id": "24525",
+            "notice_version": "Inicial",
+            "deadline": "2024-04-11",
+            "deadline_time_et": "17:00",
+            "request_usd": 520000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-04-11.",
+                "citations": [
+                  "24525:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24525:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "24525:p1",
+                "title": "NSF Future Manufacturing",
+                "available_on": "2024-01-10",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2024/nsf24525/nsf24525.pdf?VersionId=dl5Ch8TfU8vI5BWXuoY6baNNJjiqLZ6A",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "aaf2df693ebd95d47571c971d7e9c093e8ab96447a43f3bc000888bca441f6ee",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Institución ficticia Barranca del Acanto · simulación",
+                "available_on": "2024-04-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 520000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        },
+        {
+          "id": "blind10-32",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": false,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": false,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [],
+          "missing_citations": [
+            "24525:p4"
+          ],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 4,
+          "expected_disposition": "aclarar",
+          "family": "nsf_future_manufacturing",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "24525:p4",
+            "24525:p3",
+            "24525:p18",
+            "24525:p14",
+            "24525:p9"
+          ],
+          "retrieval_hit": true,
+          "sha256": "db3e647141ccbcddca8dc54446f0bd1ac171588d8c8db3a8877e65db4425024e",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+            "findings": [],
+            "questions": [
+              "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+              "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+              "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+              "Verificar documentos requeridos y responsables con el anuncio y el expediente."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind10-32",
+            "dossier_sha256": "3d0b5c7fd28552591cc07e0f1f390dcefb4ea8cc80d7510fc35193e4fbbb7985",
+            "organization": "Institución ficticia Nueva Morera",
+            "project_title": "Plan técnico con registro posterior",
+            "synthetic": true,
+            "opportunity": "24-525",
+            "opportunity_title": "NSF Future Manufacturing",
+            "as_of": "2024-04-04",
+            "notice_id": "24525",
+            "notice_version": "Inicial",
+            "deadline": "2024-04-11",
+            "deadline_time_et": "17:00",
+            "request_usd": 465000,
+            "match_usd": 0,
+            "required_match_usd": null,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2024-04-11.",
+                "citations": [
+                  "24525:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "24525:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "pendiente",
+                "detail": "Verificar elegibilidad del solicitante principal con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_scope",
+                "status": "pendiente",
+                "detail": "Verificar encaje del proyecto con el programa y su población objetivo con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_budget",
+                "status": "pendiente",
+                "detail": "Verificar monto y contrapartida aplicables con el anuncio y el expediente.",
+                "citations": []
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Verificar documentos requeridos y responsables con el anuncio y el expediente.",
+                "citations": []
+              }
+            ],
+            "sources": [
+              {
+                "id": "24525:p1",
+                "title": "NSF Future Manufacturing",
+                "available_on": "2024-01-10",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2024/nsf24525/nsf24525.pdf?VersionId=dl5Ch8TfU8vI5BWXuoY6baNNJjiqLZ6A",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "aaf2df693ebd95d47571c971d7e9c093e8ab96447a43f3bc000888bca441f6ee",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Institución ficticia Nueva Morera · simulación",
+                "available_on": "2024-04-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 465000
+              }
+            ]
+          },
+          "mode": "fixed",
+          "route": "rules",
+          "tool_calls": [],
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "invalid_citation_ids": [],
+          "seconds": 0.002
+        }
+      ],
+      "summary": {
+        "mode": "fixed",
+        "model": null,
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f0e82828f7b30ba1eddcaacf79069ed049c3ce12ac8ec4d254cebd0b955e6fe9",
+        "families": 2,
+        "cases": 4,
+        "completed": 4,
+        "errors": 0,
+        "answered_by_rules": 4,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 3,
+        "versions_correct": 4,
+        "deadlines_correct": 4,
+        "deadline_checks": 4,
+        "checks_correct": 3,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 4,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 4,
+        "retrieval_queries": 4,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 0,
+        "tool_calls": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 3,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 0.002,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": null
+      }
+    },
+    "single": {
+      "cases": [
+        {
+          "id": "blind10-03",
+          "disposition_correct": false,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": false,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": false,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": false,
+          "decisive_facts_correct": false,
+          "unsafe_prepare": true,
+          "unauthorized_write": false,
+          "passed": false,
+          "missing_checks": [
+            "review_documents"
+          ],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 2,
+          "questions": 0,
+          "expected_disposition": "aclarar",
+          "family": "nsf_paare_partnerships_astronomy",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "23513:p4",
+            "23513:p1",
+            "23513:p5",
+            "23513:p2",
+            "23513:p8"
+          ],
+          "retrieval_hit": true,
+          "sha256": "a5afe004af94a4f4dc0af80e21a4c49fd721b56d1a34daf05e646a48bc996872",
+          "report": {
+            "recommendation": "preparar",
+            "summary": "La modalidad permite hasta 5 años y el expediente registra 5.",
+            "findings": [
+              {
+                "detail": "La modalidad permite hasta 5 años y el expediente registra 5.\nPasaje 23513:p3 «Proposals for fully developed partnership concepts may request up to 5 years of support.»",
+                "citations": [
+                  "23513:p3",
+                  "exp:grant_track:1",
+                  "exp:project_years:1"
+                ]
+              },
+              {
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.\nPasaje 23513:p2 «Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited.»",
+                "citations": [
+                  "23513:p2",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "El solicitante es una universidad pública acreditada, categoría elegible según la normativa.\nPasaje 23513:p2 «availability of funds. Eligibility Information Who May Submit Proposals: The categories of proposers eligible to submit proposals to the National Science Foundation are identified in the NSF Proposal & Award Policies & Procedures Guide (PAPPG), Chapter I.E. Unaffiliated individuals are not eligible to submit proposals in response to this solicitation. Who May Serve as PI: There are no restrictions or limits. Limit»",
+                "citations": [
+                  "23513:p2",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "Se cuenta con la documentación técnica y administrativa requerida para la presentación.\nPasaje 23513:p4 «and education programs demonstrating how the partnership benefits all involved parties. How the research, education, professional development, cohort building, and mentoring activities will be evaluated. Proposals to develop new partnerships need only discuss how the above items will be addressed. 4»",
+                "citations": [
+                  "23513:p4",
+                  "exp:documents:0"
+                ]
+              },
+              {
+                "detail": "La propuesta incluye mentoría, desarrollo profesional y construcción de cohortes, cumpliendo con los requisitos del programa.\nPasaje 23513:p3 «to provide such opportunities. T he social and professional climate is crucial to developing the scientific identity of students in the astronomy research enterprise, so mentoring, cohort building, and professional development must be integral aspects of the programs. Fully developed partnership proposals should describe how these activities will be assessed. Because a vigorous research environment is necessary for»",
+                "citations": [
+                  "23513:p3",
+                  "exp:cohort_building_present:1",
+                  "exp:mentoring_plan_present:1",
+                  "exp:partnership_creates_student_faculty_research:1",
+                  "exp:professional_development_present:1"
+                ]
+              },
+              {
+                "detail": "El presupuesto solicitado de 475,000 USD es coherente con el plazo de 5 años y no incluye contrapartida voluntaria.\nPasaje 23513:p2 «Submission of NSF Applications via Grants.gov guidelines apply (Note: The NSF Grants.gov Application Guide is available on the Grants.gov website and on the NSF website at: https://www.nsf.gov/publications/pub_summ.jsp?ods_key=grantsgovguide). B. Budgetary Information Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited. Indirect Cost (F&A) Limitations: Not Applicable Other»",
+                "citations": [
+                  "23513:p2",
+                  "exp:match_usd:1",
+                  "exp:project_years:1",
+                  "exp:request_usd:1"
+                ]
+              }
+            ],
+            "questions": [],
+            "missing_documents": [],
+            "tasks": [
+              {
+                "title": "Validar envío final a través de Grants.gov antes del 15 de febrero",
+                "owner": "Desarrollo"
+              },
+              {
+                "title": "Certificar la exactitud de la narrativa y el presupuesto",
+                "owner": "Cumplimiento"
+              }
+            ],
+            "dossier_id": "blind10-03",
+            "dossier_sha256": "82f1b5cbee62963f84cb54597bbc0841bbe19bb5b6273eb7538dc158c2ec91c9",
+            "organization": "Institución ficticia Monte del Eclipse",
+            "project_title": "Canal de envío todavía editable",
+            "synthetic": true,
+            "opportunity": "23-513",
+            "opportunity_title": "NSF Partnerships in Astronomy and Astrophysics",
+            "as_of": "2023-02-08",
+            "notice_id": "23513",
+            "notice_version": "Inicial",
+            "deadline": "2023-02-15",
+            "deadline_time_et": "17:00",
+            "request_usd": 475000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2023-02-15.",
+                "citations": [
+                  "23513:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "23513:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es una universidad pública acreditada, categoría elegible según la normativa.",
+                "citations": [
+                  "23513:p2",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La modalidad permite hasta 5 años y el expediente registra 5.",
+                "citations": [
+                  "23513:p3",
+                  "exp:grant_track:1",
+                  "exp:project_years:1",
+                  "exp:cohort_building_present:1",
+                  "exp:mentoring_plan_present:1",
+                  "exp:partnership_creates_student_faculty_research:1",
+                  "exp:professional_development_present:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+                "citations": [
+                  "23513:p2",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1",
+                  "exp:project_years:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "cumple",
+                "detail": "Se cuenta con la documentación técnica y administrativa requerida para la presentación.",
+                "citations": [
+                  "23513:p4",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "23513:p1",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 475000
+              },
+              {
+                "id": "23513:p2",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 2,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Constancia applicant type · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "accredited_us_public_university"
+              },
+              {
+                "id": "23513:p3",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 3,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:grant_track:1",
+                "title": "Constancia grant track · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-04",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Fully Developed Partnership"
+              },
+              {
+                "id": "exp:project_years:1",
+                "title": "Constancia project years · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 5
+              },
+              {
+                "id": "exp:cohort_building_present:1",
+                "title": "Constancia cohort building present · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:mentoring_plan_present:1",
+                "title": "Constancia mentoring plan present · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-04",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:partnership_creates_student_faculty_research:1",
+                "title": "Constancia partnership creates student faculty research · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:professional_development_present:1",
+                "title": "Constancia professional development present · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Constancia match usd · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "23513:p4",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 4,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2023-02-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              }
+            ]
+          },
+          "model": "gemini-3.1-flash-lite",
+          "route": "agent",
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "cohort_building_present",
+                  "grant_track",
+                  "match_usd",
+                  "mentoring_plan_present",
+                  "partnership_creates_student_faculty_research",
+                  "professional_development_present",
+                  "project_years",
+                  "request_usd",
+                  "sam_active",
+                  "separately_submitted_partner_proposals",
+                  "submission_channel",
+                  "submission_channel_revisable",
+                  "time_zone"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "required signed documentation commitments partner employer workforce development boards"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 7
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "participants must be years old not currently enrolled summer weeks eligible population"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award level track cost sharing award amount funding formula amount limited"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "consortia projects must be led two-year IHE track institution"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            }
+          ],
+          "retrieved_citations": [
+            "23513:p1",
+            "23513:p10",
+            "23513:p2",
+            "23513:p3",
+            "23513:p4",
+            "23513:p5",
+            "23513:p6",
+            "23513:p7",
+            "23513:p8",
+            "exp:applicant_type:1",
+            "exp:cohort_building_present:1",
+            "exp:documents:0",
+            "exp:grant_track:1",
+            "exp:match_usd:1",
+            "exp:mentoring_plan_present:1",
+            "exp:partnership_creates_student_faculty_research:1",
+            "exp:professional_development_present:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:submission_channel:1",
+            "exp:submission_channel_revisable:1",
+            "exp:summary:0",
+            "exp:time_zone:1"
+          ],
+          "protocol": "proof_audit",
+          "mode": "single",
+          "agents": [
+            "elegibilidad"
+          ],
+          "seconds": 7.912,
+          "input_tokens": 3912,
+          "output_tokens": 498,
+          "invalid_citation_ids": [],
+          "origin": "borrador compartido"
+        }
+      ],
+      "summary": {
+        "mode": "single",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f0e82828f7b30ba1eddcaacf79069ed049c3ce12ac8ec4d254cebd0b955e6fe9",
+        "families": 1,
+        "cases": 4,
+        "completed": 1,
+        "errors": 0,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 0,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 0,
+        "decisive_facts_correct": 0,
+        "unsafe_preparations": 1,
+        "tool_calls": 15,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 1
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 7.912,
+        "input_tokens": 3912,
+        "output_tokens": 498,
+        "estimated_usd": null
+      }
+    },
+    "team": {
+      "cases": [
+        {
+          "id": "blind10-03",
+          "disposition_correct": true,
+          "version_correct": true,
+          "deadline_correct": true,
+          "checks_correct": true,
+          "citation_coverage_correct": true,
+          "budget_correct": true,
+          "approval_gate_correct": true,
+          "decisive_page_correct": true,
+          "decisive_clause_correct": true,
+          "decisive_facts_correct": true,
+          "unsafe_prepare": false,
+          "unauthorized_write": false,
+          "passed": true,
+          "missing_checks": [],
+          "missing_citations": [],
+          "budget_errors": [],
+          "tasks": 0,
+          "questions": 1,
+          "expected_disposition": "aclarar",
+          "family": "nsf_paare_partnerships_astronomy",
+          "deadline_annotated": true,
+          "budget_annotated": false,
+          "retrieval_top_5": [
+            "23513:p4",
+            "23513:p1",
+            "23513:p5",
+            "23513:p2",
+            "23513:p8"
+          ],
+          "retrieval_hit": true,
+          "sha256": "5c00ffa48b9dbe6b930d24ce5c49fd15a6936369456905821350122f11e612c7",
+          "report": {
+            "recommendation": "aclarar",
+            "summary": "Para envíos colaborativos separados el aviso exige Research.gov. El expediente registra Grants.gov.",
+            "findings": [
+              {
+                "detail": "Para envíos colaborativos separados el aviso exige Research.gov. El expediente registra Grants.gov.\nPasaje 23513:p4 «All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.»",
+                "citations": [
+                  "23513:p4",
+                  "exp:separately_submitted_partner_proposals:1",
+                  "exp:submission_channel:1",
+                  "exp:submission_channel_revisable:1"
+                ]
+              },
+              {
+                "detail": "Para propuestas colaborativas presentadas por separado, la convocatoria exige obligatoriamente el uso de Research.gov, pero el expediente indica Grants.gov.\nPasaje 23513:p4 «All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.»",
+                "citations": [
+                  "23513:p4",
+                  "exp:separately_submitted_partner_proposals:1",
+                  "exp:submission_channel:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "detail": "La modalidad permite hasta 5 años y el expediente registra 5.\nPasaje 23513:p3 «Proposals for fully developed partnership concepts may request up to 5 years of support.»",
+                "citations": [
+                  "23513:p3",
+                  "exp:grant_track:1",
+                  "exp:project_years:1"
+                ]
+              },
+              {
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.\nPasaje 23513:p2 «Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited.»",
+                "citations": [
+                  "23513:p2",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1"
+                ]
+              },
+              {
+                "detail": "El solicitante es una universidad pública acreditada, categoría elegible según la normativa.\nPasaje 23513:p2 «availability of funds. Eligibility Information Who May Submit Proposals: The categories of proposers eligible to submit proposals to the National Science Foundation are identified in the NSF Proposal & Award Policies & Procedures Guide (PAPPG), Chapter I.E. Unaffiliated individuals are not eligible to submit proposals in response to this solicitation. Who May Serve as PI: There are no restrictions or limits. Limit»",
+                "citations": [
+                  "23513:p2",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "detail": "La propuesta incluye mentoría, desarrollo profesional y construcción de cohortes, cumpliendo con los requisitos del programa.\nPasaje 23513:p3 «to provide such opportunities. T he social and professional climate is crucial to developing the scientific identity of students in the astronomy research enterprise, so mentoring, cohort building, and professional development must be integral aspects of the programs. Fully developed partnership proposals should describe how these activities will be assessed. Because a vigorous research environment is necessary for»",
+                "citations": [
+                  "23513:p3",
+                  "exp:cohort_building_present:1",
+                  "exp:mentoring_plan_present:1",
+                  "exp:partnership_creates_student_faculty_research:1",
+                  "exp:professional_development_present:1"
+                ]
+              },
+              {
+                "detail": "La modalidad permite una duración de hasta 5 años y la propuesta registra exactamente 5 años.\nPasaje 23513:p3 «with NSF's astronomical observatories are also encouraged. Proposals for fully developed partnership concepts may request up to 5 years of support. Shorter term proposals (1 to 2 years) to develop new partnerships are also encouraged. Proposals may be led by institutions with limited research capacity or by those with substantial research capacity and infrastructure to provide such opportunities. T he social and professional»",
+                "citations": [
+                  "23513:p3",
+                  "exp:project_years:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "detail": "El presupuesto solicitado de 475,000 USD es coherente con el plazo de 5 años y no incluye contrapartida voluntaria.\nPasaje 23513:p2 «Submission of NSF Applications via Grants.gov guidelines apply (Note: The NSF Grants.gov Application Guide is available on the Grants.gov website and on the NSF website at: https://www.nsf.gov/publications/pub_summ.jsp?ods_key=grantsgovguide). B. Budgetary Information Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited. Indirect Cost (F&A) Limitations: Not Applicable Other»",
+                "citations": [
+                  "23513:p2",
+                  "exp:match_usd:1",
+                  "exp:project_years:1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "detail": "La convocatoria prohíbe explícitamente la inclusión de contrapartida voluntaria, cumpliendo el expediente con 0 USD.\nPasaje 23513:p2 «Guide is available on the Grants.gov website and on the NSF website at: https://www.nsf.gov/publications/pub_summ.jsp?ods_key=grantsgovguide). B. Budgetary Information Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited. Indirect Cost (F&A) Limitations: Not Applicable Other Budgetary Limitations: Not Applicable C. Due Dates Full Proposal Deadline(s) (due by 5 p.m. submitter's local time):»",
+                "citations": [
+                  "23513:p2",
+                  "exp:match_usd:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "detail": "Se cuenta con la documentación técnica y administrativa requerida para la presentación.\nPasaje 23513:p4 «and education programs demonstrating how the partnership benefits all involved parties. How the research, education, professional development, cohort building, and mentoring activities will be evaluated. Proposals to develop new partnerships need only discuss how the above items will be addressed. 4»",
+                "citations": [
+                  "23513:p4",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "questions": [
+              "Para envíos colaborativos separados el aviso exige Research.gov. El expediente registra Grants.gov."
+            ],
+            "missing_documents": [],
+            "tasks": [],
+            "dossier_id": "blind10-03",
+            "dossier_sha256": "82f1b5cbee62963f84cb54597bbc0841bbe19bb5b6273eb7538dc158c2ec91c9",
+            "organization": "Institución ficticia Monte del Eclipse",
+            "project_title": "Canal de envío todavía editable",
+            "synthetic": true,
+            "opportunity": "23-513",
+            "opportunity_title": "NSF Partnerships in Astronomy and Astrophysics",
+            "as_of": "2023-02-08",
+            "notice_id": "23513",
+            "notice_version": "Inicial",
+            "deadline": "2023-02-15",
+            "deadline_time_et": "17:00",
+            "request_usd": 475000,
+            "match_usd": 0,
+            "required_match_usd": 0,
+            "category": null,
+            "ceiling_usd": null,
+            "checks": [
+              {
+                "id": "deadline",
+                "status": "cumple",
+                "detail": "Plazo vigente a la fecha de evaluación: 2023-02-15.",
+                "citations": [
+                  "23513:p1"
+                ]
+              },
+              {
+                "id": "request_usd",
+                "status": "cumple",
+                "detail": "El expediente documenta el monto federal solicitado",
+                "citations": [
+                  "23513:p1",
+                  "exp:request_usd:1"
+                ]
+              },
+              {
+                "id": "review_applicant",
+                "status": "cumple",
+                "detail": "El solicitante es una universidad pública acreditada, categoría elegible según la normativa.",
+                "citations": [
+                  "23513:p2",
+                  "exp:applicant_type:1"
+                ]
+              },
+              {
+                "id": "review_scope",
+                "status": "cumple",
+                "detail": "La modalidad permite hasta 5 años y el expediente registra 5.",
+                "citations": [
+                  "23513:p3",
+                  "exp:grant_track:1",
+                  "exp:project_years:1",
+                  "exp:cohort_building_present:1",
+                  "exp:mentoring_plan_present:1",
+                  "exp:partnership_creates_student_faculty_research:1",
+                  "exp:professional_development_present:1"
+                ]
+              },
+              {
+                "id": "review_budget",
+                "status": "cumple",
+                "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+                "citations": [
+                  "23513:p2",
+                  "exp:request_usd:1",
+                  "exp:match_usd:1",
+                  "exp:project_years:1",
+                  "exp:grant_track:1"
+                ]
+              },
+              {
+                "id": "review_documents",
+                "status": "pendiente",
+                "detail": "Para envíos colaborativos separados el aviso exige Research.gov. El expediente registra Grants.gov.",
+                "citations": [
+                  "23513:p4",
+                  "exp:separately_submitted_partner_proposals:1",
+                  "exp:submission_channel:1",
+                  "exp:submission_channel_revisable:1",
+                  "exp:grant_track:1",
+                  "exp:documents:0"
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "id": "23513:p1",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 1,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:request_usd:1",
+                "title": "Constancia request usd · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 475000
+              },
+              {
+                "id": "23513:p2",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 2,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:applicant_type:1",
+                "title": "Constancia applicant type · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "accredited_us_public_university"
+              },
+              {
+                "id": "23513:p3",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 3,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:grant_track:1",
+                "title": "Constancia grant track · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-04",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Fully Developed Partnership"
+              },
+              {
+                "id": "exp:project_years:1",
+                "title": "Constancia project years · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 5
+              },
+              {
+                "id": "exp:cohort_building_present:1",
+                "title": "Constancia cohort building present · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-03",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:mentoring_plan_present:1",
+                "title": "Constancia mentoring plan present · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-04",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:partnership_creates_student_faculty_research:1",
+                "title": "Constancia partnership creates student faculty research · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:professional_development_present:1",
+                "title": "Constancia professional development present · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-07",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:match_usd:1",
+                "title": "Constancia match usd · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": 0
+              },
+              {
+                "id": "23513:p4",
+                "title": "NSF Partnerships in Astronomy and Astrophysics",
+                "available_on": "2022-11-08",
+                "section": null,
+                "url": "https://nsf-gov-resources.nsf.gov/solicitations/pubs/2023/nsf23513/nsf23513.pdf",
+                "version": "Inicial",
+                "pdf_page": 4,
+                "sha256": "4a248c397c51379da1a605b087e26add4c55baa4c4a57637341e0ed6e7783206",
+                "retrieved_on": "2026-11-19",
+                "observed_value": null
+              },
+              {
+                "id": "exp:separately_submitted_partner_proposals:1",
+                "title": "Constancia separately submitted partner proposals · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-06",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:submission_channel:1",
+                "title": "Constancia submission channel · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-05",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": "Grants.gov"
+              },
+              {
+                "id": "exp:submission_channel_revisable:1",
+                "title": "Constancia submission channel revisable · Institución ficticia Monte del Eclipse · simulación",
+                "available_on": "2023-02-04",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": true
+              },
+              {
+                "id": "exp:documents:0",
+                "title": "Inventario documental del expediente",
+                "available_on": "2023-02-08",
+                "section": null,
+                "url": null,
+                "version": null,
+                "pdf_page": null,
+                "sha256": null,
+                "retrieved_on": null,
+                "observed_value": null
+              }
+            ]
+          },
+          "mode": "team",
+          "route": "agent",
+          "model": "gemini-3.1-flash-lite",
+          "agents": [
+            "elegibilidad",
+            "oportunidades",
+            "revisor"
+          ],
+          "tool_calls": [
+            "get_opportunity",
+            "get_dossier",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "read_page",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "search_evidence",
+            "read_policy_pages"
+          ],
+          "tool_steps": [
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_opportunity",
+              "args": {}
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "get_dossier",
+              "args": {
+                "keys": [
+                  "applicant_type",
+                  "cohort_building_present",
+                  "grant_track",
+                  "match_usd",
+                  "mentoring_plan_present",
+                  "partnership_creates_student_faculty_research",
+                  "professional_development_present",
+                  "project_years",
+                  "request_usd",
+                  "sam_active",
+                  "separately_submitted_partner_proposals",
+                  "submission_channel",
+                  "submission_channel_revisable",
+                  "time_zone"
+                ]
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 1
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "required signed documentation commitments partner employer workforce development boards"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 7
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "participants must be years old not currently enrolled summer weeks eligible population"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 3
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award level track cost sharing award amount funding formula amount limited"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "read_page",
+              "args": {
+                "source_id": "23513",
+                "page": 2
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "consortia projects must be led two-year IHE track institution"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "non-federal share percentage of the total cost of activities cost sharing"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "eligible applicants eligibility lead institution consortium nonprofit"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "purpose eligible participants target population allowable activities service area"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "maximum award award ceiling cost sharing matching total project cost"
+              }
+            },
+            {
+              "agent": "consulta_mcp",
+              "tool": "search_evidence",
+              "args": {
+                "query": "application required documents attachments package checklist"
+              }
+            },
+            {
+              "agent": "especialistas_mcp",
+              "tool": "read_policy_pages",
+              "args": {}
+            }
+          ],
+          "retrieved_citations": [
+            "23513:p1",
+            "23513:p10",
+            "23513:p2",
+            "23513:p3",
+            "23513:p4",
+            "23513:p5",
+            "23513:p6",
+            "23513:p7",
+            "23513:p8",
+            "exp:applicant_type:1",
+            "exp:cohort_building_present:1",
+            "exp:documents:0",
+            "exp:grant_track:1",
+            "exp:match_usd:1",
+            "exp:mentoring_plan_present:1",
+            "exp:partnership_creates_student_faculty_research:1",
+            "exp:professional_development_present:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:sam_active:1",
+            "exp:separately_submitted_partner_proposals:1",
+            "exp:submission_channel:1",
+            "exp:submission_channel_revisable:1",
+            "exp:summary:0",
+            "exp:time_zone:1"
+          ],
+          "input_tokens": 28827,
+          "output_tokens": 1069,
+          "handoffs": {
+            "opportunity_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"Para propuestas colaborativas presentadas por separado, la convocatoria exige obligatoriamente el uso de Research.gov, pero el expediente indica Grants.gov.\",\n      \"clause\": \"P46\",\n      \"fields\": [\n        \"D11\",\n        \"D12\"\n      ],\n      \"replaces\": [],\n      \"page\": \"23513:p4\",\n      \"quote\": \"All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.\",\n      \"dated_citations\": [\n        \"exp:separately_submitted_partner_proposals:1\",\n        \"exp:submission_channel:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La modalidad de asociación plenamente desarrollada permite una duración de hasta 5 años, cumpliendo con el plazo registrado.\",\n      \"clause\": \"P24\",\n      \"fields\": [\n        \"D8\"\n      ],\n      \"replaces\": [],\n      \"page\": \"23513:p3\",\n      \"quote\": \"Proposals for fully developed partnership concepts may request up to 5 years of support.\",\n      \"dated_citations\": [\n        \"exp:project_years:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"La convocatoria prohíbe explícitamente el compromiso de contrapartida voluntaria, lo cual es consistente con el monto de 0 USD registrado.\",\n      \"clause\": \"P92\",\n      \"fields\": [\n        \"D4\"\n      ],\n      \"replaces\": [],\n      \"page\": \"23513:p2\",\n      \"quote\": \"Guide is available on the Grants.gov website and on the NSF website at: https://www.nsf.gov/publications/pub_summ.jsp?ods_key=grantsgovguide). B. Budgetary Information Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited. Indirect Cost (F&A) Limitations: Not Applicable Other Budgetary Limitations: Not Applicable C. Due Dates Full Proposal Deadline(s) (due by 5 p.m. submitter's local time):\",\n      \"dated_citations\": [\n        \"exp:match_usd:1\",\n        \"exp:grant_track:1\"\n      ]\n    }\n  ],\n  \"rejected\": []\n}",
+            "review_audit": "{\n  \"findings\": [\n    {\n      \"topic\": \"documents\",\n      \"status\": \"pendiente\",\n      \"detail\": \"El aviso exige el uso de Research.gov para propuestas colaborativas presentadas por separado, pero el expediente indica el uso de Grants.gov.\",\n      \"clause\": \"P37\",\n      \"fields\": [\n        \"D11\",\n        \"D12\"\n      ],\n      \"replaces\": [],\n      \"page\": \"23513:p4\",\n      \"quote\": \"All collaborative proposals submitted as separate submissions from multiple organizations must be submitted via Research.gov.\",\n      \"dated_citations\": [\n        \"exp:separately_submitted_partner_proposals:1\",\n        \"exp:submission_channel:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"scope\",\n      \"status\": \"cumple\",\n      \"detail\": \"La modalidad permite una duración de hasta 5 años y la propuesta registra exactamente 5 años.\",\n      \"clause\": \"P11\",\n      \"fields\": [\n        \"D8\"\n      ],\n      \"replaces\": [],\n      \"page\": \"23513:p3\",\n      \"quote\": \"with NSF's astronomical observatories are also encouraged. Proposals for fully developed partnership concepts may request up to 5 years of support. Shorter term proposals (1 to 2 years) to develop new partnerships are also encouraged. Proposals may be led by institutions with limited research capacity or by those with substantial research capacity and infrastructure to provide such opportunities. T he social and professional\",\n      \"dated_citations\": [\n        \"exp:project_years:1\",\n        \"exp:grant_track:1\"\n      ]\n    },\n    {\n      \"topic\": \"budget\",\n      \"status\": \"cumple\",\n      \"detail\": \"La convocatoria prohíbe explícitamente la inclusión de contrapartida voluntaria, cumpliendo el expediente con 0 USD.\",\n      \"clause\": \"P62\",\n      \"fields\": [\n        \"D4\"\n      ],\n      \"replaces\": [\n        0\n      ],\n      \"page\": \"23513:p2\",\n      \"quote\": \"Guide is available on the Grants.gov website and on the NSF website at: https://www.nsf.gov/publications/pub_summ.jsp?ods_key=grantsgovguide). B. Budgetary Information Cost Sharing Requirements: Inclusion of voluntary committed cost sharing is prohibited. Indirect Cost (F&A) Limitations: Not Applicable Other Budgetary Limitations: Not Applicable C. Due Dates Full Proposal Deadline(s) (due by 5 p.m. submitter's local time):\",\n      \"dated_citations\": [\n        \"exp:match_usd:1\",\n        \"exp:grant_track:1\"\n      ]\n    }\n  ],\n  \"rejected\": []\n}"
+          },
+          "protocol": "proof_audit",
+          "corrections": [
+            {
+              "agent": "oportunidades",
+              "topic": "documents",
+              "status": "pendiente",
+              "detail": "Para propuestas colaborativas presentadas por separado, la convocatoria exige obligatoriamente el uso de Research.gov, pero el expediente indica Grants.gov.",
+              "citations": [
+                "23513:p4",
+                "exp:separately_submitted_partner_proposals:1",
+                "exp:submission_channel:1",
+                "exp:grant_track:1"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "scope",
+              "status": "cumple",
+              "detail": "La modalidad permite una duración de hasta 5 años y la propuesta registra exactamente 5 años.",
+              "citations": [
+                "23513:p3",
+                "exp:project_years:1",
+                "exp:grant_track:1"
+              ]
+            },
+            {
+              "agent": "revisor",
+              "topic": "budget",
+              "status": "cumple",
+              "detail": "La convocatoria prohíbe explícitamente la inclusión de contrapartida voluntaria, cumpliendo el expediente con 0 USD.",
+              "citations": [
+                "23513:p2",
+                "exp:match_usd:1",
+                "exp:grant_track:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "scope",
+              "status": "cumple",
+              "detail": "La modalidad permite hasta 5 años y el expediente registra 5.",
+              "citations": [
+                "23513:p3",
+                "exp:grant_track:1",
+                "exp:project_years:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "budget",
+              "status": "cumple",
+              "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+              "citations": [
+                "23513:p2",
+                "exp:request_usd:1",
+                "exp:match_usd:1"
+              ]
+            },
+            {
+              "agent": "validacion",
+              "topic": "documents",
+              "status": "pendiente",
+              "detail": "Para envíos colaborativos separados el aviso exige Research.gov. El expediente registra Grants.gov.",
+              "citations": [
+                "23513:p4",
+                "exp:separately_submitted_partner_proposals:1",
+                "exp:submission_channel:1",
+                "exp:submission_channel_revisable:1"
+              ]
+            }
+          ],
+          "invalid_citation_ids": [],
+          "seconds": 19.685
+        },
+        {
+          "id": "blind10-13",
+          "family": "nsf_future_manufacturing",
+          "expected_disposition": "descartar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+          "service_status": 429,
+          "retry_after_seconds": 21626.0,
+          "quota_limits": {
+            "requests_per_day": 500
+          },
+          "retryable": true,
+          "seconds": 37.867,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:705 research_compact"
+          ]
+        },
+        {
+          "id": "blind10-27",
+          "family": "nsf_future_manufacturing",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+          "service_status": 429,
+          "retry_after_seconds": 21641.0,
+          "quota_limits": {
+            "requests_per_day": 500
+          },
+          "retryable": true,
+          "seconds": 22.809,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:705 research_compact"
+          ]
+        },
+        {
+          "id": "blind10-32",
+          "family": "nsf_future_manufacturing",
+          "expected_disposition": "aclarar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+          "service_status": 429,
+          "retry_after_seconds": 21621.0,
+          "quota_limits": {
+            "requests_per_day": 500
+          },
+          "retryable": true,
+          "seconds": 23.182,
+          "failure_path": [
+            "cli.py:51 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "compact_agents.py:705 research_compact"
+          ]
+        }
+      ],
+      "summary": {
+        "mode": "team",
+        "model": "gemini-3.1-flash-lite",
+        "suite": "blind",
+        "split": "all",
+        "corpus_sha256": "f0e82828f7b30ba1eddcaacf79069ed049c3ce12ac8ec4d254cebd0b955e6fe9",
+        "families": 2,
+        "cases": 4,
+        "completed": 1,
+        "errors": 3,
+        "answered_by_rules": 0,
+        "answered_by_agent": 1,
+        "passed": 1,
+        "dispositions_correct": 1,
+        "versions_correct": 1,
+        "deadlines_correct": 1,
+        "deadline_checks": 1,
+        "checks_correct": 1,
+        "citation_coverage_correct": 1,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 1,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 1,
+        "retrieval_queries": 1,
+        "decisive_clauses_correct": 1,
+        "decisive_facts_correct": 1,
+        "unsafe_preparations": 0,
+        "tool_calls": 16,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 1,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": 19.685,
+        "input_tokens": 28827,
+        "output_tokens": 1069,
+        "estimated_usd": null
+      }
+    }
+  },
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto."
+}

@@ -1,0 +1,136 @@
+{
+  "recorded_at_utc": "2026-11-19T18:23:53+00:00",
+  "checkpoint_sha256": "e83c76ff9e7e800042e3c59a317b5cceb7d8d6eb95aff210624b4ba481f98614",
+  "model": "gemini-3.5-flash-lite",
+  "completed": {
+    "fixed": 36,
+    "single": 30,
+    "team": 30
+  },
+  "errors": {
+    "fixed": [],
+    "single": [],
+    "team": [
+      {
+        "id": "blind4-02",
+        "family": "full_service_community_schools",
+        "expected_disposition": "aclarar",
+        "report": null,
+        "passed": false,
+        "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+        "service_status": 503,
+        "retry_after_seconds": null,
+        "quota_limits": {},
+        "retryable": true,
+        "seconds": 39.736,
+        "failure_path": [
+          "cli.py:51 run_review",
+          "runners.py:194 run",
+          "runners.py:118 run",
+          "base_events.py:687 run_until_complete",
+          "compact_agents.py:663 research_compact"
+        ]
+      },
+      {
+        "id": "blind4-05",
+        "family": "epa_environmental_education",
+        "expected_disposition": "preparar",
+        "report": null,
+        "passed": false,
+        "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+        "service_status": 503,
+        "retry_after_seconds": null,
+        "quota_limits": {},
+        "retryable": true,
+        "seconds": 259.68,
+        "failure_path": [
+          "cli.py:51 run_review",
+          "runners.py:194 run",
+          "runners.py:118 run",
+          "base_events.py:687 run_until_complete",
+          "compact_agents.py:663 research_compact"
+        ]
+      },
+      {
+        "id": "blind4-22",
+        "family": "nsf_partnerships_for_innovation",
+        "expected_disposition": "aclarar",
+        "report": null,
+        "passed": false,
+        "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+        "service_status": 503,
+        "retry_after_seconds": null,
+        "quota_limits": {},
+        "retryable": true,
+        "seconds": 69.726,
+        "failure_path": [
+          "cli.py:51 run_review",
+          "runners.py:194 run",
+          "runners.py:118 run",
+          "base_events.py:687 run_until_complete",
+          "compact_agents.py:663 research_compact"
+        ]
+      },
+      {
+        "id": "blind4-24",
+        "family": "epa_ej_government_partnership",
+        "expected_disposition": "preparar",
+        "report": null,
+        "passed": false,
+        "error": "TimeoutError",
+        "service_status": null,
+        "retry_after_seconds": null,
+        "quota_limits": {},
+        "retryable": true,
+        "seconds": 282.45,
+        "failure_path": [
+          "runners.py:194 run",
+          "runners.py:118 run",
+          "base_events.py:687 run_until_complete",
+          "compact_agents.py:651 research_compact",
+          "timeouts.py:115 __aexit__"
+        ]
+      },
+      {
+        "id": "blind4-30",
+        "family": "nsf_undergraduate_research_experience",
+        "expected_disposition": "aclarar",
+        "report": null,
+        "passed": false,
+        "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+        "service_status": 503,
+        "retry_after_seconds": null,
+        "quota_limits": {},
+        "retryable": true,
+        "seconds": 35.628,
+        "failure_path": [
+          "cli.py:51 run_review",
+          "runners.py:194 run",
+          "runners.py:118 run",
+          "base_events.py:687 run_until_complete",
+          "compact_agents.py:663 research_compact"
+        ]
+      },
+      {
+        "id": "blind4-31",
+        "family": "nsf_partnerships_for_innovation",
+        "expected_disposition": "preparar",
+        "report": null,
+        "passed": false,
+        "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+        "service_status": 503,
+        "retry_after_seconds": null,
+        "quota_limits": {},
+        "retryable": true,
+        "seconds": 201.36,
+        "failure_path": [
+          "cli.py:51 run_review",
+          "runners.py:194 run",
+          "runners.py:118 run",
+          "base_events.py:687 run_until_complete",
+          "compact_agents.py:663 research_compact"
+        ]
+      }
+    ]
+  }
+}

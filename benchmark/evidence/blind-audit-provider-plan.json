@@ -1,0 +1,15 @@
+{
+  "registered_at_utc": "2026-11-18T23:32:50+00:00",
+  "seal_sha256": "ce06097d9d56bfd5fe6ef7f30ac1e496dc31772e5f6051cf2e317768d6c277ba",
+  "previous_model": "gemini-3.5-flash-lite",
+  "live_model": "gemini-4-hydrogen",
+  "failed_file": "blind-audit-gemini35-quota.json",
+  "failed_run_sha256": "3c2927fa83dea6f7a2675f94ca1e9ccc5a739736d4bce0b379b5f42ed3dc273c",
+  "development_probe_sha256": "b10cbce6f01f9c288f36e4740e10c194a32ef85d7dbb102856b9ce7f806c6f62",
+  "reason": "Gemini 3.5 Flash-Lite devolvió el límite diario antes de generar dictámenes. Gemini 4 Hydrogen completó el caso de desarrollo.",
+  "modes": [
+    "fixed",
+    "single",
+    "team"
+  ]
+}

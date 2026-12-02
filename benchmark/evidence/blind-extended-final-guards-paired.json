@@ -1,0 +1,174 @@
+{
+  "source": "blind-extended-final-guards.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "draft_and_audit",
+  "revision_sha256": "f186548a61e6efeffbf0d652cdf00e817f05755fee5dbb962b8ce53e086c7ff1",
+  "cohort": 36,
+  "scheduled_cases": 2,
+  "matched": [
+    "blind2-02",
+    "blind2-23"
+  ],
+  "completed_full_comparison": false,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 1,
+      "checks_correct": 1,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.004,
+      "median_seconds": 0.004,
+      "completed_of_cohort": 2,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 2,
+      "checks_correct": 2,
+      "decisive_page_correct": 2,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 5742,
+      "output_tokens": 966,
+      "mean_seconds": 22.395,
+      "median_seconds": 22.395,
+      "completed_of_cohort": 2,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 2,
+      "checks_correct": 2,
+      "decisive_page_correct": 2,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 0,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 15448,
+      "output_tokens": 2260,
+      "mean_seconds": 39.898,
+      "median_seconds": 39.898,
+      "completed_of_cohort": 2,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 1,
+      "cases": [
+        "blind2-02"
+      ]
+    },
+    "revisor": {
+      "count": 1,
+      "cases": [
+        "blind2-23"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind2-02",
+      "family": "opioid_recovery_workforce",
+      "opportunity": "FOA-ETA-20-01",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 19.807,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se confirma la recepción de los documentos obligatorios según el inventario F11, cumpliendo con la guía de preparación de presupuesto y narrativa.",
+          "citations": [
+            "291405:p24",
+            "exp:documents:0"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind2-23",
+      "family": "stem_talent_challenge",
+      "opportunity": "EDA-STEMTALENT-2023",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 15.198,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La entidad solicitante no es elegible debido a que mantiene una adjudicación activa del programa STEM Talent Challenge que no concluye antes del cierre de la convocatoria.",
+          "citations": [
+            "327137:p11",
+            "exp:summary:0",
+            "exp:prior_stem_award_active:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

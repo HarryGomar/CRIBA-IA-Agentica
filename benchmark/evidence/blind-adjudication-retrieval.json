@@ -1,0 +1,1228 @@
+{
+  "corpus_sha256": "59962eb6f6a1f270aabf52f78aa43f57b5f05d9f35ea0a5e32754405523c0baa",
+  "cases": 36,
+  "clauses_in_packet": 18,
+  "rows": [
+    {
+      "id": "blind12-01",
+      "expected_page": "24576:p18",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10907,
+      "dossier_characters": 1529,
+      "mcp_calls": 16,
+      "specialist_matches": {
+        "oportunidades": [
+          "24576:p18"
+        ],
+        "revisor": [
+          "24576:p18"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P9",
+          "P146"
+        ],
+        "revisor": [
+          "P22"
+        ]
+      }
+    },
+    {
+      "id": "blind12-02",
+      "expected_page": "24594:p4",
+      "matches": [
+        {
+          "handle": "E16",
+          "citation": "24594:p10",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 10401,
+      "dossier_characters": 1245,
+      "mcp_calls": 13,
+      "specialist_matches": {
+        "oportunidades": [
+          "24594:p10",
+          "24594:p4"
+        ],
+        "revisor": [
+          "24594:p10",
+          "24594:p4"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P22",
+          "P25",
+          "P29",
+          "P55"
+        ],
+        "revisor": [
+          "P22",
+          "P26",
+          "P32",
+          "P49"
+        ]
+      }
+    },
+    {
+      "id": "blind12-03",
+      "expected_page": "22574:p3",
+      "matches": [
+        {
+          "handle": "E6",
+          "citation": "22574:p9",
+          "excerpt": 1
+        },
+        {
+          "handle": "E15",
+          "citation": "22574:p9",
+          "excerpt": 2
+        },
+        {
+          "handle": "E20",
+          "citation": "22574:p3",
+          "excerpt": 4
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 14400,
+      "dossier_characters": 1145,
+      "mcp_calls": 20,
+      "specialist_matches": {
+        "oportunidades": [
+          "22574:p3",
+          "22574:p9"
+        ],
+        "revisor": [
+          "22574:p3",
+          "22574:p9"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P68"
+        ],
+        "revisor": [
+          "P80"
+        ]
+      }
+    },
+    {
+      "id": "blind12-04",
+      "expected_page": "24576:p4",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10907,
+      "dossier_characters": 1554,
+      "mcp_calls": 16,
+      "specialist_matches": {
+        "oportunidades": [
+          "24576:p13",
+          "24576:p4"
+        ],
+        "revisor": [
+          "24576:p13",
+          "24576:p4"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P87",
+          "P88",
+          "P90",
+          "P92",
+          "P94",
+          "P95"
+        ],
+        "revisor": [
+          "P73",
+          "P74",
+          "P76",
+          "P79",
+          "P82",
+          "P83"
+        ]
+      }
+    },
+    {
+      "id": "blind12-05",
+      "expected_page": "202113250:p2",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12223,
+      "dossier_characters": 1109,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202113250:p2"
+        ],
+        "revisor": [
+          "202113250:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P24"
+        ],
+        "revisor": [
+          "P24"
+        ]
+      }
+    },
+    {
+      "id": "blind12-06",
+      "expected_page": "24594:p5",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12567,
+      "dossier_characters": 1301,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "24594:p10",
+          "24594:p5"
+        ],
+        "revisor": [
+          "24594:p10",
+          "24594:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P1",
+          "P3",
+          "P35",
+          "P82",
+          "P83"
+        ],
+        "revisor": [
+          "P1",
+          "P4",
+          "P35",
+          "P75",
+          "P76"
+        ]
+      }
+    },
+    {
+      "id": "blind12-07",
+      "expected_page": "202113250:p2",
+      "matches": [
+        {
+          "handle": "E12",
+          "citation": "202113250:p2",
+          "excerpt": 4
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12223,
+      "dossier_characters": 1154,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202113250:p2"
+        ],
+        "revisor": [
+          "202113250:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P27",
+          "P30",
+          "P85",
+          "P86"
+        ],
+        "revisor": [
+          "P23",
+          "P30",
+          "P71",
+          "P73"
+        ]
+      }
+    },
+    {
+      "id": "blind12-08",
+      "expected_page": "202308915:p2",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 13429,
+      "dossier_characters": 1233,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202308915:p2"
+        ],
+        "revisor": [
+          "202308915:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P23",
+          "P28"
+        ],
+        "revisor": [
+          "P23",
+          "P27"
+        ]
+      }
+    },
+    {
+      "id": "blind12-09",
+      "expected_page": "202308915:p5",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 13429,
+      "dossier_characters": 1201,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202308915:p5"
+        ],
+        "revisor": [
+          "202308915:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P20",
+          "P102"
+        ],
+        "revisor": [
+          "P20",
+          "P95"
+        ]
+      }
+    },
+    {
+      "id": "blind12-10",
+      "expected_page": "24594:p5",
+      "matches": [
+        {
+          "handle": "E4",
+          "citation": "24594:p16",
+          "excerpt": 1
+        },
+        {
+          "handle": "E9",
+          "citation": "24594:p16",
+          "excerpt": 4
+        },
+        {
+          "handle": "E14",
+          "citation": "24594:p17",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 10401,
+      "dossier_characters": 1279,
+      "mcp_calls": 13,
+      "specialist_matches": {
+        "oportunidades": [
+          "24594:p16",
+          "24594:p17",
+          "24594:p5"
+        ],
+        "revisor": [
+          "24594:p16",
+          "24594:p17",
+          "24594:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P24",
+          "P30",
+          "P57",
+          "P74",
+          "P82"
+        ],
+        "revisor": [
+          "P25",
+          "P29",
+          "P50",
+          "P57",
+          "P76"
+        ]
+      }
+    },
+    {
+      "id": "blind12-11",
+      "expected_page": "24576:p4",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10907,
+      "dossier_characters": 1551,
+      "mcp_calls": 16,
+      "specialist_matches": {
+        "oportunidades": [
+          "24576:p13",
+          "24576:p4"
+        ],
+        "revisor": [
+          "24576:p13",
+          "24576:p4"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P87",
+          "P88",
+          "P90",
+          "P92",
+          "P94",
+          "P95"
+        ],
+        "revisor": [
+          "P73",
+          "P74",
+          "P76",
+          "P79",
+          "P82",
+          "P83"
+        ]
+      }
+    },
+    {
+      "id": "blind12-12",
+      "expected_page": "24576:p12",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10907,
+      "dossier_characters": 1531,
+      "mcp_calls": 16,
+      "specialist_matches": {
+        "oportunidades": [
+          "24576:p12"
+        ],
+        "revisor": [
+          "24576:p12"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [],
+        "revisor": []
+      }
+    },
+    {
+      "id": "blind12-13",
+      "expected_page": "22574:p3",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 14400,
+      "dossier_characters": 1127,
+      "mcp_calls": 20,
+      "specialist_matches": {
+        "oportunidades": [
+          "22574:p2",
+          "22574:p3"
+        ],
+        "revisor": [
+          "22574:p2",
+          "22574:p3"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P27",
+          "P79",
+          "P126",
+          "P127"
+        ],
+        "revisor": [
+          "P14",
+          "P72",
+          "P110",
+          "P111"
+        ]
+      }
+    },
+    {
+      "id": "blind12-14",
+      "expected_page": "202308915:p5",
+      "matches": [
+        {
+          "handle": "E13",
+          "citation": "202308915:p5",
+          "excerpt": 5
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 13429,
+      "dossier_characters": 1186,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202308915:p5"
+        ],
+        "revisor": [
+          "202308915:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P21",
+          "P46"
+        ],
+        "revisor": [
+          "P13",
+          "P21"
+        ]
+      }
+    },
+    {
+      "id": "blind12-15",
+      "expected_page": "202401413:p5",
+      "matches": [
+        {
+          "handle": "E5",
+          "citation": "202401413:p5",
+          "excerpt": 1
+        },
+        {
+          "handle": "E9",
+          "citation": "202401413:p5",
+          "excerpt": 3
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12482,
+      "dossier_characters": 1265,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202401413:p5"
+        ],
+        "revisor": [
+          "202401413:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P57"
+        ],
+        "revisor": [
+          "P59",
+          "P129"
+        ]
+      }
+    },
+    {
+      "id": "blind12-16",
+      "expected_page": "202308915:p5",
+      "matches": [
+        {
+          "handle": "E23",
+          "citation": "202308915:p5",
+          "excerpt": 8
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 13429,
+      "dossier_characters": 1233,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202308915:p5"
+        ],
+        "revisor": [
+          "202308915:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P15"
+        ],
+        "revisor": [
+          "P15"
+        ]
+      }
+    },
+    {
+      "id": "blind12-17",
+      "expected_page": "22574:p3",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 14400,
+      "dossier_characters": 1187,
+      "mcp_calls": 20,
+      "specialist_matches": {
+        "oportunidades": [
+          "22574:p3",
+          "22574:p9"
+        ],
+        "revisor": [
+          "22574:p3"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P35",
+          "P40",
+          "P138"
+        ],
+        "revisor": [
+          "P50",
+          "P51"
+        ]
+      }
+    },
+    {
+      "id": "blind12-18",
+      "expected_page": "202401413:p5",
+      "matches": [
+        {
+          "handle": "E5",
+          "citation": "202401413:p5",
+          "excerpt": 1
+        },
+        {
+          "handle": "E9",
+          "citation": "202401413:p5",
+          "excerpt": 3
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12482,
+      "dossier_characters": 1183,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202401413:p5"
+        ],
+        "revisor": [
+          "202401413:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P84"
+        ],
+        "revisor": [
+          "P86",
+          "P123"
+        ]
+      }
+    },
+    {
+      "id": "blind12-19",
+      "expected_page": "22574:p2",
+      "matches": [
+        {
+          "handle": "E34",
+          "citation": "22574:p2",
+          "excerpt": 2
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 14400,
+      "dossier_characters": 1110,
+      "mcp_calls": 20,
+      "specialist_matches": {
+        "oportunidades": [
+          "22574:p2"
+        ],
+        "revisor": [
+          "22574:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P1",
+          "P18",
+          "P58"
+        ],
+        "revisor": [
+          "P1",
+          "P18",
+          "P41"
+        ]
+      }
+    },
+    {
+      "id": "blind12-20",
+      "expected_page": "22574:p3",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 14400,
+      "dossier_characters": 1102,
+      "mcp_calls": 20,
+      "specialist_matches": {
+        "oportunidades": [
+          "22574:p2",
+          "22574:p3",
+          "22574:p9"
+        ],
+        "revisor": [
+          "22574:p2",
+          "22574:p3"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P2",
+          "P8",
+          "P27",
+          "P34",
+          "P65",
+          "P79"
+        ],
+        "revisor": [
+          "P6",
+          "P14",
+          "P36",
+          "P72"
+        ]
+      }
+    },
+    {
+      "id": "blind12-21",
+      "expected_page": "24594:p5",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10401,
+      "dossier_characters": 1270,
+      "mcp_calls": 13,
+      "specialist_matches": {
+        "oportunidades": [
+          "24594:p10",
+          "24594:p5"
+        ],
+        "revisor": [
+          "24594:p10",
+          "24594:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P1",
+          "P35",
+          "P40",
+          "P42"
+        ],
+        "revisor": [
+          "P1",
+          "P35",
+          "P41",
+          "P42"
+        ]
+      }
+    },
+    {
+      "id": "blind12-22",
+      "expected_page": "202113250:p2",
+      "matches": [
+        {
+          "handle": "E12",
+          "citation": "202113250:p2",
+          "excerpt": 4
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12223,
+      "dossier_characters": 1091,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202113250:p2"
+        ],
+        "revisor": [
+          "202113250:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P26",
+          "P29",
+          "P80",
+          "P81"
+        ],
+        "revisor": [
+          "P23",
+          "P30",
+          "P67",
+          "P69"
+        ]
+      }
+    },
+    {
+      "id": "blind12-23",
+      "expected_page": "202401413:p5",
+      "matches": [
+        {
+          "handle": "E22",
+          "citation": "202401413:p5",
+          "excerpt": 6
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12482,
+      "dossier_characters": 1195,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202401413:p5"
+        ],
+        "revisor": [
+          "202401413:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P13",
+          "P60"
+        ],
+        "revisor": [
+          "P13",
+          "P70"
+        ]
+      }
+    },
+    {
+      "id": "blind12-24",
+      "expected_page": "202113250:p2",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12223,
+      "dossier_characters": 1137,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202113250:p2"
+        ],
+        "revisor": [
+          "202113250:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P1",
+          "P11",
+          "P17"
+        ],
+        "revisor": [
+          "P1",
+          "P11",
+          "P17"
+        ]
+      }
+    },
+    {
+      "id": "blind12-25",
+      "expected_page": "202401413:p5",
+      "matches": [
+        {
+          "handle": "E22",
+          "citation": "202401413:p5",
+          "excerpt": 6
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12482,
+      "dossier_characters": 1280,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202401413:p5"
+        ],
+        "revisor": [
+          "202401413:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P13",
+          "P61"
+        ],
+        "revisor": [
+          "P13",
+          "P66"
+        ]
+      }
+    },
+    {
+      "id": "blind12-26",
+      "expected_page": "202308915:p5",
+      "matches": [
+        {
+          "handle": "E23",
+          "citation": "202308915:p5",
+          "excerpt": 8
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 13429,
+      "dossier_characters": 1185,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202308915:p5"
+        ],
+        "revisor": [
+          "202308915:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P14"
+        ],
+        "revisor": [
+          "P14"
+        ]
+      }
+    },
+    {
+      "id": "blind12-27",
+      "expected_page": "22574:p2",
+      "matches": [
+        {
+          "handle": "E34",
+          "citation": "22574:p2",
+          "excerpt": 2
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 14400,
+      "dossier_characters": 1154,
+      "mcp_calls": 20,
+      "specialist_matches": {
+        "oportunidades": [
+          "22574:p2"
+        ],
+        "revisor": [
+          "22574:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P1",
+          "P18",
+          "P36"
+        ],
+        "revisor": [
+          "P1",
+          "P19",
+          "P37"
+        ]
+      }
+    },
+    {
+      "id": "blind12-28",
+      "expected_page": "202113250:p2",
+      "matches": [
+        {
+          "handle": "E21",
+          "citation": "202113250:p2",
+          "excerpt": 6
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12223,
+      "dossier_characters": 1173,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202113250:p2"
+        ],
+        "revisor": [
+          "202113250:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P6",
+          "P13"
+        ],
+        "revisor": [
+          "P7",
+          "P56",
+          "P141"
+        ]
+      }
+    },
+    {
+      "id": "blind12-29",
+      "expected_page": "202113250:p2",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12223,
+      "dossier_characters": 1192,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202113250:p2"
+        ],
+        "revisor": [
+          "202113250:p2"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P24"
+        ],
+        "revisor": [
+          "P24"
+        ]
+      }
+    },
+    {
+      "id": "blind12-30",
+      "expected_page": "24594:p4",
+      "matches": [
+        {
+          "handle": "E16",
+          "citation": "24594:p10",
+          "excerpt": 1
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 10401,
+      "dossier_characters": 1246,
+      "mcp_calls": 13,
+      "specialist_matches": {
+        "oportunidades": [
+          "24594:p10",
+          "24594:p4"
+        ],
+        "revisor": [
+          "24594:p10",
+          "24594:p4"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P22",
+          "P25",
+          "P29",
+          "P55"
+        ],
+        "revisor": [
+          "P22",
+          "P26",
+          "P32",
+          "P49"
+        ]
+      }
+    },
+    {
+      "id": "blind12-31",
+      "expected_page": "24576:p4",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10907,
+      "dossier_characters": 1566,
+      "mcp_calls": 16,
+      "specialist_matches": {
+        "oportunidades": [
+          "24576:p12",
+          "24576:p4"
+        ],
+        "revisor": [
+          "24576:p12",
+          "24576:p4"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P42"
+        ],
+        "revisor": [
+          "P42"
+        ]
+      }
+    },
+    {
+      "id": "blind12-32",
+      "expected_page": "202401413:p5",
+      "matches": [
+        {
+          "handle": "E5",
+          "citation": "202401413:p5",
+          "excerpt": 1
+        },
+        {
+          "handle": "E9",
+          "citation": "202401413:p5",
+          "excerpt": 3
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 12482,
+      "dossier_characters": 1256,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202401413:p5"
+        ],
+        "revisor": [
+          "202401413:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P57"
+        ],
+        "revisor": [
+          "P59",
+          "P129"
+        ]
+      }
+    },
+    {
+      "id": "blind12-33",
+      "expected_page": "202401413:p4",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 12482,
+      "dossier_characters": 1226,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202401413:p4"
+        ],
+        "revisor": [
+          "202401413:p4"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P58",
+          "P86"
+        ],
+        "revisor": [
+          "P58",
+          "P89"
+        ]
+      }
+    },
+    {
+      "id": "blind12-34",
+      "expected_page": "24576:p12",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10907,
+      "dossier_characters": 1514,
+      "mcp_calls": 16,
+      "specialist_matches": {
+        "oportunidades": [
+          "24576:p12"
+        ],
+        "revisor": [
+          "24576:p12"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [],
+        "revisor": [
+          "P144"
+        ]
+      }
+    },
+    {
+      "id": "blind12-35",
+      "expected_page": "24594:p4",
+      "matches": [],
+      "page_in_packet": true,
+      "policy_characters": 10401,
+      "dossier_characters": 1297,
+      "mcp_calls": 13,
+      "specialist_matches": {
+        "oportunidades": [
+          "24594:p4",
+          "24594:p9"
+        ],
+        "revisor": [
+          "24594:p4",
+          "24594:p9"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P8",
+          "P40"
+        ],
+        "revisor": [
+          "P4",
+          "P40"
+        ]
+      }
+    },
+    {
+      "id": "blind12-36",
+      "expected_page": "202308915:p5",
+      "matches": [
+        {
+          "handle": "E13",
+          "citation": "202308915:p5",
+          "excerpt": 5
+        }
+      ],
+      "page_in_packet": true,
+      "policy_characters": 13429,
+      "dossier_characters": 1155,
+      "mcp_calls": 15,
+      "specialist_matches": {
+        "oportunidades": [
+          "202308915:p5"
+        ],
+        "revisor": [
+          "202308915:p5"
+        ]
+      },
+      "assigned_specialist_has_clause": true,
+      "indexed_matches": {
+        "oportunidades": [
+          "P77",
+          "P97"
+        ],
+        "revisor": [
+          "P16",
+          "P53"
+        ]
+      }
+    }
+  ],
+  "clauses_for_assigned_specialists": 36,
+  "clauses_in_indexed_passages": 35
+}

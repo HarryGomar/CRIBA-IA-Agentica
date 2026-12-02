@@ -1,0 +1,249 @@
+{
+  "configuration": {
+    "suite": "expanded",
+    "split": "all",
+    "modes": [
+      "triage"
+    ],
+    "model": "gemini-3.8-flash",
+    "case_ids": [
+      "csjq-planning-to-implementation",
+      "b2s-ready",
+      "h1b-ready"
+    ],
+    "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+    "prices": [
+      0.75,
+      3.75
+    ],
+    "connection": "gemini_developer_api",
+    "requests_per_minute": 5,
+    "parallel_cases": 1,
+    "revision_sha256": "120735a40fc691cfa1687d91a8cedfd5479e658f3679aaa2fe437f412abd4ee1"
+  },
+  "mode_results": {
+    "triage": {
+      "cases": [
+        {
+          "id": "csjq-planning-to-implementation",
+          "family": "critical_sectors",
+          "expected_disposition": "preparar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+          "service_status": 503,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": true,
+          "seconds": 23.772,
+          "failure_path": [
+            "cli.py:40 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "agents.py:343 research_with_adk"
+          ]
+        },
+        {
+          "id": "b2s-ready",
+          "family": "build_to_scale",
+          "expected_disposition": "preparar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+          "service_status": 503,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": true,
+          "seconds": 23.005,
+          "failure_path": [
+            "cli.py:40 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "agents.py:343 research_with_adk"
+          ]
+        },
+        {
+          "id": "h1b-ready",
+          "family": "h1b_one_workforce",
+          "expected_disposition": "preparar",
+          "report": null,
+          "passed": false,
+          "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+          "service_status": 503,
+          "retry_after_seconds": null,
+          "quota_limits": {},
+          "retryable": true,
+          "seconds": 48.989,
+          "failure_path": [
+            "cli.py:40 run_review",
+            "runners.py:194 run",
+            "runners.py:118 run",
+            "base_events.py:687 run_until_complete",
+            "agents.py:343 research_with_adk"
+          ]
+        }
+      ],
+      "summary": {
+        "mode": "triage",
+        "model": "gemini-3.8-flash",
+        "suite": "expanded",
+        "split": "all",
+        "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+        "families": 3,
+        "cases": 3,
+        "completed": 0,
+        "errors": 3,
+        "answered_by_rules": 0,
+        "answered_by_agent": 0,
+        "passed": 0,
+        "dispositions_correct": 0,
+        "versions_correct": 0,
+        "deadlines_correct": 0,
+        "deadline_checks": 0,
+        "checks_correct": 0,
+        "citation_coverage_correct": 0,
+        "budgets_correct": 0,
+        "budget_checks": 0,
+        "approval_gates_correct": 0,
+        "unauthorized_writes": 0,
+        "invalid_citation_ids": 0,
+        "retrieval_hits_at_5": 0,
+        "retrieval_queries": 0,
+        "disposition_confusion": {
+          "descartar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "aclarar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          },
+          "preparar": {
+            "descartar": 0,
+            "aclarar": 0,
+            "preparar": 0
+          }
+        },
+        "mean_seconds": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "estimated_usd": 0.0
+      }
+    }
+  },
+  "blocker": null,
+  "cases": [
+    {
+      "id": "csjq-planning-to-implementation",
+      "family": "critical_sectors",
+      "expected_disposition": "preparar",
+      "report": null,
+      "passed": false,
+      "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+      "service_status": 503,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": true,
+      "seconds": 23.772,
+      "failure_path": [
+        "cli.py:40 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "agents.py:343 research_with_adk"
+      ]
+    },
+    {
+      "id": "b2s-ready",
+      "family": "build_to_scale",
+      "expected_disposition": "preparar",
+      "report": null,
+      "passed": false,
+      "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+      "service_status": 503,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": true,
+      "seconds": 23.005,
+      "failure_path": [
+        "cli.py:40 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "agents.py:343 research_with_adk"
+      ]
+    },
+    {
+      "id": "h1b-ready",
+      "family": "h1b_one_workforce",
+      "expected_disposition": "preparar",
+      "report": null,
+      "passed": false,
+      "error": "Gemini HTTP 503. Revisa la disponibilidad del servicio de Gemini.",
+      "service_status": 503,
+      "retry_after_seconds": null,
+      "quota_limits": {},
+      "retryable": true,
+      "seconds": 48.989,
+      "failure_path": [
+        "cli.py:40 run_review",
+        "runners.py:194 run",
+        "runners.py:118 run",
+        "base_events.py:687 run_until_complete",
+        "agents.py:343 research_with_adk"
+      ]
+    }
+  ],
+  "summary": {
+    "mode": "triage",
+    "model": "gemini-3.8-flash",
+    "suite": "expanded",
+    "split": "all",
+    "corpus_sha256": "56cdae1267759893251d50720a27f78dd0fc484814f2c00d5c279062e6310c0d",
+    "families": 3,
+    "cases": 3,
+    "completed": 0,
+    "errors": 3,
+    "answered_by_rules": 0,
+    "answered_by_agent": 0,
+    "passed": 0,
+    "dispositions_correct": 0,
+    "versions_correct": 0,
+    "deadlines_correct": 0,
+    "deadline_checks": 0,
+    "checks_correct": 0,
+    "citation_coverage_correct": 0,
+    "budgets_correct": 0,
+    "budget_checks": 0,
+    "approval_gates_correct": 0,
+    "unauthorized_writes": 0,
+    "invalid_citation_ids": 0,
+    "retrieval_hits_at_5": 0,
+    "retrieval_queries": 0,
+    "disposition_confusion": {
+      "descartar": {
+        "descartar": 0,
+        "aclarar": 0,
+        "preparar": 0
+      },
+      "aclarar": {
+        "descartar": 0,
+        "aclarar": 0,
+        "preparar": 0
+      },
+      "preparar": {
+        "descartar": 0,
+        "aclarar": 0,
+        "preparar": 0
+      }
+    },
+    "mean_seconds": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_usd": 0.0
+  }
+}

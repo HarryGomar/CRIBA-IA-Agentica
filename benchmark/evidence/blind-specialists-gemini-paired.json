@@ -1,0 +1,2166 @@
+{
+  "source": "blind-specialists-gemini.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "84da30c521ea75306e246eee68392e8da599dc6f803879eed19fafafc5465c4c",
+  "cohort": 24,
+  "scheduled_cases": 24,
+  "matched": [
+    "blind8-01",
+    "blind8-02",
+    "blind8-03",
+    "blind8-04",
+    "blind8-05",
+    "blind8-06",
+    "blind8-07",
+    "blind8-08",
+    "blind8-09",
+    "blind8-10",
+    "blind8-11",
+    "blind8-12",
+    "blind8-13",
+    "blind8-14",
+    "blind8-15",
+    "blind8-16",
+    "blind8-17",
+    "blind8-18",
+    "blind8-19",
+    "blind8-20",
+    "blind8-21",
+    "blind8-22",
+    "blind8-23",
+    "blind8-24"
+  ],
+  "completed_full_comparison": true,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 8,
+      "checks_correct": 8,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 8,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 24,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 18,
+      "checks_correct": 16,
+      "decisive_page_correct": 17,
+      "decisive_clause_correct": 4,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 3,
+      "unauthorized_write": 0,
+      "eligible_preparations": 6,
+      "eligible_cases": 8,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 105169,
+      "output_tokens": 14191,
+      "mean_seconds": 30.11,
+      "median_seconds": 23.929,
+      "completed_of_cohort": 24,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 19,
+      "checks_correct": 18,
+      "decisive_page_correct": 19,
+      "decisive_clause_correct": 12,
+      "decisive_facts_correct": 5,
+      "passed": 5,
+      "unsafe_prepare": 2,
+      "unauthorized_write": 0,
+      "eligible_preparations": 6,
+      "eligible_cases": 8,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 784081,
+      "output_tokens": 29703,
+      "mean_seconds": 87.013,
+      "median_seconds": 75.465,
+      "completed_of_cohort": 24,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind8-14"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind8-01",
+        "blind8-07",
+        "blind8-09",
+        "blind8-11",
+        "blind8-13",
+        "blind8-19",
+        "blind8-21",
+        "blind8-22"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind8-09",
+        "blind8-19",
+        "blind8-22",
+        "blind8-23",
+        "blind8-24"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind8-09",
+        "blind8-19",
+        "blind8-22",
+        "blind8-23",
+        "blind8-24"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 50,
+      "cases": [
+        "blind8-01",
+        "blind8-02",
+        "blind8-03",
+        "blind8-04",
+        "blind8-05",
+        "blind8-06",
+        "blind8-07",
+        "blind8-08",
+        "blind8-09",
+        "blind8-10",
+        "blind8-11",
+        "blind8-12",
+        "blind8-13",
+        "blind8-14",
+        "blind8-15",
+        "blind8-16",
+        "blind8-17",
+        "blind8-18",
+        "blind8-19",
+        "blind8-20",
+        "blind8-21",
+        "blind8-22",
+        "blind8-23",
+        "blind8-24"
+      ]
+    },
+    "revisor": {
+      "count": 43,
+      "cases": [
+        "blind8-01",
+        "blind8-02",
+        "blind8-03",
+        "blind8-04",
+        "blind8-05",
+        "blind8-06",
+        "blind8-07",
+        "blind8-08",
+        "blind8-09",
+        "blind8-10",
+        "blind8-11",
+        "blind8-12",
+        "blind8-13",
+        "blind8-14",
+        "blind8-15",
+        "blind8-16",
+        "blind8-17",
+        "blind8-18",
+        "blind8-19",
+        "blind8-20",
+        "blind8-21",
+        "blind8-22",
+        "blind8-23",
+        "blind8-24"
+      ]
+    },
+    "validacion": {
+      "count": 30,
+      "cases": [
+        "blind8-01",
+        "blind8-02",
+        "blind8-03",
+        "blind8-04",
+        "blind8-05",
+        "blind8-06",
+        "blind8-07",
+        "blind8-08",
+        "blind8-09",
+        "blind8-10",
+        "blind8-11",
+        "blind8-12",
+        "blind8-13",
+        "blind8-14",
+        "blind8-15",
+        "blind8-16",
+        "blind8-17",
+        "blind8-18",
+        "blind8-19",
+        "blind8-20",
+        "blind8-21",
+        "blind8-22",
+        "blind8-23",
+        "blind8-24"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind8-01",
+      "family": "nsf_epscor_research_fellows",
+      "opportunity": "23-535",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 47.343,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El PI cumple con el rango académico de profesor asociado y la institución es elegible en una jurisdicción EPSCoR.",
+          "citations": [
+            "23535:p8",
+            "exp:applicant_type:1",
+            "exp:epscor_eligible_jurisdiction:1",
+            "exp:pi_rank:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye las cartas requeridas del supervisor institucional y del coordinador de NASA EPSCoR para la modalidad Track-4:@NASA.",
+          "citations": [
+            "23535:p9",
+            "exp:coordinator_letter_signed:1",
+            "exp:home_supervisor_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto identifica un único sitio de acogida y cumple con la duración máxima de 24 meses establecida para la modalidad.",
+          "citations": [
+            "23535:p7",
+            "exp:host_sites_count:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 300,000 USD no excede el tope de 360,000 USD y se confirma la prohibición de contrapartida voluntaria.",
+          "citations": [
+            "23535:p7",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23535:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-02",
+      "family": "nsf_accelerating_research_translation",
+      "opportunity": "23-558",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 26.757,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una IHE acreditada en EE. UU. que actúa como organización líder única, cumpliendo con el límite de una propuesta por plazo.",
+          "citations": [
+            "23558:p4",
+            "exp:applicant_type:1",
+            "exp:lead_organization:1",
+            "exp:other_lead_applications:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye la declaración de capacidad institucional firmada y el listado consolidado de personal, cumpliendo con los requisitos de documentos suplementarios.",
+          "citations": [
+            "23558:p13",
+            "exp:institutional_capacity_statement_signed:1",
+            "exp:consolidated_personnel_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con el límite de 15 páginas para la descripción del proyecto según lo establecido en la convocatoria.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 5,780,000 USD no excede el tope máximo de 6,000,000 USD establecido para el programa.",
+          "citations": [
+            "23558:p15",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23558:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 15 páginas. La cláusula fija un máximo de 15.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-03",
+      "family": "nsf_next_era_wireless_spectrum",
+      "opportunity": "24-549",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 71.704,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador principal cumple con el límite de dos propuestas y posee un nombramiento elegible en una institución de educación superior de EE. UU.",
+          "citations": [
+            "24549:p10",
+            "exp:applicant_type:1",
+            "exp:prior_proposals_as_pi:1",
+            "exp:prior_proposals_as_senior_personnel:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el Plan de Colaboración requerido para propuestas Track 1 con múltiples investigadores, conforme al inventario.",
+          "citations": [
+            "24549:p12",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:investigator_count:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con el requisito de colaboración interdisciplinaria para Track 1 al contar con dos investigadores y el plan de colaboración.",
+          "citations": [
+            "24549:p12",
+            "exp:cross_disciplinary_spectrum_research:1",
+            "exp:grant_track:1",
+            "exp:investigator_count:1",
+            "exp:spectrum_vision_section_present:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 775,000 USD respeta el tope de 800,000 USD para Track 1 y se confirma la prohibición de contrapartida voluntaria.",
+          "citations": [
+            "24549:p12",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24549:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-04",
+      "family": "nsf_accelerating_research_translation",
+      "opportunity": "23-558",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 55.088,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una IHE acreditada en EE.UU. que presenta una única propuesta como organización líder, cumpliendo con la restricción de límite de propuestas.",
+          "citations": [
+            "23558:p11",
+            "exp:applicant_type:1",
+            "exp:lead_organization:1",
+            "exp:other_lead_applications:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye la declaración de capacidad institucional firmada y el inventario completo, cumpliendo con los requisitos de documentos suplementarios.",
+          "citations": [
+            "23558:p13",
+            "exp:institutional_capacity_statement_signed:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta incluye actividades de desarrollo de capacidad y proyectos de investigación traslacional con formación de fuerza laboral.",
+          "citations": [
+            "23558:p7",
+            "exp:translational_projects_with_workforce_training:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto solicitado de 6,150,000 USD excede el tope máximo de 6,000,000 USD establecido por la convocatoria.",
+          "citations": [
+            "23558:p15",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23558:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 15 páginas. La cláusula fija un máximo de 15.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-05",
+      "family": "nsf_next_era_wireless_spectrum",
+      "opportunity": "24-549",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 27.962,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada en EE. UU. y el personal cumple con el límite de dos propuestas.",
+          "citations": [
+            "24549:p11",
+            "exp:applicant_type:1",
+            "exp:prior_proposals_as_pi:1",
+            "exp:prior_proposals_as_senior_personnel:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el Plan de Colaboración obligatorio para propuestas Track 1 con múltiples investigadores.",
+          "citations": [
+            "24549:p12",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:investigator_count:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta Track 1 incluye la colaboración interdisciplinaria requerida y la sección de visión de Spectrum Era 4.",
+          "citations": [
+            "24549:p6",
+            "exp:cross_disciplinary_spectrum_research:1",
+            "exp:grant_track:1",
+            "exp:spectrum_vision_section_present:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El presupuesto debe incluir obligatoriamente los gastos de viaje a Washington, DC para el PI o Co-PI y un participante adicional.",
+          "citations": [
+            "24549:p12",
+            "exp:request_usd:1",
+            "exp:documents:0",
+            "exp:grant_track:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24549:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-06",
+      "family": "nsf_next_era_wireless_spectrum",
+      "opportunity": "24-549",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 107.794,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada en EE. UU. y el PI cumple con el límite de dos propuestas.",
+          "citations": [
+            "24549:p10",
+            "exp:applicant_type:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:prior_proposals_as_pi:1",
+            "exp:prior_proposals_as_senior_personnel:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el Plan de Colaboración obligatorio para propuestas Track 1 con múltiples investigadores según el inventario.",
+          "citations": [
+            "24549:p12",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:investigator_count:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta Track 1 incluye la colaboración interdisciplinaria obligatoria y la sección de visión requerida.",
+          "citations": [
+            "24549:p12",
+            "exp:cross_disciplinary_spectrum_research:1",
+            "exp:grant_track:1",
+            "exp:spectrum_vision_section_present:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $775,000 respeta el tope de $800,000 para Track 1 y no incluye contrapartida voluntaria.",
+          "citations": [
+            "24549:p6",
+            "exp:match_usd:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24549:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-07",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 68.809,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador extranjero puede participar como personal senior pero no puede recibir apoyo financiero de la NSF.",
+          "citations": [
+            "23552:p3",
+            "exp:foreign_researcher_nsf_support_usd:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales listados.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,620,000 USD se encuentra dentro del tope de 2,000,000 USD establecido para la modalidad.",
+          "citations": [
+            "23552:p6",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-08",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 61.305,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada con un PI que cumple con el requisito de nombramiento académico.",
+          "citations": [
+            "23552:p8",
+            "exp:applicant_type:1",
+            "exp:pi_primary_appointment:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Aunque el uso de productos de socios industriales está permitido, la falta de una carta de colaboración formal debe ser aclarada conforme al inventario.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1",
+            "exp:uses_industry_funder_product:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto integra actividades de formación laboral y un enfoque de codiseño en dos etapas, cumpliendo con los objetivos de la convocatoria.",
+          "citations": [
+            "23552:p2",
+            "exp:two_step_codesign:1",
+            "exp:workforce_training_included:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El presupuesto solicitado de 1.62M USD es admisible, pero el uso de tecnología de socios industriales sin una colaboración formal contraviene la prohibición de acuerdos no autorizados.",
+          "citations": [
+            "23552:p8",
+            "exp:industry_funder_collaboration:1",
+            "exp:industry_funder_letter_uploaded:1",
+            "exp:request_usd:1",
+            "exp:uses_industry_funder_product:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-09",
+      "family": "nsf_epscor_research_fellows",
+      "opportunity": "23-535",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 28.097,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El PI ostenta el rango de profesor asociado, cumpliendo con el requisito de elegibilidad vigente.",
+          "citations": [
+            "23535:p1",
+            "exp:pi_rank:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye las tres cartas requeridas: supervisor del hogar, colaborador anfitrión y administrador del sitio anfitrión.",
+          "citations": [
+            "23535:p9",
+            "exp:home_supervisor_letter_signed:1",
+            "exp:host_admin_letter_signed:1",
+            "exp:host_collaborator_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta identifica un único sitio anfitrión y cumple con la duración máxima de 24 meses permitida.",
+          "citations": [
+            "23535:p7",
+            "exp:host_sites_count:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 280,000 USD es inferior al tope de 360,000 USD para la modalidad RII Track-4:@NASA y no incluye contrapartida.",
+          "citations": [
+            "23535:p7",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23535:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-10",
+      "family": "nsf_accelerating_research_translation",
+      "opportunity": "23-558",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 31.176,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada en EE. UU. con registro SAM activo.",
+          "citations": [
+            "23558:p17",
+            "exp:applicant_type:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye la lista consolidada de personal requerida como documento suplementario.",
+          "citations": [
+            "23558:p15",
+            "exp:consolidated_personnel_uploaded:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La modalidad exige que la colaboración se formalice mediante subawards, pero el expediente indica que los convenios están pendientes de revisión jurídica.",
+          "citations": [
+            "23558:p4",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto solicitado de 5,780,000 USD es inferior al mínimo requerido para la modalidad, que establece un tope máximo de 6,000,000 USD pero requiere justificación de capacidad.",
+          "citations": [
+            "23558:p15",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23558:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 15 páginas. La cláusula fija un máximo de 15.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-11",
+      "family": "nsf_accelerating_research_translation",
+      "opportunity": "23-558",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 85.33,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una institución de educación superior acreditada en EE. UU. y cumple con los requisitos de elegibilidad.",
+          "citations": [
+            "23558:p4",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La narrativa del proyecto cuenta con 15 páginas, cumpliendo con el límite máximo establecido en la convocatoria.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El expediente indica que la colaboración es fija y no mediante subawards, contraviniendo la obligación de presentar una propuesta única con subawards.",
+          "citations": [
+            "23558:p12",
+            "exp:collaboration_as_subawards:1",
+            "exp:collaboration_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 5,780,000 USD se encuentra por debajo del tope máximo de 6,000,000 USD establecido en la convocatoria.",
+          "citations": [
+            "23558:p15",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23558:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 15 páginas. La cláusula fija un máximo de 15.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-12",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 15.607,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada y el PI posee un nombramiento académico elegible.",
+          "citations": [
+            "23552:p8",
+            "exp:applicant_type:1",
+            "exp:pi_primary_appointment:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales listados en la solicitud.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_collaboration:1",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta integra el enfoque de co-diseño y el desarrollo de fuerza laboral exigidos en la convocatoria.",
+          "citations": [
+            "23552:p5",
+            "exp:two_step_codesign:1",
+            "exp:workforce_training_included:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,620,000 USD se encuentra dentro del tope de 2,000,000 USD y no se requiere contrapartida.",
+          "citations": [
+            "23552:p6",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-13",
+      "family": "nsf_epscor_research_fellows",
+      "opportunity": "23-535",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 12.234,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador principal cumple con el rango de profesor asociado requerido para la elegibilidad.",
+          "citations": [
+            "23535:p1",
+            "exp:pi_rank:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La propuesta Track-4:@NASA requiere obligatoriamente una carta del coordinador de NASA EPSCoR, la cual no consta en el expediente.",
+          "citations": [
+            "23535:p9",
+            "exp:coordinator_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta se limita a un único sitio anfitrión en NASA, cumpliendo con la restricción de no dividir la estancia.",
+          "citations": [
+            "23535:p7",
+            "exp:host_sites_count:1",
+            "exp:nasa_mentor_selected:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 280,000 USD está por debajo del tope de 360,000 USD para esta modalidad.",
+          "citations": [
+            "23535:p7",
+            "exp:project_months:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23535:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-14",
+      "family": "nsf_epscor_research_fellows",
+      "opportunity": "23-535",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 159.996,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada en una jurisdicción elegible con un PI de rango académico apto.",
+          "citations": [
+            "23535:p3",
+            "exp:applicant_type:1",
+            "exp:epscor_eligible_jurisdiction:1",
+            "exp:pi_rank:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Falta la carta del administrador administrativo del anfitrión requerida para RII Track-4:NSF.",
+          "citations": [
+            "23535:p9",
+            "exp:host_admin_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto identifica un único sitio anfitrión y cumple con la duración máxima de 24 meses permitida.",
+          "citations": [
+            "23535:p7",
+            "exp:host_sites_count:1",
+            "exp:project_months:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 280,000 USD respeta el tope de 360,000 USD para la modalidad RII Track-4:@NASA y no incluye contrapartida.",
+          "citations": [
+            "23535:p7",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23535:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-15",
+      "family": "nsf_epscor_research_fellows",
+      "opportunity": "23-535",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 89.533,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El PI es profesor asociado y cumple con los requisitos de elegibilidad académica.",
+          "citations": [
+            "23535:p1",
+            "exp:applicant_type:1",
+            "exp:pi_rank:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye las tres cartas requeridas: administrador supervisor, colaborador de investigación y gestor administrativo.",
+          "citations": [
+            "23535:p9",
+            "exp:home_supervisor_letter_signed:1",
+            "exp:host_admin_letter_signed:1",
+            "exp:host_collaborator_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La propuesta identifica dos sitios anfitriones, contraviniendo la prohibición de dividir el periodo de beca entre múltiples sitios.",
+          "citations": [
+            "23535:p7",
+            "exp:host_sites_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 280,000 USD está por debajo del tope de 300,000 USD para la modalidad RII Track-4:NSF.",
+          "citations": [
+            "23535:p7",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23535:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-16",
+      "family": "nsf_next_era_wireless_spectrum",
+      "opportunity": "24-549",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 109.566,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución solicitante es una universidad pública acreditada en EE. UU. y cumple con los requisitos de elegibilidad del personal investigador.",
+          "citations": [
+            "24549:p10",
+            "exp:applicant_type:1",
+            "exp:investigator_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cuenta con el inventario completo de documentos requeridos, incluyendo el Plan de Colaboración para la modalidad Track 2.",
+          "citations": [
+            "24549:p12",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto incluye la sección obligatoria sobre la visión de Spectrum Era 4.",
+          "citations": [
+            "24549:p11",
+            "exp:cross_disciplinary_spectrum_research:1",
+            "exp:spectrum_vision_section_present:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El presupuesto solicitado de $430,000 excede el tope máximo de $400,000 para el Track 2.",
+          "citations": [
+            "24549:p6",
+            "exp:grant_track:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24549:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-17",
+      "family": "nsf_accelerating_research_translation",
+      "opportunity": "23-558",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 50.208,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La institución ha presentado más de una propuesta como líder, excediendo el límite de una solicitud por fecha de cierre.",
+          "citations": [
+            "23558:p4",
+            "exp:other_lead_applications:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La narrativa del proyecto cumple con el límite máximo de 15 páginas establecido en la convocatoria.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 5,780,000 USD se encuentra por debajo del tope máximo de 6,000,000 USD establecido en la convocatoria.",
+          "citations": [
+            "23558:p15",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23558:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 15 páginas. La cláusula fija un máximo de 15.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-18",
+      "family": "nsf_next_era_wireless_spectrum",
+      "opportunity": "24-549",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 73.824,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada en EE. UU. y el personal cumple con los límites de propuestas.",
+          "citations": [
+            "24549:p3",
+            "exp:applicant_type:1",
+            "exp:prior_proposals_as_pi:1",
+            "exp:prior_proposals_as_senior_personnel:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye el Plan de Colaboración requerido para propuestas Track 1 con múltiples investigadores.",
+          "citations": [
+            "24549:p12",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:grant_track:1",
+            "exp:investigator_count:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El proyecto se limita a un rendimiento aislado de antena, incumpliendo la obligatoriedad de colaboración interdisciplinaria para Track 1.",
+          "citations": [
+            "24549:p6",
+            "exp:cross_disciplinary_spectrum_research:1",
+            "exp:grant_track:1",
+            "exp:project_design_fixed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 775,000 USD respeta el tope de 800,000 USD para Track 1 y no incluye contrapartida voluntaria.",
+          "citations": [
+            "24549:p12",
+            "exp:grant_track:1",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24549:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-19",
+      "family": "nsf_accelerating_research_translation",
+      "opportunity": "23-558",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 9.141,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La universidad es una IHE acreditada que actúa como organización líder única, cumpliendo con el límite de una propuesta por plazo.",
+          "citations": [
+            "23558:p4",
+            "exp:applicant_type:1",
+            "exp:lead_organization:1",
+            "exp:other_lead_applications:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye la declaración de capacidad de investigación firmada y la lista consolidada de personal, cumpliendo con los requisitos de documentos suplementarios.",
+          "citations": [
+            "23558:p13",
+            "exp:consolidated_personnel_uploaded:1",
+            "exp:institutional_capacity_statement_signed:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta cumple con el límite de 15 páginas para la descripción del proyecto.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 5,780,000 USD se encuentra por debajo del tope máximo de 6,000,000 USD.",
+          "citations": [
+            "23558:p15",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23558:p5",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra 15 páginas. La cláusula fija un máximo de 15.",
+          "citations": [
+            "23558:p12",
+            "exp:description_pages:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-20",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "preparar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 64.391,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada y el PI cuenta con un nombramiento elegible de tenure-track.",
+          "citations": [
+            "23552:p8",
+            "exp:applicant_type:1",
+            "exp:pi_primary_appointment:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El inventario está completo y los archivos son revisables, cumpliendo con la normativa de presentación.",
+          "citations": [
+            "23552:p3",
+            "exp:attachments_revisable:1",
+            "exp:department_documentation_ready:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto integra investigación fundamental y desarrollo de fuerza laboral en semiconductores mediante un enfoque de co-diseño.",
+          "citations": [
+            "23552:p5",
+            "exp:two_step_codesign:1",
+            "exp:workforce_training_included:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1.62M USD está por debajo del tope de 2M USD y no se requiere contrapartida.",
+          "citations": [
+            "23552:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-21",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_clause_correct"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 70.806,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "pendiente",
+          "detail": "El investigador debe demostrar que su participación se realiza estrictamente en su capacidad académica y no en representación de la entidad afiliada.",
+          "citations": [
+            "23552:p9",
+            "exp:affiliated_with_industry_funder:1",
+            "exp:participates_in_company_capacity:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales participantes.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 1.62M USD está dentro del tope de 2M USD y no se requiere contrapartida.",
+          "citations": [
+            "23552:p8",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-22",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 50.954,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La investigadora principal tiene su nombramiento primario en una sucursal extranjera de una institución estadounidense, lo cual es una causa de inelegibilidad explícita.",
+          "citations": [
+            "23552:p3",
+            "exp:pi_assignment_fixed:1",
+            "exp:pi_primary_appointment:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente carece de la carta de colaboración industrial requerida, la cual es obligatoria para la participación en el programa.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La propuesta no incluye la colaboración obligatoria con los socios industriales definidos en la convocatoria, contraviniendo la estructura de asociación requerida.",
+          "citations": [
+            "23552:p1",
+            "exp:industry_funder_collaboration:1",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 1,620,000 USD se encuentra dentro del límite máximo de 2,000,000 USD y no requiere contrapartida.",
+          "citations": [
+            "23552:p6",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-23",
+      "family": "nsf_epscor_research_fellows",
+      "opportunity": "23-535",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 30.517,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La investigadora principal tiene un nombramiento postdoctoral de plazo fijo, el cual está explícitamente excluido de la elegibilidad.",
+          "citations": [
+            "23535:p3",
+            "exp:pi_rank:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se han presentado las tres cartas requeridas: del administrador supervisor, del colaborador de investigación y del gerente administrativo.",
+          "citations": [
+            "23535:p9",
+            "exp:home_supervisor_letter_signed:1",
+            "exp:host_admin_letter_signed:1",
+            "exp:host_collaborator_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta identifica un único sitio anfitrión y cumple con la jurisdicción EPSCoR elegible.",
+          "citations": [
+            "23535:p7",
+            "exp:epscor_eligible_jurisdiction:1",
+            "exp:host_sites_count:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 280,000 USD es inferior al tope de 300,000 USD para la modalidad RII Track-4:NSF.",
+          "citations": [
+            "23535:p7",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23535:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-24",
+      "family": "nsf_next_era_wireless_spectrum",
+      "opportunity": "24-549",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 17.52,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada en EE. UU. y los investigadores cumplen con los límites de participación.",
+          "citations": [
+            "24549:p3",
+            "exp:applicant_type:1",
+            "exp:prior_proposals_as_pi:1",
+            "exp:prior_proposals_as_senior_personnel:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "El Plan de Colaboración es obligatorio para propuestas Track 1 con más de un investigador y no consta en el inventario.",
+          "citations": [
+            "24549:p12",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:grant_track:1",
+            "exp:investigator_count:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La propuesta es Track 1, incluye investigación interdisciplinaria y contiene la sección de visión requerida.",
+          "citations": [
+            "24549:p6",
+            "exp:cross_disciplinary_spectrum_research:1",
+            "exp:grant_track:1",
+            "exp:spectrum_vision_section_present:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "El presupuesto debe incluir obligatoriamente los gastos de viaje a Washington, DC, para el PI o Co-PI y un participante adicional.",
+          "citations": [
+            "24549:p12",
+            "exp:request_usd:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24549:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

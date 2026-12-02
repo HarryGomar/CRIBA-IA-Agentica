@@ -1,0 +1,188 @@
+{
+  "transport": "stdio",
+  "server": {
+    "name": "grants_evidence",
+    "title": null,
+    "version": "",
+    "description": null,
+    "websiteUrl": null,
+    "icons": null
+  },
+  "tools_read_only": [
+    "find_opportunities",
+    "get_dossier",
+    "get_opportunity",
+    "get_review_context",
+    "read_page",
+    "read_policy_pages",
+    "search_evidence",
+    "verify_budget",
+    "verify_conditions"
+  ],
+  "cases": {
+    "blind5-02": {
+      "query": {
+        "query": "full-time coordinator of pipeline services",
+        "source_id": "329319"
+      },
+      "search": [
+        {
+          "id": "329319:p5",
+          "title": "Full-Service Community Schools · desarrollo de capacidad",
+          "available_on": "2023-06-07",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/329319",
+          "version": "Inicial",
+          "pdf_page": 5,
+          "sha256": "d55d57ff0069da42e7f92819b4e1c81a50d6dbde8c45cd8a44a99a359aad64f2",
+          "retrieved_on": "2026-11-18",
+          "observed_value": null
+        },
+        {
+          "id": "329319:p6",
+          "title": "Full-Service Community Schools · desarrollo de capacidad",
+          "available_on": "2023-06-07",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/329319",
+          "version": "Inicial",
+          "pdf_page": 6,
+          "sha256": "d55d57ff0069da42e7f92819b4e1c81a50d6dbde8c45cd8a44a99a359aad64f2",
+          "retrieved_on": "2026-11-18",
+          "observed_value": null
+        },
+        {
+          "id": "329319:p4",
+          "title": "Full-Service Community Schools · desarrollo de capacidad",
+          "available_on": "2023-06-07",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/329319",
+          "version": "Inicial",
+          "pdf_page": 4,
+          "sha256": "d55d57ff0069da42e7f92819b4e1c81a50d6dbde8c45cd8a44a99a359aad64f2",
+          "retrieved_on": "2026-11-18",
+          "observed_value": null
+        },
+        {
+          "id": "329319:p8",
+          "title": "Full-Service Community Schools · desarrollo de capacidad",
+          "available_on": "2023-06-07",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/329319",
+          "version": "Inicial",
+          "pdf_page": 8,
+          "sha256": "d55d57ff0069da42e7f92819b4e1c81a50d6dbde8c45cd8a44a99a359aad64f2",
+          "retrieved_on": "2026-11-18",
+          "observed_value": null
+        },
+        {
+          "id": "329319:p13",
+          "title": "Full-Service Community Schools · desarrollo de capacidad",
+          "available_on": "2023-06-07",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/329319",
+          "version": "Inicial",
+          "pdf_page": 13,
+          "sha256": "d55d57ff0069da42e7f92819b4e1c81a50d6dbde8c45cd8a44a99a359aad64f2",
+          "retrieved_on": "2026-11-18",
+          "observed_value": null
+        }
+      ],
+      "read_page": {
+        "id": "329319:p4",
+        "title": "Full-Service Community Schools · desarrollo de capacidad",
+        "available_on": "2023-06-07",
+        "section": null,
+        "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/329319",
+        "version": "Inicial",
+        "pdf_page": 4,
+        "sha256": "d55d57ff0069da42e7f92819b4e1c81a50d6dbde8c45cd8a44a99a359aad64f2",
+        "retrieved_on": "2026-11-18",
+        "observed_value": null
+      },
+      "outside_opportunity": {
+        "error": "Página fuera del expediente o fecha."
+      },
+      "as_of": "2023-08-03",
+      "staffing": {
+        "key": "full_time_site_coordinators",
+        "status": "contradictorio",
+        "value": null,
+        "observations": [
+          {
+            "value": 2,
+            "citation": {
+              "id": "exp:full_time_site_coordinators:1",
+              "title": "Constancia full time site coordinators · Entidad Ficticia Robledal · simulación",
+              "available_on": "2023-07-30",
+              "section": null,
+              "url": null,
+              "version": null,
+              "pdf_page": null,
+              "sha256": null,
+              "retrieved_on": null,
+              "observed_value": 2
+            }
+          },
+          {
+            "value": 3,
+            "citation": {
+              "id": "exp:full_time_site_coordinators:2",
+              "title": "Constancia full time site coordinators · Entidad Ficticia Robledal · simulación",
+              "available_on": "2023-08-02",
+              "section": null,
+              "url": null,
+              "version": null,
+              "pdf_page": null,
+              "sha256": null,
+              "retrieved_on": null,
+              "observed_value": 3
+            }
+          }
+        ]
+      }
+    },
+    "blind5-26": {
+      "as_of": "2023-08-03",
+      "staffing": {
+        "key": "full_time_site_coordinators",
+        "status": "confirmado",
+        "value": 3,
+        "observations": [
+          {
+            "value": 3,
+            "citation": {
+              "id": "exp:full_time_site_coordinators:1",
+              "title": "Constancia full time site coordinators · Entidad Ficticia Llano Claro · simulación",
+              "available_on": "2023-08-01",
+              "section": null,
+              "url": null,
+              "version": null,
+              "pdf_page": null,
+              "sha256": null,
+              "retrieved_on": null,
+              "observed_value": 3
+            }
+          }
+        ]
+      }
+    },
+    "blind5-43": {
+      "federal": {
+        "status": "cumple",
+        "required_match_usd": 25000,
+        "citations": [
+          "exp:request_usd:1",
+          "exp:match_usd:1"
+        ]
+      },
+      "total": {
+        "status": "pendiente",
+        "required_match_usd": 33334,
+        "citations": [
+          "exp:request_usd:1",
+          "exp:match_usd:1"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "draft": {
+    "schema_version": 1,
+    "sha256": "48c7c58f4dbce72a5781857eb394533da79b4f124c4bf36ff2ae39acc342b405",
+    "report": {
+      "recommendation": "preparar",
+      "summary": "La propuesta cumple con los requisitos de elegibilidad, alcance y presupuesto. El solicitante es una entidad sin fines de lucro en la región WORC y cuenta con socios firmados. Se recomienda proceder a la preparación de la solicitud.",
+      "findings": [
+        {
+          "detail": "El programa no requiere contrapartida (cost sharing). El solicitante registra 0 USD de match.\nPasaje 352898:p6 «Cost Sharing This program does not require cost sharing (including matching) funds. Applicants that include such funds will not receive additional consideration during the review process.»",
+          "citations": [
+            "352898:p6",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "detail": "El solicitante es un proveedor de formación sin fines de lucro, tipo elegible según la convocatoria. ID de evidencia: exp:applicant_type:1.\nPasaje 352898:p4 «Nonprofits with 501(c)(3) IRS status, (other than institutions of higher education) • Nonprofits without 501(c)(3) IRS status, (other than institutions of higher education)»",
+          "citations": [
+            "352898:p4",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "detail": "El proyecto aborda formación en soporte TI y colocación laboral en la región rural, alineado a los objetivos de la FOA. ID: exp:summary:0.\nPasaje 352898:p11 «Other capacity-building activities could include the development of new programs, or the enhancement of existing programs, designed to meet Workforce Pell eligibility requirements, which offer career pathways with multiple on- and off-ramps resulting in stackable short-term credentials.»",
+          "citations": [
+            "352898:p20",
+            "352898:p11",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "detail": "La documentación de compromiso de socios (Letters of Commitment) es un requisito. El expediente confirma socios firmados. ID: exp:signed_sector_partners:1.\nPasaje 352898:p24 «Submit signed and dated Letters of Commitment (on organization letterhead) or Memoranda of Understanding between the applicant and all required partner organizations»",
+          "citations": [
+            "352898:p24",
+            "exp:signed_sector_partners:1"
+          ]
+        }
+      ],
+      "questions": [],
+      "missing_documents": [],
+      "tasks": [
+        {
+          "title": "Preparar el formulario SF-424 de solicitud federal.",
+          "owner": "Desarrollo"
+        },
+        {
+          "title": "Preparar el presupuesto del proyecto mediante el SF-424A y la Narrativa Presupuestaria.",
+          "owner": "Finanzas"
+        },
+        {
+          "title": "Redactar la Narrativa del Proyecto conforme a los criterios de evaluación de la FOA-ETA-26-23.",
+          "owner": "Programa"
+        },
+        {
+          "title": "Compilar y organizar las Cartas de Compromiso (LOI/MOU) firmadas por los socios requeridos.",
+          "owner": "Cumplimiento"
+        }
+      ],
+      "dossier_id": "worc-rural-consortium",
+      "dossier_sha256": "a33ff56ab3dcbeecc8683527b9bff4692d338a5fc143882456daa41908df12bc",
+      "organization": "Centro Ficticio de Tecnología Rural",
+      "project_title": "Corredor rural de redes y soporte",
+      "synthetic": true,
+      "opportunity": "FOA-ETA-26-23",
+      "opportunity_title": "Workforce Opportunity for Rural Communities, Round 7",
+      "as_of": "2026-06-29",
+      "notice_id": "352898",
+      "notice_version": "Inicial",
+      "deadline": "2026-07-23",
+      "deadline_time_et": "23:59",
+      "request_usd": 2607000,
+      "match_usd": 0,
+      "required_match_usd": 0,
+      "category": null,
+      "ceiling_usd": 8000000,
+      "checks": [
+        {
+          "id": "deadline",
+          "status": "cumple",
+          "detail": "Plazo vigente a la fecha de evaluación: 2026-07-23.",
+          "citations": [
+            "352898:p1"
+          ]
+        },
+        {
+          "id": "request_usd",
+          "status": "cumple",
+          "detail": "Solicitud federal de USD 2,000,000 a 8,000,000",
+          "citations": [
+            "352898:p12",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "id": "review_budget",
+          "status": "cumple",
+          "detail": "El monto está dentro del rango y el anuncio no exige contrapartida.",
+          "citations": [
+            "352898:p12",
+            "352898:p6",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "id": "review_applicant",
+          "status": "cumple",
+          "detail": "El solicitante es un proveedor de formación sin fines de lucro, tipo elegible según la convocatoria. ID de evidencia: exp:applicant_type:1.",
+          "citations": [
+            "352898:p4",
+            "exp:applicant_type:1"
+          ]
+        },
+        {
+          "id": "review_scope",
+          "status": "cumple",
+          "detail": "El proyecto aborda formación en soporte TI y colocación laboral en la región rural, alineado a los objetivos de la FOA. ID: exp:summary:0.",
+          "citations": [
+            "352898:p20",
+            "352898:p11",
+            "exp:summary:0"
+          ]
+        },
+        {
+          "id": "review_documents",
+          "status": "cumple",
+          "detail": "La documentación de compromiso de socios (Letters of Commitment) es un requisito. El expediente confirma socios firmados. ID: exp:signed_sector_partners:1.",
+          "citations": [
+            "352898:p24",
+            "exp:signed_sector_partners:1"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "352898:p1",
+          "title": "WORC7 FOA-ETA-26-23",
+          "available_on": "2026-06-10",
+          "section": "Submission deadline",
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+          "version": "Inicial",
+          "pdf_page": 1,
+          "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "352898:p12",
+          "title": "WORC7 FOA-ETA-26-23",
+          "available_on": "2026-06-10",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+          "version": "Inicial",
+          "pdf_page": 12,
+          "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "exp:request_usd:1",
+          "title": "Expediente ficticio worc-rural-consortium · request_usd",
+          "available_on": "2026-06-26",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": 2607000
+        },
+        {
+          "id": "352898:p6",
+          "title": "WORC7 FOA-ETA-26-23",
+          "available_on": "2026-06-10",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+          "version": "Inicial",
+          "pdf_page": 6,
+          "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "352898:p4",
+          "title": "WORC7 FOA-ETA-26-23",
+          "available_on": "2026-06-10",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+          "version": "Inicial",
+          "pdf_page": 4,
+          "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "exp:applicant_type:1",
+          "title": "Expediente ficticio worc-rural-consortium · applicant_type",
+          "available_on": "2026-06-26",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": "nonprofit_training_provider"
+        },
+        {
+          "id": "352898:p20",
+          "title": "WORC7 FOA-ETA-26-23",
+          "available_on": "2026-06-10",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+          "version": "Inicial",
+          "pdf_page": 20,
+          "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "352898:p11",
+          "title": "WORC7 FOA-ETA-26-23",
+          "available_on": "2026-06-10",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+          "version": "Inicial",
+          "pdf_page": 11,
+          "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "exp:summary:0",
+          "title": "Descripción del proyecto",
+          "available_on": "2026-06-29",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": null
+        },
+        {
+          "id": "352898:p24",
+          "title": "WORC7 FOA-ETA-26-23",
+          "available_on": "2026-06-10",
+          "section": null,
+          "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352898",
+          "version": "Inicial",
+          "pdf_page": 24,
+          "sha256": "e4244fd8c0b769fb6df0d201fb1fd43d4c568b39fbadb0cb058b170f6358a1e5",
+          "retrieved_on": "2026-11-17",
+          "observed_value": null
+        },
+        {
+          "id": "exp:signed_sector_partners:1",
+          "title": "Expediente ficticio worc-rural-consortium · signed_sector_partners",
+          "available_on": "2026-06-26",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": true
+        },
+        {
+          "id": "exp:match_usd:1",
+          "title": "Expediente ficticio worc-rural-consortium · match_usd",
+          "available_on": "2026-06-26",
+          "section": null,
+          "url": null,
+          "version": null,
+          "pdf_page": null,
+          "sha256": null,
+          "retrieved_on": null,
+          "observed_value": 0
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "mode": "triage",
+    "route": "agent",
+    "seconds": 20.43,
+    "input_tokens": 12734,
+    "output_tokens": 803,
+    "tool_steps": [
+      {
+        "agent": "investigador_focalizado",
+        "tool": "get_review_context",
+        "args": {}
+      },
+      {
+        "agent": "investigador_focalizado",
+        "tool": "set_model_response",
+        "args": {
+          "findings": [
+            {
+              "detail": "El programa no requiere contrapartida (cost sharing). El solicitante registra 0 USD de match.",
+              "quote": {
+                "text": "Cost Sharing This program does not require cost sharing (including matching) funds. Applicants that include such funds will not receive additional consideration during the review process.",
+                "citation": "352898:p6"
+              },
+              "budget": {
+                "match_basis_points": 0,
+                "minimum_usd": 0,
+                "match_basis": "total"
+              },
+              "status": "cumple",
+              "topic": "budget",
+              "citations": [
+                "352898:p6",
+                "exp:match_usd:1"
+              ]
+            },
+            {
+              "citations": [
+                "352898:p4",
+                "exp:applicant_type:1"
+              ],
+              "status": "cumple",
+              "detail": "El solicitante es un proveedor de formación sin fines de lucro, tipo elegible según la convocatoria. ID de evidencia: exp:applicant_type:1.",
+              "quote": {
+                "text": "Nonprofits with 501(c)(3) IRS status, (other than institutions of higher education) • Nonprofits without 501(c)(3) IRS status, (other than institutions of higher education)",
+                "citation": "352898:p4"
+              },
+              "topic": "applicant"
+            },
+            {
+              "detail": "El proyecto aborda formación en soporte TI y colocación laboral en la región rural, alineado a los objetivos de la FOA. ID: exp:summary:0.",
+              "status": "cumple",
+              "quote": {
+                "text": "Other capacity-building activities could include the development of new programs, or the enhancement of existing programs, designed to meet Workforce Pell eligibility requirements, which offer career pathways with multiple on- and off-ramps resulting in stackable short-term credentials.",
+                "citation": "352898:p11"
+              },
+              "citations": [
+                "352898:p20",
+                "352898:p11",
+                "exp:summary:0"
+              ],
+              "topic": "scope"
+            },
+            {
+              "citations": [
+                "352898:p24",
+                "exp:signed_sector_partners:1"
+              ],
+              "detail": "La documentación de compromiso de socios (Letters of Commitment) es un requisito. El expediente confirma socios firmados. ID: exp:signed_sector_partners:1.",
+              "quote": {
+                "text": "Submit signed and dated Letters of Commitment (on organization letterhead) or Memoranda of Understanding between the applicant and all required partner organizations",
+                "citation": "352898:p24"
+              },
+              "status": "cumple",
+              "topic": "documents"
+            }
+          ],
+          "tasks": [
+            {
+              "owner": "Desarrollo",
+              "title": "Preparar el formulario SF-424 de solicitud federal."
+            },
+            {
+              "owner": "Finanzas",
+              "title": "Preparar el presupuesto del proyecto mediante el SF-424A y la Narrativa Presupuestaria."
+            },
+            {
+              "owner": "Programa",
+              "title": "Redactar la Narrativa del Proyecto conforme a los criterios de evaluación de la FOA-ETA-26-23."
+            },
+            {
+              "title": "Compilar y organizar las Cartas de Compromiso (LOI/MOU) firmadas por los socios requeridos.",
+              "owner": "Cumplimiento"
+            }
+          ],
+          "summary": "La propuesta cumple con los requisitos de elegibilidad, alcance y presupuesto. El solicitante es una entidad sin fines de lucro en la región WORC y cuenta con socios firmados. Se recomienda proceder a la preparación de la solicitud.",
+          "missing_documents": [],
+          "questions": [],
+          "recommendation": "preparar"
+        }
+      }
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "revalidated": true,
+    "source_sha256": "8b3eaa0e0bca0c64fad0597e8fa8afb02265d9b73190ac15a87d469c6516b1fe",
+    "invalid_citation_ids": []
+  }
+}

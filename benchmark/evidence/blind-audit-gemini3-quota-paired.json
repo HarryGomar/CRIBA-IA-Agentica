@@ -1,0 +1,603 @@
+{
+  "source": "blind-audit-gemini3-quota.json",
+  "model": "gemini-3-flash-preview",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "fd4f82a66b78b151e3f3091566dff9065ab55f442c722a097b7049771dc506f8",
+  "cohort": 36,
+  "scheduled_cases": 36,
+  "matched": [
+    "blind4-03",
+    "blind4-04",
+    "blind4-05",
+    "blind4-06"
+  ],
+  "completed_full_comparison": false,
+  "blocker": "Gemini HTTP 429. Se agotó temporalmente la cuota de Gemini para este proyecto.",
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 1,
+      "checks_correct": 1,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 1,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.003,
+      "median_seconds": 0.003,
+      "completed_of_cohort": 36,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 2,
+      "checks_correct": 2,
+      "decisive_page_correct": 3,
+      "decisive_clause_correct": 2,
+      "decisive_facts_correct": 1,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 1,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 19004,
+      "output_tokens": 2202,
+      "mean_seconds": 40.435,
+      "median_seconds": 20.892,
+      "completed_of_cohort": 4,
+      "unreturned": [
+        "blind4-01",
+        "blind4-02",
+        "blind4-07",
+        "blind4-08",
+        "blind4-09",
+        "blind4-10",
+        "blind4-11",
+        "blind4-12",
+        "blind4-13",
+        "blind4-14",
+        "blind4-15",
+        "blind4-16",
+        "blind4-17",
+        "blind4-18",
+        "blind4-19",
+        "blind4-20",
+        "blind4-21",
+        "blind4-22",
+        "blind4-23",
+        "blind4-24",
+        "blind4-25",
+        "blind4-26",
+        "blind4-27",
+        "blind4-28",
+        "blind4-29",
+        "blind4-30",
+        "blind4-31",
+        "blind4-32",
+        "blind4-33",
+        "blind4-34",
+        "blind4-35",
+        "blind4-36"
+      ]
+    },
+    "team": {
+      "disposition_correct": 3,
+      "checks_correct": 4,
+      "decisive_page_correct": 4,
+      "decisive_clause_correct": 3,
+      "decisive_facts_correct": 2,
+      "passed": 2,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 1,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 153794,
+      "output_tokens": 5385,
+      "mean_seconds": 137.149,
+      "median_seconds": 136.719,
+      "completed_of_cohort": 4,
+      "unreturned": [
+        "blind4-01",
+        "blind4-02",
+        "blind4-07",
+        "blind4-08",
+        "blind4-09",
+        "blind4-10",
+        "blind4-11",
+        "blind4-12",
+        "blind4-13",
+        "blind4-14",
+        "blind4-15",
+        "blind4-16",
+        "blind4-17",
+        "blind4-18",
+        "blind4-19",
+        "blind4-20",
+        "blind4-21",
+        "blind4-22",
+        "blind4-23",
+        "blind4-24",
+        "blind4-25",
+        "blind4-26",
+        "blind4-27",
+        "blind4-28",
+        "blind4-29",
+        "blind4-30",
+        "blind4-31",
+        "blind4-32",
+        "blind4-33",
+        "blind4-34",
+        "blind4-35",
+        "blind4-36"
+      ]
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind4-03"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind4-04"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind4-04"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind4-03",
+        "blind4-04"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 6,
+      "cases": [
+        "blind4-03",
+        "blind4-04",
+        "blind4-05"
+      ]
+    },
+    "revisor": {
+      "count": 13,
+      "cases": [
+        "blind4-03",
+        "blind4-04",
+        "blind4-05",
+        "blind4-06"
+      ]
+    },
+    "validacion": {
+      "count": 8,
+      "cases": [
+        "blind4-03",
+        "blind4-04",
+        "blind4-05",
+        "blind4-06"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind4-03",
+      "family": "full_service_community_schools",
+      "opportunity": "ED-GRANTS-060723-002",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 15.523,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante califica como entidad elegible al ser un consorcio liderado por un distrito escolar (LEA) asociado con organizaciones comunitarias, según consta en el Convenio de consorcio del inventario.",
+          "citations": [
+            "329319:p11",
+            "exp:applicant_type:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El solicitante presentó el Convenio de consorcio (D12) cumpliendo con el requisito de un MOU preliminar que describe roles y responsabilidades de los socios para planificar y evaluar servicios de pipeline.",
+          "citations": [
+            "329319:p4",
+            "exp:community_partners_signed:1",
+            "exp:documents:0",
+            "exp:absolute_priority:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con el requisito de alcance de la Prioridad Absoluta 3 al proponer servicios en dos escuelas elegibles para programas schoolwide bajo la sección 1114(b) del ESEA.",
+          "citations": [
+            "329319:p3",
+            "exp:absolute_priority:1",
+            "exp:schoolwide_eligible_schools:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El presupuesto solicitado de USD 3,100,000 excede el tope máximo de USD 2,500,000 fijado para proyectos bajo la Prioridad Absoluta 3 para todo el periodo del proyecto.",
+          "citations": [
+            "329319:p11",
+            "exp:absolute_priority:1",
+            "exp:project_years:1",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "pendiente",
+          "detail": "Aunque se documenta una contrapartida de USD 260,000, la regla exige aportes no federales para cada año del proyecto. El expediente no desglosa si el monto cubre la anualidad o el total, ni su suficiencia frente al gasto federal.",
+          "citations": [
+            "329319:p12",
+            "exp:match_usd:1",
+            "exp:nonfederal_in_kind_documented:1",
+            "exp:project_years:1",
+            "exp:budget_revisable:1",
+            "exp:absolute_priority:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "bloquea",
+          "detail": "El monto total es USD 3,100,000 y el máximo aplicable es USD 2,500,000.",
+          "citations": [
+            "329319:p11",
+            "exp:request_usd:1",
+            "exp:budget_revisable:1",
+            "exp:absolute_priority:1",
+            "exp:project_years:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind4-04",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 134.015,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La entidad es una sociedad con fines de lucro (for_profit_education_company), lo cual está explícitamente excluido de la elegibilidad según la sección III(A).",
+          "citations": [
+            "283153:p14",
+            "exp:applicant_type:1",
+            "exp:fiscal_lead_fixed:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Falta el Attachment E (Cartas de compromiso de socios). Aunque el inventario cita convenios locales, el pasaje P18 exige un archivo específico con el nombre del solicitante para validar la colaboración de las escuelas aliadas.",
+          "citations": [
+            "283153:p20",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto cumple con la ubicación geográfica en Rhode Island (Región 1) y aborda la prioridad educativa de alfabetización ambiental comunitaria según lo requerido.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1",
+            "exp:region:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de $90,000 se encuentra dentro del rango permitido de $50,000 a $100,000.",
+          "citations": [
+            "283153:p16",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de $30,000 es exactamente el 25% del costo total del proyecto ($120,000), cumpliendo con el requisito de match mínimo.",
+          "citations": [
+            "283153:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto de subawards de $22,500 equivale exactamente al 25% de los $90,000 solicitados a la EPA, cumpliendo con la proporción estricta requerida.",
+          "citations": [
+            "283153:p14",
+            "exp:qualifying_subawards_usd:1",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 30,000. El expediente acredita USD 30,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 90,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 90,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind4-05",
+      "family": "epa_environmental_education",
+      "opportunity": "EPA-EE-23-01",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 99.359,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante acredita su condición de nonprofit 501(c)(3) mediante el reconocimiento fiscal en el inventario, cumpliendo con el umbral de elegibilidad para la Región 1.",
+          "citations": [
+            "283153:p15",
+            "exp:applicant_type:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Aunque el inventario cita convenios locales, la convocatoria exige específicamente 'Partnership Letters of Commitment' (Attachment E) para validar la contrapartida aportada por terceros, y el expediente no confirma si estos documentos cumplen con el formato de compromiso o son meros convenios de colaboración.",
+          "citations": [
+            "283153:p20",
+            "exp:documents:0",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto se localiza en Connecticut (Región 1) y aborda la prioridad de alfabetización ambiental comunitaria, cumpliendo con los criterios geográficos y temáticos.",
+          "citations": [
+            "283153:p16",
+            "exp:education_priority:1",
+            "exp:region:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La solicitud federal de USD 90,000 se sitúa entre el mínimo de USD 50,000 y el máximo de USD 100,000.",
+          "citations": [
+            "283153:p16",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La contrapartida de USD 30,000 representa el 25% del presupuesto total de USD 120,000 (90,000 federal + 30,000 local), satisfaciendo el requisito mínimo.",
+          "citations": [
+            "283153:p15",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto de subadjudicaciones de USD 22,500 equivale exactamente al 25% de los fondos federales solicitados, y cada una de las 5 subadjudicaciones de USD 4,500 respeta el tope individual de USD 5,000.",
+          "citations": [
+            "283153:p14",
+            "exp:qualifying_subawards_usd:1",
+            "exp:request_usd:1",
+            "exp:subaward_max_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 25% sobre el costo total. La contrapartida requerida es USD 30,000. El expediente acredita USD 30,000.",
+          "citations": [
+            "283153:p27",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 90,000 y el mínimo aplicable es USD 50,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto total es USD 90,000 y el máximo aplicable es USD 100,000.",
+          "citations": [
+            "283153:p4",
+            "exp:request_usd:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind4-06",
+      "family": "epa_ej_government_partnership",
+      "opportunity": "EPA-R-OEJECR-OCS-23-02",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "aclarar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 137.959,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "Para gobiernos locales es obligatorio formalizar una asociación con una CBO mediante un acuerdo legalmente vinculante firmado por ambas partes. El expediente solo contiene un borrador con una firma.",
+          "citations": [
+            "279169:p16",
+            "exp:applicant_type:1",
+            "exp:government_cbo_agreement_signed:1",
+            "exp:grant_track:1",
+            "exp:documents:0"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "No se requiere contrapartida para esta convocatoria. El monto solicitado de 650,000 USD es elegible sin aportes locales.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El pasaje fija 0% sobre el monto federal. La contrapartida requerida es USD 0. El expediente acredita USD 0.",
+          "citations": [
+            "279169:p18",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        }
+      ]
+    }
+  ]
+}

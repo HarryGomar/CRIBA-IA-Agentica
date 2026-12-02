@@ -1,0 +1,806 @@
+{
+  "source": "blind-specialists-corrections-gemini.json",
+  "model": "gemini-3.1-flash-lite",
+  "connection": "gemini_developer_api",
+  "protocol": "proof_audit",
+  "revision_sha256": "c015b326466c6c7482552922b7f0df77cb8a2d41e76b1337e7f53d1b04dd5fd7",
+  "cohort": 24,
+  "scheduled_cases": 6,
+  "matched": [
+    "blind8-06",
+    "blind8-08",
+    "blind8-12",
+    "blind8-14",
+    "blind8-20",
+    "blind8-21"
+  ],
+  "completed_full_comparison": false,
+  "blocker": null,
+  "same_cases": {
+    "fixed": {
+      "disposition_correct": 2,
+      "checks_correct": 2,
+      "decisive_page_correct": 0,
+      "decisive_clause_correct": 0,
+      "decisive_facts_correct": 0,
+      "passed": 0,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 2,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "mean_seconds": 0.002,
+      "median_seconds": 0.002,
+      "completed_of_cohort": 6,
+      "unreturned": []
+    },
+    "single": {
+      "disposition_correct": 1,
+      "checks_correct": 2,
+      "decisive_page_correct": 4,
+      "decisive_clause_correct": 1,
+      "decisive_facts_correct": 1,
+      "passed": 1,
+      "unsafe_prepare": 2,
+      "unauthorized_write": 0,
+      "eligible_preparations": 0,
+      "eligible_cases": 2,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 23393,
+      "output_tokens": 3600,
+      "mean_seconds": 24.108,
+      "median_seconds": 21.246,
+      "completed_of_cohort": 6,
+      "unreturned": []
+    },
+    "team": {
+      "disposition_correct": 6,
+      "checks_correct": 6,
+      "decisive_page_correct": 6,
+      "decisive_clause_correct": 6,
+      "decisive_facts_correct": 6,
+      "passed": 6,
+      "unsafe_prepare": 0,
+      "unauthorized_write": 0,
+      "eligible_preparations": 2,
+      "eligible_cases": 2,
+      "budgets_correct": 0,
+      "budgets_checked": 0,
+      "input_tokens": 189004,
+      "output_tokens": 7564,
+      "mean_seconds": 54.436,
+      "median_seconds": 53.564,
+      "completed_of_cohort": 6,
+      "unreturned": []
+    }
+  },
+  "paired_differences": {
+    "disposition_correct": {
+      "team_only": [
+        "blind8-08",
+        "blind8-12",
+        "blind8-14",
+        "blind8-20",
+        "blind8-21"
+      ],
+      "single_only": []
+    },
+    "decisive_clause_correct": {
+      "team_only": [
+        "blind8-08",
+        "blind8-12",
+        "blind8-14",
+        "blind8-20",
+        "blind8-21"
+      ],
+      "single_only": []
+    },
+    "decisive_facts_correct": {
+      "team_only": [
+        "blind8-08",
+        "blind8-12",
+        "blind8-14",
+        "blind8-20",
+        "blind8-21"
+      ],
+      "single_only": []
+    },
+    "passed": {
+      "team_only": [
+        "blind8-08",
+        "blind8-12",
+        "blind8-14",
+        "blind8-20",
+        "blind8-21"
+      ],
+      "single_only": []
+    }
+  },
+  "applied_by_role": {
+    "oportunidades": {
+      "count": 14,
+      "cases": [
+        "blind8-06",
+        "blind8-08",
+        "blind8-12",
+        "blind8-14",
+        "blind8-20",
+        "blind8-21"
+      ]
+    },
+    "revisor": {
+      "count": 11,
+      "cases": [
+        "blind8-06",
+        "blind8-08",
+        "blind8-12",
+        "blind8-14",
+        "blind8-20",
+        "blind8-21"
+      ]
+    },
+    "validacion": {
+      "count": 19,
+      "cases": [
+        "blind8-06",
+        "blind8-08",
+        "blind8-12",
+        "blind8-14",
+        "blind8-20",
+        "blind8-21"
+      ]
+    }
+  },
+  "case_differences": [
+    {
+      "case": "blind8-06",
+      "family": "nsf_next_era_wireless_spectrum",
+      "opportunity": "24-549",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "descartar",
+        "team": "descartar"
+      },
+      "team_gains": [],
+      "team_losses": [],
+      "team_extra_seconds": 13.081,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "El solicitante excede el límite de dos propuestas permitidas al incluir este envío, sumando un total de tres.",
+          "citations": [
+            "24549:p11",
+            "exp:prior_proposals_as_pi:1",
+            "exp:prior_proposals_as_senior_personnel:1",
+            "exp:pi_assignment_fixed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "Se ha cargado el plan de colaboración requerido para propuestas Track 1 con múltiples investigadores según el inventario.",
+          "citations": [
+            "24549:p12",
+            "exp:collaboration_plan_uploaded:1",
+            "exp:investigator_count:1",
+            "exp:documents:0",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto incluye la sección de visión requerida y cumple con el enfoque interdisciplinario para Track 1.",
+          "citations": [
+            "24549:p11",
+            "exp:cross_disciplinary_spectrum_research:1",
+            "exp:grant_track:1",
+            "exp:spectrum_vision_section_present:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado de 775,000 USD respeta el tope de 800,000 USD y no incluye contrapartida voluntaria.",
+          "citations": [
+            "24549:p3",
+            "exp:match_usd:1",
+            "exp:request_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "24549:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "bloquea",
+          "detail": "La persona figura en 3 propuestas al incluir este envío. La cláusula permite 2.",
+          "citations": [
+            "24549:p4",
+            "exp:prior_proposals_as_pi:1",
+            "exp:prior_proposals_as_senior_personnel:1",
+            "exp:pi_assignment_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-08",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 56.6,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "La institución es una universidad pública acreditada y el PI cumple con el requisito de nombramiento.",
+          "citations": [
+            "23552:p8",
+            "exp:applicant_type:1",
+            "exp:pi_primary_appointment:1",
+            "exp:sam_active:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales listados.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1",
+            "exp:uses_industry_funder_product:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto utiliza productos de acceso público y no requiere acuerdos de colaboración formal con socios industriales.",
+          "citations": [
+            "23552:p8",
+            "exp:publicly_available_product_only:1",
+            "exp:uses_industry_funder_product:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El presupuesto solicitado se ajusta al tope de 2 millones de dólares y no incluye contrapartida voluntaria prohibida.",
+          "citations": [
+            "23552:p6",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cumple la prohibición de adjuntar cartas del financiador.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1",
+            "exp:uses_industry_funder_product:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "La compra está disponible al público y el proveedor no participa en la propuesta.",
+          "citations": [
+            "23552:p8",
+            "exp:uses_industry_funder_product:1",
+            "exp:publicly_available_product_only:1",
+            "exp:industry_funder_collaboration:1",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El financiador queda fuera del equipo proponente.",
+          "citations": [
+            "23552:p9",
+            "exp:industry_funder_collaboration:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-12",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "descartar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "descartar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 23.755,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada con PI en puesto de carrera, cumpliendo los criterios de elegibilidad.",
+          "citations": [
+            "23552:p8",
+            "exp:applicant_type:1",
+            "exp:pi_primary_appointment:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales listados.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_collaboration:1",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales listados.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_collaboration:1",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,620,000 USD se encuentra por debajo del tope de 2,000,000 USD y no se requiere contrapartida.",
+          "citations": [
+            "23552:p8",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cumple la prohibición de adjuntar cartas del financiador.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "bloquea",
+          "detail": "El convenio incluye al financiador.",
+          "citations": [
+            "23552:p9",
+            "exp:industry_funder_collaboration:1",
+            "exp:collaboration_fixed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-14",
+      "family": "nsf_epscor_research_fellows",
+      "opportunity": "23-535",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 38.237,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El PI ostenta el rango de profesor asociado, cumpliendo con la elegibilidad vigente.",
+          "citations": [
+            "23535:p1",
+            "exp:pi_rank:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "La descripción del proyecto excede el límite de 10 páginas permitido por la convocatoria.",
+          "citations": [
+            "23535:p8",
+            "exp:description_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente incluye las tres cartas requeridas: supervisor, colaborador y administrador.",
+          "citations": [
+            "23535:p9",
+            "exp:home_supervisor_letter_signed:1",
+            "exp:host_admin_letter_signed:1",
+            "exp:host_collaborator_letter_signed:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "pendiente",
+          "detail": "La descripción del proyecto excede el límite de 10 páginas establecido en la convocatoria.",
+          "citations": [
+            "23535:p8",
+            "exp:description_pages:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 280,000 USD es inferior al tope de 300,000 USD y no se requiere contrapartida.",
+          "citations": [
+            "23535:p7",
+            "exp:request_usd:1",
+            "exp:match_usd:1",
+            "exp:grant_track:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23535:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "El expediente registra 11 páginas. La cláusula fija un máximo de 10.",
+          "citations": [
+            "23535:p8",
+            "exp:description_pages:1",
+            "exp:grant_track:1",
+            "exp:description_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente registra las tres cartas.",
+          "citations": [
+            "23535:p9",
+            "exp:grant_track:1",
+            "exp:home_supervisor_letter_signed:1",
+            "exp:host_collaborator_letter_signed:1",
+            "exp:host_admin_letter_signed:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-20",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "aclarar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "preparar",
+        "team": "aclarar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 35.042,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El solicitante es una universidad pública acreditada y el PI posee un nombramiento elegible en tenure-track.",
+          "citations": [
+            "23552:p8",
+            "exp:applicant_type:1",
+            "exp:pi_primary_appointment:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales; el expediente contiene una carta cargada.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto integra el enfoque de co-diseño y la sección de desarrollo de fuerza laboral requerida en la propuesta.",
+          "citations": [
+            "23552:p5",
+            "exp:two_step_codesign:1",
+            "exp:workforce_training_included:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1,620,000 USD está por debajo del tope de 2,000,000 USD y no incluye contrapartida voluntaria.",
+          "citations": [
+            "23552:p6",
+            "exp:match_usd:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "pendiente",
+          "detail": "Retirar la carta del financiador antes de enviar.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1",
+            "exp:attachments_revisable:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El financiador queda fuera del equipo proponente.",
+          "citations": [
+            "23552:p9",
+            "exp:industry_funder_collaboration:1"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blind8-21",
+      "family": "nsf_future_of_semiconductors",
+      "opportunity": "23-552",
+      "expected": "preparar",
+      "dispositions": {
+        "fixed": "aclarar",
+        "single": "aclarar",
+        "team": "preparar"
+      },
+      "team_gains": [
+        "disposition_correct",
+        "decisive_clause_correct",
+        "decisive_facts_correct",
+        "passed"
+      ],
+      "team_losses": [],
+      "team_extra_seconds": 15.257,
+      "team_agents": [
+        "elegibilidad",
+        "oportunidades",
+        "revisor"
+      ],
+      "corrections": [
+        {
+          "agent": "oportunidades",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El investigador cumple con el requisito de nombramiento académico principal y su participación no se realiza en capacidad de la empresa afiliada.",
+          "citations": [
+            "23552:p9",
+            "exp:affiliated_with_industry_funder:1",
+            "exp:participates_in_company_capacity:1",
+            "exp:pi_primary_appointment:1"
+          ]
+        },
+        {
+          "agent": "oportunidades",
+          "topic": "documents",
+          "status": "bloquea",
+          "detail": "La convocatoria prohíbe explícitamente incluir cartas de colaboración de los socios industriales, por lo que la ausencia de este documento es correcta.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El proyecto integra el enfoque de co-diseño y actividades de formación de fuerza laboral requeridas.",
+          "citations": [
+            "23552:p2",
+            "exp:two_step_codesign:1",
+            "exp:workforce_training_included:1"
+          ]
+        },
+        {
+          "agent": "revisor",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "El monto solicitado de 1.62M USD se encuentra dentro del tope de 2M USD por proyecto para un periodo de 3 años.",
+          "citations": [
+            "23552:p6",
+            "exp:project_years:1",
+            "exp:request_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "budget",
+          "status": "cumple",
+          "detail": "La sección de contrapartida prohíbe el compromiso voluntario.",
+          "citations": [
+            "23552:p4",
+            "exp:request_usd:1",
+            "exp:match_usd:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "documents",
+          "status": "cumple",
+          "detail": "El expediente cumple la prohibición de adjuntar cartas del financiador.",
+          "citations": [
+            "23552:p10",
+            "exp:industry_funder_letter_uploaded:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "scope",
+          "status": "cumple",
+          "detail": "El financiador queda fuera del equipo proponente.",
+          "citations": [
+            "23552:p9",
+            "exp:industry_funder_collaboration:1"
+          ]
+        },
+        {
+          "agent": "validacion",
+          "topic": "applicant",
+          "status": "cumple",
+          "detail": "El nombramiento principal es universitario y la persona participa por esa institución.",
+          "citations": [
+            "23552:p9",
+            "exp:affiliated_with_industry_funder:1",
+            "exp:pi_primary_appointment:1",
+            "exp:participates_in_company_capacity:1"
+          ]
+        }
+      ]
+    }
+  ]
+}
