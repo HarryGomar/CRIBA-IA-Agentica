@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+runtime/
+*.sqlite
+*.sqlite3
+*.db
+# Índices del corpus que el sistema y las pruebas leen
+!data/processed/evidence.sqlite3
+!benchmark/*/evidence.sqlite3
+benchmark/runs/
+
+.adk/
+benchmark/evals_curso/bases/

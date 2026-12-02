@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.30,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "grants-agenticos"
+version = "0.1.0"
+description = "Prototipo de investigación y preparación de solicitudes de financiamiento"
+requires-python = ">=3.11"
+dependencies = [
+    "fonttools==4.68.0",
+    "google-adk==2.14.1",
+    "mcp==2.3.0",
+    "pydantic>=2.12,<3",
+    "pypdf==6.21.4",
+]
+
+[project.scripts]
+grants = "grants.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grants"]
