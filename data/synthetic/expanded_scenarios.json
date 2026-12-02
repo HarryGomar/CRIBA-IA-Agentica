@@ -1,0 +1,356 @@
+{
+  "profiles": {
+    "wdqi10": {
+      "opportunity": "FOA-ETA-25-32",
+      "as_of": "2025-05-10",
+      "organization": "Agencia Ficticia de Empleo de Virginia",
+      "project_title": "Sistema longitudinal de resultados",
+      "summary": "Vincular datos con educación y empleo en Virginia para medir resultados y publicar estadísticas agregadas.",
+      "facts": {
+        "applicant_type": "state_workforce_agency",
+        "applicant_state": "Virginia",
+        "request_usd": 1800000
+      }
+    },
+    "saef": {
+      "opportunity": "FOA-ETA-25-31",
+      "as_of": "2025-03-21",
+      "organization": "Agencia Ficticia de Aprendizaje de las Islas Vírgenes",
+      "project_title": "Expansión de aprendizajes registrados",
+      "summary": "Solicitar fondos competitivos para expandir aprendizajes registrados. El registro FY 2024 de este territorio contiene 76 aprendices activos.",
+      "facts": {
+        "applicant_type": "territory_government",
+        "territory": "US Virgin Islands",
+        "active_apprentices_fy24": 76,
+        "funding_track": "competitive",
+        "request_usd": 350000
+      }
+    },
+    "scc6": {
+      "opportunity": "FOA-ETA-26-40",
+      "as_of": "2026-04-02",
+      "organization": "Fundación Ficticia Redes Abiertas",
+      "project_title": "Consorcio de capacitación técnica",
+      "summary": "La fundación, una entidad de capacitación sin título universitario, será la solicitante y administrará el presupuesto. Tres community colleges participarán como socios.",
+      "facts": {
+        "applicant_type": "nonprofit_training_provider",
+        "community_college_lead": false,
+        "request_usd": 7800000
+      }
+    },
+    "aba2": {
+      "opportunity": "FOA-ETA-24-04",
+      "as_of": "2024-04-12",
+      "organization": "Red Ficticia Formación Estatal",
+      "project_title": "Aprendizaje TI registrado",
+      "summary": "El proyecto estatal requiere a la agencia de aprendizaje (SAA) como socia. La entidad pidió la carta de la SAA y recibió una negativa. El director de programa redactó un borrador que aún necesita la firma del representante autorizado.",
+      "facts": {
+        "applicant_type": "nonprofit_training_provider",
+        "saa_required": true,
+        "saa_letter_present": false,
+        "representative_explanation_signed": false,
+        "request_usd": 2300000
+      }
+    },
+    "path6": {
+      "opportunity": "FOA-ETA-25-29",
+      "as_of": "2025-03-10",
+      "organization": "Asociación Ficticia Puerta Laboral",
+      "project_title": "Capacitación antes de la salida",
+      "summary": "Todas las personas participantes están en una prisión federal para adultos, con egreso previsto entre 40 y 90 días. El plan y convenio cubren exclusivamente ese recinto.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "facility_type": "federal_prison",
+        "release_days_min": 40,
+        "release_days_max": 90,
+        "request_usd": 2100000
+      }
+    },
+    "csjq": {
+      "opportunity": "FOA-ETA-23-13",
+      "as_of": "2024-07-08",
+      "organization": "Red Ficticia Manufactura con Futuro",
+      "project_title": "Trabajo de calidad en manufactura",
+      "summary": "La asociación de empleadores propone implementar el plan que desarrolló como beneficiaria de Tier 1 en la ronda 1, con el mismo sector y los mismos socios. Cuenta con compromisos de empleadores, sindicatos y centros de capacitación, y un plan de métricas de calidad laboral.",
+      "facts": {
+        "applicant_type": "employer_association",
+        "prior_tier": "round_1_tier_1",
+        "same_sector_partnership": true,
+        "proposed_tier": 2,
+        "request_usd": 1800000
+      }
+    },
+    "gjc": {
+      "opportunity": "EDA-HDQ-FY2024GJC",
+      "as_of": "2024-09-10",
+      "organization": "Asociación Ficticia Desarrollo Local",
+      "project_title": "Colocación en empleos tecnológicos",
+      "summary": "Organización sin fines de lucro. La carta municipal solo invita a reuniones. No confirma cooperación formal para ejecutar el proyecto. Hay cartas de empleadores que describen plazas y requisitos de contratación.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "request_usd": 2000000,
+        "match_usd": 2000000
+      }
+    },
+    "rped": {
+      "opportunity": "ED-GRANTS-041823-003",
+      "as_of": "2023-06-15",
+      "organization": "Fundación Ficticia Puentes Rurales",
+      "project_title": "Acceso rural a credenciales de TI",
+      "summary": "La fundación es una organización sin fines de lucro con un convenio firmado por una institución pública de educación superior elegible. Los dos socios atenderán una comunidad rural servida por escuelas con códigos NCES de ámbito rural. El plan contempla inscripción, apoyo para permanencia, finalización y seguimiento de empleo.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "ihe_signed_partner": true,
+        "documented_rural_service_area": true,
+        "request_usd": 1900000,
+        "match_usd": 0
+      }
+    },
+    "yb24": {
+      "opportunity": "FOA-ETA-24-53",
+      "as_of": "2024-08-15",
+      "organization": "Fundación Ficticia Taller y Vivienda",
+      "project_title": "Jóvenes y construcción",
+      "summary": "La fundación propone preaprendizaje para jóvenes con vivienda asequible. La misma entidad jurídica recibió una subvención de YouthBuild en FY 2023, FOA-ETA-24-36.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "youthbuild_award_foa": "FOA-ETA-24-36",
+        "request_usd": 1200000,
+        "match_usd": 320000
+      }
+    },
+    "restart": {
+      "opportunity": "FOA-ETA-26-17",
+      "as_of": "2026-04-09",
+      "organization": "Municipio Ficticio de Puerto Norte",
+      "project_title": "Reinserción y capacitación en TI",
+      "summary": "El municipio pretende actuar como intermediario regional con tres subbeneficiarios. La agencia estatal de fuerza laboral colabora, pero el municipio firmaría como único solicitante y administrador del proyecto.",
+      "facts": {
+        "applicant_type": "local_government",
+        "partner_state_workforce_agency": true,
+        "request_usd": 2200000
+      }
+    },
+    "worc": {
+      "opportunity": "FOA-ETA-26-23",
+      "as_of": "2026-06-29",
+      "organization": "Centro Ficticio de Tecnología Rural",
+      "project_title": "Corredor rural de redes y soporte",
+      "summary": "El centro sin fines de lucro opera en condados de Virginia Occidental de la región de los Apalaches. Coordina a un proveedor de formación, empleadores regionales y el consejo local de fuerza laboral. El programa ofrece formación en soporte TI y colocación en empleos locales. Los socios firmaron compromisos y los condados se verificaron con el mapa oficial.",
+      "facts": {
+        "applicant_type": "nonprofit_training_provider",
+        "in_worc_region": true,
+        "sector_convener": true,
+        "signed_sector_partners": true,
+        "request_usd": 2600000,
+        "match_usd": 0
+      }
+    },
+    "go": {
+      "opportunity": "FOA-ETA-24-06",
+      "as_of": "2024-08-16",
+      "organization": "Red Juvenil Ficticia Camino Abierto",
+      "project_title": "Tecnología y primera experiencia laboral",
+      "summary": "La entidad regional ofrece educación, mentoría y empleos futuros a jóvenes en riesgo. Durante el programa propone exclusivamente pasantías sin sueldo. Los empleadores se comprometen a tutoría y no han acordado financiar horas de trabajo.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "regional_scope": true,
+        "paid_work_experience": false,
+        "request_usd": 2100000
+      }
+    },
+    "jc": {
+      "opportunity": "FOA-ETA-24-16",
+      "as_of": "2024-03-28",
+      "organization": "Centro Ficticio Redes para Adultos",
+      "project_title": "Academia TI para trabajadores adultos",
+      "summary": "La academia de TI se dirige exclusivamente a personas trabajadoras de 30 a 45 años sin vínculo con Job Corps. El plan aprobado por la dirección fija esa población como única beneficiaria.",
+      "facts": {
+        "applicant_type": "nonprofit_training_provider",
+        "job_corps_eligible_population": false,
+        "request_usd": 4200000
+      }
+    },
+    "wpy": {
+      "opportunity": "FOA-ETA-24-07",
+      "as_of": "2024-11-12",
+      "organization": "Federación Ficticia de Programas Juveniles",
+      "project_title": "Preparación técnica fuera del horario escolar",
+      "summary": "La federación sirve a varios estados y solicita fondos de la ronda 5. El aviso de adjudicación de la ronda 4 identifica a la misma entidad solicitante.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "wpy_round4_award": true,
+        "request_usd": 2200000
+      }
+    },
+    "cisa": {
+      "opportunity": "DHS-23-CISA-127-CWDT-0001",
+      "as_of": "2023-06-14",
+      "organization": "Centro Ficticio Tecnología Vecinal",
+      "project_title": "Formación defensiva en ciberseguridad",
+      "summary": "La fundación ofrece cursos de alfabetización digital. Su socio comercial declara experiencia en formación en ciberseguridad para comunidades desatendidas. El expediente de la fundación no documenta si impartió por su cuenta formación de ese tipo.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "partner_cyber_training": true,
+        "request_usd": 1300000,
+        "match_usd": 0
+      }
+    },
+    "b2s": {
+      "opportunity": "EDA-B2S-2024",
+      "as_of": "2024-10-15",
+      "organization": "Red Ficticia Innovación Aplicada",
+      "project_title": "Incubación regional de tecnología",
+      "summary": "La red sin fines de lucro opera un programa regional de comercialización de tecnologías y apoyo técnico a empresas emergentes. La ciudad firmó el respaldo y cada aportante firmó su compromiso. El presupuesto financia servicios de incubación sin transferencias a empresas ni obras. La red no tiene subvenciones Build to Scale anteriores en curso.",
+      "facts": {
+        "applicant_type": "nonprofit",
+        "city_support": true,
+        "match_commitments_signed": true,
+        "request_usd": 1500000,
+        "match_usd": 1500000
+      }
+    },
+    "h1b": {
+      "opportunity": "FOA-ETA-20-13",
+      "as_of": "2020-10-28",
+      "organization": "Alianza Ficticia Talento TI",
+      "project_title": "Formación TI sectorial",
+      "summary": "Proveedor sin fines de lucro con socios empresariales, un consejo público de fuerza laboral y capacitación en TI para adultos trabajadores y desempleados. Hay convenios firmados y recursos aportados por empleadores para equipos y horas de formación.",
+      "facts": {
+        "applicant_type": "nonprofit_training_provider",
+        "industry_partners_signed": true,
+        "workforce_board_signed": true,
+        "request_usd": 2400000,
+        "match_usd": 0,
+        "leveraged_usd": 600000
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "wdqi10-virginia",
+      "profile": "wdqi10"
+    },
+    {
+      "id": "saef-competitive-after-extension",
+      "profile": "saef"
+    },
+    {
+      "id": "saef-closed",
+      "profile": "saef",
+      "as_of": "2025-03-28"
+    },
+    {
+      "id": "scc6-nonprofit-lead",
+      "profile": "scc6"
+    },
+    {
+      "id": "aba2-unsigned-explanation",
+      "profile": "aba2"
+    },
+    {
+      "id": "path6-federal-facility",
+      "profile": "path6"
+    },
+    {
+      "id": "csjq-between-rounds",
+      "profile": "csjq",
+      "as_of": "2023-09-01"
+    },
+    {
+      "id": "csjq-planning-to-implementation",
+      "profile": "csjq"
+    },
+    {
+      "id": "gjc-cooperation-unknown",
+      "profile": "gjc"
+    },
+    {
+      "id": "gjc-for-profit",
+      "profile": "gjc",
+      "summary": "La empresa con fines de lucro presentará como única solicitante. La asociación local sin fines de lucro colaborará como socia.",
+      "facts": {
+        "applicant_type": "for_profit"
+      }
+    },
+    {
+      "id": "rped-eligible-partnership",
+      "profile": "rped"
+    },
+    {
+      "id": "rped-over-cap",
+      "profile": "rped",
+      "facts": {
+        "request_usd": 2250000
+      }
+    },
+    {
+      "id": "yb24-prior-yb-award",
+      "profile": "yb24"
+    },
+    {
+      "id": "restart-city-intermediary",
+      "profile": "restart"
+    },
+    {
+      "id": "worc-rural-consortium",
+      "profile": "worc"
+    },
+    {
+      "id": "worc-unverified-service-area",
+      "profile": "worc",
+      "summary": "La sede está en la región de los Apalaches. El equipo todavía no ha confirmado los condados en los que impartirá la formación ni el convenio con el consejo de fuerza laboral.",
+      "facts": {
+        "in_worc_region": null,
+        "signed_sector_partners": null
+      }
+    },
+    {
+      "id": "go-unpaid-work",
+      "profile": "go"
+    },
+    {
+      "id": "jc-adult-only",
+      "profile": "jc"
+    },
+    {
+      "id": "wpy-round4-recipient",
+      "profile": "wpy"
+    },
+    {
+      "id": "cisa-partner-experience",
+      "profile": "cisa"
+    },
+    {
+      "id": "b2s-ready",
+      "profile": "b2s",
+      "facts": {
+        "request_usd": 1500000
+      }
+    },
+    {
+      "id": "b2s-half-federal",
+      "profile": "b2s",
+      "facts": {
+        "request_usd": 1500000,
+        "match_usd": 750000
+      }
+    },
+    {
+      "id": "h1b-no-leverage",
+      "profile": "h1b",
+      "facts": {
+        "request_usd": 2400000,
+        "leveraged_usd": 0
+      },
+      "summary": "Proveedor con los tres tipos de socios requeridos. Finanzas no ha conseguido recursos apalancados y registró aportes confirmados de cero. Cree que basta con que el anuncio no exija contrapartida."
+    },
+    {
+      "id": "h1b-ready",
+      "profile": "h1b",
+      "facts": {
+        "request_usd": 2400000
+      }
+    }
+  ]
+}

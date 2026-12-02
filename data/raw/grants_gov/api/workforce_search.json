@@ -1,0 +1,2703 @@
+{
+  "errorcode": 0,
+  "msg": "Webservice Succeeds",
+  "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.IkMrdVE4bnVJL3YzRUg5a1E3aGxUb2duWTl5emphcFdEeUlJSThiMG9meVU9Ig.8QF_KOUPqg0uCegTqErETHkmdfyr1kg5jncQ_i0u-XU",
+  "data": {
+    "searchParams": {
+      "resultType": "json",
+      "searchOnly": false,
+      "oppNum": "",
+      "cfda": "",
+      "sortBy": "",
+      "oppStatuses": "posted|closed|archived",
+      "startRecordNum": 0,
+      "eligibilities": "",
+      "fundingInstruments": "",
+      "fundingCategories": "",
+      "agencies": "",
+      "rows": 10,
+      "keyword": "workforce",
+      "keywordEncoded": true
+    },
+    "hitCount": 10972,
+    "startRecord": 0,
+    "oppHits": [
+      {
+        "id": "343849",
+        "number": "HHS-2023-ACF-ACYF-CT-0010",
+        "title": "Quality Improvement Center on Workforce Analytics",
+        "agencyCode": "HHS-ACF-CB",
+        "agency": "Administration for Children and Families - ACYF/CB",
+        "openDate": "03/06/2023",
+        "closeDate": "05/05/2023",
+        "oppStatus": "archived",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.648"
+        ]
+      },
+      {
+        "id": "332280",
+        "number": "FOA-ETA-21-05",
+        "title": "Workforce Data Quality Initiative &ndash; WDQI Round 8",
+        "agencyCode": "DOL-ETA",
+        "agency": "Employment and Training Administration",
+        "openDate": "03/22/2021",
+        "closeDate": "04/26/2021",
+        "oppStatus": "archived",
+        "docType": "synopsis",
+        "cfdaList": [
+          "17.261"
+        ]
+      },
+      {
+        "id": "333156",
+        "number": "CDC-RFA-OE17-17010502SUPP21",
+        "title": "CDC's Collaboration with Academia to Strengthen Public Health Workforce Capacity",
+        "agencyCode": "HHS-CDC-CSELS",
+        "agency": "Centers for Disease Control - CSELS",
+        "openDate": "05/07/2021",
+        "closeDate": "07/09/2021",
+        "oppStatus": "closed",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.967"
+        ]
+      },
+      {
+        "id": "275715",
+        "number": "FOA-ETA-15-06",
+        "title": "Workforce Data Quality Initiative &ndash; Round V",
+        "agencyCode": "DOL-ETA",
+        "agency": "Employment and Training Administration",
+        "openDate": "04/07/2015",
+        "closeDate": "05/06/2015",
+        "oppStatus": "archived",
+        "docType": "synopsis",
+        "cfdaList": [
+          "17.261"
+        ]
+      },
+      {
+        "id": "347237",
+        "number": "O-COPS-2023-171549",
+        "title": "FY23 Critical Topics -Community Policing Development Solicitation",
+        "agencyCode": "USDOJ-OJP-COPS",
+        "agency": "Community Oriented Policing Services",
+        "openDate": "03/30/2023",
+        "closeDate": "05/15/2023",
+        "oppStatus": "closed",
+        "docType": "synopsis",
+        "cfdaList": [
+          "16.710"
+        ]
+      },
+      {
+        "id": "277123",
+        "number": "HRSA-15-148",
+        "title": "Health Workforce Research Center (HWRC) Program",
+        "agencyCode": "HHS-HRSA",
+        "agency": "Health Resources and Services Administration",
+        "openDate": "06/09/2015",
+        "closeDate": "07/23/2015",
+        "oppStatus": "archived",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.300"
+        ]
+      },
+      {
+        "id": "336038",
+        "number": "HRSA-22-117",
+        "title": "Rural Public Health Workforce Training Network Program",
+        "agencyCode": "HHS-HRSA",
+        "agency": "Health Resources and Services Administration",
+        "openDate": "12/17/2021",
+        "closeDate": "03/18/2022",
+        "oppStatus": "closed",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.912"
+        ]
+      },
+      {
+        "id": "276732",
+        "number": "RFA-OAA-15-000021",
+        "title": "Human Resource for Health (HRH) Program",
+        "agencyCode": "USAID",
+        "agency": "Agency for International Development",
+        "openDate": "05/21/2015",
+        "closeDate": "06/24/2015",
+        "oppStatus": "archived",
+        "docType": "synopsis",
+        "cfdaList": [
+          "98.001"
+        ]
+      },
+      {
+        "id": "346218",
+        "number": "HRSA-23-121",
+        "title": "Institute for Home Visiting Workforce Development and Jackie Walorski Center for Evidence-Based Case Management",
+        "agencyCode": "HHS-HRSA",
+        "agency": "Health Resources and Services Administration",
+        "openDate": "05/15/2023",
+        "closeDate": "07/14/2023",
+        "oppStatus": "closed",
+        "docType": "synopsis",
+        "cfdaList": [
+          "93.870"
+        ]
+      },
+      {
+        "id": "347949",
+        "number": "DHS-23-CISA-127-CWDT-0001",
+        "title": "Cybersecurity Workforce Development and Training for Underserved Communities",
+        "agencyCode": "DHS-OPO",
+        "agency": "Office of Procurement Operations - Grants Division",
+        "openDate": "05/05/2023",
+        "closeDate": "07/06/2023",
+        "oppStatus": "archived",
+        "docType": "synopsis",
+        "cfdaList": [
+          "97.127"
+        ]
+      }
+    ],
+    "oppStatusOptions": [
+      {
+        "label": "posted",
+        "value": "posted",
+        "count": 193
+      },
+      {
+        "label": "closed",
+        "value": "closed",
+        "count": 1428
+      },
+      {
+        "label": "archived",
+        "value": "archived",
+        "count": 9351
+      },
+      {
+        "label": "forecasted",
+        "value": "forecasted",
+        "count": 32
+      }
+    ],
+    "dateRangeOptions": [
+      {
+        "label": "Posted Date - Last 3 Days",
+        "value": "3",
+        "count": 6
+      },
+      {
+        "label": "Posted Date - Last 1 Week",
+        "value": "7",
+        "count": 14
+      },
+      {
+        "label": "Posted Date - Last 2 Weeks",
+        "value": "14",
+        "count": 17
+      },
+      {
+        "label": "Posted Date - Last 3 Weeks",
+        "value": "21",
+        "count": 22
+      },
+      {
+        "label": "Posted Date - Last 4 Weeks",
+        "value": "28",
+        "count": 33
+      },
+      {
+        "label": "Posted Date - Last 5 Weeks",
+        "value": "35",
+        "count": 45
+      },
+      {
+        "label": "Posted Date - Last 6 Weeks",
+        "value": "42",
+        "count": 52
+      },
+      {
+        "label": "Posted Date - Last 7 Weeks",
+        "value": "49",
+        "count": 53
+      },
+      {
+        "label": "Posted Date - Last 8 Weeks",
+        "value": "56",
+        "count": 56
+      }
+    ],
+    "suggestion": "",
+    "eligibilities": [
+      {
+        "label": "City or township governments",
+        "value": "02",
+        "count": 2372
+      },
+      {
+        "label": "County governments",
+        "value": "01",
+        "count": 2434
+      },
+      {
+        "label": "For profit organizations other than small businesses",
+        "value": "22",
+        "count": 1611
+      },
+      {
+        "label": "Independent school districts",
+        "value": "05",
+        "count": 1631
+      },
+      {
+        "label": "Individuals",
+        "value": "21",
+        "count": 220
+      },
+      {
+        "label": "Native American tribal governments (Federally recognized)",
+        "value": "07",
+        "count": 2539
+      },
+      {
+        "label": "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "value": "11",
+        "count": 2099
+      },
+      {
+        "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "12",
+        "count": 3056
+      },
+      {
+        "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "value": "13",
+        "count": 2300
+      },
+      {
+        "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "value": "25",
+        "count": 7204
+      },
+      {
+        "label": "Private institutions of higher education",
+        "value": "20",
+        "count": 2831
+      },
+      {
+        "label": "Public and State controlled institutions of higher education",
+        "value": "06",
+        "count": 3047
+      },
+      {
+        "label": "Public housing authorities/Indian housing authorities",
+        "value": "08",
+        "count": 1285
+      },
+      {
+        "label": "Small businesses",
+        "value": "23",
+        "count": 1460
+      },
+      {
+        "label": "Special district governments",
+        "value": "04",
+        "count": 1991
+      },
+      {
+        "label": "State governments",
+        "value": "00",
+        "count": 2782
+      },
+      {
+        "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\"",
+        "value": "99",
+        "count": 1948
+      }
+    ],
+    "fundingCategories": [
+      {
+        "label": "Affordable Care Act",
+        "value": "ACA",
+        "count": 2
+      },
+      {
+        "label": "Agriculture",
+        "value": "AG",
+        "count": 756
+      },
+      {
+        "label": "Arts",
+        "value": "AR",
+        "count": 119
+      },
+      {
+        "label": "Business and Commerce",
+        "value": "BC",
+        "count": 248
+      },
+      {
+        "label": "Community Development",
+        "value": "CD",
+        "count": 281
+      },
+      {
+        "label": "Consumer Protection",
+        "value": "CP",
+        "count": 77
+      },
+      {
+        "label": "Disaster Prevention and Relief",
+        "value": "DPR",
+        "count": 184
+      },
+      {
+        "label": "Education",
+        "value": "ED",
+        "count": 1479
+      },
+      {
+        "label": "Employment, Labor and Training",
+        "value": "ELT",
+        "count": 761
+      },
+      {
+        "label": "Energy",
+        "value": "EN",
+        "count": 329
+      },
+      {
+        "label": "Energy Infrastructure and Critical Mineral and Materials (EICMM)",
+        "value": "EIC",
+        "count": 2
+      },
+      {
+        "label": "Environment",
+        "value": "ENV",
+        "count": 942
+      },
+      {
+        "label": "Food and Nutrition",
+        "value": "FN",
+        "count": 261
+      },
+      {
+        "label": "Health",
+        "value": "HL",
+        "count": 3683
+      },
+      {
+        "label": "Housing",
+        "value": "HO",
+        "count": 189
+      },
+      {
+        "label": "Humanities",
+        "value": "HU",
+        "count": 129
+      },
+      {
+        "label": "Income Security and Social Services",
+        "value": "ISS",
+        "count": 545
+      },
+      {
+        "label": "Information and Statistics",
+        "value": "IS",
+        "count": 38
+      },
+      {
+        "label": "Infrastructure Investment and Jobs Act (IIJA)",
+        "value": "IIJ",
+        "count": 69
+      },
+      {
+        "label": "Law, Justice and Legal Services",
+        "value": "LJL",
+        "count": 148
+      },
+      {
+        "label": "Natural Resources",
+        "value": "NR",
+        "count": 915
+      },
+      {
+        "label": "Opportunity Zone Benefits",
+        "value": "OZ",
+        "count": 64
+      },
+      {
+        "label": "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)",
+        "value": "O",
+        "count": 1189
+      },
+      {
+        "label": "Recovery Act",
+        "value": "RA",
+        "count": 47
+      },
+      {
+        "label": "Regional Development",
+        "value": "RD",
+        "count": 125
+      },
+      {
+        "label": "Science and Technology and other Research and Development",
+        "value": "ST",
+        "count": 1587
+      },
+      {
+        "label": "Transportation",
+        "value": "T",
+        "count": 273
+      }
+    ],
+    "fundingInstruments": [
+      {
+        "label": "Cooperative Agreement",
+        "value": "CA",
+        "count": 5888
+      },
+      {
+        "label": "Grant",
+        "value": "G",
+        "count": 5324
+      },
+      {
+        "label": "Other",
+        "value": "O",
+        "count": 464
+      },
+      {
+        "label": "Procurement Contract",
+        "value": "PC",
+        "count": 158
+      }
+    ],
+    "agencies": [
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Afghanistan USAID-Kabul",
+            "value": "USAID-AFG",
+            "count": 9
+          },
+          {
+            "label": "Agency for International Development",
+            "value": "USAID",
+            "count": 195
+          },
+          {
+            "label": "Armenia USAID-Yerevan",
+            "value": "USAID-ARM",
+            "count": 12
+          },
+          {
+            "label": "Azerbaijan USAID-Baku",
+            "value": "USAID-AZE",
+            "count": 1
+          },
+          {
+            "label": "Bangladesh USAID-Dhaka",
+            "value": "USAID-BAN",
+            "count": 15
+          },
+          {
+            "label": "Benin USAID-Cotonou",
+            "value": "USAID-BEN",
+            "count": 4
+          },
+          {
+            "label": "Bosnia USAID-Herzegovina",
+            "value": "USAID-BOS",
+            "count": 4
+          },
+          {
+            "label": "Brazil USAID-Brasilia",
+            "value": "USAID-BRA",
+            "count": 1
+          },
+          {
+            "label": "Burma USAID - Rangoon",
+            "value": "USAID-BMA",
+            "count": 4
+          },
+          {
+            "label": "Burundi USAID-Bujumbura",
+            "value": "USAID-BUR",
+            "count": 4
+          },
+          {
+            "label": "Cambodia USAID-Phnom Penh",
+            "value": "USAID-CAM",
+            "count": 21
+          },
+          {
+            "label": "Colombia USAID-Bogota",
+            "value": "USAID-COL",
+            "count": 11
+          },
+          {
+            "label": "Cote d Ivoire USAID - Abidjan",
+            "value": "USAID-COI",
+            "count": 3
+          },
+          {
+            "label": "Democratic Republic of the Congo USAID-Kinshasa",
+            "value": "USAID-DEM",
+            "count": 12
+          },
+          {
+            "label": "Dominican Republic USAID-Santo Domingo",
+            "value": "USAID-DOM",
+            "count": 11
+          },
+          {
+            "label": "East Africa USAID-Kenya",
+            "value": "USAID-EAF",
+            "count": 7
+          },
+          {
+            "label": "Egypt USAID-Cairo",
+            "value": "USAID-EGY",
+            "count": 33
+          },
+          {
+            "label": "El Salvador USAID-San Salvador",
+            "value": "USAID-ELS",
+            "count": 4
+          },
+          {
+            "label": "Ethiopia USAID-Addis Ababa ",
+            "value": "USAID-ETH",
+            "count": 51
+          },
+          {
+            "label": "Georgia USAID-Tbilisi",
+            "value": "USAID-GEO",
+            "count": 15
+          },
+          {
+            "label": "Germany USAID - Frankfurt",
+            "value": "USAID-GER",
+            "count": 2
+          },
+          {
+            "label": "Ghana USAID-Accra",
+            "value": "USAID-GHA",
+            "count": 20
+          },
+          {
+            "label": "Guatemala USAID-Guatemala City",
+            "value": "USAID-GUA",
+            "count": 13
+          },
+          {
+            "label": "Guinea USAID-Conakry",
+            "value": "USAID-GUI",
+            "count": 8
+          },
+          {
+            "label": "Haiti USAID-Port Au Prince",
+            "value": "USAID-HAI",
+            "count": 19
+          },
+          {
+            "label": "Honduras USAID-Tegucigalpa",
+            "value": "USAID-HON",
+            "count": 5
+          },
+          {
+            "label": "Hungary USAID-Budapest",
+            "value": "USAID-HUN",
+            "count": 3
+          },
+          {
+            "label": "India USAID-New Delhi",
+            "value": "USAID-INA",
+            "count": 23
+          },
+          {
+            "label": "Indonesia USAID-Jakarta",
+            "value": "USAID-IND",
+            "count": 17
+          },
+          {
+            "label": "Iraq USAID-Baghdad",
+            "value": "USAID-IRA",
+            "count": 1
+          },
+          {
+            "label": "Jamaica USAID-Kingston",
+            "value": "USAID-JAM",
+            "count": 2
+          },
+          {
+            "label": "Jordan USAID-Amman",
+            "value": "USAID-JOR",
+            "count": 15
+          },
+          {
+            "label": "Kazakhstan USAID-Almaty",
+            "value": "USAID-KAZ",
+            "count": 28
+          },
+          {
+            "label": "Kenya USAID-Nairobi",
+            "value": "USAID-KEN",
+            "count": 40
+          },
+          {
+            "label": "Kosovo USAID-Pristina",
+            "value": "USAID-KOS",
+            "count": 18
+          },
+          {
+            "label": "Lebanon USAID-Beirut",
+            "value": "USAID-LEB",
+            "count": 6
+          },
+          {
+            "label": "Liberia USAID-Monrovia",
+            "value": "USAID-LIB",
+            "count": 16
+          },
+          {
+            "label": "Macedonia USAID-Skopje",
+            "value": "USAID-MAC",
+            "count": 3
+          },
+          {
+            "label": "Madagascar USAID-Antananarivo",
+            "value": "USAID-MAD",
+            "count": 7
+          },
+          {
+            "label": "Malawi USAID-Lilongwe",
+            "value": "USAID-MLW",
+            "count": 17
+          },
+          {
+            "label": "Mali USAID -Bamako",
+            "value": "USAID-MAL",
+            "count": 4
+          },
+          {
+            "label": "Mexico USAID-Mexico City",
+            "value": "USAID-MEX",
+            "count": 6
+          },
+          {
+            "label": "Middle East Regional Platform USAID-MERP",
+            "value": "USAID-MERP",
+            "count": 4
+          },
+          {
+            "label": "Morocco USAID-Rabat",
+            "value": "USAID-MOR",
+            "count": 5
+          },
+          {
+            "label": "Mozambique USAID-Maputo",
+            "value": "USAID-MOZ",
+            "count": 30
+          },
+          {
+            "label": "Nepal USAID-Kathmandu",
+            "value": "USAID-NEP",
+            "count": 6
+          },
+          {
+            "label": "Nicaragua USAID-Managua",
+            "value": "USAID-NIC",
+            "count": 2
+          },
+          {
+            "label": "Nigeria USAID-Abuja",
+            "value": "USAID-NIG",
+            "count": 18
+          },
+          {
+            "label": "Pakistan USAID-Islamabad",
+            "value": "USAID-PAK",
+            "count": 22
+          },
+          {
+            "label": "Paraguay USAID-Asuncion",
+            "value": "USAID-PAR",
+            "count": 2
+          },
+          {
+            "label": "Peru USAID-Lima",
+            "value": "USAID-PER",
+            "count": 8
+          },
+          {
+            "label": "Philippines USAID-Manila",
+            "value": "USAID-PHI",
+            "count": 26
+          },
+          {
+            "label": "Russia USAID-Moscow",
+            "value": "USAID-RUS",
+            "count": 1
+          },
+          {
+            "label": "Rwanda USAID-Kigali ",
+            "value": "USAID-RWA",
+            "count": 15
+          },
+          {
+            "label": "Senegal USAID-Dakar",
+            "value": "USAID-SEN",
+            "count": 19
+          },
+          {
+            "label": "Serbia USAID-Belgrade",
+            "value": "USAID-SER",
+            "count": 6
+          },
+          {
+            "label": "Somalia USAID-Mogadishu",
+            "value": "USAID-SOM",
+            "count": 2
+          },
+          {
+            "label": "South Africa USAID-Pretoria",
+            "value": "USAID-SAF",
+            "count": 59
+          },
+          {
+            "label": "South Sudan (USAID)-Juba",
+            "value": "USAID-SSD",
+            "count": 6
+          },
+          {
+            "label": "Sri Lanka USAID-Colombo",
+            "value": "USAID-SRI",
+            "count": 4
+          },
+          {
+            "label": "Sudan USAID-Khartoum",
+            "value": "USAID-SUD",
+            "count": 3
+          },
+          {
+            "label": "Tajikistan USAID-Dushanbe",
+            "value": "USAID-TAJ",
+            "count": 1
+          },
+          {
+            "label": "Tanzania USAID-Dar es Salaam",
+            "value": "USAID-TAN",
+            "count": 28
+          },
+          {
+            "label": "Thailand USAID-Bangkok",
+            "value": "USAID-THA",
+            "count": 16
+          },
+          {
+            "label": "Uganda USAID-Kampala",
+            "value": "USAID-UGA",
+            "count": 40
+          },
+          {
+            "label": "Ukraine USAID-Kiev",
+            "value": "USAID-UKR",
+            "count": 27
+          },
+          {
+            "label": "USAID",
+            "value": "USAID-GS",
+            "count": 3
+          },
+          {
+            "label": "USAID - Barbados and Eastern Caribbean",
+            "value": "USAID-BAR",
+            "count": 1
+          },
+          {
+            "label": "USAID-VIETNAM",
+            "value": "USAID-VIE",
+            "count": 3
+          },
+          {
+            "label": "Uzbekistan USAID-Tashkent",
+            "value": "USAID-UZB",
+            "count": 2
+          },
+          {
+            "label": "West Africa USAID-Ghana",
+            "value": "USAID-WAF",
+            "count": 5
+          },
+          {
+            "label": "West Bank, Gaza USAID-West Bank",
+            "value": "USAID-WES",
+            "count": 10
+          },
+          {
+            "label": "Zambia USAID-Lusaka",
+            "value": "USAID-ZAM",
+            "count": 11
+          },
+          {
+            "label": "Zimbabwe USAID-Harare",
+            "value": "USAID-ZIM",
+            "count": 7
+          }
+        ],
+        "label": "Agency for International Development",
+        "value": "USAID",
+        "count": 1082
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "AmeriCorps",
+        "value": "AC",
+        "count": 22
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Consumer Product Safety Commission",
+        "value": "CPSC",
+        "count": 7
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Corporation for National and Community Service",
+        "value": "CNCS",
+        "count": 5
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Denali Commission",
+        "value": "DC",
+        "count": 3
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Agricultural Marketing Service",
+            "value": "USDA-AMS",
+            "count": 2
+          },
+          {
+            "label": "Animal and Plant Health Inspection Service",
+            "value": "USDA-APHIS",
+            "count": 2
+          },
+          {
+            "label": "CSREES",
+            "value": "USDA-CSREE",
+            "count": 10
+          },
+          {
+            "label": "Food and Nutrition Service",
+            "value": "USDA-FNS1",
+            "count": 18
+          },
+          {
+            "label": "Food for Progress 10.606",
+            "value": "USDA-FAS-GP-10606",
+            "count": 1
+          },
+          {
+            "label": "Food Safety Inspection Service",
+            "value": "USDA-FSIS",
+            "count": 1
+          },
+          {
+            "label": "Foreign Agricultural Service",
+            "value": "USDA-FAS",
+            "count": 4
+          },
+          {
+            "label": "Forest Service",
+            "value": "USDA-FS",
+            "count": 28
+          },
+          {
+            "label": "Kentucky State Office",
+            "value": "USDA-NRCS-KYSO",
+            "count": 1
+          },
+          {
+            "label": "Local and Regional Food Aid Procure Pgm LRP 10612",
+            "value": "USDA-FAS-GP-10612",
+            "count": 1
+          },
+          {
+            "label": "McGovern-Dole Food for Education 10.608",
+            "value": "USDA-FAS-GP-10608",
+            "count": 1
+          },
+          {
+            "label": "National Institute of Food and Agriculture",
+            "value": "USDA-NIFA",
+            "count": 444
+          },
+          {
+            "label": "National Institute of Food and Agriculture-eRA",
+            "value": "USDA-NIFA-ERA",
+            "count": 7
+          },
+          {
+            "label": "Natural Resources Conservation Service",
+            "value": "USDA-NRCS",
+            "count": 193
+          },
+          {
+            "label": "Office of Partnerships and Public Engagements",
+            "value": "USDA-OPPE",
+            "count": 3
+          },
+          {
+            "label": "Rural Business-Cooperative Service ",
+            "value": "USDA-RBCS",
+            "count": 22
+          },
+          {
+            "label": "Rural Utilities Service",
+            "value": "USDA-RUS",
+            "count": 32
+          },
+          {
+            "label": "USDA-NRCS-MSD-Ft Worth Office",
+            "value": "USDA-NRCS-FTWO",
+            "count": 3
+          },
+          {
+            "label": "USDA-NRCS-NHQ",
+            "value": "USDA-NRCS-NRCS",
+            "count": 1
+          },
+          {
+            "label": "Utah State Office",
+            "value": "USDA-NRCS-UTSO",
+            "count": 4
+          },
+          {
+            "label": "Washington State Office",
+            "value": "USDA-NRCS-WASO",
+            "count": 6
+          }
+        ],
+        "label": "Department of Agriculture",
+        "value": "USDA",
+        "count": 784
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Department of Commerce",
+            "value": "DOC",
+            "count": 208
+          },
+          {
+            "label": "DOC NIST ERA",
+            "value": "DOC-DOCNISTERA",
+            "count": 2
+          },
+          {
+            "label": "DOC NOAA - ERA Production",
+            "value": "DOC-DOCNOAAERA",
+            "count": 67
+          },
+          {
+            "label": "Economic Development Administration",
+            "value": "DOC-EDA",
+            "count": 36
+          },
+          {
+            "label": "International Trade Administration",
+            "value": "DOC-ITA",
+            "count": 1
+          },
+          {
+            "label": "Jobs and Innovation Accelerator Challenge",
+            "value": "DOC-EDA-JIAC",
+            "count": 3
+          },
+          {
+            "label": "Minority Business Development Agency",
+            "value": "DOC-MBDA",
+            "count": 3
+          },
+          {
+            "label": "National Institute of Standards and Technology",
+            "value": "DOC-NIST",
+            "count": 88
+          },
+          {
+            "label": "National Oceanic and Atmospheric Administration",
+            "value": "DOC-NOAA",
+            "count": 45
+          },
+          {
+            "label": "National Telecommunications and Information Admini",
+            "value": "DOC-NTIA",
+            "count": 12
+          }
+        ],
+        "label": "Department of Commerce",
+        "value": "DOC",
+        "count": 465
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "ACC APG - Natick",
+            "value": "DOD-AMC-ACCAPGN",
+            "count": 1
+          },
+          {
+            "label": "ACC-APG-Aberdeen Division A",
+            "value": "DOD-AMC-ACCAPGADA",
+            "count": 11
+          },
+          {
+            "label": "ACC-APG-Edgewood",
+            "value": "DOD-AMC-ACCAPGE",
+            "count": 2
+          },
+          {
+            "label": "AFRL Kirtland AFB",
+            "value": "DOD-AFRL-AFRLDET8",
+            "count": 4
+          },
+          {
+            "label": "Air Force -- Research Lab",
+            "value": "DOD-AFRL",
+            "count": 25
+          },
+          {
+            "label": "Air Force Academy",
+            "value": "DOD-USAFA",
+            "count": 6
+          },
+          {
+            "label": "Air Force Office of Scientific Research",
+            "value": "DOD-AFOSR",
+            "count": 31
+          },
+          {
+            "label": "Alaska District",
+            "value": "DOD-COE-AK",
+            "count": 20
+          },
+          {
+            "label": "Army Contracting Command Rock Island",
+            "value": "DOD-AMC-ACCRI",
+            "count": 1
+          },
+          {
+            "label": "DARPA - Biological Technologies Office",
+            "value": "DOD-DARPA-BTO",
+            "count": 8
+          },
+          {
+            "label": "DARPA - Defense Sciences Office",
+            "value": "DOD-DARPA-DSO",
+            "count": 24
+          },
+          {
+            "label": "DARPA - Information Innovation Office",
+            "value": "DOD-DARPA-I2O",
+            "count": 9
+          },
+          {
+            "label": "DARPA - Information Processing Technologies Office",
+            "value": "DOD-DARPA-IPTO",
+            "count": 2
+          },
+          {
+            "label": "DARPA - Microsystems Technology Office ",
+            "value": "DOD-DARPA-MTO",
+            "count": 38
+          },
+          {
+            "label": "DARPA - Strategic Technology Office",
+            "value": "DOD-DARPA-STO",
+            "count": 9
+          },
+          {
+            "label": "DARPA - Tactical Technology Office",
+            "value": "DOD-DARPA-TTO",
+            "count": 12
+          },
+          {
+            "label": "Defense Health Agency",
+            "value": "DOD-DHA",
+            "count": 1
+          },
+          {
+            "label": "Defense Health Agency Contracting Activity - DHACA",
+            "value": "DOD-AMRAA",
+            "count": 6
+          },
+          {
+            "label": "Defense Intelligence Agency",
+            "value": "DOD-DIA",
+            "count": 1
+          },
+          {
+            "label": "Defense Logistics Agency",
+            "value": "DOD-DLA",
+            "count": 15
+          },
+          {
+            "label": "Defense Threat Reduction Agency",
+            "value": "DOD-DTRA",
+            "count": 11
+          },
+          {
+            "label": "Department of Defense",
+            "value": "DOD",
+            "count": 17
+          },
+          {
+            "label": "Dept of the Army -- Materiel Command",
+            "value": "DOD-AMC",
+            "count": 36
+          },
+          {
+            "label": "Dept. of the Army  --  Corps of Engineers",
+            "value": "DOD-COE",
+            "count": 2
+          },
+          {
+            "label": "DoD Education Activity",
+            "value": "DOD-DODEA",
+            "count": 4
+          },
+          {
+            "label": "Engineer Research and Development Center",
+            "value": "DOD-COE-ERDC",
+            "count": 1
+          },
+          {
+            "label": "Fort Worth District",
+            "value": "DOD-COE-FW",
+            "count": 25
+          },
+          {
+            "label": "Kansas City District",
+            "value": "DOD-COE-KC",
+            "count": 4
+          },
+          {
+            "label": "Missile Defense Agency",
+            "value": "DOD-MDA",
+            "count": 6
+          },
+          {
+            "label": "Mission and Install. Cmd. JBSA Ft. Sam Houston",
+            "value": "DOD-AMC-MICCFSH",
+            "count": 9
+          },
+          {
+            "label": "Munitions Directorate",
+            "value": "DOD-AFRL-RW",
+            "count": 3
+          },
+          {
+            "label": "National Geospatial-Intelligence Agency ",
+            "value": "DOD-NGIA",
+            "count": 1
+          },
+          {
+            "label": "NAVAIR",
+            "value": "DOD-ONR-AIR",
+            "count": 3
+          },
+          {
+            "label": "NAVAL FACILITIES ENGINEERING COMMAND",
+            "value": "DOD-ONR-FAC",
+            "count": 1
+          },
+          {
+            "label": "Naval Facilities Engineering Command Southwest",
+            "value": "DOD-ONR-FAC-N62473",
+            "count": 1
+          },
+          {
+            "label": "Naval Information Warfare Center Pacific",
+            "value": "DOD-ONR-NIWCPAC",
+            "count": 1
+          },
+          {
+            "label": "Naval Supply Systems Command",
+            "value": "DOD-ONR-SUP",
+            "count": 7
+          },
+          {
+            "label": "NSWC - Carderock - N00167",
+            "value": "DOD-ONR-SEA-NSWFCRD",
+            "count": 1
+          },
+          {
+            "label": "NSWC CRANE - N00164",
+            "value": "DOD-ONR-SEA-CRANE",
+            "count": 1
+          },
+          {
+            "label": "NSWC Dahlgren",
+            "value": "DOD-ONR-SEA-N00178",
+            "count": 2
+          },
+          {
+            "label": "NSWC Indian Head - N00174",
+            "value": "DOD-ONR-SEA-NSWCIH",
+            "count": 1
+          },
+          {
+            "label": "NUWC Division Keyport",
+            "value": "DOD-ONR-SEA-N00253",
+            "count": 3
+          },
+          {
+            "label": "Office of Local Defense Community Cooperation",
+            "value": "DOD-OEA",
+            "count": 10
+          },
+          {
+            "label": "Office of Naval Research",
+            "value": "DOD-ONR",
+            "count": 53
+          },
+          {
+            "label": "Omaha District",
+            "value": "DOD-COE-OM",
+            "count": 2
+          },
+          {
+            "label": "Savannah District",
+            "value": "DOD-COE-SAV",
+            "count": 4
+          },
+          {
+            "label": "Seattle District",
+            "value": "DOD-COE-SEA",
+            "count": 1
+          },
+          {
+            "label": "SPAWAR SYSTEMS CENTER",
+            "value": "DOD-ONR-SPAWAR",
+            "count": 1
+          },
+          {
+            "label": "Uniformed Services Univ. of the Health Sciences",
+            "value": "DOD-USUHS",
+            "count": 1
+          },
+          {
+            "label": "USUHS Medical Research Projects",
+            "value": "DOD-USUHS-ERA",
+            "count": 2
+          },
+          {
+            "label": "Walla Walla District",
+            "value": "DOD-COE-WW",
+            "count": 4
+          },
+          {
+            "label": "Washington Headquarters Services",
+            "value": "DOD-WHS",
+            "count": 36
+          }
+        ],
+        "label": "Department of Defense",
+        "value": "DOD",
+        "count": 480
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Department of Education",
+        "value": "ED",
+        "count": 482
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Advanced Research Projects Agency Energy ",
+            "value": "DOE-ARPAE",
+            "count": 2
+          },
+          {
+            "label": "Chicago Service Center",
+            "value": "DOE-CH",
+            "count": 4
+          },
+          {
+            "label": "Environmental Management Consolidated Business Cen",
+            "value": "DOE-EMCBC",
+            "count": 3
+          },
+          {
+            "label": "Golden Field Office",
+            "value": "DOE-GFO",
+            "count": 131
+          },
+          {
+            "label": "Headquarters",
+            "value": "DOE-01",
+            "count": 14
+          },
+          {
+            "label": "Idaho Field Office",
+            "value": "DOE-ID",
+            "count": 33
+          },
+          {
+            "label": "National Energy Technology Laboratory",
+            "value": "DOE-NETL",
+            "count": 93
+          },
+          {
+            "label": "NNSA",
+            "value": "DOE-NNSA",
+            "count": 18
+          },
+          {
+            "label": "Richland",
+            "value": "DOE-RL",
+            "count": 1
+          }
+        ],
+        "label": "Department of Energy",
+        "value": "DOE",
+        "count": 299
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Office of Science",
+            "value": "PAMS-SC",
+            "count": 117
+          }
+        ],
+        "label": "Department of Energy - Office of Science",
+        "value": "PAMS",
+        "count": 117
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Administration for Children & Families - ACYF/FYSB",
+            "value": "HHS-ACF-FYSB",
+            "count": 22
+          },
+          {
+            "label": "Administration for Children and Families",
+            "value": "HHS-ACF",
+            "count": 17
+          },
+          {
+            "label": "Administration for Children and Families - ACYF/CB",
+            "value": "HHS-ACF-CB",
+            "count": 23
+          },
+          {
+            "label": "Administration for Children and Families - ANA",
+            "value": "HHS-ACF-ANA",
+            "count": 8
+          },
+          {
+            "label": "Administration for Children and Families - OCC",
+            "value": "HHS-ACF-OCC",
+            "count": 4
+          },
+          {
+            "label": "Administration for Children and Families - OCS",
+            "value": "HHS-ACF-OCS",
+            "count": 15
+          },
+          {
+            "label": "Administration for Children and Families - OFA",
+            "value": "HHS-ACF-OFA",
+            "count": 7
+          },
+          {
+            "label": "Administration for Children and Families - OFVPS",
+            "value": "HHS-ACF-OFVPS",
+            "count": 6
+          },
+          {
+            "label": "Administration for Children and Families - OHS",
+            "value": "HHS-ACF-OHS",
+            "count": 67
+          },
+          {
+            "label": "Administration for Children and Families - OHSEPR",
+            "value": "HHS-ACF-OHSEPR",
+            "count": 1
+          },
+          {
+            "label": "Administration for Children and Families - OPRE",
+            "value": "HHS-ACF-OPRE",
+            "count": 20
+          },
+          {
+            "label": "Administration for Children and Families - ORR",
+            "value": "HHS-ACF-ORR",
+            "count": 11
+          },
+          {
+            "label": "Administration for Children and Families-IOAS-OTIP",
+            "value": "HHS-ACF-OTIP",
+            "count": 6
+          },
+          {
+            "label": "Administration for Community Living",
+            "value": "HHS-ACL",
+            "count": 464
+          },
+          {
+            "label": "Administration on Aging",
+            "value": "HHS-AOA",
+            "count": 20
+          },
+          {
+            "label": "Advanced Research Projects Agency for Health",
+            "value": "HHS-ARPAH",
+            "count": 1
+          },
+          {
+            "label": "Agency for Health Care Research and Quality",
+            "value": "HHS-AHRQ",
+            "count": 8
+          },
+          {
+            "label": "Assistant Secretary for Preparedness and Response",
+            "value": "HHS-OS-ASPR",
+            "count": 5
+          },
+          {
+            "label": "Center for Medicare and Medicaid Services",
+            "value": "HHS-CMS",
+            "count": 20
+          },
+          {
+            "label": "CENTERS FOR DISEASE CONTROL  CSTLTS",
+            "value": "HHS-CDC-CSTLTS",
+            "count": 2
+          },
+          {
+            "label": "Centers for Disease Control - ATSDR",
+            "value": "HHS-CDC-ATSDR",
+            "count": 10
+          },
+          {
+            "label": "Centers for Disease Control - CFA",
+            "value": "HHS-CDC-CFA",
+            "count": 1
+          },
+          {
+            "label": "Centers for Disease Control - CGH",
+            "value": "HHS-CDC-CGH",
+            "count": 533
+          },
+          {
+            "label": "Centers for Disease Control - CSELS",
+            "value": "HHS-CDC-CSELS",
+            "count": 25
+          },
+          {
+            "label": "Centers for Disease Control - NCBDDD",
+            "value": "HHS-CDC-NCBDDD",
+            "count": 29
+          },
+          {
+            "label": "Centers for Disease Control - NCCDPHP",
+            "value": "HHS-CDC-NCCDPHP",
+            "count": 94
+          },
+          {
+            "label": "Centers for Disease Control - NCEH",
+            "value": "HHS-CDC-NCEH",
+            "count": 28
+          },
+          {
+            "label": "Centers for Disease Control - NCEZID",
+            "value": "HHS-CDC-NCEZID",
+            "count": 34
+          },
+          {
+            "label": "Centers for Disease Control - NCHHSTP",
+            "value": "HHS-CDC-NCHHSTP",
+            "count": 59
+          },
+          {
+            "label": "Centers for Disease Control - NCHS",
+            "value": "HHS-CDC-NCHS",
+            "count": 2
+          },
+          {
+            "label": "Centers for Disease Control - NCIPC",
+            "value": "HHS-CDC-NCIPC",
+            "count": 40
+          },
+          {
+            "label": "Centers for Disease Control - NCIRD",
+            "value": "HHS-CDC-NCIRD",
+            "count": 23
+          },
+          {
+            "label": "Centers for Disease Control - NIOSH",
+            "value": "HHS-CDC-NIOSH",
+            "count": 1
+          },
+          {
+            "label": "Centers for Disease Control - OD",
+            "value": "HHS-CDC-OD",
+            "count": 9
+          },
+          {
+            "label": "Centers for Disease Control - OPHPR",
+            "value": "HHS-CDC-OPHPR",
+            "count": 6
+          },
+          {
+            "label": "Centers for Disease Control - ORR",
+            "value": "HHS-CDC-ORR",
+            "count": 2
+          },
+          {
+            "label": "Centers for Disease Control - OSTLTS",
+            "value": "HHS-CDC-OSTLTS",
+            "count": 34
+          },
+          {
+            "label": "Centers for Disease Control and Prevention",
+            "value": "HHS-CDC",
+            "count": 412
+          },
+          {
+            "label": "Centers for Disease Control and Prevention - ERA",
+            "value": "HHS-CDC-HHSCDCERA",
+            "count": 248
+          },
+          {
+            "label": "Centers for Disease Control-GHC",
+            "value": "HHS-CDC-GHC",
+            "count": 37
+          },
+          {
+            "label": "Centers for Disease Control-PHIC",
+            "value": "HHS-CDC-PHIC",
+            "count": 2
+          },
+          {
+            "label": "Food and Drug Administration",
+            "value": "HHS-FDA",
+            "count": 91
+          },
+          {
+            "label": "Health Resources and Services Administration",
+            "value": "HHS-HRSA",
+            "count": 557
+          },
+          {
+            "label": "Indian Health Service",
+            "value": "HHS-IHS",
+            "count": 21
+          },
+          {
+            "label": "National Institutes of Health",
+            "value": "HHS-NIH11",
+            "count": 569
+          },
+          {
+            "label": "Office of Elementary and Secondary Education",
+            "value": "HHS-OESE",
+            "count": 1
+          },
+          {
+            "label": "Office of the Assistant Secretary for Health",
+            "value": "HHS-OPHS",
+            "count": 114
+          },
+          {
+            "label": "Office of the National Coordinator",
+            "value": "HHS-OS-ONC",
+            "count": 12
+          },
+          {
+            "label": "Substance Abuse and Mental Health Services Adminis",
+            "value": "HHS-SAMHS-SAMHSA",
+            "count": 21
+          },
+          {
+            "label": "Substance Abuse and Mental Health Services Adminis",
+            "value": "HHS-SAMHS",
+            "count": 76
+          }
+        ],
+        "label": "Department of Health and Human Services",
+        "value": "HHS",
+        "count": 3818
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Department of Homeland Security",
+            "value": "DHS",
+            "count": 1
+          },
+          {
+            "label": "Department of Homeland Security - FEMA",
+            "value": "DHS-DHS",
+            "count": 215
+          },
+          {
+            "label": "Office of Procurement Operations - Grants Division",
+            "value": "DHS-OPO",
+            "count": 67
+          }
+        ],
+        "label": "Department of Homeland Security",
+        "value": "DHS",
+        "count": 283
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Department of Housing and Urban Development",
+        "value": "HUD",
+        "count": 185
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Bureau of Justice Assistance",
+            "value": "USDOJ-OJP-BJA",
+            "count": 26
+          },
+          {
+            "label": "Community Capacity Development Office",
+            "value": "USDOJ-OJP-CCDO",
+            "count": 1
+          },
+          {
+            "label": "Community Oriented Policing Services",
+            "value": "USDOJ-OJP-COPS",
+            "count": 3
+          },
+          {
+            "label": "National Institute of Corrections",
+            "value": "USDOJ-BOP-NIC",
+            "count": 141
+          },
+          {
+            "label": "National Institute of Justice",
+            "value": "USDOJ-OJP-NIJ",
+            "count": 30
+          },
+          {
+            "label": "Office for Victims of Crime",
+            "value": "USDOJ-OJP-OVC",
+            "count": 14
+          },
+          {
+            "label": "Office of Juvenile Justice Delinquency Prevention ",
+            "value": "USDOJ-OJP-OJJDP",
+            "count": 20
+          }
+        ],
+        "label": "Department of Justice",
+        "value": "USDOJ",
+        "count": 235
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Bureau of International Labor Affairs",
+            "value": "DOL-ETA-ILAB",
+            "count": 22
+          },
+          {
+            "label": "Bureau of International Labor Affairs",
+            "value": "DOL-ILAB",
+            "count": 7
+          },
+          {
+            "label": "Employment and Training Administration",
+            "value": "DOL-ETA",
+            "count": 379
+          },
+          {
+            "label": "Mine Safety and Health Administration",
+            "value": "DOL-MSHA",
+            "count": 10
+          },
+          {
+            "label": "OASAM",
+            "value": "DOL-OASAM",
+            "count": 40
+          },
+          {
+            "label": "Occupational Safety and Health Administration",
+            "value": "DOL-OSHA",
+            "count": 26
+          },
+          {
+            "label": "Office of Career Technical and Adult Education ",
+            "value": "DOL-OCTAE",
+            "count": 2
+          },
+          {
+            "label": "Office of Disability Employment Policy",
+            "value": "DOL-ETA-ODEP",
+            "count": 6
+          },
+          {
+            "label": "Office of Disability Employment Policy",
+            "value": "DOL-ODEP",
+            "count": 3
+          },
+          {
+            "label": "Office of Elementary and Secondary Education",
+            "value": "DOL-OESE",
+            "count": 6
+          },
+          {
+            "label": "Office of Postsecondary Education ",
+            "value": "DOL-OPE",
+            "count": 10
+          },
+          {
+            "label": "Veterans Employment and Training Service",
+            "value": "DOL-ETA-VETS",
+            "count": 11
+          },
+          {
+            "label": "Veterans Employment and Training Service",
+            "value": "DOL-VETS",
+            "count": 3
+          },
+          {
+            "label": "Womens Bureau",
+            "value": "DOL-ETA-WB",
+            "count": 4
+          },
+          {
+            "label": "Womens Bureau",
+            "value": "DOL-WB",
+            "count": 6
+          }
+        ],
+        "label": "Department of Labor",
+        "value": "DOL",
+        "count": 535
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Assistance Coordination",
+            "value": "DOS-NEA-AC",
+            "count": 29
+          },
+          {
+            "label": "Bureau of African Affairs",
+            "value": "DOS-AF",
+            "count": 1
+          },
+          {
+            "label": "Bureau of Conflict Stabilization Operations",
+            "value": "DOS-CSO",
+            "count": 1
+          },
+          {
+            "label": "Bureau of Cyberspace and Digital Policy",
+            "value": "DOS-CDP",
+            "count": 4
+          },
+          {
+            "label": "Bureau of Democracy Human Rights and Labor",
+            "value": "DOS-DRL",
+            "count": 10
+          },
+          {
+            "label": "Bureau of East Asian and Pacific Affairs ",
+            "value": "DOS-EAP",
+            "count": 3
+          },
+          {
+            "label": "Bureau of Economic and Business Affairs",
+            "value": "DOS-EB",
+            "count": 8
+          },
+          {
+            "label": "Bureau Of Educational and Cultural Affairs",
+            "value": "DOS-ECA",
+            "count": 47
+          },
+          {
+            "label": "Bureau of Emerging Threats",
+            "value": "DOS-ET",
+            "count": 1
+          },
+          {
+            "label": "Bureau of Energy Resources",
+            "value": "DOS-ENR",
+            "count": 4
+          },
+          {
+            "label": "Bureau of European and Eurasian Affairs",
+            "value": "DOS-EUR",
+            "count": 1
+          },
+          {
+            "label": "Bureau of Global Health Security and Diplomacy",
+            "value": "DOS-GHSD",
+            "count": 1
+          },
+          {
+            "label": "Bureau of Human Resources",
+            "value": "DOS-HR",
+            "count": 12
+          },
+          {
+            "label": "Bureau of International Narcotics-Law Enforcement",
+            "value": "DOS-INL",
+            "count": 18
+          },
+          {
+            "label": "Bureau of International Security-Nonproliferation",
+            "value": "DOS-ISN",
+            "count": 22
+          },
+          {
+            "label": "Bureau of Near Eastern Affairs",
+            "value": "DOS-NEA",
+            "count": 7
+          },
+          {
+            "label": "Bureau of Oceans - Int. Environmental - Scientific",
+            "value": "DOS-OES",
+            "count": 18
+          },
+          {
+            "label": "Bureau of Population Refugees and Migration",
+            "value": "DOS-PRM",
+            "count": 42
+          },
+          {
+            "label": "Bureau of South and Central Asian Affairs",
+            "value": "DOS-SA",
+            "count": 22
+          },
+          {
+            "label": "Bureau of Western Hemisphere Affairs",
+            "value": "DOS-WHA",
+            "count": 8
+          },
+          {
+            "label": "Department of State",
+            "value": "DOS",
+            "count": 4
+          },
+          {
+            "label": "Iraq Assistance Office",
+            "value": "DOS-NEA-IRAQ",
+            "count": 1
+          },
+          {
+            "label": "Office of Acquisitions Management",
+            "value": "DOS-AQM",
+            "count": 2
+          },
+          {
+            "label": "Office of Global Womens Issues",
+            "value": "DOS-SBUR-SGWI",
+            "count": 6
+          },
+          {
+            "label": "Office of the Middle East Partnership Initiative",
+            "value": "DOS-NEA-MEPI",
+            "count": 8
+          },
+          {
+            "label": "Office of the Secretary",
+            "value": "DOS-SBUR",
+            "count": 2
+          },
+          {
+            "label": "Office to Monitor-Combat Trafficking in Persons",
+            "value": "DOS-GTIP",
+            "count": 1
+          },
+          {
+            "label": "RECORD ONLY",
+            "value": "DOS-SGWI",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Afghanistan",
+            "value": "DOS-AFG",
+            "count": 14
+          },
+          {
+            "label": "U.S. Mission to Albania",
+            "value": "DOS-ALB",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Algeria",
+            "value": "DOS-DZA",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Angola",
+            "value": "DOS-AGO",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Argentina",
+            "value": "DOS-ARG",
+            "count": 7
+          },
+          {
+            "label": "U.S. Mission to Armenia",
+            "value": "DOS-ARM",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Barbados",
+            "value": "DOS-BRB",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Benin",
+            "value": "DOS-BEN",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Bosnia and Herzegovina",
+            "value": "DOS-BIH",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Brazil",
+            "value": "DOS-BRA",
+            "count": 5
+          },
+          {
+            "label": "U.S. Mission to Bulgaria",
+            "value": "DOS-BGR",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Burkina Faso",
+            "value": "DOS-BFA",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Burundi",
+            "value": "DOS-BDI",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Canada",
+            "value": "DOS-CAN",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Cape Verde",
+            "value": "DOS-CPV",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to China",
+            "value": "DOS-CHN",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Colombia",
+            "value": "DOS-COL",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Costa Rica",
+            "value": "DOS-CRI",
+            "count": 4
+          },
+          {
+            "label": "U.S. Mission to Cote d Ivoire",
+            "value": "DOS-CIV",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Djibouti",
+            "value": "DOS-DJI",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Ecuador",
+            "value": "DOS-ECU",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Egypt",
+            "value": "DOS-EGY",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Equatorial Guinea",
+            "value": "DOS-GNQ",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Eswatini",
+            "value": "DOS-SWZ",
+            "count": 4
+          },
+          {
+            "label": "U.S. Mission to Ethiopia",
+            "value": "DOS-ETH",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Fiji",
+            "value": "DOS-FJI",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Georgia",
+            "value": "DOS-GEO",
+            "count": 4
+          },
+          {
+            "label": "U.S. Mission to Germany",
+            "value": "DOS-DEU",
+            "count": 4
+          },
+          {
+            "label": "U.S. Mission to Guatemala",
+            "value": "DOS-GTM",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Haiti",
+            "value": "DOS-HTI",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to India",
+            "value": "DOS-IND",
+            "count": 18
+          },
+          {
+            "label": "U.S. Mission to Indonesia",
+            "value": "DOS-IDN",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Iraq",
+            "value": "DOS-IRQ",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Jamaica",
+            "value": "DOS-JAM",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Japan",
+            "value": "DOS-JPN",
+            "count": 9
+          },
+          {
+            "label": "U.S. Mission to Jerusalem",
+            "value": "DOS-JER",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Jordan",
+            "value": "DOS-JOR",
+            "count": 7
+          },
+          {
+            "label": "U.S. Mission to Kazakhstan",
+            "value": "DOS-KAZ",
+            "count": 6
+          },
+          {
+            "label": "U.S. Mission to Kenya",
+            "value": "DOS-KEN",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Kyrgyzstan",
+            "value": "DOS-KGC",
+            "count": 6
+          },
+          {
+            "label": "U.S. Mission to Latvia",
+            "value": "DOS-LVA",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Lebanon",
+            "value": "DOS-LBN",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Libya",
+            "value": "DOS-LBY",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Malaysia",
+            "value": "DOS-MLA",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Mauritania",
+            "value": "DOS-MRT",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Mexico",
+            "value": "DOS-MEX",
+            "count": 10
+          },
+          {
+            "label": "U.S. Mission to Micronesia",
+            "value": "DOS-FSM",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Morocco",
+            "value": "DOS-MAR",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Mozambique",
+            "value": "DOS-MOZ",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Myanmar",
+            "value": "DOS-MMR",
+            "count": 6
+          },
+          {
+            "label": "U.S. Mission to Nepal",
+            "value": "DOS-NPL",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to New Zealand",
+            "value": "DOS-NZL",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Nicaragua",
+            "value": "DOS-NIC",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Nigeria",
+            "value": "DOS-NGA",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to North Macedonia",
+            "value": "DOS-MKD",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Oman",
+            "value": "DOS-OMA",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Pakistan",
+            "value": "DOS-PAK",
+            "count": 24
+          },
+          {
+            "label": "U.S. Mission to Paraguay",
+            "value": "DOS-PRY",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Poland",
+            "value": "DOS-POL",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Qatar",
+            "value": "DOS-QAT",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Russia",
+            "value": "DOS-RUS",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Rwanda",
+            "value": "DOS-RWA",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Saudi Arabia",
+            "value": "DOS-SAU",
+            "count": 6
+          },
+          {
+            "label": "U.S. Mission to Serbia",
+            "value": "DOS-SRB",
+            "count": 3
+          },
+          {
+            "label": "U.S. Mission to Singapore",
+            "value": "DOS-SGP",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to South Africa",
+            "value": "DOS-ZAF",
+            "count": 18
+          },
+          {
+            "label": "U.S. Mission to South Korea",
+            "value": "DOS-KOR",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Sri Lanka",
+            "value": "DOS-LKA",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Sudan",
+            "value": "DOS-SDN",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Tajikistan",
+            "value": "DOS-TJK",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Tanzania",
+            "value": "DOS-TZA",
+            "count": 5
+          },
+          {
+            "label": "U.S. Mission to Thailand",
+            "value": "DOS-THA",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to the Bahamas",
+            "value": "DOS-BHS",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to the Dominican Republic",
+            "value": "DOS-DOM",
+            "count": 4
+          },
+          {
+            "label": "U.S. Mission to the International Organizations",
+            "value": "DOS-UNVIE",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to the Marshall Islands",
+            "value": "DOS-MHL",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to the Republic of the Congo",
+            "value": "DOS-COG",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Togo",
+            "value": "DOS-TGO",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Uganda",
+            "value": "DOS-UGA",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Ukraine",
+            "value": "DOS-UKR",
+            "count": 6
+          },
+          {
+            "label": "U.S. Mission to Uruguay",
+            "value": "DOS-URY",
+            "count": 2
+          },
+          {
+            "label": "U.S. Mission to Uzbekistan",
+            "value": "DOS-UZB",
+            "count": 8
+          },
+          {
+            "label": "U.S. Mission to Venezuela",
+            "value": "DOS-VEN",
+            "count": 1
+          },
+          {
+            "label": "U.S. Mission to Vietnam",
+            "value": "DOS-VNM",
+            "count": 6
+          }
+        ],
+        "label": "Department of State",
+        "value": "DOS",
+        "count": 564
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Bureau of Indian Affairs",
+            "value": "DOI-BIA",
+            "count": 8
+          },
+          {
+            "label": "Bureau of Land Management",
+            "value": "DOI-BLM",
+            "count": 173
+          },
+          {
+            "label": "Bureau of Ocean Energy Management",
+            "value": "DOI-BOEM",
+            "count": 2
+          },
+          {
+            "label": "Bureau of Reclamation",
+            "value": "DOI-BOR",
+            "count": 8
+          },
+          {
+            "label": "Bureau of Reclamation - Lower Colorado Region",
+            "value": "DOI-BOR-LC",
+            "count": 1
+          },
+          {
+            "label": "Bureau of Safety and Environmental Enforcement",
+            "value": "DOI-BSEE",
+            "count": 2
+          },
+          {
+            "label": "Department of the Interior",
+            "value": "DOI",
+            "count": 20
+          },
+          {
+            "label": "Fish and Wildlife Service",
+            "value": "DOI-FWS",
+            "count": 50
+          },
+          {
+            "label": "Geological Survey",
+            "value": "DOI-USGS1",
+            "count": 92
+          },
+          {
+            "label": "Interior Business Center",
+            "value": "DOI-IBC",
+            "count": 1
+          },
+          {
+            "label": "National Park Service",
+            "value": "DOI-NPS",
+            "count": 227
+          },
+          {
+            "label": "Office of Surface Mining",
+            "value": "DOI-OSM",
+            "count": 4
+          }
+        ],
+        "label": "Department of the Interior",
+        "value": "DOI",
+        "count": 588
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "Community Development Financial Institutions",
+            "value": "USDOT-CDFI",
+            "count": 8
+          },
+          {
+            "label": "Low Income Taxpayer Clinic ",
+            "value": "USDOT-LITC",
+            "count": 12
+          },
+          {
+            "label": "U.S. Dept. of Treasury RESTORE Act Program",
+            "value": "USDOT-GCR",
+            "count": 52
+          }
+        ],
+        "label": "Department of the Treasury",
+        "value": "USDOT",
+        "count": 72
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "69A345 Office of the Under Secretary for Policy",
+            "value": "DOT-DOT X-50",
+            "count": 37
+          },
+          {
+            "label": "69A350 OSDBU",
+            "value": "DOT-OSDBU",
+            "count": 9
+          },
+          {
+            "label": "69A355 Research and Technology",
+            "value": "DOT-RITA",
+            "count": 9
+          },
+          {
+            "label": "Aviation Workforce Development Grant Program",
+            "value": "DOT-FAA-AWDG",
+            "count": 4
+          },
+          {
+            "label": "Department of Transportation",
+            "value": "DOT",
+            "count": 3
+          },
+          {
+            "label": "DOT - Federal Railroad Administration",
+            "value": "DOT-FRA",
+            "count": 19
+          },
+          {
+            "label": "DOT - Federal Transit Administration",
+            "value": "DOT-FTA",
+            "count": 66
+          },
+          {
+            "label": "DOT Federal Aviation Administration ",
+            "value": "DOT-FAA",
+            "count": 4
+          },
+          {
+            "label": "DOT Federal Highway Administration ",
+            "value": "DOT-FHWA",
+            "count": 94
+          },
+          {
+            "label": "DOT-Federal Motor Carrier Safety Administration",
+            "value": "DOT-FMCSA",
+            "count": 23
+          },
+          {
+            "label": "FAA - Aviation Next Gen",
+            "value": "DOT-FAA-ANG",
+            "count": 2
+          },
+          {
+            "label": "Maritime Administration",
+            "value": "DOT-MA",
+            "count": 12
+          },
+          {
+            "label": "National Highway Traffic Safety Administration",
+            "value": "DOT-NHTSA",
+            "count": 7
+          },
+          {
+            "label": "Pipeline and Hazardous Materials Safety Admin",
+            "value": "DOT-PHMSA",
+            "count": 17
+          }
+        ],
+        "label": "Department of Transportation",
+        "value": "DOT",
+        "count": 306
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "VA National Cemetery Administration",
+            "value": "VA-NCA",
+            "count": 1
+          },
+          {
+            "label": "Veterans Benefit Administration",
+            "value": "VA-OTED",
+            "count": 1
+          }
+        ],
+        "label": "Department of Veterans Affairs",
+        "value": "VA",
+        "count": 2
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Energy Cluster Program",
+        "value": "ECP",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Environmental Protection Agency",
+        "value": "EPA",
+        "count": 192
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Federal Communications Commission",
+        "value": "FCC",
+        "count": 4
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Federal Mediation and Conciliation Service",
+        "value": "FMCS",
+        "count": 4
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "General Services Administration",
+        "value": "GSA",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Institute of Museum and Library Services",
+        "value": "IMLS",
+        "count": 95
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Millennium Challenge Corporation",
+        "value": "MCC",
+        "count": 5
+      },
+      {
+        "subAgencyOptions": [
+          {
+            "label": "NASA Ames Research Center",
+            "value": "NASA-ARC",
+            "count": 1
+          },
+          {
+            "label": "NASA Glenn Research Center",
+            "value": "NASA-GRC",
+            "count": 1
+          },
+          {
+            "label": "NASA Goddard Space Flight Center",
+            "value": "NASA-GSFC",
+            "count": 3
+          },
+          {
+            "label": "NASA Headquarters",
+            "value": "NASA-HQ",
+            "count": 17
+          },
+          {
+            "label": "NASA Kennedy Space Center",
+            "value": "NASA-KSC",
+            "count": 1
+          },
+          {
+            "label": "NASA Marshall Space Flight Center",
+            "value": "NASA-SFC",
+            "count": 1
+          },
+          {
+            "label": "National Aeronautics and Space Administration",
+            "value": "NASA",
+            "count": 19
+          }
+        ],
+        "label": "National Aeronautics and Space Administration",
+        "value": "NASA",
+        "count": 43
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "National Council on Disability",
+        "value": "NCD",
+        "count": 5
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "National Credit Union Administration",
+        "value": "NCUA",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "National Endowment for the Arts",
+        "value": "NEA",
+        "count": 8
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "National Endowment for the Humanities",
+        "value": "NEH",
+        "count": 4
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Nuclear Regulatory Commission",
+        "value": "NRC",
+        "count": 38
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Office of National Drug Control Policy ",
+        "value": "ONDCP",
+        "count": 3
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Office of the Director of National Intelligence",
+        "value": "ODNI",
+        "count": 2
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Small Business Administration",
+        "value": "SBA",
+        "count": 36
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Social Security Administration",
+        "value": "SSA",
+        "count": 4
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "Southeast Crescent Regional Commission",
+        "value": "SCRC",
+        "count": 1
+      },
+      {
+        "subAgencyOptions": [],
+        "label": "U.S. National Science Foundation",
+        "value": "NSF",
+        "count": 191
+      }
+    ],
+    "accessKey": "",
+    "errorMsgs": []
+  }
+}
