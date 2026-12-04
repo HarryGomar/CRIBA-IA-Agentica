@@ -437,8 +437,8 @@ def arquitectura(R: Reporte):
         "Oportunidades no dependen entre sí; (2) **coordinador que transfiere a sub-agentes** (`sub_agents` con "
         "transferencia del LLM): la ruta cambia de una corrida a otra y es difícil de evaluar; (3) **bucle crítico-autor**: "
         "más llamadas por caso, y el verificador en Python ya cumple el papel del crítico en lo que se puede calcular.")
-    R.figura(FIGURA_RAG, "Figura 3. El RAG por dentro: la búsqueda del caso EPA (c05) pone primero la página 34, donde "
-                         "está el límite de dos solicitudes.", ancho=6.2)
+    R.figura(FIGURA_RAG, "Figura 3. Recuperación en el caso EPA (c05). BM25 pone primero la página 34, donde está el "
+                         "límite de dos solicitudes, y el agente cita ese pasaje.", ancho=6.0)
 
 
 def evals(R: Reporte):

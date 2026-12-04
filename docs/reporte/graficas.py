@@ -1,10 +1,11 @@
 """Gráficas del reporte, leídas de los resultados guardados.
 
 Uso, desde la carpeta Grants:
-    uv run --locked --with matplotlib python docs/reporte/graficas.py
+    uv run --locked --with matplotlib --with pymupdf python docs/reporte/graficas.py
 """
 from __future__ import annotations
 
+import io
 import json
 from pathlib import Path
 
@@ -136,9 +137,86 @@ def costos():
     plt.close(fig)
 
 
+def frase(texto, clave="Lead Applicant", n=78):
+    """La oración del pasaje que contiene la clave, recortada en una palabra completa."""
+    import re
+    texto = re.sub(r"\s+([,.)])", r"\1", " ".join(texto.split()))
+    i = texto.find(clave)
+    inicio = max(texto.rfind(". ", 0, i) + 2, 0) if i >= 0 else 0
+    texto = texto[inicio:]
+    return texto if len(texto) <= n else texto[:n].rsplit(" ", 1)[0] + "…"
+
+
+def rag():
+    """La búsqueda real del caso EPA (c05): la consulta, los tres primeros pasajes y la página que el agente cita."""
+    import sys
+    import pymupdf
+    sys.path.insert(0, str(RAIZ / "src"))
+    from grants.corpus import Corpus
+
+    prueba = RAIZ / "benchmark" / "blind_final_proof"
+    corpus = Corpus(root=prueba / "corpus", index=prueba / "evidence.sqlite3")
+    epa = [d for d in corpus.documents.values() if d.id == "2304"]
+    consulta = "lead applicant no more than two applications"
+    regla = "Lead Applicants may submit no more than two eligible applications"
+    res = corpus.search(epa, consulta, 3)
+    assert res[0]["citation"]["pdf_page"] == 34, "La búsqueda ya no pone la página 34 primero"
+
+    # Recorte de la página real: solo el punto 15, con la regla resaltada.
+    page = pymupdf.open(prueba / "corpus" / "data" / "raw" / "notices" / "2304.pdf")[33]
+    marca = page.search_for(regla)
+    for r in marca:
+        h = page.add_highlight_annot(r)
+        h.set_colors(stroke=(1, .87, .42))
+        h.update()
+    bloques = [pymupdf.Rect(b[:4]) for b in page.get_text("blocks")]
+    inicio = page.search_for("Multiple Applications.")[0]
+    siguiente = page.search_for("Resubmissions.")[0]
+    clip = pymupdf.Rect(min(b.x0 for b in bloques) - 10, inicio.y0 - 10,
+                        max(b.x1 for b in bloques) + 10, siguiente.y0 - 4)
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(3, 3), clip=clip, annots=True)
+    img = plt.imread(io.BytesIO(pix.tobytes("png")))
+
+    ancho = 6.0
+    alto_img = ancho * img.shape[0] / img.shape[1]
+    alto = 2.2 + alto_img
+    fig = plt.figure(figsize=(ancho, alto))
+    a = fig.add_axes([0, alto_img / alto, 1, 1 - alto_img / alto])
+    a.set_xlim(0, ancho)
+    a.set_ylim(0, alto - alto_img)
+    a.axis("off")
+    top = alto - alto_img
+
+    a.text(0, top - 0.05, "1 · El agente busca", fontsize=9.5, fontweight="bold", color=TINTA, va="top")
+    a.text(0, top - 0.32, f"«{consulta}»", fontsize=9, family="Consolas", color=TINTA, va="top")
+    a.text(0, top - 0.62, "2 · BM25 ordena los pasajes del aviso", fontsize=9.5, fontweight="bold", color=TINTA, va="top")
+    for i, r in enumerate(res):
+        y = top - 1.02 - i * 0.28
+        primero = i == 0
+        color = TINTA if primero else GRIS
+        a.text(0, y, f"p. {r['citation']['pdf_page']}", fontsize=9, fontweight="bold",
+               color=AZUL if primero else GRIS, va="center")
+        a.text(0.55, y, frase(r["text"]), fontsize=8.8, color=color, va="center",
+               fontweight="bold" if primero else "normal")
+        a.plot([0, ancho], [y - 0.15, y - 0.15], color=LINEA, lw=0.8)
+    a.text(0, top - 1.92, "3 · Lee la página 34 y cita la regla", fontsize=9.5, fontweight="bold", color=TINTA,
+           va="top")
+
+    b = fig.add_axes([0, 0, 1, alto_img / alto])
+    b.imshow(img)
+    b.set_xticks([])
+    b.set_yticks([])
+    for lado in b.spines.values():
+        lado.set_color(CLARO)
+        lado.set_linewidth(0.8)
+    fig.savefig(FIG / "rag.png", bbox_inches="tight")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     FIG.mkdir(exist_ok=True)
     aciertos()
     evals()
     costos()
+    rag()
     print("gráficas en", FIG.relative_to(RAIZ))
