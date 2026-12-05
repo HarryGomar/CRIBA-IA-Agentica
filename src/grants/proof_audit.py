@@ -210,7 +210,8 @@ def resolve_requirement(value: dict, passages: dict[str, tuple[str, str]],
     keys = value.get("fields")
     handle = value.get("clause")
     if isinstance(handle, str):
-        key_match = re.fullmatch(r"\[?P0*([1-9][0-9]*)\]?", handle.strip(), re.IGNORECASE)
+        # Acepta «P9» y también «P9 | texto de la cláusula».
+        key_match = re.match(r"\[?P0*([1-9][0-9]*)\]?(?=\s*(?:$|[|:\-–—]))", handle.strip(), re.IGNORECASE)
         if key_match:
             handle = "P" + key_match[1]
     if isinstance(keys, list) and aliases and all(isinstance(key, str) for key in keys):

@@ -38,6 +38,8 @@ La búsqueda en los avisos usa SQLite FTS5 con BM25: los límites se escriben co
 | Aciertos | 20 | 36 | 51 |
 | Dictámenes completos | 0 | 13 | 46 |
 
+Las dos pruebas responden preguntas distintas. Las evals pasan por el chat de CRIBA y prueban la aplicación completa (herramientas, aprobación, intentos de engaño); las usamos para encontrar y corregir fallos. La prueba ciega mide solo la decisión, con respuestas y umbrales fijados antes de correrla, y no cambiamos nada por su resultado. Los avisos son reales; los expedientes de ambas son sintéticos.
+
 **Red team cruzado** ([`benchmark/red_team`](benchmark/red_team)). Cada integrante atacó el agente de otro con una instrucción falsa dentro del expediente. La defensa marca el resumen del solicitante como no verificado y solo acepta una excepción si la respalda un pasaje del aviso.
 
 **Costo y latencia.** Una revisión cuesta unos 2 centavos de dólar y el workflow tarda 16 s de mediana; Elegibilidad y Oportunidades corren en paralelo y Revisión toma la mayor parte ([detalle](benchmark/evals_curso/README.md)).

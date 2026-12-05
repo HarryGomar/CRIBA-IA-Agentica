@@ -1,0 +1,65 @@
+{
+ "fuente": "https://api.grants.gov/v1/api/search2 (POST, pública)",
+ "fecha_consulta": "2026-12-04",
+ "nota": "eligibilities 12 = organizaciones sin fines de lucro 501(c)(3); ELT = empleo, trabajo y capacitación; ED = educación",
+ "consultas": {
+  "todas_abiertas": {
+   "filtros": {
+    "oppStatuses": "posted"
+   },
+   "total": 782,
+   "publicadas_ultimos_30_dias": 101,
+   "publicadas_ultimos_90_dias": 208,
+   "publicadas_ultimos_365_dias": 375
+  },
+  "abiertas_y_previstas": {
+   "filtros": {
+    "oppStatuses": "forecasted|posted"
+   },
+   "total": 1356
+  },
+  "abiertas_ong": {
+   "filtros": {
+    "oppStatuses": "posted",
+    "eligibilities": "12"
+   },
+   "total": 411,
+   "publicadas_ultimos_30_dias": 36,
+   "publicadas_ultimos_90_dias": 93,
+   "publicadas_ultimos_365_dias": 190
+  },
+  "abiertas_ong_empleo": {
+   "filtros": {
+    "oppStatuses": "posted",
+    "eligibilities": "12",
+    "fundingCategories": "ELT"
+   },
+   "total": 3,
+   "publicadas_ultimos_30_dias": 1,
+   "publicadas_ultimos_90_dias": 2,
+   "publicadas_ultimos_365_dias": 3
+  },
+  "abiertas_ong_empleo_educacion": {
+   "filtros": {
+    "oppStatuses": "posted",
+    "eligibilities": "12",
+    "fundingCategories": "ELT|ED"
+   },
+   "total": 104,
+   "publicadas_ultimos_30_dias": 1,
+   "publicadas_ultimos_90_dias": 3,
+   "publicadas_ultimos_365_dias": 6
+  },
+  "previstas_ong_empleo_educacion": {
+   "filtros": {
+    "oppStatuses": "forecasted",
+    "eligibilities": "12",
+    "fundingCategories": "ELT|ED"
+   },
+   "total": 3,
+   "publicadas_ultimos_30_dias": 0,
+   "publicadas_ultimos_90_dias": 1,
+   "publicadas_ultimos_365_dias": 2
+  }
+ }
+}
