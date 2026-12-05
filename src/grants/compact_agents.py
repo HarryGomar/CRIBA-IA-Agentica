@@ -5,6 +5,7 @@ from contextlib import AsyncExitStack
 from copy import deepcopy
 from dataclasses import dataclass, field, replace
 import json
+import os
 from pathlib import Path
 import re
 from time import perf_counter
@@ -434,6 +435,9 @@ def short_label(value):
 
 
 def specialist_proposals(value) -> list[dict] | None:
+    # Gemini a veces devuelve la lista de reglas sin el objeto que la envuelve.
+    if isinstance(value, list):
+        value = {"findings": value}
     if not isinstance(value, dict) or not isinstance(value.get("findings"), list):
         return None
     focus = {}
@@ -668,6 +672,10 @@ async def research_compact(
     final = REVIEW_FORMAT + context
     draft_schema = packet.output_schema()
     maximum = 1500 if local else 2550
+    # Experimento: GRANTS_SIN_AGENTE quita un agente; con «-completo» quita también las páginas que solo él lee.
+    removed = os.environ.get("GRANTS_SIN_AGENTE") if mode == "team" else None
+    whole_role = removed.removesuffix("-completo") if removed and removed.endswith("-completo") else None
+    dropped_pages = set()
     if mode == "single":
         workflow = role("investigador_unico", lambda state: final, "review", maximum, draft_schema)
     elif audit_team:
@@ -696,6 +704,10 @@ async def research_compact(
         risk_text = "\n".join(risk_records)
         indexing_started = perf_counter()
         indexed = {name: specialist_passages(pages, research, name) for name, pages in role_pages.items()}
+        if whole_role in indexed:
+            others = {page for name, pages in role_pages.items() if name != whole_role for page in pages}
+            dropped_pages = set(role_pages[whole_role]) - others
+            indexed[whole_role] = {}
         packet.specialist_seconds += perf_counter() - indexing_started
         amended_pages = {page["id"] for page in packet.policy_pages if page["kind"] == "amendment"}
 
@@ -863,7 +875,13 @@ async def research_compact(
             "si la evidencia fechada ya lo acredita o si la regla exime a este solicitante.",
             "review_audit", ("scope", "budget"),
         )
-        if proof_audit:
+        if proof_audit and removed in ("oportunidades", "oportunidades-completo"):
+            workflow = Workflow(name="grants_proof_audit", edges=[("START", investigator, reviewer)])
+        elif proof_audit and removed == "revisor-completo":
+            workflow = Workflow(name="grants_proof_audit", edges=[("START", investigator), ("START", opportunities)])
+        elif proof_audit and removed == "elegibilidad":
+            workflow = Workflow(name="grants_proof_audit", edges=[("START", opportunities, reviewer)])
+        elif proof_audit:
             joined = JoinNode(name="reunir_convocatoria_y_expediente")
             workflow = Workflow(name="grants_proof_audit", edges=[
                 ("START", investigator, joined), ("START", opportunities, joined), (joined, reviewer),
@@ -900,7 +918,12 @@ async def research_compact(
         if isinstance(model, ReviewGemini):
             client = stack.enter_context(model.api_client)
             await stack.enter_async_context(client.aio)
-        identity = await runner.session_service.create_session(app_name=runner.app_name, user_id="local")
+        # Sin Elegibilidad, el equipo parte de un borrador vacío que deja todo por aclarar.
+        initial = {"review": {"recommendation": "aclarar", "summary": "Sin borrador de Elegibilidad.",
+                              "findings": [], "questions": [], "missing_documents": [], "tasks": []}
+                   } if audit_team and mode == "team" and os.environ.get("GRANTS_SIN_AGENTE") == "elegibilidad" else None
+        identity = await runner.session_service.create_session(app_name=runner.app_name, user_id="local",
+                                                               state=initial)
         message = types.Content(role="user", parts=[types.Part(text="Evalúa el expediente con las fuentes facilitadas.")])
         try:
             async for event in runner.run_async(
@@ -998,7 +1021,8 @@ async def research_compact(
                 for page, text in view.values():
                     shared_passages[page].append(text)
             for row in packet.policy_pages:
-                shared_passages[row["id"]].append(row["text"])
+                if row["id"] not in dropped_pages:
+                    shared_passages[row["id"]].append(row["text"])
             certified = clause_findings(research, shared_passages, authority_audit=True)
             review, validated = bind_clauses(research, review, shared_passages, observed_excerpts=trace.excerpts,
                                               certified=certified)

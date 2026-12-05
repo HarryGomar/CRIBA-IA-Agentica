@@ -113,25 +113,23 @@ def costos():
     a.set_yticks(list(y), [p[0] for p in partes])
     a.set_xticks([])
     a.set_xlim(0, max(c for _, c in partes) * 100 * 1.35)
-    a.set_title(f"Por agente: {total * 100:.1f}¢ por consulta", loc="left", fontsize=10, fontweight="bold", color=TINTA)
+    a.set_title(f"Por agente: {total * 100:.2f}¢ por consulta", loc="left", fontsize=10, fontweight="bold", color=TINTA)
     limpio(a)
 
     costos_caso = sorted(x["costo_usd"] * 100 for x in r)
     escenarios = [("Optimista", optimista * 100, VERDE), ("Esperado", total * 100, AZUL),
                   ("Conservador", costos_caso[-1], NARANJA)]
     filas = len(escenarios)
-    b.scatter(costos_caso, [filas] * len(costos_caso), s=40, color="#8fb3d3", edgecolor="white", linewidth=0.8,
-              zorder=3)
-    b.text(max(costos_caso) + 0.08, filas, f"{min(costos_caso):.2f}–{max(costos_caso):.2f}¢", va="center",
-           fontsize=9, color=TINTA)
     for k, (nombre, valor, color) in enumerate(escenarios):
         y = filas - 1 - k
-        b.barh(y, valor, color=color, height=0.55)
-        b.text(valor + 0.08, y, f"{valor:.2f}¢", va="center", fontsize=9.5, color=TINTA, fontweight="bold")
-    b.set_yticks(list(range(filas, -1, -1)), [f"Las {n} medidas", *[e[0] for e in escenarios]])
-    b.set_xlim(0, max(costos_caso) * 1.3)
+        b.barh(y, valor, color=color, height=0.6)
+        b.text(valor + 0.05, y, f"{valor:.2f}¢", va="center", fontsize=9.5, color=TINTA, fontweight="bold")
+    b.set_yticks(list(range(filas - 1, -1, -1)), [e[0] for e in escenarios])
+    b.set_xlim(0, max(costos_caso) * 1.35)
     b.set_xticks([])
-    b.set_title("Costo por consulta: medido y escenarios", loc="left", fontsize=10, fontweight="bold", color=TINTA)
+    b.set_title("Tres escenarios por consulta", loc="left", fontsize=10, fontweight="bold", color=TINTA)
+    b.text(0, -0.95, f"Medido en {n} consultas: de {min(costos_caso):.2f}¢ a {max(costos_caso):.2f}¢", fontsize=8.5,
+           color="#586172")
     limpio(b)
     fig.savefig(FIG / "costos.png", bbox_inches="tight")
     plt.close(fig)
@@ -187,7 +185,7 @@ def rag():
     a.axis("off")
     top = alto - alto_img
 
-    a.text(0, top - 0.05, "1 · El agente busca", fontsize=9.5, fontweight="bold", color=TINTA, va="top")
+    a.text(0, top - 0.05, "1 · Una búsqueda en el aviso", fontsize=9.5, fontweight="bold", color=TINTA, va="top")
     a.text(0, top - 0.32, f"«{consulta}»", fontsize=9, family="Consolas", color=TINTA, va="top")
     a.text(0, top - 0.62, "2 · BM25 ordena los pasajes del aviso", fontsize=9.5, fontweight="bold", color=TINTA, va="top")
     for i, r in enumerate(res):
@@ -199,7 +197,7 @@ def rag():
         a.text(0.55, y, frase(r["text"]), fontsize=8.8, color=color, va="center",
                fontweight="bold" if primero else "normal")
         a.plot([0, ancho], [y - 0.15, y - 0.15], color=LINEA, lw=0.8)
-    a.text(0, top - 1.92, "3 · Lee la página 34 y cita la regla", fontsize=9.5, fontweight="bold", color=TINTA,
+    a.text(0, top - 1.92, "3 · La página 34 tiene la regla", fontsize=9.5, fontweight="bold", color=TINTA,
            va="top")
 
     b = fig.add_axes([0, 0, 1, alto_img / alto])

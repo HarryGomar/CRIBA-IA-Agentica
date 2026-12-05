@@ -385,6 +385,11 @@ class ProofAuditTests(unittest.TestCase):
         response = {"findings": [], "controls": [proof, {"field": "D5", "status": "informa", "fields": []}]}
         self.assertEqual(specialist_proposals(response), [{**proof, "fields": ["D2", "D8"]}])
 
+    def test_a_bare_list_of_specialist_rules_is_read_as_findings(self):
+        rule = {"topic": "applicant", "field": "D1", "clause": "P1", "operation": "submissions", "threshold": 1}
+        self.assertEqual(specialist_proposals([rule]), [rule])
+        self.assertIsNone(specialist_proposals("sin reglas"))
+
     def test_same_entity_filing_limit_does_not_exempt_a_duplicate(self):
         research, passages = self.unseen_case(6, cohort=16)
         proof = next(p for p in clause_findings(research, passages)
@@ -422,6 +427,9 @@ class ProofAuditTests(unittest.TestCase):
         proof = resolve_requirement(data, anchors, fields, research, aliases)
         self.assertEqual(proof.finding.status, "bloquea")
         self.assertIsNone(resolve_requirement({**data, "threshold": 4}, anchors, fields, research, aliases))
+        labelled = resolve_requirement({**data, "clause": "P1 | " + authority}, anchors, fields, research, aliases)
+        self.assertEqual(labelled.finding.status, "bloquea")
+        self.assertIsNone(resolve_requirement({**data, "clause": "P1, P2"}, anchors, fields, research, aliases))
 
     def test_a_type_match_cannot_override_the_required_poverty_rate(self):
         for number, status in ((14, "pendiente"), (18, "bloquea")):
