@@ -1,4 +1,9 @@
 """Catálogo congelado e índice de texto por página."""
+# ##############################################################################
+# ##### EVIDENCIA · catálogo congelado e índice SQLite FTS5                   #####
+# ##############################################################################
+# Avisos, enmiendas y PDFs por página. notice_at/documents_at eligen la versión
+# vigente en la fecha del expediente; search ordena con BM25. Lo usan research y MCP.
 
 from contextlib import closing
 from datetime import date

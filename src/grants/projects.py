@@ -1,4 +1,9 @@
 """Registro local atómico del proyecto y sus tareas tras aprobación."""
+# ##############################################################################
+# ##### ÚNICA ESCRITURA · proyecto aprobado (crear_proyecto de CRIBA)         #####
+# ##############################################################################
+# Draft = dictamen + sha256. require_approvable: «preparar», tareas y todo «cumple».
+# create_project: una transacción SQLite (approvals → projects → tasks), sin duplicados.
 
 from contextlib import closing
 from datetime import datetime, timezone
@@ -41,6 +46,7 @@ SCHEMA = (
 )
 
 
+# Candado del código (además de la tarjeta de ADK): solo «preparar» con todo «cumple».
 def require_approvable(draft: Draft) -> None:
     draft.require_intact()
     report = draft.report
@@ -54,6 +60,7 @@ def require_approvable(draft: Draft) -> None:
         raise ValueError("El monto de WORC está fuera del rango publicado. Revisa el presupuesto.")
 
 
+# Escribe aprobación, proyecto y tareas en una sola transacción.
 def create_project(
     path: Path, draft: Draft, *, approved_digest: str, approved_by: str
 ) -> tuple[int, bool]:

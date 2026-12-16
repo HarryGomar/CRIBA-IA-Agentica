@@ -1,4 +1,8 @@
 """Apply published proposal controls to confirmed records, without program IDs."""
+# ##############################################################################
+# ##### VERIFICADOR · topes por partida y por modalidad                       #####
+# ##############################################################################
+# Lee topes de partidas, ramas y tablas de financiamiento del pasaje recuperado.
 
 from calendar import month_name, monthrange
 from collections import defaultdict

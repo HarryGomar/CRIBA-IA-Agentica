@@ -1,4 +1,9 @@
 """Evaluate requirements only when the cited wording supports their comparisons."""
+# ##############################################################################
+# ##### VERIFICADOR · reglas que declara LUIS → comprobación                  #####
+# ##############################################################################
+# read_policy_rule convierte la lectura del especialista (campo, operación,
+# umbral) en una comparación sobre el expediente, solo si el texto la respalda.
 
 from decimal import Decimal
 import re

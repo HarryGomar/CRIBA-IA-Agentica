@@ -1,4 +1,9 @@
 """Verificadores deterministas del piloto, con referencias al anuncio aplicable."""
+# ##############################################################################
+# ##### VERIFICADOR · reglas fijas de los programas piloto (sin IA)           #####
+# ##############################################################################
+# Los 6 puntos de YouthBuild, WDQI, Workforce Analytics y WORC calculados con código.
+# Modo «fixed»/«triage» de cli.run_review y base del dictamen en review.consolidate.
 
 from collections.abc import Callable
 from datetime import date

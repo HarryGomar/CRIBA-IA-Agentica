@@ -1,4 +1,8 @@
 """Keep policy branches, counts and spending periods separate in source checks."""
+# ##############################################################################
+# ##### VERIFICADOR · modalidades y conteos                                   #####
+# ##############################################################################
+# Separa rutas (Track, Prioridad) de cantidades para no confundir «Prioridad 2» con 2.
 
 import re
 

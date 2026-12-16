@@ -1,4 +1,9 @@
 """Consolida la revisión con las condiciones y fuentes verificadas."""
+# ##############################################################################
+# ##### VERIFICADOR · consolidate (último filtro antes de CRIBA)              #####
+# ##############################################################################
+# Une hallazgos de los agentes con las reglas calculadas en el Report final;
+# descarta citas que no existen o que no se consultaron.
 
 import re
 
@@ -319,6 +324,7 @@ def consortium_lead_constraint(
     return None
 
 
+# Último paso del verificador: reglas calculadas + hallazgos validados = Report final.
 def consolidate(
     research: Research, review: Review | None = None, observed_citations: set[str] | None = None,
     *, rule_result: RulesResult | None = None, observed_excerpts: dict[tuple[str, int], str] | None = None,

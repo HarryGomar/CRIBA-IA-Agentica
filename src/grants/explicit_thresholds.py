@@ -1,4 +1,8 @@
 """Check stated dates, durations, allocations and required documents against the file."""
+# ##############################################################################
+# ##### VERIFICADOR · fechas, duraciones, asignaciones y documentos           #####
+# ##############################################################################
+# Requisitos que se pueden calcular, siempre atados a su pasaje.
 
 from datetime import date
 from decimal import Decimal

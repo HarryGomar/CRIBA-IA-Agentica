@@ -1,4 +1,8 @@
 """Check explicit filing and schedule constraints in the applicable notice."""
+# ##############################################################################
+# ##### VERIFICADOR · fechas y periodos del aviso                             #####
+# ##############################################################################
+# Ventanas de inclusión y subperiodos contra constancias fechadas.
 
 from datetime import date
 import re

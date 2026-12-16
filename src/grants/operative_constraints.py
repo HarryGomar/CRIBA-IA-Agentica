@@ -1,4 +1,8 @@
 """Compute qualified grant conditions from retrieved literal passages."""
+# ##############################################################################
+# ##### VERIFICADOR · rol, rama, cohorte y presentación                       #####
+# ##############################################################################
+# Recalcula condiciones del pasaje literal contra los valores fechados.
 
 import re
 

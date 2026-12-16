@@ -1,4 +1,8 @@
 """Búsqueda pública en vivo, separada del corpus de evaluación."""
+# ##############################################################################
+# ##### HERRAMIENTA DE CRIBA · buscar_en_grants_gov                           #####
+# ##############################################################################
+# Búsqueda en vivo en la API pública de Grants.gov. Separada del corpus de evaluación.
 
 import html
 import json

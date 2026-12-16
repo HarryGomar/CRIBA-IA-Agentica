@@ -1,4 +1,8 @@
 """Contratos de entrada, evidencia, revisión y aprobación."""
+# ##############################################################################
+# ##### CONTRATOS · modelos Pydantic compartidos                              #####
+# ##############################################################################
+# Dossier, Citation, Finding, AgentReview, Report… content_id = sha256 del contenido.
 
 from datetime import date
 import hashlib

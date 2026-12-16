@@ -1,4 +1,9 @@
 """Hechos del solicitante disponibles en la fecha de evaluación."""
+# ##############################################################################
+# ##### EVIDENCIA · constancias fechadas del expediente                       #####
+# ##############################################################################
+# fact(): cada dato con sus observaciones hasta la fecha de corte y su estado:
+# confirmado (un valor), contradictorio (varios) o desconocido (ninguno).
 
 from .models import Citation, Dossier
 
@@ -16,6 +21,7 @@ def fact(dossier: Dossier, key: str) -> dict:
         if item.observed_on <= dossier.as_of
     ]
     values = {(type(item["value"]), item["value"]) for item in observations}
+    # Un valor = confirmado; varios distintos = contradictorio; ninguno = desconocido.
     status = {0: "desconocido", 1: "confirmado"}.get(len(values), "contradictorio")
     return {
         "key": key,

@@ -1,4 +1,10 @@
 """Investigación en Google ADK con las mismas herramientas en ambas configuraciones."""
+# ##############################################################################
+# ##### VERSIÓN CLÁSICA DEL EQUIPO (agentes con herramientas MCP)             #####
+# ##############################################################################
+# Qué es: HARRY, LUIS y SOLER llaman herramientas MCP por sí mismos (McpToolset).
+# Se ve en la app `grants_review` de adk web. La demo de CRIBA NO usa este Workflow:
+# usa compact_agents.py. De aquí reutiliza ReviewGemini, Trace y case_server.
 
 import asyncio
 from contextlib import AsyncExitStack, aclosing
@@ -29,6 +35,7 @@ MAX_LLM_CALLS = 22
 RUN_TIMEOUT = 240
 MODEL_TIMEOUT = 35
 
+# Herramientas MCP de cada agente en la versión clásica (LUIS / HARRY y SOLER).
 OPPORTUNITY_TOOLS = ["find_opportunities", "get_opportunity", "search_evidence", "read_page"]
 ELIGIBILITY_TOOLS = [*OPPORTUNITY_TOOLS, "get_dossier", "verify_conditions", "verify_budget"]
 TRIAGE_TOOLS = ["get_review_context", "search_evidence", "read_page", "get_dossier", "verify_budget"]
@@ -237,6 +244,7 @@ def case_server(research: Research, path: Path) -> StdioServerParameters:
     )
 
 
+# Workflow clásico: cada agente con su McpToolset; mismo grafo HARRY ∥ LUIS → SOLER.
 def make_workflow(
     research: Research, path: Path, model: str | BaseLlm, mode: str, on_model_error,
     before_model=None, after_tool=None,

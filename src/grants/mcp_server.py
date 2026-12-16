@@ -1,4 +1,9 @@
 """Herramientas MCP de solo lectura, limitadas a un expediente y fecha."""
+# ##############################################################################
+# ##### EVIDENCIA · servidor MCP de solo lectura                              #####
+# ##############################################################################
+# Herramientas que llama el PROGRAMA en compact_agents.evidence_packet (y los
+# agentes en agents.py). Limitado a un expediente y una fecha; read_only_hint.
 
 import argparse
 from pathlib import Path
@@ -13,6 +18,7 @@ from .research import Research
 
 def make_server(research: Research) -> MCPServer:
     server = MCPServer("grants_evidence", log_level="WARNING")
+    # Todas las herramientas son de solo lectura y no salen del corpus congelado.
     read_only = ToolAnnotations(read_only_hint=True, open_world_hint=False)
 
     @server.tool(annotations=read_only)

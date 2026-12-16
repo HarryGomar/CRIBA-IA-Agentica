@@ -1,4 +1,8 @@
 """Operaciones de lectura compartidas por el flujo fijo y las herramientas MCP."""
+# ##############################################################################
+# ##### EVIDENCIA · operaciones de lectura (Research)                         #####
+# ##############################################################################
+# Expediente + aviso vigente en la fecha. Detrás de las herramientas MCP y del verificador.
 
 from pathlib import Path
 import re

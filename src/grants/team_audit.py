@@ -1,4 +1,8 @@
 """Resolve bounded, source-backed corrections to an existing grant review."""
+# ##############################################################################
+# ##### VERIFICADOR · correcciones del modo de auditoría sin proof_audit      #####
+# ##############################################################################
+# audit_review aplica correcciones acotadas de LUIS y SOLER. La demo usa reconcile.
 
 import re
 

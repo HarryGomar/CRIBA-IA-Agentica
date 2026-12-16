@@ -1,4 +1,16 @@
 """Review source clauses and dated records independently of the draft."""
+# ##############################################################################
+# ##### VERIFICADOR (Python, sin IA) · pruebas de LUIS y SOLER             #####
+# ##############################################################################
+# Qué hace: elige las páginas de cada especialista, convierte sus códigos P/D en
+# cita literal + constancias fechadas, rehace cuentas y arma el dictamen final.
+# Lo usa: compact_agents.research_compact (modo proof_audit, el de la demo).
+# Funciones clave:
+#   specialist_pages / specialist_passages → páginas y pasajes P de LUIS y SOLER
+#   resolve_requirement → valida una prueba (pasaje real + campos D) o la rechaza
+#   corroborate_budget  → recalcula topes y contrapartida que citó SOLER
+#   reviewed_correction → SOLER solo revierte a LUIS con la misma regla y constancias
+#   reconcile           → dictamen final por dueño de tema (OWNERS)
 
 from collections import Counter
 from dataclasses import dataclass, replace
@@ -13,7 +25,9 @@ from .research import PROJECT_DOCUMENTS, PROJECT_EVIDENCE, Research, excerpts, n
 from .review import REVIEW_TOPICS, assess_findings, consolidate
 
 
+# Dueño de cada tema: LUIS (oportunidades) → applicant y documents; SOLER (revisor) → scope y budget.
 OWNERS = {"applicant": "oportunidades", "documents": "oportunidades", "scope": "revisor", "budget": "revisor"}
+# Palabras que eligen las páginas del aviso que lee cada especialista.
 ROLE_TERMS = {
     "oportunidades": re.compile(r"eligib|applicant|principal investigator|previous award|prior award|except|"
                                r"amendment|deadline|submission|application|partner|signed|attach|required document"),
@@ -32,6 +46,8 @@ TRACK_FIELDS = ("grant_type", "grant_track", "grant_phase", "track", "stage", "a
 CONTEXTUAL_WORDS = {"required", "received", "confirmed", "selected", "applied", "eligible", "published"}
 QUALIFIER_WORDING = re.compile(r"\b(?:if|when|unless|except|other than|during|only|does not include|under this)\b")
 ATTACHMENT_NAME = re.compile(r"\b[\w-]{4,}\.pdf\b")
+# «Candados»: constancias que dicen si un dato ya no se puede corregir. Con candado,
+# un incumplimiento es «bloquea» (descartar); sin él, es «pendiente» (aclarar).
 TOPIC_LOCKS = {
     "applicant": ("pi_assignment_fixed", "fiscal_lead_fixed", "partnership_fixed", "institutional_slot_fixed"),
     "scope": ("project_design_fixed", "participant_roster_fixed", "collaboration_fixed"),
@@ -45,6 +61,7 @@ MONEY_FIELDS = {
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
 
 
+# ----- Páginas por especialista (LUIS / SOLER): hasta ~78k caracteres de páginas completas -----
 def specialist_pages(raw: list[dict], research: Research, role: str, *, characters: int = 78_000) -> dict[str, str]:
     """Rank whole operative pages by role and concrete dossier vocabulary."""
     terms = set()
@@ -105,6 +122,7 @@ def field_passages(passages: dict[str, tuple[str, str]], fields: list[str]) -> d
     return hints
 
 
+# ----- Pasajes numerados P1, P2… que el especialista cita en «clause» -----
 def specialist_passages(pages: dict[str, str], research: Research, role: str) -> dict[str, tuple[str, str]]:
     """Index exact, addressable excerpts from the independently retrieved operative pages."""
     words = {word.rstrip("s") for key in research.case.facts for word in key.split("_")
@@ -201,6 +219,12 @@ def evidence_fields(facts: dict[str, str]) -> dict[str, list[str]]:
     return fields
 
 
+# ##############################################################################
+# ##### resolve_requirement · la prueba de cada especialista               #####
+# ##############################################################################
+# Entra: una propuesta de LUIS o SOLER (clause P…, field D…, operation, threshold).
+# Sale: Proof con la cita literal y las constancias fechadas, o None si el pasaje
+# no existe, no contiene la regla o los campos no corresponden (= rechazada).
 def resolve_requirement(value: dict, passages: dict[str, tuple[str, str]],
                         fields: dict[str, list[str]], research: Research,
                         aliases: dict[str, str] | None = None) -> Proof | None:
@@ -354,6 +378,7 @@ def resolve_requirement(value: dict, passages: dict[str, tuple[str, str]],
     )
 
 
+# ----- SOLER · presupuesto: el código rehace topes y contrapartida con los pasajes de SOLER -----
 def corroborate_budget(research: Research, review: AgentReview, passages: dict[str, tuple[str, str]],
                       fields: dict[str, list[str]]) -> tuple[AgentReview, list[dict]]:
     """Check explicit rate and award-bound clauses retrieved by the review specialist."""
@@ -493,6 +518,7 @@ def same_obligation(old: AgentFinding, revised: AgentFinding) -> bool:
     return not previous or shared
 
 
+# ----- SOLER corrige a LUIS: solo vale con la misma regla y las constancias decisivas -----
 def reviewed_correction(prior: Proof, final: Proof) -> bool:
     """A cross-agent reversal must use the same rule and its material dated records."""
     old, new = prior.finding, final.finding
@@ -529,6 +555,12 @@ def merge_supported_observations(proof: Proof, pairs: list[tuple[str, Proof]]) -
     return replace(proof, finding=finding.model_copy(update={"citations": citations, "quote": quote}))
 
 
+# ##############################################################################
+# ##### reconcile · dictamen final del equipo                              #####
+# ##############################################################################
+# Parte del borrador de HARRY y, tema por tema, aplica las pruebas verificadas
+# de su dueño (OWNERS). «cumple»/«bloquea» exigen constancias confirmadas.
+# Devuelve el dictamen y la lista de correcciones (lo que CRIBA cuenta por agente).
 def reconcile(research: Research, initial: AgentReview, audits: dict[str, list[Proof]], trace) -> tuple[AgentReview, list[dict]]:
     """Recompute the report from each owner's verified obligations and explicit corrections."""
     confirmed = {item["citation"]["id"] for key in research.case.facts for record in [fact(research.case, key)]
@@ -611,6 +643,7 @@ def reconcile(research: Research, initial: AgentReview, audits: dict[str, list[P
                       "citations": item.citations} for author, item in applied]
 
 
+# ----- Una objeción de HARRY no se pierde: «preparar» exige resolverla con evidencia -----
 def preserve_unresolved_claims(research: Research, baseline: AgentReview, review: AgentReview, trace) -> AgentReview:
     """Require a verified answer to an existing material objection before preparation."""
     _, draft, _ = assess_findings(research, baseline, trace.citations, trace.excerpts)

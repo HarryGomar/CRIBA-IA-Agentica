@@ -1,4 +1,8 @@
 """Evaluate page-bound obligations over independently dated dossier records."""
+# ##############################################################################
+# ##### VERIFICADOR · obligaciones con pasaje y fecha                         #####
+# ##############################################################################
+# dated_finding decide cumple / bloquea / pendiente según el cálculo y el «candado».
 
 import re
 
@@ -81,8 +85,10 @@ def dated_finding(research: Research, page: str, quote: str, topic: str, keys, *
     if lock_record is not None and lock_record["observations"]:
         records.append(lock_record)
     refs = list(dict.fromkeys(item["citation"]["id"] for record in records for item in record["observations"]))
+    # La cita debe existir literalmente en esa página del aviso; si no, no hay hallazgo.
     if len(refs) > 7 or not research.verified_quote(page, quote, governing=True):
         return None
+    # cumple si cabe; bloquea si no cabe Y el dato es fijo (candado); si no, pendiente.
     status = "cumple" if fits is True else "bloquea" if fits is False and fixed else "pendiente"
     return AgentFinding(topic=topic, status=status, citations=[page, *refs], detail=detail,
                         quote=QuotedEvidence(citation=page, text=quote))

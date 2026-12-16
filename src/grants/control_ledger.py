@@ -1,4 +1,8 @@
 """Select material observations for a required, source-backed specialist check."""
+# ##############################################################################
+# ##### VERIFICADOR · comprobaciones obligatorias para SOLER                  #####
+# ##############################################################################
+# material_fields elige las constancias delicadas que SOLER debe resolver sí o sí.
 
 import re
 

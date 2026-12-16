@@ -1,4 +1,8 @@
 """Adaptador ADK para evaluar el mismo flujo con un modelo local de llama.cpp."""
+# ##############################################################################
+# ##### MODELO · alternativa local (llama.cpp)                                #####
+# ##############################################################################
+# Corre el mismo Workflow con un modelo local; traduce el esquema a gramática JSON.
 
 from collections.abc import AsyncGenerator
 import json

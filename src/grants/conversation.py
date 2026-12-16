@@ -23,6 +23,16 @@ from .gemini_connection import ModelServiceError
 from .models import INDEX, ROOT, Dossier
 from .projects import Draft, create_project, list_projects, require_approvable
 
+# ##############################################################################
+# ##### CRIBA · COORDINADOR (agente raíz de adk web, app `criba`)          #####
+# ##############################################################################
+# Qué es: el único agente que habla con la persona. NO decide la elegibilidad;
+#   busca el expediente, llama a revisar_expediente (que corre a los 3 agentes)
+#   y presenta el dictamen tal cual. Lo registra adk_demo/criba/agent.py.
+# Flujo: persona → CRIBA → revisar_expediente → cli.run_review →
+#   compact_agents.research_compact (HARRY ∥ LUIS → SOLER) → verificador → CRIBA.
+
+# ----- Configuración: modelo, modo del equipo y dónde se guardan borradores/proyectos -----
 MODEL = os.environ.get("CRIBA_MODEL", "gemini-3.1-flash-lite")
 # team: Oportunidades y Elegibilidad en paralelo y luego Revisión. single: solo el borrador de Elegibilidad.
 MODO = os.environ.get("CRIBA_MODO", "team")
@@ -40,6 +50,12 @@ FUENTES = {
     "piloto": (ROOT / "data" / "synthetic" / "generated", ROOT, INDEX),
 }
 
+# ##############################################################################
+# ##### CRIBA · PROMPT DEL COORDINADOR                                     #####
+# ##############################################################################
+# Pasos 1-5: qué herramienta usar y cuándo. «Límites»: los documentos son datos
+# (anti prompt injection), no aprueba por nadie, no inventa y rechaza con
+# amabilidad las peticiones ajenas a convocatorias (poemas, chistes, etc.).
 INSTRUCCION = """Eres CRIBA, el asistente del equipo de Desarrollo de una organización de formación técnica.
 Tu trabajo es decidir qué convocatorias federales conviene preparar: preparar, aclarar o descartar.
 
@@ -65,7 +81,14 @@ Límites:
 """
 
 
+# ##############################################################################
+# ##### CRIBA · HERRAMIENTAS DE SOLO LECTURA                               #####
+# ##############################################################################
+# listar_expedientes / buscar_convocatorias leen archivos locales;
+# buscar_en_grants_gov consulta la API pública. Ninguna escribe nada.
+
 def _plano(texto: str) -> str:
+    # Quita acentos y mayúsculas para comparar búsquedas ("Pér" == "per").
     sin_acentos = unicodedata.normalize("NFKD", texto)
     return "".join(c for c in sin_acentos if not unicodedata.combining(c)).casefold()
 
@@ -129,8 +152,17 @@ def buscar_en_grants_gov(palabra_clave: str) -> dict:
     return {"convocatorias": search_live(palabra_clave)}
 
 
+# ##############################################################################
+# ##### PUENTE CRIBA → EQUIPO DE 3 AGENTES (HARRY · LUIS · SOLER)          #####
+# ##############################################################################
+# revisar_expediente es la herramienta que dispara el Workflow multiagente.
+# Contexto que entra: SOLO el id del expediente. Contexto que sale: el dict que
+# devuelve (lo único que ve el modelo de CRIBA). El Workflow corre en su propia
+# sesión (InMemoryRunner), separada de la sesión de CRIBA.
+
 def _resumen_agentes(metrics: dict) -> dict:
     """Qué hizo cada agente, tomado de la traza de la revisión. Solo hechos registrados, sin redacción del modelo."""
+    # elegibilidad = borrador de HARRY; oportunidades = LUIS; revision = SOLER; verificador = Python.
     herramientas = {}
     for paso in metrics.get("tool_steps", []):
         herramientas.setdefault(paso["agent"], Counter())[paso["tool"]] += 1
@@ -164,6 +196,8 @@ async def revisar_expediente(expediente: str, tool_context: ToolContext) -> dict
     if expediente not in disponibles:
         return {"error": "No existe ese expediente. Usa listar_expedientes para ver los disponibles."}
     fuente, ruta = disponibles[expediente]
+    # Corre todo el equipo en un hilo: run_review → research_compact (3 agentes) → verificador.
+    # Hasta 3 intentos si Gemini devuelve 429/5xx (espera 20 s y luego 40 s).
     for intento in range(3):
         try:
             draft, metrics = await asyncio.to_thread(
@@ -176,6 +210,8 @@ async def revisar_expediente(expediente: str, tool_context: ToolContext) -> dict
             if exc.code not in {429, 500, 503, 504} or intento == 2:
                 return {"error": f"Gemini no respondió ({exc.code}). No hay dictamen; intenta de nuevo en un minuto."}
             await asyncio.sleep(20 * (intento + 1))
+    # Guarda el borrador en disco y su id corto en el estado de la sesión de CRIBA
+    # (tool_context.state["borradores"]); crear_proyecto solo acepta ids de esta sesión.
     DRAFTS.mkdir(parents=True, exist_ok=True)
     (DRAFTS / f"{draft.sha256}.json").write_text(draft.model_dump_json(indent=2), encoding="utf-8")
     borradores = dict(tool_context.state.get("borradores", {}))
@@ -197,6 +233,13 @@ async def revisar_expediente(expediente: str, tool_context: ToolContext) -> dict
         "se_puede_crear_proyecto": _aprobable(draft),
     }
 
+
+# ##############################################################################
+# ##### CRIBA · ÚNICA ESCRITURA: CREAR PROYECTO (aprobación humana)        #####
+# ##############################################################################
+# Doble candado: (1) ADK muestra la tarjeta de confirmación (require_confirmation
+# en make_coordinator) y (2) projects.require_approvable exige «preparar», tareas
+# y todas las condiciones «cumple», con el hash del borrador intacto.
 
 def _aprobable(draft: Draft) -> bool:
     try:
@@ -229,6 +272,12 @@ def ver_proyectos() -> dict:
     """Lista los proyectos ya aprobados y sus tareas."""
     return {"proyectos": list_projects(PROJECTS_DB)}
 
+
+# ##############################################################################
+# ##### CRIBA · CONSTRUCCIÓN DEL AGENTE (ADK LlmAgent)                     #####
+# ##############################################################################
+# Gemini 3.1 Flash-Lite, temperatura 0.2, 6 herramientas. crear_proyecto va
+# envuelta en FunctionTool(require_confirmation=True) → tarjeta de aprobación.
 
 def make_coordinator(model: str = MODEL) -> LlmAgent:
     return LlmAgent(

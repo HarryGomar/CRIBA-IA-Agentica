@@ -1,4 +1,9 @@
 """Conexión a Gemini mediante AI Studio o credenciales de Google Cloud."""
+# ##############################################################################
+# ##### MODELO · conexión a Gemini (AI Studio o Google Cloud)                 #####
+# ##############################################################################
+# La clave entra por variable de entorno; nunca está en el código.
+# RequestPacer espacia llamadas; ModelServiceError convierte 429/503 en un error claro.
 
 import asyncio
 import math

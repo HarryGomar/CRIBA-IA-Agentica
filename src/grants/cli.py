@@ -1,4 +1,10 @@
 """Comandos de ingestión, investigación, aprobación y consulta."""
+# ##############################################################################
+# ##### COMANDO grants + run_review (lo llama CRIBA)                          #####
+# ##############################################################################
+# run_review: lee expediente y aviso vigente → corre los agentes (research_compact)
+# → consolidate → Draft. También guarda el borrador solo de HARRY (paired_baseline)
+# para comparar 1 agente contra 3.
 
 import argparse
 import asyncio
@@ -25,6 +31,7 @@ if TYPE_CHECKING:
     from .gemini_connection import RequestPacer
 
 
+# Lo llama CRIBA (conversation.revisar_expediente) con compact_packet, audit_team y proof_audit.
 def run_review(
     path: Path, corpus: Corpus, mode: str, model: "str | BaseLlm | None" = None,
     *, request_pacer: "RequestPacer | None" = None, compact_packet: bool = False, audit_team: bool = False,
@@ -82,6 +89,7 @@ def run_review(
                 baseline_metrics.update(retrieved_citations=sorted(baseline_citations),
                                         tool_calls=[name for name in trace.tool_calls if name != "read_policy_pages"],
                                         tool_steps=[step for step in trace.tool_steps if step["tool"] != "read_policy_pages"])
+            # Borrador solo de HARRY: sirve para comparar 1 agente contra el equipo de 3.
             metrics["paired_baseline"] = {
                 "draft": Draft.of(original).model_dump(mode="json"),
                 "metrics": {**baseline_metrics, "mode": "single", "agents": ["elegibilidad"],

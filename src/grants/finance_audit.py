@@ -1,4 +1,9 @@
 """Verify an explicit matching-funds formula against dated financial evidence."""
+# ##############################################################################
+# ##### VERIFICADOR · dinero (tema de SOLER: budget)                          #####
+# ##############################################################################
+# Contrapartida (base federal o total), montos mínimo/máximo, enmiendas que
+# cambian topes y recálculo de asignaciones. verify_match_shortfall corre al final.
 
 from decimal import Decimal
 from fractions import Fraction

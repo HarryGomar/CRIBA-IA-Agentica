@@ -1,4 +1,9 @@
 """Executable conditions from published notices, applied only to retrieved authority."""
+# ##############################################################################
+# ##### VERIFICADOR · reglas del aviso aplicadas al pasaje citado             #####
+# ##############################################################################
+# Junta los verificadores (cupos, montos, fechas, roles…) y los ata a la cláusula
+# recuperada (bind_clauses). Lo llama compact_agents después de los 3 agentes.
 
 from calendar import monthrange
 from dataclasses import dataclass
